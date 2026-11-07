@@ -88,6 +88,15 @@ def build_5e():
     build_shell('5e', 'Cap 5e', C5_CURRICULUM, ["{ level: '5e', label: '5e', cahier: false, problems: false, cycle: 4, ls: 'cap-5e-v1', lsRole: 'cap-5e-role',"
         " doc: 'docs/CURRICULUM_5E.md', tagline: 'Cycle 4 · le programme complet de cinquième' }"], [MOD / '5e/src/viz-5e.js'])
 
+C6_CURRICULUM = ('_core', 'fr', 'ma1', 'ma2', 'ma-viz', 'sc', 'sc-viz', 'hg', 'lv-art', 'exams')
+
+def build_6e():
+    """6e: the full programme (modules/6e/src/curriculum) in the CM2 application shell, and the revision player kept at dist/6e/revisions/."""
+    shutil.rmtree(DIST / '6e', ignore_errors=True)
+    build_player('6e', '#2563a8', 'revisions')
+    build_shell('6e', 'Cap 6e', C6_CURRICULUM, ["{ level: '6e', label: '6e', cahier: false, problems: false, cycle: 3, ls: 'cap-6e-v1', lsRole: 'cap-6e-role',"
+        " doc: 'docs/CURRICULUM_6E.md', tagline: 'Cycle 3 · le programme complet de sixième' }"], [MOD / '5e/src/viz-5e.js', MOD / '6e/src/viz-6e.js'])
+
 CM1_CURRICULUM = ('_core', 'fr1', 'fr2', 'ma1', 'ma2', 'ma-viz', 'sc', 'sc-viz', 'hg', 'lv-art', 'exams')
 
 def build_cm1():
@@ -98,14 +107,27 @@ def build_cm1():
 
 C4_CURRICULUM = ('_core', 'fr', 'ma1', 'ma2', 'ma-viz', 'sc', 'sc-viz', 'hg', 'lv-art', 'exams', 'exams-b')
 
-def build_cycle4(level, files, accent):
-    """4e / 3e: the full programme (modules/<level>/src/curriculum) in the CM2 application shell with the 5e and cycle 4
-    widget packs, and the generic revision player (content/<level>) kept at dist/<level>/revisions/."""
+def build_full(level, files, accent, cycle, tagline, extra):
+    """A level with its full programme (modules/<level>/src/curriculum) in the CM2 application shell, and the generic
+    revision player (content/<level>) kept at dist/<level>/revisions/."""
     shutil.rmtree(DIST / level, ignore_errors=True)
     build_player(level, accent, 'revisions')
+    label = level.upper() if level.startswith('c') else level
+    build_shell(level, 'Cap ' + label, files, ["{ level: '" + level + "', label: '" + label + "', cahier: false, problems: false, cycle: " + str(cycle) + ", ls: 'cap-" + level + "-v1', lsRole: 'cap-" + level + "-role',"
+        " doc: 'docs/CURRICULUM_" + level.upper() + ".md', tagline: '" + tagline + "' }"], extra)
+
+def build_cycle4(level, files, accent):
+    """4e / 3e: full programme with the 5e and cycle 4 widget packs, revision player at dist/<level>/revisions/."""
     names = {'4e': 'quatrième', '3e': 'troisième'}
-    build_shell(level, 'Cap ' + level, files, ["{ level: '" + level + "', label: '" + level + "', cahier: false, problems: false, cycle: 4, ls: 'cap-" + level + "-v1', lsRole: 'cap-" + level + "-role',"
-        " doc: 'docs/CURRICULUM_" + level.upper() + ".md', tagline: 'Cycle 4 · le programme complet de " + names[level] + "' }"], [MOD / '5e/src/viz-5e.js', MOD / '4e/src/viz-c4.js'])
+    build_full(level, files, accent, 4, 'Cycle 4 · le programme complet de ' + names[level], [MOD / '5e/src/viz-5e.js', MOD / '4e/src/viz-c4.js'])
+
+CE1_CURRICULUM = ('_core', 'fr', 'ma1', 'ma2', 'qm', 'autres', 'viz')
+
+def build_ce1(): build_full('ce1', CE1_CURRICULUM, '#d9822b', 2, 'Cycle 2 · le programme complet de CE1', [])
+
+CE2_CURRICULUM = ('_core', 'fr', 'ma1', 'ma2', 'qm', 'autres', 'viz')
+
+def build_ce2(): build_full('ce2', CE2_CURRICULUM, '#e07a5f', 2, 'Cycle 2 · le programme complet de CE2', [])
 
 def build_4e(): build_cycle4('4e', C4_CURRICULUM, '#7c4fc0')
 
@@ -226,7 +248,7 @@ def build_hub():
              .replace('/*SCRIPT*/', rd(PLAT / 'hub/hub.js')))
     wr(DIST / 'index.html', html)
 
-BUILDERS = {'cp': build_cp, 'cm1': build_cm1, 'cm2': build_cm2, '5e': build_5e, '4e': build_4e, '3e': build_3e, 'lycee': build_lycee, 'can': build_can}
+BUILDERS = {'cp': build_cp, 'ce1': build_ce1, 'ce2': build_ce2, 'cm1': build_cm1, 'cm2': build_cm2, '6e': build_6e, '5e': build_5e, '4e': build_4e, '3e': build_3e, 'lycee': build_lycee, 'can': build_can}
 # Any other level marked ready in levels.json with content/<id>/ is built by the generic player.
 for _l in json.loads(rd(PLAT / 'levels.json'))['levels']:
     if _l['status'] == 'ready' and _l['id'] not in BUILDERS and (ROOT / 'content' / _l['id'] / 'bundle.js').exists():

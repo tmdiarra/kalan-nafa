@@ -1,0 +1,631 @@
+/* 6e Français F1 à F7 : les entrées du programme de 6e (le monstre aux limites de l'humain, récits de création,
+   ruses et mensonges, contes et récits merveilleux, récits d'aventures, poésie, étude de la langue). */
+(function (root) {
+  'use strict';
+  var B = root.C6B, z = B.z, D = B.D, R = B.R, K = B.K, W = B.W, M = B.M, E = B.E, P = B.P, L = B.L, T = B.T, Q = B.Q, X = B.X;
+
+  /* ======================================================================== F1 */
+  B.add({
+    id: 'F1', disc: 'fr', tri: [1], weeks: '5 semaines', skills: ['6e.fr.lire-recit', '6e.fr.ecrire-recit'],
+    title: 'Le monstre, aux limites de l’humain',
+    comp: 'Découvrir des figures de monstres mythologiques et littéraires ; comprendre comment le monstre révèle les peurs et valeurs des humains.',
+    enjeu: 'Comprendre pourquoi les hommes créent des créatures hybrides et terrifiantes et comment le héros s’y confronte.',
+    eval: 'Lecture analytique d’un extrait mythologique et portrait d’une créature fantastique.',
+    pre: 'Connaître les récits mythologiques de base (Cycle 3 CM1-CM2).',
+    voc: 'monstre, hybride, métamorphose, épopée, titan, démesure (hubris), ruse, créature',
+    allo: 'Illustrations légendées des créatures antiques, arbre généalogique des dieux et monstres grecs.',
+    mat: 'Extraits de l’Odyssée (Polyphème, Charybde et Scylla), Métamorphoses d’Ovide (Méduse, Minotaure).',
+    competences: [
+      ['Identifier le monstre', 'Repérer l’hybridation et les traits effrayants.'],
+      ['Comprendre la fonction du monstre', 'Expliquer ce que le monstre met à l’épreuve chez le héros.'],
+      ['Raconter un combat mythique', 'Décrire une confrontation avec un monstre à l’imparfait et au passé simple.'],
+      ['Richesse du lexique', 'Employer le vocabulaire de la peur, de la démesure et de la métamorphose.']
+    ],
+    notions: ['Hybridation animale et humaine', 'La démesure et le châtiment', 'Le héros face au monstre', 'Le portrait physique et moral effrayant'],
+    seances: [
+      z(1, 'Découvrir les monstres de l’Antiquité', 55,
+        ['Caractériser les monstres de la mythologie grecque.', 'Identifier le mélange d’espèces animales et humaines.'],
+        'Dossier iconographique : Méduse, Minotaure, Cerbère, Sphinx.',
+        [['Découverte', 10, 'Observation d’images de vases antiques et statues de créatures.'], ['Classement', 20, 'Classer les monstres selon leurs éléments humains et animaux.'], ['Lecture', 15, 'Lecture du mythe de Méduse dans Ovide.'], ['Trace', 10, 'Définition du monstre et synthèse écrite.']],
+        ['Tableau à colonnes avec banque de mots.', 'Rechercher un autre monstre mythologique et rédiger sa fiche.'],
+        'Critère : identification de l’hybridation et justification par le texte.', 'Fiche de synthèse « Le monstre mythologique ».',
+        'Le monstre mythologique est souvent un être hybride qui transgresse l’ordre naturel et suscite l’effroi.',
+        [D('Un **monstre** est un être dont la forme s’écarte de l’ordre naturel (mélange d’animaux ou d’homme et d’animal) et qui inspire la terreur.', 'Le monstre'),
+          L(['Le Minotaure : corps d’homme et tête de taureau.', 'Méduse : cheveux de serpents et regard qui pétrifie.', 'Cerbère : chien géant à trois têtes gardant les Enfers.'])],
+        [Q('Qu’est-ce qui caractérise souvent le monstre mythologique ?', ['Il est toujours végétal', 'Il mélange des traits humains et animaux', 'Il est invisible', 'Il est pacifique'], 1, 'L’hybridation est le trait majeur des monstres antiques.'),
+          Q('Quel est le pouvoir terrible de Méduse ?', ['Elle crache du feu', 'Elle transforme en pierre ceux qui la regardent', 'Elle vole très haut', 'Elle lit dans les pensées'], 1, 'Son regard pétrifie quiconque la regarde.')],
+        [['Hybride', 'Composé d’éléments d’espèces différentes.']]),
+      z(2, 'Polyphème le Cyclope : force brute contre intelligence', 55,
+        ['Analyser l’affrontement entre Ulysse et Polyphème.', 'Distinguer la force barbare de l’intelligence rusée.'],
+        'Extrait de l’Odyssée d’Homère, chant IX.',
+        [['Entrée', 10, 'Rappel de l’arrivée d’Ulysse chez les Cyclopes.'], ['Lecture analytique', 20, 'Relever les caractéristiques inhumaines du géant.'], ['La ruse', 15, 'Comment Ulysse triomphe sans utiliser la force pure.'], ['Trace', 10, 'Tableau comparatif Ulysse / Polyphème.']],
+        ['Texte avec passages clés surlignés.', 'Raconter la scène du point de vue du mouton d’Ulysse.'],
+        'Critère : explication de l’opposition entre force sauvage et intelligence civilisée.', 'Tableau Ulysse contre Polyphème.',
+        'Face à la force brute et cannibale du Cyclope, Ulysse triomphe par la ruse et le langage.',
+        [E('La ruse de « Personne »', ['Ulysse se nomme « Personne ».', 'Il enivre le Cyclope avec du vin pur.', 'Il crève son œil unique pendant son sommeil.', 'Polyphème hurle : « Personne me tue ! », empêchant ses congénères d’intervenir.'])],
+        [Q('Pourquoi les autres Cyclopes ne viennent-ils pas secourir Polyphème ?', ['Ils ont trop peur d’Ulysse', 'Polyphème crie que « Personne » le tue', 'Ils sont sourds', 'La grotte est verrouillée'], 1, 'La ruse du nom trompe les autres géants.'),
+          Q('Quelle valeur Ulysse incarne-t-il ?', ['La force brute', 'L’intelligence et la ruse (la mètis)', 'L’avarice', 'La magie pure'], 1, 'Ulysse est le héros de l’intelligence rusée.')],
+        [['Cannibale', 'Qui mange de la chair humaine.']]),
+      z(3, 'Le Minotaure et le labyrinthe de Dédale', 55,
+        ['Comprendre le mythe du Minotaure et le rôle du labyrinthe.', 'Repérer la progression dramatique du héros Thésée.'],
+        'Extrait du mythe de Thésée et Ariane, plan du labyrinthe.',
+        [['Mise en situation', 10, 'Présentation de la Crète, du roi Minos et du tribut imposé à Athènes.'], ['Lecture', 20, 'Lecture de l’entrée de Thésée dans le labyrinthe et du fil d’Ariane.'], ['Débat', 15, 'Pourquoi Minos cache-t-il le Minotaure au lieu de le montrer ?'], ['Synthèse', 10, 'Trace écrite sur le symbole du monstre enfermé.']],
+        ['Schéma narratif simplifié avec cases à remplir.', 'Imaginer les pensées du Minotaure enfermé dans le noir.'],
+        'Critère : rôle du fil d’Ariane et symbole de la défaite du monstre expliqués.', 'Fiche de cours sur Thésée et Ariane.',
+        'Le Minotaure enfermé dans le labyrinthe symbolise les instincts sauvages que l’homme cherche à maîtriser.',
+        [T(['Personnage', 'Rôle', 'Attribut / Pouvoir'], [['Minos', 'Roi de Crète', 'Pouvoir politique'], ['Dédale', 'Architecte génial', 'Conçoit le labyrinthe'], ['Ariane', 'Fille de Minos amoureuse de Thésée', 'Donne le fil salvateur'], ['Thésée', 'Héros athénien', 'Courage et dévouement']], 'Les acteurs du mythe')],
+        [Q('Que représente le fil d’Ariane ?', ['Un piège', 'Le moyen de retrouver la sortie du labyrinthe', 'Une arme magique', 'Un vêtement royal'], 1, 'Le fil permet de ne pas se perdre dans les couloirs.'),
+          Q('Qui a conçu le labyrinthe ?', ['Thésée', 'Dédale', 'Minos', 'Icare'], 1, 'Dédale est l’architecte ingénieux.')],
+        [['Labyrinthe', 'Réseau complexe de chemins dont il est difficile de sortir.']]),
+      z(4, 'Écrire le portrait terrifiant d’un monstre', 55,
+        ['Rédiger un portrait descriptif avec un vocabulaire expressif.', 'Utiliser des comparaisons et des expansions du nom.'],
+        'Banque de vocabulaire (organes, matières, couleurs, verbes de perception).',
+        [['Consigne', 10, 'Créer une créature hybride gardienne d’un trésor secret.'], ['Brouillon', 25, 'Plan en 3 étapes : allure générale, détails de la tête, attitude menaçante.'], ['Relecture', 10, 'Grille d’auto-évaluation (accords, comparaisons).'], ['Mise au propre', 10, 'Copie du portrait final.']],
+        ['Silhouette guidée avec flèches vers les détails à décrire.', 'Intégrer une métaphore originale et une prophétie proférée par la bête.'],
+        'Critère : description cohérente comportant au moins deux expansions du nom et une comparaison.', 'Grille de relecture descriptive.',
+        'Pour rendre un monstre effrayant, on utilise des adjectifs saisissants, des comparaisons monstrueuses et le champ lexical de l’horreur.',
+        [K(['Décrire la forme générale (taille gigantesque, posture anormale).', 'Préciser les détails saisissants (yeux écarlates, griffes acérées, peau écailleuse).', 'Évoquer les sons et l’odeur (grognement sourd, souffle fétide).'])],
+        [Q('Quel groupe de mots contient une comparaison ?', ['Ses dents tranchantes', 'Ses yeux brillaient comme des braises ardentes', 'Il avançait lentement', 'La bête féroce'], 1, 'L’outil de comparaison « comme » relie les yeux aux braises.'),
+          Q('Pour enrichir un nom, on peut ajouter :', ['Uniquement un point', 'Un adjectif qualificatif ou un complément du nom', 'Un verbe à l’infinitif seul', 'Une virgule'], 1, 'Ce sont les principales expansions du nom.')],
+        [['Expansion du nom', 'Élément qui enrichit et précise le nom noyau.']])
+    ],
+    ex: [
+      X('Relève deux caractéristiques qui font de Polyphème un être inhumain.', 'Il vit seul sans lois et dévore ses hôtes vivants.', 'Observe son mode de vie et sa nourriture.', 'Polyphème vit à l’écart de toute société, sans respect des lois de l’hospitalité des dieux, et il mange de la chair humaine crue.'),
+      X('Quelle est la nature du mot « hybride » dans : « Cette créature hybride terrifie les marins » ?', 'adjectif qualificatif', 'Il qualifie le nom créature.', 'Adjectif qualificatif (il s’accorde avec le nom féminin créature).', ['nom commun', 'adjectif qualificatif', 'verbe', 'adverbe']),
+      X('Complète avec l’homophone qui convient : « Les héros ont affronté le monstre (...) ils ont vaincu grâce à leur ruse. » (et / est)', 'et', 'Il s’agit de relier deux propositions.', 'et (conjonction de coordination reliant les deux faits).', ['et', 'est'])
+    ],
+    cards: [
+      ['Qu’est-ce qu’un être hybride ?', 'Un être composé d’éléments empruntés à différentes espèces.'],
+      ['Qui est le Cyclope Polyphème ?', 'Un géant pastoral à un œil unique, fils de Poséidon.'],
+      ['Quel est le rôle du fil d’Ariane ?', 'Permettre à Thésée de retrouver la sortie du labyrinthe.'],
+      ['Que signifie le terme « hubris » en grec ancien ?', 'La démesure, l’orgueil insensé qui défie les dieux.'],
+      ['Comment Méduse neutralise-t-elle ses ennemis ?', 'En les pétrifiant d’un seul regard.']
+    ],
+    exam: {
+      title: 'Évaluation F1 : Les monstres dans la mythologie', mins: 50,
+      parts: [
+        ['Compréhension du texte mythologique', 'Lire et analyser un combat héroïque', 6, 'Texte d’Hésiode sur l’Hydre de Lerne. Pourquoi le combat est-il périlleux pour Héraclès ? Cite deux éléments précis.', 'L’Hydre possède plusieurs têtes venimeuses : lorsqu’Héraclès en tranche une, deux repoussent aussitôt ; son haleine est un poison mortel.'],
+        ['Vocabulaire et figure de style', 'Repérer l’hybridation et les figures', 4, 'Relève dans le texte une comparaison et deux expansions du nom qualifiant le monstre.', 'Comparaison : « semblable à un serpent furieux » ; expansions : « monstre aux cent têtes », « venin destructeur ».'],
+        ['Grammaire et accords', 'Identifier classes et accords dans le GN', 4, 'Donne la classe grammaticale des mots soulignés et justifie l’accord du groupe nominal « ces bêtes terrifiantes ».', 'ces : déterminant démonstratif ; bêtes : nom commun féminin pluriel ; terrifiantes : adjectif qualificatif accordé au féminin pluriel.'],
+        ['Écriture descriptive', 'Rédiger le portrait d’un monstre', 6, 'En six à huit lignes, décris l’apparition d’un monstre aquatique en utilisant le champ lexical de la peur et deux comparaisons.', 'Texte fluide respectant la consigne : description des mouvements, de la taille, comparaisons saisissantes, orthographe maîtrisée.']
+      ],
+      rubric: [['Respect des consignes et compréhension', 5], ['Exactitude de l’analyse et de la langue', 6], ['Qualité de l’écriture et vocabulaire', 5], ['Orthographe et présentation', 4]]
+    }
+  });
+
+  /* ======================================================================== F2 */
+  B.add({
+    id: 'F2', disc: 'fr', tri: [1], weeks: '4 semaines', skills: ['6e.fr.lire-recit', '6e.fr.classes-grammaticales'],
+    title: 'Récits de création et origines du monde',
+    comp: 'Découvrir comment différentes cultures ont imaginé l’apparition du monde, des vivants et de la société.',
+    enjeu: 'Mettre en regard les récits des origines (Genèse, Mésopotamie, Grèce, peuples d’Afrique et des Amériques) et en dégager les motifs universels.',
+    eval: 'Comparaison de deux récits de création et rédaction d’une cosmogonie poétique.',
+    pre: 'Notion de récit mythologique et distinction histoire / légende.',
+    voc: 'cosmogonie, chaos, genèse, démiurge, métamorphose, mythe, symbole, divinité',
+    allo: 'Frise chronologique et géographique des récits de création, schémas illustrant l’apparition de la lumière et de l’eau.',
+    mat: 'Extraits de la Genèse, de Gilgamesh, de la Théogonie d’Hésiode, du Popol Vuh maya.',
+    competences: [
+      ['Identifier le mythe cosmogonique', 'Reconnaître le passage du chaos à l’ordre.'],
+      ['Comparer des mythes de traditions variées', 'Dégager les éléments communs (lumière, eau, argile, parole créatrice).'],
+      ['Analyser les étapes de la création', 'Repérer la séparation des éléments et l’apparition de l’humain.'],
+      ['Écrire un mythe des origines', 'Expliquer poétiquement la naissance d’un phénomène naturel.']
+    ],
+    notions: ['Le mythe des origines', 'Du chaos au cosmos', 'La création de l’homme à partir de la terre', 'La puissance créatrice du verbe'],
+    seances: [
+      z(1, 'Du chaos au monde ordonné : la naissance du cosmos', 55,
+        ['Comprendre le passage de la confusion originelle à un monde organisé.', 'Repérer la séparation de la terre et du ciel.'],
+        'Extraits de la Théogonie d’Hésiode et du mythe égyptien de Nout et Geb.',
+        [['Découverte', 10, 'Que signifie le mot « chaos » ? Débat d’entrée.'], ['Lecture', 20, 'Lecture comparée des débuts du monde chez les Grecs et les Égyptiens.'], ['Analyse', 15, 'Repérer la séparation des contraires (nuit/jour, terre/ciel).'], ['Trace', 10, 'Définition de cosmogonie et schéma.']],
+        ['Schéma du chaos vers l’ordre à compléter.', 'Rédiger une phrase pour décrire ce qu’il y avait « avant le monde ».'],
+        'Critère : identification des deux états (désordre initial / univers structuré).', 'Fiche de synthèse « Le mythe cosmogonique ».',
+        'La cosmogonie raconte comment le monde est né en passant d’un état informe et obscur (le chaos) à un univers ordonné et harmonieux (le cosmos).',
+        [D('Une **cosmogonie** (du grec *cosmos*, l’ordre du monde, et *gonos*, la naissance) est un récit mythique expliquant la création de l’univers.', 'Cosmogonie'),
+          L(['1. L’état initial : le vide, les ténèbres ou le chaos indifférencié.', '2. L’acte créateur : la lumière surgit, le ciel se sépare de la terre.', '3. L’apparition de la vie : végétaux, animaux puis êtres humains.'])],
+        [Q('Que signifie le mot « chaos » dans les mythes de création ?', ['Une ville moderne', 'Un désordre informe et obscur avant la création', 'Un dieu tout-puissant', 'Un livre sacré'], 1, 'Le chaos désigne la matière indifférenciée et sans ordre.'),
+          Q('Quel mot désigne un récit expliquant la naissance de l’univers ?', ['Une biographie', 'Une cosmogonie', 'Une comédie', 'Une encyclopédie'], 1, 'Cosmogonie vient de cosmos (univers) et gonos (naissance).')],
+        [['Chaos', 'État de confusion générale précédant l’organisation du monde.']]),
+      z(2, 'Le souffle et la parole : créer par le verbe', 55,
+        ['Analyser le pouvoir créateur de la parole dans la Genèse et les mythes mésopotamiens.', 'Repérer les formules rituelles de création.'],
+        'Extrait de la Genèse (chapitre 1) et de l’épopée d’Enuma Elish.',
+        [['Entrée', 10, 'Écoute de l’extrait « Que la lumière soit, et la lumière fut ».'], ['Lecture', 20, 'Repérer le rythme de la création jour après jour.'], ['Analyse linguistique', 15, 'Les verbes d’action créatrice et la répétition des formules.'], ['Bilan', 10, 'Trace écrite sur la puissance de la parole.']],
+        ['Tableau des six jours de la création à relier aux éléments.', 'Comparer avec un poème contemporain qui célèbre la parole créatrice.'],
+        'Critère : compréhension du rôle performatif de la parole dans le récit.', 'Tableau des étapes de la création dans la Genèse.',
+        'Dans de nombreuses civilisations, nommer les choses suffit à leur donner existence : la parole possède une force magique et créatrice.',
+        [E('La formule de la Genèse', ['« Dieu dit : Que la lumière soit ! Et la lumière fut. »', 'La parole précède l’action : dire, c’est faire.', 'Le monde créé est jugé bon : « Et Dieu vit que cela était bon. »'])],
+        [Q('Dans le premier chapitre de la Genèse, comment le monde est-il créé ?', ['Par une guerre entre géants', 'Par la parole divine (« Dieu dit... »)', 'Par des outils magiques', 'Par hasard'], 1, 'L’acte de création s’accomplit par la parole.'),
+          Q('Quelle est la formule répétée qui valide chaque étape ?', ['« Et ce fut un échec »', '« Et Dieu vit que cela était bon »', '« Il n’y avait plus rien »', '« Personne ne sut »'], 1, 'Cette formule scande la perfection de l’œuvre créée.')],
+        [['Performatif', 'Se dit d’une parole qui accomplit elle-même l’action qu’elle énonce.']]),
+      z(3, 'Façonner l’humain : la terre, l’argile et le maïs', 55,
+        ['Comprendre comment les mythes expliquent la fabrication de l’être humain.', 'Comparer les mythes de Prométhée, de la Genèse et du Popol Vuh maya.'],
+        'Textes : Prométhée modelant l’homme (Grèce), Adam formé de poussière (Mésopotamie/Bible), les hommes de maïs (Mayas).',
+        [['Observation', 10, 'Pourquoi les hommes de toutes cultures se demandent-ils d’où ils viennent ?'], ['Lecture en ateliers', 20, 'Chaque groupe étudie un mythe de création de l’humain.'], ['Mise en commun', 15, 'Construire le tableau comparatif des matières premières.'], ['Synthèse', 10, 'Trace écrite sur le lien intime entre l’humain et la nature.']],
+        ['Cartes textes avec illustrations pour chaque groupe.', 'Rédiger une phrase expliquant pourquoi le maïs est sacré pour les Mayas.'],
+        'Critère : identification de la matière première et de l’intention créatrice.', 'Tableau comparatif des mythes de l’homme.',
+        'Qu’il soit façonné dans l’argile, la poussière ou le maïs nourricier, l’être humain est pensé comme issu de la terre même qu’il doit cultiver.',
+        [T(['Tradition', 'Créateur', 'Matière première', 'Rôle assigné à l’homme'], [['Grèce antique', 'Prométhée', 'Argile et eau', 'Défendre la vie par l’intelligence'], ['Bible / Orient', 'Yahvé / Enki', 'Poussière du sol / terre', 'Garder et cultiver la Terre'], ['Maya (Popol Vuh)', 'Les dieux créateurs', 'Pâte de maïs jaune et blanc', 'Remercier et célébrer les dieux']], 'La création de l’être humain')],
+        [Q('D’après la mythologie grecque, qui a façonné les hommes avec de l’argile ?', ['Zeus', 'Prométhée', 'Hercule', 'Poséidon'], 1, 'Le titan Prométhée est le bienfaiteur des mortels.'),
+          Q('Dans le Popol Vuh maya, avec quelle matière l’homme parfait est-il créé ?', ['L’or pur', 'Le bois', 'Le maïs', 'La pierre'], 2, 'Après des essais infructueux avec la terre et le bois, les dieux choisissent le maïs.')],
+        [['Démiurge', 'Divinité qui façonne ou organise l’univers matériel.']]),
+      z(4, 'Écrire un mythe explicatif des origines', 55,
+        ['Inventer un court récit mythique expliquant l’origine d’un phénomène naturel.', 'Employer les temps du récit et une structure chronologique claire.'],
+        'Fiche guide : choisir un sujet (pourquoi le soleil brille, pourquoi le zèbre a des rayures, pourquoi la mer est salée).',
+        [['Choix du sujet', 10, 'Brainstorming collectif et choix du phénomène.'], ['Trame narrative', 15, 'Situation initiale (le monde avant), l’événement magique, la situation finale durable.'], ['Rédaction', 20, 'Écriture du premier jet avec connecteurs temporels.'], ['Relecture', 10, 'Vérification de la ponctuation et de l’explication finale.']],
+        ['Structure à trous : « Autrefois... Mais un jour... Depuis ce temps... »', 'Intégrer une morale poétique sur le respect de la nature.'],
+        'Critère : le récit explique clairement le phénomène et respecte la structure narrative.', 'Grille d’auto-évaluation narrative.',
+        'Le mythe étiologique donne du sens à notre environnement quotidien en lui inventant une genèse poétique et merveilleuse.',
+        [K(['Situation initiale : autrefois, le phénomène n’existait pas encore.', 'Élément déclencheur : une rencontre, une maladresse, un don d’un être extraordinaire.', 'Conséquence éternelle : « Et c’est depuis ce jour que... »'])],
+        [Q('Comment appelle-t-on un récit qui explique l’origine d’une chose réelle ?', ['Un conte étiologique ou explicatif', 'Un roman policier', 'Une pièce de tragédie', 'Une autobiographie'], 0, 'Il répond à la question « pourquoi telle chose est ainsi ».'),
+          Q('Quelle formule marque souvent la fin d’un mythe explicatif ?', ['« Ils se marièrent »', '« Et c’est depuis ce jour que... »', '« Demain il fera beau »', '« Rien n’a changé »'], 1, 'Cette formule relie le mythe au présent de l’auditeur.')],
+        [['Étiologique', 'Qui explique l’origine ou la cause d’un phénomène.']])
+    ],
+    ex: [
+      X('Dans les récits de création, quel état précède généralement la naissance du monde ordonné ?', 'le chaos originel', 'Pense au désordre primordial.', 'Le chaos (l’obscurité ou l’indifférenciation primitive).', ['la paix universelle', 'le chaos originel', 'la technologie moderne', 'l’abondance végétale']),
+      X('Quelle est la classe grammaticale de « mystérieuse » dans : « Une puissance mystérieuse créa les étoiles » ?', 'adjectif qualificatif', 'Il qualifie le nom puissance.', 'Adjectif qualificatif épithète de puissance.', ['nom', 'adjectif qualificatif', 'verbe', 'pronom']),
+      X('Conjugue le verbe « séparer » au passé simple à la 3e personne du singulier : « Le démiurge (...) le ciel de la terre. »', 'sépara', 'Verbe du premier groupe au passé simple.', 'sépara (terminaison en -a pour les verbes en -er à la 3e personne du singulier).')
+    ],
+    cards: [
+      ['Qu’est-ce qu’une cosmogonie ?', 'Un récit mythologique qui raconte la naissance et l’organisation de l’univers.'],
+      ['Que signifie le terme « chaos » dans la mythologie ?', 'Le gouffre sans fond, le désordre absolu précédant le cosmos.'],
+      ['De quelle matière l’homme est-il formé dans la plupart des mythes ?', 'De terre, d’argile ou de poussière pétrie d’eau.'],
+      ['Pourquoi dit-on que la parole est créatrice dans la Genèse ?', 'Parce que ce que la divinité énonce advient immédiatement à l’existence.'],
+      ['Qu’est-ce qu’un récit étiologique ?', 'Un récit qui invente une cause imaginaire pour expliquer l’état présent du monde.']
+    ],
+    exam: {
+      title: 'Évaluation F2 : Récits de création et mythes des origines', mins: 50,
+      parts: [
+        ['Compréhension du texte cosmogonique', 'Identifier les motifs de la création', 6, 'D’après l’extrait du Popol Vuh, pourquoi les créateurs détruisent-ils les hommes de bois ? Justifie par une citation.', 'Les hommes de bois ne possédaient pas de cœur ni d’intelligence ; ils ne pensaient pas à remercier ni honorer leurs créateurs.'],
+        ['Vocabulaire des mythes', 'Définir et employer le lexique cosmogonique', 4, 'Donne l’étymologie et la définition du mot « cosmogonie » et emploie-le dans une phrase.', 'Cosmos (l’univers ordonné) et gonos (naissance) : récit de la création du monde. Phrase personnelle bien construite.'],
+        ['Grammaire : les classes de mots', 'Reconnaître les classes grammaticales', 4, 'Dans la phrase « Le dieu bienveillant pétrit l’argile humide », donne la classe grammaticale de chacun des mots soulignés.', 'Le : déterminant ; dieu : nom ; bienveillant : adjectif qualificatif ; pétrit : verbe ; argile : nom ; humide : adjectif qualificatif.'],
+        ['Écriture étiologique', 'Expliquer poétiquement un phénomène', 6, 'Rédige en huit lignes un court récit étiologique expliquant pourquoi la chouette ne sort que la nuit.', 'Récit complet comportant une situation initiale, l’événement déclencheur magique, une phrase de conclusion étiologique et une langue soignée.']
+      ],
+      rubric: [['Compréhension et analyse textuelle', 5], ['Maîtrise de la langue et du lexique', 6], ['Cohérence et imagination du récit', 5], ['Orthographe et présentation', 4]]
+    }
+  });
+
+  /* ======================================================================== F3 */
+  B.add({
+    id: 'F3', disc: 'fr', tri: [2], weeks: '4 semaines', skills: ['6e.fr.lire-recit', '6e.fr.vocabulaire'],
+    title: 'Ruses, mensonges et masques',
+    comp: 'Découvrir des récits de ruse du Moyen Âge et de l’Antiquité ; comprendre le triomphe du faible et de l’esprit sur la force brute.',
+    enjeu: 'Comprendre comment la ruse renverse la hiérarchie sociale et morale, et s’interroger sur les limites du mensonge.',
+    eval: 'Lecture analytique d’une aventure du Roman de Renart et écriture d’une ruse animale.',
+    pre: 'Notion de fable et de personification (Cycle 2-3).',
+    voc: 'ruse, tromperie, renardie, dupe, masque, hypocrisie, satire, farce',
+    allo: 'Illustrations légendées des animaux médiévaux, vocabulaire illustré de la tromperie.',
+    mat: 'Extraits du Roman de Renart (Renart et les marchands de poissons, Renart et Chantecler), farces médiévales.',
+    competences: [
+      ['Analyser la mécanique d’une ruse', 'Repérer les étapes : observation de la faiblesse, piège, succès et fuite.'],
+      ['Identifier la portée satirique', 'Comprendre que les animaux représentent les défauts des humains.'],
+      ['Distinguer le rusé et le berné', 'Identifier qui tend le piège et qui tombe dedans (le dupeur dupé).'],
+      ['Raconter un tour malicieux', 'Mettre en scène un dialogue vif et des actions rapides.']
+    ],
+    notions: ['Le personnage du goupil rusé', 'L’arroseur arrosé et la ruse retournée', 'Le comique de situation et de geste', 'La critique de la société par la farce'],
+    seances: [
+      z(1, 'Renart et les marchands : feindre la mort', 55,
+        ['Analyser la stratégie de la feinte chez Renart.', 'Repérer les étapes de la ruse face aux marchands de poissons.'],
+        'Extrait du Roman de Renart : « Renart et les harengs ».',
+        [['Découverte', 10, 'Observation de miniatures médiévales montrant Renart sur la charrette.'], ['Lecture', 20, 'Lecture expressive de l’épisode de la feinte mort.'], ['Analyse', 15, 'Relever les détails qui font croire aux marchands que Renart est mort.'], ['Trace', 10, 'Schéma de la ruse et trace écrite.']],
+        ['Bande dessinée muette à légender avec les étapes de la ruse.', 'Expliquer pourquoi les marchands se laissent berner si facilement.'],
+        'Critère : identification de la ruse et de l’appât (la cupidité des marchands).', 'Fiche d’analyse « La feinte de Renart ».',
+        'Renart exploite la cupidité des marchands pour se faire jeter dans leur charrette et dévorer leurs poissons.',
+        [D('La **ruse** est un procédé ingénieux et trompeur employé pour obtenir ce que la force seule ne permet pas d’atteindre.', 'La ruse'),
+          L(['1. L’observation : Renart a faim et voit passer la charrette de poissons.', '2. La feinte : il s’allonge sur la route et retient sa respiration comme un cadavre.', '3. Le gain : les marchands veulent sa peau et le chargent ; il dévore les harengs et saute en marche.'])],
+        [Q('Pourquoi Renart fait-il le mort au milieu du chemin ?', ['Il est malade', 'Pour que les marchands le ramassent pour sa fourrure', 'Pour dormir au chaud', 'Il attend son ami Ysengrin'], 1, 'Il profite de l’appât du gain des marchands.'),
+          Q('Quel mot médiéval désignait le renard avant que le prénom de Renart devienne le nom de l’animal ?', ['Le loup', 'Le goupil', 'Le furet', 'Le mulot'], 1, 'Le goupil était le nom commun d’origine latine.')],
+        [['Goupil', 'Ancien nom français du renard, issu du bas latin *vulpiculus*.']]),
+      z(2, 'Le dupeur dupé : Chantecler le coq déjoue le piège', 55,
+        ['Comprendre le retournement de situation où le rusé est pris à son propre jeu.', 'Analyser le rôle de la flatterie et de la vanité.'],
+        'Extrait : « Renart et Chantecler ».',
+        [['Entrée', 10, 'Rappel de la vanité du coq et des flatteries de Renart.'], ['Lecture', 20, 'Comment Renart attrape le coq, puis comment le coq le fait parler.'], ['Analyse', 15, 'La parole qui perd puis celle qui sauve : étude du dialogue.'], ['Bilan', 10, 'Trace écrite sur l’arroseur arrosé.']],
+        ['Dialogue bicolore séparant les répliques de Renart et Chantecler.', 'Trouver un proverbe qui résume la situation.'],
+        'Critère : explication claire du piège tendu par le coq pour s’échapper.', 'Tableau « Chantecler contre Renart ».',
+        'En incitant Renart à insulter ses poursuivants, Chantecler le pousse à ouvrir la gueule : le rusé s’est laissé tromper par son propre orgueil.',
+        [E('La double ruse', ['Renart flatte le coq pour qu’il chante les yeux fermés.', 'Chantecler se fait attraper.', 'Chantecler dit à Renart : « Crie aux paysans que je suis à toi ! »', 'Renart crie, ouvre la gueule : Chantecler s’envole sur une branche.'])],
+        [Q('Comment Renart parvient-il d’abord à capturer Chantecler ?', ['Par la force brute', 'En le flattant pour qu’il ferme les yeux en chantant', 'En lui offrant du grain', 'En creusant un trou'], 1, 'Il flatte sa voix exceptionnelle.'),
+          Q('Quelle erreur commet Renart à la fin de l’épisode ?', ['Il s’endort', 'Il ouvre la gueule pour se vanter', 'Il trébuche', 'Il donne sa proie à Ysengrin'], 1, 'L’orgueil lui fait desserrer les mâchoires.')],
+        [['Dupe', 'Personne facile à tromper.']]),
+      z(3, 'Ysengrin le loup, l’éternelle victime de la force brute', 55,
+        ['Analyser la rivalité entre Renart et Ysengrin le loup.', 'Comprendre comment la bêtise et la gloutonnerie rendent Ysengrin vulnérable.'],
+        'Extrait : « La pêche aux anguilles dans la glace ».',
+        [['Mise en situation', 10, 'Présentation d’Ysengrin : fort, lourd, glouton et crédule.'], ['Lecture', 20, 'Lecture de l’épisode où la queue d’Ysengrin gèle dans l’étang.'], ['Analyse', 15, 'Relever les faux conseils donnés par Renart avec un ton fraternel.'], ['Trace', 10, 'Portrait croisé de l’intelligence mobile et de la force pesante.']],
+        ['Texte avec repères temporels de la nuit glaciale.', 'Imaginer ce que dit Ysengrin lorsqu’il s’aperçoit que sa queue est prise.'],
+        'Critère : repérage des arguments trompeurs utilisés par Renart.', 'Fiche personnage « Ysengrin le loup berné ».',
+        'Dans le monde du Roman de Renart, la force physique sans intelligence mène inévitablement au ridicule et au châtiment.',
+        [T(['Personnage', 'Traits dominants', 'Armes favorites', 'Destin final'], [['Renart', 'Petit, maigre, agile, menteur', 'Le verbe, l’illusion, la feinte', 'Triomphe toujours'], ['Ysengrin', 'Grand, puissant, vorace, colérique', 'La force brute, les crocs', 'Battu, tondu, ridiculisé']], 'Le contraste physique et moral')],
+        [Q('Quel piège Renart tend-il à Ysengrin sur l’étang gelé ?', ['Il lui fait attacher un seau à sa queue pour « pêcher »', 'Il lui offre du poisson empoisonné', 'Il l’enferme dans une grange', 'Il le pousse dans un ravin'], 0, 'La queue reste prisonnière de la glace nocturne.'),
+          Q('Quel défaut principal d’Ysengrin Renart exploite-t-il ?', ['Sa générosité', 'Sa gloutonnerie et sa naïveté', 'Son courage', 'Sa paresse'], 1, 'Le désir immodéré de nourriture l’aveugle.')],
+        [['Satire', 'Texte qui tourne en dérision les travers des hommes ou de la société.']]),
+      z(4, 'Écrire un tour de ruse en dialogue théâtral', 55,
+        ['Mettre en scène un dialogue où un personnage rusé berne un crédule.', 'Employer la ponctuation du dialogue et des didascalies expressives.'],
+        'Sujet : un renard convainc un corbeau ou un ours de lui céder son goûter.',
+        [['Consigne', 10, 'Présentation des rôles et des règles de présentation théâtrale.'], ['Élaboration de la ruse', 15, 'Quel mensonge paraît crédible au personnage crédule ?'], ['Rédaction', 20, 'Écriture des répliques avec didascalies (gestes, ton de voix).'], ['Relecture', 10, 'Lecture à deux voix pour tester le dynamisme.']],
+        ['Trame pré-remplie avec noms de personnages et 3 didascalies imposées.', 'Intégrer un aparté où le rusé se moque du crédule devant le public.'],
+        'Critère : dialogue vivant respectant la disposition théâtrale et montrant la mécanique de la ruse.', 'Grille de relecture théâtrale.',
+        'La farce et le dialogue théâtral reposent sur le décalage comique entre ce que dit le menteur et ce que le public sait être faux.',
+        [K(['Nom du personnage en majuscules avant chaque réplique.', 'Didascalies en italique pour indiquer le jeu de scène, les gestes et le ton.', 'La flatterie doit s’appuyer sur une faiblesse évidente de la victime.'])],
+        [Q('Dans un texte de théâtre, comment écrit-on les indications de jeu de scène ?', ['En très gros caractères', 'En didascalies, souvent en italique ou entre parenthèses', 'Dans une lettre secrète', 'À la fin du livre'], 1, 'Les didascalies guident le metteur en scène et les acteurs.'),
+          Q('Qu’est-ce qu’un aparté ?', ['Une porte fermée', 'Une parole qu’un personnage dit pour lui-même et que seul le public entend', 'Un long discours d’une heure', 'Une dispute'], 1, 'Il crée une complicité immédiate avec le spectateur.')],
+        [['Didascalie', 'Indication scénique donnée par l’auteur sur le geste, le ton ou le décor.']])
+    ],
+    ex: [
+      X('Dans le Roman de Renart, qui est la victime privilégiée des ruses de Renart ?', 'Ysengrin le loup', 'C’est le loup crédule.', 'Ysengrin le loup (son compère fort mais naïf).', ['Noble le lion', 'Ysengrin le loup', 'Tibert le chat', 'Grimbert le blaireau']),
+      X('Quel type de comique repose sur des coups de bâton ou une chute ?', 'le comique de geste', 'Pense aux mouvements physiques.', 'Le comique de geste.', ['le comique de mot', 'le comique de geste', 'le comique de caractère', 'le comique de situation']),
+      X('Identifie le COD dans la phrase : « Renart dévore les délicieux poissons. »', 'les délicieux poissons', 'Pose la question : Renart dévore quoi ?', 'les délicieux poissons (groupe nominal complément d’objet direct).')
+    ],
+    cards: [
+      ['Qui est le héros du Roman de Renart ?', 'Renart, le goupil rusé et malicieux.'],
+      ['Que symbolise le loup Ysengrin ?', 'La force brutale et stupide, facilement dupée par l’esprit.'],
+      ['Qu’est-ce qu’un fabliau ou une farce ?', 'Un court récit ou pièce médiévale comique visant à faire rire du peuple ou des seigneurs.'],
+      ['Pourquoi dit-on que le rusé est parfois « dupeur dupé » ?', 'Parce qu’à force de trop d’assurance, il se fait piéger à son tour.'],
+      ['Qu’est-ce qu’une didascalie ?', 'Une indication de mise en scène précisant le geste, le ton ou le lieu dans une pièce.']
+    ],
+    exam: {
+      title: 'Évaluation F3 : Ruses et comique au Moyen Âge', mins: 50,
+      parts: [
+        ['Compréhension du texte de ruse', 'Comprendre la mécanique de la tromperie', 6, 'Dans l’extrait proposé (Renart et Tiécelin le corbeau), comment Renart pousse-t-il le corbeau à lâcher le fromage ? Relève deux flatteries précises.', 'Renart complimente la voix mélodieuse de Tiécelin et la beauté de son plumage lustré ; le corbeau ouvre son bec pour chanter et laisse tomber sa proie.'],
+        ['Vocabulaire et registre comique', 'Identifier les procédés du rire', 4, 'Relève dans le texte un comique de geste et un comique de parole, puis explique l’effet produit.', 'Comique de parole : louanges exagérées de Renart ; comique de geste : le corbeau qui gonfle la gorge et bascule le cou. Cela suscite le rire aux dépens du vaniteux.'],
+        ['Grammaire : les fonctions autour du verbe', 'Identifier sujet, COD et attribut', 4, 'Dans la phrase « Le corbeau paraît ridicule lorsque le renard savoure son repas », analyse la fonction des groupes soulignés.', 'Le corbeau : sujet ; ridicule : attribut du sujet le corbeau ; le renard : sujet ; son repas : COD du verbe savoure.'],
+        ['Écriture de dialogue', 'Rédiger une scène de ruse théâtrale', 6, 'Rédige une courte scène de dix répliques où un chat rusé convainc un chien de lui donner son os, avec au moins trois didascalies.', 'Dialogue vif, présentation théâtrale irréprochable, didascalies bien intégrées, ruse inventive et crédible.']
+      ],
+      rubric: [['Compréhension du texte et des ruses', 5], ['Maîtrise de la grammaire et du lexique', 6], ['Qualité du dialogue et comique', 5], ['Orthographe et présentation', 4]]
+    }
+  });
+
+  /* ======================================================================== F4 */
+  B.add({
+    id: 'F4', disc: 'fr', tri: [2], weeks: '4 semaines', skills: ['6e.fr.lire-recit', '6e.fr.accords-groupe-nominal'],
+    title: 'Contes et récits merveilleux',
+    comp: 'Découvrir la structure du conte merveilleux et la portée morale et initiatique des épreuves.',
+    enjeu: 'Comprendre pourquoi les contes traditionnels traversent les siècles en parlant des peurs d’enfance et du triomphe de la générosité.',
+    eval: 'Analyse d’un conte merveilleux méconnu et rédaction d’une métamorphose magique.',
+    pre: 'Connaître les formules traditionnelles du conte (Cycle 3 CM1).',
+    voc: 'merveilleux, adjuvant, opposant, quête, métamorphose, féerie, objet magique, initiatique',
+    allo: 'Schéma actanciel simplifié en couleurs, lexique illustré des créatures de contes (ogres, fées, marâtres).',
+    mat: 'Contes de Charles Perrault, des frères Grimm, des Mille et Une Nuits (Aladin, La Belle et la Bête).',
+    competences: [
+      ['Identifier le schéma narratif', 'Reconnaître situation initiale, élément perturbateur, péripéties, élément de résolution et fin.'],
+      ['Repérer les forces agissantes', 'Distinguer le héros, la quête, les adjuvants bienveillants et les opposants.'],
+      ['Comprendre la magie féerique', 'Analyser le rôle des objets magiques et des métamorphoses.'],
+      ['Écrire un conte', 'Respecter les codes du merveilleux et la portée morale.']
+    ],
+    notions: ['Le schéma narratif classique', 'Les adjuvants et opposants', 'Le pacte merveilleux', 'La leçon morale sous-jacente'],
+    seances: [
+      z(1, 'La structure du conte merveilleux : le schéma narratif', 55,
+        ['Repérer les cinq étapes fondamentales du conte de fées.', 'Comprendre comment le héros quitte sa condition initiale pour grandir.'],
+        'Texte complet de Cendrillon ou du Petit Poucet découpé par étapes.',
+        [['Découverte', 10, 'Rappel des contes connus par la classe.'], ['Lecture et repérage', 20, 'Lecture active et découpage en 5 étapes numérotées.'], ['Formalisation', 15, 'Définition des 5 étapes du schéma narratif.'], ['Trace', 10, 'Frise narrative illustrée.']],
+        ['Vignettes illustrées à ordonner chronologiquement.', 'Expliquer quel changement moral s’est produit entre le début et la fin.'],
+        'Critère : les cinq étapes sont identifiées et nommées dans l’ordre.', 'Frise du schéma narratif.',
+        'Tout conte merveilleux commence par un équilibre brisé par un problème, traverse des épreuves et s’achève sur un équilibre nouveau et meilleur.',
+        [T(['Étape', 'Rôle dans l’histoire', 'Exemple dans Cendrillon'], [['Situation initiale', 'Présentation des personnages et du cadre', 'Cendrillon vit soumise à sa marâtre'], ['Élément déclencheur', 'L’événement qui rompt l’équilibre', 'L’invitation au bal royal'], ['Péripéties', 'Les épreuves affrontées par le héros', 'La robe magique, le bal, la fuite à minuit'], ['Élément de résolution', 'La solution définitive', 'L’essayage de la pantoufle de vair'], ['Situation finale', 'Le nouvel équilibre durable', 'Le mariage avec le prince']], 'Le schéma narratif en 5 étapes')],
+        [Q('Quel événement lance véritablement l’action dans un conte ?', ['La situation finale', 'L’élément perturbateur (déclencheur)', 'La formule « Il était une fois »', 'Le sommeil du héros'], 1, 'Il rompt la paix de la situation initiale.'),
+          Q('Comment se nomme l’étape où le héros affronte des obstacles ?', ['Les péripéties', 'L’épilogue', 'Le titre', 'L’introduction'], 0, 'Ce sont les épreuves successives.')],
+        [['Péripétie', 'Événement imprévu qui modifie le cours de l’action.']]),
+      z(2, 'Adjuvants et opposants : les forces en présence', 55,
+        ['Identifier les personnages qui aident ou freinent le héros.', 'Analyser le rôle des dons magiques et des talismans.'],
+        'Extrait d’un conte des Mille et Une Nuits : Aladin et la lampe merveilleuse.',
+        [['Entrée', 10, 'Qui aide Aladin ? Qui veut sa perte ?'], ['Lecture', 20, 'Lecture de la rencontre avec le magicien et la découverte du génie.'], ['Classement', 15, 'Tableau des adjuvants (génie, anneau) et des opposants (magicien africain).'], ['Synthèse', 10, 'Trace écrite sur les aides magiques.']],
+        ['Tableau à deux colonnes avec gommettes vertes (aides) et rouges (ennemis).', 'Imaginer un objet magique contemporain et ses conditions d’usage.'],
+        'Critère : distinction nette entre adjuvant (aide) et opposant (obstacle).', 'Schéma des forces actancielles.',
+        'Le héros de conte triomphe rarement seul : sa modestie et sa bonté lui attirent l’aide d’adjuvants magiques bienveillants.',
+        [D('Un **adjuvant** est un personnage ou un objet qui apporte son aide au héros dans sa quête.', 'Adjuvant'),
+          D('Un **opposant** est un être qui cherche à empêcher le héros d’accomplir sa mission.', 'Opposant')],
+        [Q('Dans le conte de Cendrillon, quel rôle joue la marraine fée ?', ['Un opposant', 'Un adjuvant', 'Le narrateur', 'L’héroïne'], 1, 'Elle lui fournit carrosse, robe et soutien magique.'),
+          Q('Dans Blanche-Neige, la reine jalouse est :', ['Un adjuvant', 'Un opposant', 'Un objet magique', 'Un témoin neutre'], 1, 'Elle tente d’éliminer l’héroïne.')],
+        [['Adjuvant', 'Personnage ou objet qui aide le héros à réussir sa quête.']]),
+      z(3, 'La métamorphose : quand l’apparence trompe le cœur', 55,
+        ['Comprendre le sens moral de la transformation physique.', 'Étudier le passage de la bête effrayante au prince bienveillant.'],
+        'Extrait de La Belle et la Bête de Madame Leprince de Beaumont.',
+        [['Lecture magistrale', 15, 'La découverte de la Bête par Belle au château enchanté.'], ['Analyse', 15, 'L’opposition entre la laideur du corps et la noblesse des sentiments.'], ['Débat', 15, 'Pourquoi la métamorphose finale n’a-t-elle lieu que lorsque Belle dit son amour ?'], ['Trace', 10, 'Bilan sur la beauté intérieure dans le conte.']],
+        ['Texte avec champ lexical du monstrueux et du doux en deux couleurs.', 'Rédiger en trois phrases la leçon morale du conte.'],
+        'Critère : explication du rôle initiatique de la métamorphose.', 'Trace écrite « La métamorphose et le vrai regard ».',
+        'La métamorphose dans les contes enseigne à ne pas juger sur les apparences : la vraie noblesse réside dans le cœur et la fidélité.',
+        [K(['La laideur peut cacher la plus grande bonté.', 'L’épreuve de la métamorphose punit souvent l’orgueil d’un prince égoïste.', 'Seul l’amour véritable et désintéressé a le pouvoir de rompre le sortilège.'])],
+        [Q('Dans La Belle et la Bête, quelle condition permet de lever le sortilège ?', ['Tuer un dragon', 'Qu’une femme aime la Bête malgré sa laideur', 'Trouver un coffre d’or', 'Boire une potion magique'], 1, 'L’amour sincère au-delà des apparences défait le charme.'),
+          Q('Quelle leçon morale principale ce conte délivre-t-il ?', ['Il faut toujours se méfier des animaux', 'La beauté extérieure ne compte pas face à la bonté du cœur', 'L’argent fait le bonheur', 'Il vaut mieux vivre seul'], 1, 'Le conte valorise la vertu intérieure.')],
+        [['Initiatique', 'Qui fait grandir et mûrir à travers des épreuves formatrices.']]),
+      z(4, 'Écrire un épisode féerique avec un don magique', 55,
+        ['Rédiger un épisode de conte où le héros reçoit un objet magique doté d’une règle d’or.', 'Enrichir le texte de descriptions sensorielles et féeriques.'],
+        'Boîte à idées : objets magiques (miroir de vérité, bottes de vent, plume de phénix) et conditions d’usage.',
+        [['Choix de l’objet', 10, 'Sélection de l’objet et de sa règle magique impérative.'], ['Rédaction guidée', 25, 'Le héros rencontre un vieillard mystérieux, reçoit l’objet et l’utilise pour la première fois.'], ['Vérification des accords', 10, 'Relecture orthographique des adjectifs au féminin et au pluriel.'], ['Lecture partagée', 10, 'Partage de deux extraits réussis.']],
+        ['Grille avec mots de liaison et formules merveilleuses imposées.', 'Introduire une tentation de désobéir à la règle magique.'],
+        'Critère : l’objet magique obéit à une règle précise et son usage est décrit avec précision.', 'Grille d’écriture du conte.',
+        'Un objet magique dans un conte n’est jamais gratuit : il s’accompagne toujours d’un interdit ou d’une condition morale à respecter.',
+        [W('Attention à ne pas tout résoudre par la magie instantanée : le héros doit faire preuve de courage personnel !')],
+        [Q('Que doit toujours comporter un don magique dans un grand conte ?', ['Un prix en euros', 'Une règle, un interdit ou une mise à l’épreuve', 'Une notice d’emploi en carton', 'Une date d’expiration rapide'], 1, 'L’interdit teste la valeur morale du héros.'),
+          Q('Dans Cendrillon, quelle est la règle impérative imposée par la fée ?', ['Ne pas danser', 'Quitter le bal avant minuit', 'Ne porter que du noir', 'Ne parler à personne'], 1, 'À minuit, le carrosse redevient citrouille.')],
+        [['Talisman', 'Objet portant des signes magiques et censé apporter protection ou pouvoir.']])
+    ],
+    ex: [
+      X('Quelle est la formule d’ouverture la plus universelle des contes merveilleux ?', 'Il était une fois', 'Formule intemporelle traditionnelle.', '« Il était une fois » (situe le récit dans un passé indéterminé).', ['Demain matin', 'Il était une fois', 'Au siècle dernier', 'Hier à midi']),
+      X('Quel est le rôle d’un adjuvant dans un récit de conte ?', 'Il aide le héros dans sa quête', 'Pense à la marraine ou au génie.', 'Il apporte une aide précieuse au héros.', ['Il combat le héros', 'Il aide le héros dans sa quête', 'Il raconte l’histoire', 'Il reste neutre']),
+      X('Accorde l’adjectif entre parenthèses : « Des fées (bienveillant) distribuèrent des dons précieux. »', 'bienveillantes', 'S’accorde avec fées (féminin pluriel).', 'bienveillantes (accord en genre et nombre avec le nom fées).')
+    ],
+    cards: [
+      ['Qu’est-ce que le registre merveilleux ?', 'Un univers où la magie, les créatures féeriques et les métamorphoses sont acceptées comme naturelles.'],
+      ['Qu’appelle-t-on le schéma narratif ?', 'Le déroulement d’un récit en 5 étapes : initiale, déclencheur, péripéties, résolution, finale.'],
+      ['Quelle est la différence entre un adjuvant et un opposant ?', 'L’adjuvant aide le héros ; l’opposant cherche à le faire échouer.'],
+      ['Pourquoi les contes ont-ils souvent une portée initiatique ?', 'Parce que les épreuves permettent au héros d’apprendre, de grandir et de triompher.'],
+      ['Quelle est la règle d’or de la magie dans les contes ?', 'Tout pouvoir magique s’accompagne d’une condition morale ou d’un interdit à respecter.']
+    ],
+    exam: {
+      title: 'Évaluation F4 : Le conte merveilleux et ses sortilèges', mins: 50,
+      parts: [
+        ['Analyse du schéma narratif', 'Identifier les étapes du récit de conte', 6, 'Lis l’extrait du conte « L’Oiseau d’or » des frères Grimm. Quelle est la quête du plus jeune fils et quel animal devient son adjuvant ? Cite le texte.', 'Le jeune prince doit rapporter l’oiseau aux plumes d’or pour son père ; un renard parlant lui sert d’adjuvant et de guide avisé.'],
+        ['Les forces en présence', 'Distinguer adjuvants et épreuves', 4, 'Relève dans le texte le conseil donné par le renard et explique ce qui arrive quand le héros désobéit.', 'Le renard conseille de choisir la cage de bois et non la cage d’or ; le prince désobéit par vanité et se fait capturer par les gardes du château.'],
+        ['Grammaire et accords dans le GN', 'Accorder déterminants, noms et adjectifs', 4, 'Accorde les groupes nominaux entre parenthèses : « Dans cette forêt (sombre et inconnu), vivait un (vieux enchanteur) aux (parole mystérieux). »', 'sombre et inconnue / vieil enchanteur / paroles mystérieuses.'],
+        ['Écriture féerique', 'Raconter une épreuve avec don magique', 6, 'En huit à dix lignes, raconte comment un héros franchit un fleuve infranchissable grâce à un objet magique reçu d’une vieille femme.', 'Récit respectant les codes du conte, description précise de l’usage de l’objet magique, respect de la règle d’or, orthographe surveillée.']
+      ],
+      rubric: [['Compréhension et repérage narratif', 5], ['Maîtrise grammaticale et accords', 6], ['Qualité narrative et créativité féerique', 5], ['Soin de la langue et orthographe', 4]]
+    }
+  });
+
+  /* ======================================================================== F5 */
+  B.add({
+    id: 'F5', disc: 'fr', tri: [3], weeks: '4 semaines', skills: ['6e.fr.lire-recit', '6e.fr.ecrire-recit'],
+    title: 'Récits d’aventures : l’appel du large et la survie',
+    comp: 'Lire et analyser des récits d’aventures confrontant l’homme à une nature sauvage et aux périls.',
+    enjeu: 'Comprendre ce qui pousse l’humain à braver l’inconnu, à se surpasser dans la solitude et à réinventer sa relation à la nature.',
+    eval: 'Lecture cursive et analytique d’un extrait d’aventure et écriture d’un journal de naufragé.',
+    pre: 'Connaître le schéma narratif et les repères chronologiques d’un récit.',
+    voc: 'naufrage, survie, aventure, île déserte, ingéniosité, carnet de bord, péril, résilience',
+    allo: 'Carte géographique illustrée d’une île déserte, inventaire en images des outils de survie.',
+    mat: 'Extraits de Robinson Crusoé (Defoe), Vendredi ou la vie sauvage (Tournier), Le Livre de la Jungle (Kipling).',
+    competences: [
+      ['Comprendre la situation de naufrage', 'Analyser l’isolement, le désarroi puis l’organisation pratique de la survie.'],
+      ['Identifier l’ingéniosité du héros', 'Repérer les étapes de fabrication d’abris, d’outils et de récolte.'],
+      ['Analyser la rencontre avec l’autre', 'Comprendre la relation entre Robinson et Vendredi et l’évolution des regards.'],
+      ['Écrire un journal de bord', 'Rédiger des notes quotidiennes d’un explorateur à la 1re personne.']
+    ],
+    notions: ['Le mythe de l’île déserte (robinsonnade)', 'L’ingéniosité humaine face à la nature brute', 'L’écriture intime du journal de bord', 'La découverte d’un autre mode de vie'],
+    seances: [
+      z(1, 'Le choc du naufrage : seul au monde', 55,
+        ['Analyser les sentiments du héros jeté sur une grève inconnue.', 'Repérer le vocabulaire du désespoir puis de l’instinct de vie.'],
+        'Extrait de Robinson Crusoé de Daniel Defoe (le premier réveil sur l’île).',
+        [['Entrée', 10, 'Que feriez-vous si vous vous réveilliez seul sur une île sans téléphone ?'], ['Lecture analytique', 20, 'Lecture de l’angoisse de Robinson, puis de la décision de chercher de l’eau douce.'], ['Repérage lexical', 15, 'Relever les termes de la solitude et du soulagement d’être vivant.'], ['Trace', 10, 'Fiche de lecture « Le premier jour sur l’île » et bilan.']],
+        ['Texte avec passages chronologiques surlignés.', 'Classer les premières actions de Robinson par ordre d’urgence.'],
+        'Critère : identification des priorités de survie (eau, abri, sécurité) et des émotions.', 'Bilan de séance sur le naufragé.',
+        'Après le choc du désespoir, le naufragé mobilise son énergie vitale pour subvenir aux besoins élémentaires : boire, s’abriter, se défendre.',
+        [L(['1. Constat de la tragédie : tous les compagnons ont péri.', '2. Sauvetage de ce qui peut l’être : explorer l’épave avant qu’elle ne sombre.', '3. Choix stratégique : établir un campement en hauteur, protégé des bêtes et visible de la mer.'])],
+        [Q('Quelle est la première préoccupation vitale de Robinson sur l’île ?', ['Trouver de l’or', 'Trouver de l’eau douce et un abri sûr pour la nuit', 'Écrire un roman', 'Construire un palais'], 1, 'L’eau douce et la sécurité nocturne conditionnent la survie.'),
+          Q('Quel mot désigne un récit inspiré des aventures sur une île déserte ?', ['Une fable', 'Une robinsonnade', 'Une tragédie', 'Une ode'], 1, 'Le nom de Robinson a donné le genre de la robinsonnade.')],
+        [['Robinsonnade', 'Récit d’aventures mettant en scène la survie d’un héros isolé sur une île sauvage.']]),
+      z(2, 'L’ingéniosité : reconstruire une civilisation miniature', 55,
+        ['Analyser comment le naufragé recrée des outils et apprivoise son environnement.', 'Comprendre la valeur du travail et de la patience.'],
+        'Extrait : Robinson fabrique sa première poterie et sème quelques grains d’orge rescapés.',
+        [['Observation', 10, 'Comment faire un récipient quand on n’a rien ?'], ['Lecture', 20, 'Les échecs successifs de Robinson et sa persévérance.'], ['Analyse', 15, 'Le miracle de l’épi d’orge poussé par hasard.'], ['Bilan', 10, 'Trace écrite sur l’ingéniosité humaine.']],
+        ['Schéma des étapes de fabrication d’un pot en argile cuit au feu.', 'Calculer combien de saisons il faut à Robinson pour avoir du pain.'],
+        'Critère : compréhension du rôle de l’expérience et des essais répétés.', 'Fiche outil « L’ingéniosité de Robinson ».',
+        'Loin de se laisser abattre, l’être humain transforme son milieu par l’observation des lois naturelles, l’essai patient et l’intelligence pratique.',
+        [D('L’**ingéniosité** est la capacité d’inventer des solutions neuves avec des moyens modestes face à des contraintes difficiles.', 'L’ingéniosité'),
+          K(['Robinson ne possède ni four ni tour de potier : il apprend par essais et erreurs.', 'Un grain de blé jeté par mégarde devient le point de départ d’une moisson future.'])],
+        [Q('Combien de temps faut-il à Robinson pour réussir à cuire un pot en argile solide ?', ['Cinq minutes', 'Plusieurs mois d’essais et d’échecs', 'Un claquement de doigts', 'Il achète un pot au magasin'], 1, 'L’apprentissage par l’expérience demande une longue patience.'),
+          Q('Que symbolise la réussite de la moisson pour le naufragé ?', ['La victoire de l’effort et le retour du pain, aliment civilisé', 'Une perte de temps', 'Un piège magique', 'Rien d’important'], 0, 'Le pain est le symbole par excellence de la culture humaine.')],
+        [['Résilience', 'Capacité à surmonter les chocs et les épreuves pour continuer à vivre et progresser.']]),
+      z(3, 'Robinson et Vendredi : deux regards sur le monde', 55,
+        ['Analyser l’irruption d’un compagnon dans la solitude de Robinson.', 'Comparer la vision européenne et la vision libre de Vendredi dans l’adaptation de Tournier.'],
+        'Extrait de Vendredi ou la vie sauvage de Michel Tournier.',
+        [['Entrée', 10, 'Après des années de solitude, quel effet produit la vue d’une empreinte de pas ?'], ['Lecture croisée', 20, 'La rencontre entre Robinson et le jeune indigène qu’il nomme Vendredi.'], ['Débat', 15, 'Au début, Robinson veut commander ; que lui apprend ensuite Vendredi sur la nature ?'], ['Trace', 10, 'Bilan sur la richesse de la rencontre de l’autre.']],
+        ['Tableau comparatif : ce que sait Robinson / ce que sait Vendredi.', 'Rédiger une phrase sur ce que Vendredi apprend à Robinson.'],
+        'Critère : compréhension de l’évolution des rapports entre les deux héros.', 'Fiche de synthèse « Deux manières d’habiter l’île ».',
+        'D’abord maître autoritaire, Robinson apprend au contact de Vendredi à vivre en harmonie joyeuse avec la nature plutôt que de chercher à la dominer.',
+        [T(['Domaine', 'L’île administrée de Robinson', 'L’île complice de Vendredi'], [['Temps', 'Horloge, calendrier et punitions', 'Rythme du soleil, des marées et du vent'], ['Vêtements', 'Lourds habits de peau étouffants', 'Corps nu et libre peint aux couleurs des fleurs'], ['Rapport aux animaux', 'Élevage enclos et comptabilité', 'Apprivoisement joueur et vol des cerfs-volants']], 'Deux philosophies de la vie')],
+        [Q('Pourquoi Robinson appelle-t-il son compagnon « Vendredi » ?', ['C’est son vrai prénom', 'C’est le jour de la semaine où il lui a sauvé la vie', 'Parce qu’il aime le poisson', 'Au hasard'], 1, 'Il nomme le temps selon le calendrier occidental.'),
+          Q('Dans le roman de Tournier, qui finit par transformer la vie de l’autre ?', ['Robinson oblige Vendredi à vivre à Londres', 'Vendredi apprend à Robinson à vivre heureux et libre dans l’île', 'Ils se battent sans cesse', 'Personne ne change'], 1, 'Vendredi initie Robinson à une sagesse naturelle.')],
+        [['Harmonie', 'Accord heureux et équilibré entre les êtres et leur milieu.']]),
+      z(4, 'Écrire une page du journal de bord d’un naufragé', 55,
+        ['Rédiger un extrait de carnet de bord à la première personne.', 'Combiner notations factuelles (date, météo, actions) et sentiments intimes.'],
+        'Modèle de journal de bord : date en tête, style vif, alternance présent et passé composé.',
+        [['Consigne', 10, 'Rédiger la page du 42e jour : découverte d’une grotte ou d’une source inconnue.'], ['Planification', 15, 'Définir la date, le climat du jour, la découverte et la réflexion nocturne.'], ['Rédaction', 20, 'Écriture individuelle à la 1re personne (« je »).'], ['Relecture ciblée', 10, 'Vérifier l’emploi des pronoms et la ponctuation du journal.']],
+        ['Fiche débutée : « 14 octobre 1759. Ce matin, la pluie a cessé... »', 'Intégrer un dessin croqué sur le vif avec légende explicative.'],
+        'Critère : respect de la forme du journal (date, « je », récit d’une journée, sentiments).', 'Grille de relecture du journal de bord.',
+        'Le journal de bord permet au naufragé de garder la trace du temps qui passe, de mesurer ses victoires et de conserver sa santé d’esprit.',
+        [K(['Mentionner la date en tête de page.', 'Raconter les faits précis de la journée (travaux, récoltes, dangers).', 'Exprimer les émotions ressenties (découragement, joie, espoir d’une voile à l’horizon).'])],
+        [Q('Quelle personne grammaticale emploie-t-on principalement dans un journal intime ?', ['La 3e personne (« il »)', 'La 1re personne du singulier (« je »)', 'La 2e personne du pluriel (« vous »)', 'L’infinitif'], 1, 'Le narrateur est l’auteur du journal.'),
+          Q('Quel est le rôle principal du journal de bord pour Robinson ?', ['Le vendre à un éditeur', 'Garder le fil du temps et ne pas perdre la raison', 'Apprendre l’anglais à son perroquet', 'Allumer le feu'], 1, 'Le calendrier gravé et écrit maintient son humanité.')],
+        [['Journal de bord', 'Registre où le navigateur consigne quotidiennement les événements de la traversée.']])
+    ],
+    ex: [
+      X('Qui est l’auteur du roman d’aventures Robinson Crusoé (1719) ?', 'Daniel Defoe', 'Écrivain anglais du XVIIIe siècle.', 'Daniel Defoe.', ['Jules Verne', 'Daniel Defoe', 'Robert Louis Stevenson', 'Jack London']),
+      X('Quel verbe est au passé simple dans : « La tempête brisa les mâts et le navire sombra » ?', 'brisa', 'Verbe du 1er groupe au passé simple (et sombra également).', 'brisa (et sombra).', ['tempête', 'brisa', 'mâts', 'navire']),
+      X('Dans un journal de bord, quel temps convient pour raconter les actions achevées de la journée ?', 'le passé composé', 'Temps usuel de l’oral et du journal personnel.', 'Le passé composé (ou le passé simple dans un style soutenu).', ['le futur simple', 'le passé composé', 'le subjonctif présent', 'le conditionnel'])
+    ],
+    cards: [
+      ['Qu’est-ce qui caractérise un roman d’aventures ?', 'Un récit centré sur l’action, les périls imprévus, le voyage vers l’inconnu et le dépassement de soi.'],
+      ['Comment Robinson Crusoé assure-t-il sa subsistance ?', 'En récupérant des armes sur l’épave, en chassant, en cultivant l’orge et en élevant des chèvres.'],
+      ['Qui a écrit Vendredi ou la vie sauvage ?', 'Michel Tournier (adaptation jeunesse de son roman Vendredi ou les Limbes du Pacifique).'],
+      ['Qu’est-ce que l’écriture du journal apporte au héros naufragé ?', 'Un repère temporel rassurant et un confident silencieux pour ne pas désespérer.'],
+      ['Quelle leçon humaine ressort de la relation Robinson / Vendredi ?', 'La découverte que d’autres civilisations possèdent leur propre harmonie et sagesse.']
+    ],
+    exam: {
+      title: 'Évaluation F5 : Récits d’aventures et journal de naufragé', mins: 50,
+      parts: [
+        ['Compréhension du récit d’aventures', 'Analyser les péripéties et la survie', 6, 'D’après l’extrait de Vendredi ou la vie sauvage, comment Robinson réagit-il à l’explosion de la grotte provoquée par Vendredi ? Quel tournant prend leur vie ?', 'L’explosion détruit tous les symboles de la civilisation autoritaire de Robinson (vêtements, enclos, calendrier). Libéré de ses contraintes, il choisit d’adopter le mode de vie naturel et joyeux de Vendredi.'],
+        ['Vocabulaire de l’action et de l’espace', 'Identifier le champ lexical de l’aventure', 4, 'Relève dans le texte quatre mots appartenant au champ lexical de la nature sauvage et deux verbes d’action dynamique.', 'Nature sauvage : jungle, falaise, récif, marée ; verbes d’action : bondir, escalader, franchir, plonger.'],
+        ['Grammaire et temps du récit', 'Maîtriser passé simple et imparfait', 4, 'Conjugue les verbes entre parenthèses aux temps convenables du passé : « Tandis que le soleil (décliner) à l’horizon, Robinson (apercevoir) soudain une voile blanche. »', 'déclinait (imparfait pour une action d’arrière-plan) / aperçut (passé simple pour un événement soudain de premier plan).'],
+        ['Écriture à la première personne', 'Rédiger une page de journal intime', 6, 'Rédige une page de journal de dix lignes où un jeune explorateur raconte son premier bivouac dans une forêt tropicale hostile.', 'Présentation avec date, respect de la première personne, alternance réussie des faits et des sentiments de crainte et de fascination, orthographe rigoureuse.']
+      ],
+      rubric: [['Compréhension du texte et des enjeux', 5], ['Maîtrise des temps du passé et syntaxe', 6], ['Expressivité et richesse de la rédaction', 5], ['Orthographe et présentation générale', 4]]
+    }
+  });
+
+  /* ======================================================================== F6 */
+  B.add({
+    id: 'F6', disc: 'fr', tri: [3], weeks: '4 semaines', skills: ['6e.fr.lire-poesie', '6e.fr.vocabulaire'],
+    title: 'Poésie : dire le monde, célébrer la beauté',
+    comp: 'Découvrir la puissance évocatrice des mots poétiques, des rythmes, des images et des formes fixes ou libres.',
+    enjeu: 'Comprendre que le poète porte un regard neuf sur le monde quotidien pour en révéler l’émerveillement et la fragilité.',
+    eval: 'Récitation expressive d’un poème et création d’un recueil de haïkus ou d’un calligramme.',
+    pre: 'Notion de rime et de strophe (Cycle 2-3).',
+    voc: 'strophe, vers, rime, alexandrin, métaphore, comparaison, personnification, haïku, calligramme',
+    allo: 'Poèmes illustrés et mis en voix avec code couleur pour les rimes et syllabes.',
+    mat: 'Anthologie poétique : poèmes de Du Bellay, Hugo, Ponge, Prévert, Senghor, Guillevic.',
+    competences: [
+      ['Distinguer prose et poésie', 'Reconnaître la disposition en vers et la musicalité.'],
+      ['Compter les syllabes d’un vers', 'Identifier le « e » muet et reconnaître les mètres fréquents (octosyllabe, décasyllabe, alexandrin).'],
+      ['Repérer les figures de style', 'Identifier comparaison, métaphore et personnification.'],
+      ['Dire un poème avec émotion', 'Poser sa voix, respecter le rythme et faire entendre les images.']
+    ],
+    notions: ['La disposition poétique', 'Le décompte des syllabes et le e muet', 'Les figures d’images poétiques', 'Le regard neuf sur les objets simples (Francis Ponge)'],
+    seances: [
+      z(1, 'La musique des vers : rythme, rimes et syllabes', 55,
+        ['Reconnaître les grands mètres de la poésie française.', 'Apprendre à compter les syllabes en appliquant la règle du « e » muet.'],
+        'Corpus de poèmes courts en octosyllabes et alexandrins.',
+        [['Écoute', 10, 'Écouter deux poèmes lus à voix haute : ressentir le tempo et la mélodie.'], ['Scansion', 20, 'Compter les syllabes en tapant dans les mains ; règle du « e » muet devant voyelle ou consonne.'], ['Exercices', 15, 'Identifier octosyllabes (8) et alexandrins (12) sur ardoise.'], ['Trace', 10, 'Fiche technique de versification.']],
+        ['Texte avec découpage syllabique déjà balisé.', 'Relever la disposition des rimes (plates AABB, croisées ABAB, embrassées ABBA).'],
+        'Critère : décompte syllabique exact sur trois vers en tenant compte du e muet.', 'Guide de versification.',
+        'La poésie joue avec la musique des mots : chaque vers possède un nombre précis de syllabes qui crée une cadence rythmée.',
+        [D('Un **vers** est une ligne d’écriture poétique commençant par une majuscule et comptant un nombre déterminé de syllabes.', 'Le vers'),
+          T(['Nombre de syllabes', 'Nom du vers', 'Exemple'], [['8 syllabes', 'Octosyllabe', '« Demain, dès l’aube, à l’heure où blanchit la campagne » (Hugo)'], ['10 syllabes', 'Décasyllabe', '« Frères humains qui après nous vivez » (Villon)'], ['12 syllabes', 'Alexandrin', '« Heureux qui, comme Ulysse, a fait un beau voyage » (Du Bellay)']], 'Les principaux mètres français')],
+        [Q('Combien de syllabes compte un alexandrin ?', ['8 syllabes', '10 syllabes', '12 syllabes', '14 syllabes'], 2, 'L’alexandrin est le grand vers noble de 12 syllabes.'),
+          Q('Quand le « e » final d’un mot ne se prononce-t-il pas en poésie ?', ['Quand le mot suivant commence par une voyelle ou en fin de vers', 'Toujours', 'Jamais', 'Seulement le lundi'], 0, 'On dit qu’il s’élide devant une voyelle.')],
+        [['Alexandrin', 'Vers classique français composé de douze syllabes.']]),
+      z(2, 'Les images poétiques : métaphores et personnifications', 55,
+        ['Repérer et comprendre les figures d’images dans un texte poétique.', 'Distinguer la comparaison avec outil et la métaphore sans outil.'],
+        'Poèmes de Victor Hugo, Arthur Rimbaud et Paul Éluard.',
+        [['Observation', 10, 'Comparer deux phrases : « Le soleil brille comme une pièce d’or » / « Le soleil est une pièce d’or ».'], ['Analyse', 20, 'Trouver le comparé, le comparant et le point commun dans trois poèmes.'], ['La personnification', 15, 'Repérer quand un objet inanimé ou la nature agit comme un être vivant.'], ['Trace', 10, 'Tableau des figures de style.']],
+        ['Schéma fléché comparé / outil / comparant.', 'Transformer une comparaison en métaphore directe.'],
+        'Critère : identification exacte des éléments de l’image poétique.', 'Tableau des figures d’images poétiques.',
+        'Le poète associe deux réalités différentes pour créer une image nouvelle qui frappe l’imagination et donne à voir l’invisible.',
+        [D('Une **comparaison** rapproche deux éléments à l’aide d’un mot de comparaison (comme, tel que, pareil à).', 'Comparaison'),
+          D('Une **métaphore** est une comparaison directe sans outil de comparaison.', 'Métaphore'),
+          D('Une **personnification** attribue des sentiments ou des comportements humains à un objet, un végétal ou un animal.', 'Personnification')],
+        [Q('Dans « La lune, tel un œil d’argent, veille sur la nuit », quelle figure est employée ?', ['Une métaphore', 'Une comparaison', 'Une didascalie', 'Un pléonasme'], 1, 'L’outil « tel » relie la lune à l’œil d’argent.'),
+          Q('Dans « Le vent hurlait de colère sous la porte », quelle figure trouve-t-on ?', ['Une personnification', 'Une hyperbole', 'Une rime croisée', 'Un alexandrin'], 0, 'On prête au vent une émotion humaine (la colère).')],
+        [['Personnification', 'Attribution de traits humains à une chose inanimée.']]),
+      z(3, 'Changer de regard sur les choses : le parti pris des choses', 55,
+        ['Découvrir comment la poésie transfigure le quotidien le plus modeste.', 'Lire et commenter des textes de Francis Ponge et Jacques Prévert.'],
+        'Textes : Le Cageot, L’Orange, ou Le Pain de Francis Ponge.',
+        [['Expérience sensorielle', 10, 'Fermer les yeux, toucher et décrire un objet du quotidien (une gomme, une orange).'], ['Lecture', 20, 'Lecture du poème en prose Le Cageot : comment un déchet devient une merveille.'], ['Analyse lexicale', 15, 'Relever les mots savants et le jeu poétique sur les sonorités.'], ['Bilan', 10, 'Trace écrite sur le regard poétique.']],
+        ['Boîte à mots sensoriels (textures, parfums, couleurs, résonances).', 'Rédiger une strophe de 4 vers sur son stylo plume ou son cartable.'],
+        'Critère : capacité à trouver de la beauté dans un objet ordinaire.', 'Fiche d’auteur « Francis Ponge et le monde muet ».',
+        'La poésie ne parle pas seulement des étoiles ou de l’amour : elle redonne dignité et éclat aux objets les plus humbles de notre vie.',
+        [E('Extrait de Francis Ponge', ['« À mi-chemin de la cage au cachot, la langue française a cageot... »', 'Le poète joue sur les sonorités du mot et observe sa fragilité de bois blanc.', 'Il conclut : « Ne servons pas deux fois. » Le cageot a une vie courte et héroïque.'])],
+        [Q('Qu’est-ce qu’un poème en prose ?', ['Un poème écrit en lignes continues sans rimes ni retours à la ligne imposés', 'Une lettre d’amour', 'Un dictionnaire', 'Une pièce de théâtre'], 0, 'Il conserve le rythme et les images sans être en vers métriques.'),
+          Q('Quelle est la démarche de Francis Ponge dans Le Parti pris des choses ?', ['Parler de lui-même', 'Donner la parole aux objets muets et aux réalités quotidiennes', 'Raconter des batailles navales', 'Écrire des chansons pour enfants'], 1, 'Il prend le parti des choses avec minutie.')],
+        [['Poème en prose', 'Texte poétique non versifié mais doté de rythme, de figures et d’intensité musicale.']]),
+      z(4, 'Écrire un haïku ou un calligramme', 55,
+        ['Créer une forme poétique brève ou visuelle.', 'Respecter la contrainte des trois vers (5 / 7 / 5 syllabes) ou dessiner avec les mots.'],
+        'Modèles de haïkus japonais de Bashô et de calligrammes de Guillaume Apollinaire.',
+        [['Présentation', 10, 'Découverte du haïku (sensation d’un instant de saison) et du calligramme (texte qui forme un dessin).'], ['Atelier de création', 25, 'Choix de la forme : écrire un haïku printanier ou composer un calligramme d’oiseau ou d’arbre.'], ['Calligraphie', 10, 'Mise en page soignée, couleur et dessin au propre.'], ['Écoute mutuelle', 10, 'Récitation posée devant la classe.']],
+        ['Trame syllabique balisée pour le haïku : 5 carrés / 7 carrés / 5 carrés.', 'Écrire une suite de trois haïkus pour former un cycle des saisons.'],
+        'Critère : respect strict de la métrique (5-7-5) ou correspondance exacte entre forme dessinée et sens du poème.', 'Recueil de classe des poèmes visuels.',
+        'Le haïku capture la fulgurance d’une émotion éphémère en trois lignes, tandis que le calligramme unit la poésie au dessin dans une même caresse du regard.',
+        [K(['Structure classique du haïku : 5 syllabes au 1er vers, 7 syllabes au 2e, 5 syllabes au 3e.', 'Présence d’un mot de saison (le kigo en japonais).', 'Dans le calligramme, le contour des lettres dessine l’objet célébré par les vers.'])],
+        [Q('Quelle est la structure syllabique du haïku traditionnel ?', ['10 / 10 / 10', '5 / 7 / 5', '4 / 4 / 4', '12 / 12 / 12'], 1, 'Exactement 17 syllabes réparties en trois segments.'),
+          Q('Qui a inventé le mot « calligramme » en 1918 ?', ['Charles Baudelaire', 'Guillaume Apollinaire', 'Arthur Rimbaud', 'Jean de La Fontaine'], 1, 'Contraction de calligraphie et idéogramme.')],
+        [['Calligramme', 'Poème dont la disposition typographique forme le dessin du sujet évoqué.']])
+    ],
+    ex: [
+      X('Combien de syllabes compte ce vers : « Un matin pur brillait sur la verte colline » ?', '12', 'Compte les syllabes une à une.', '12 syllabes (alexandrin régulier).', ['8', '10', '12', '14']),
+      X('Identifie la figure de style : « La nuit déroule son grand manteau d’étoiles. »', 'une métaphore', 'Pas d’outil de comparaison.', 'Une métaphore (et personnification de la nuit).', ['une comparaison', 'une métaphore', 'une antiphrase', 'un pléonasme']),
+      X('Complète avec la rime qui convient pour former une rime croisée (ABAB) avec « rose » : « Sur le chemin où le vent se pose / Une cloche au loin tinte et (...) »', 'repose', 'Doit rimer avec rose en [oz].', 'repose (rime riche en -ose).')
+    ],
+    cards: [
+      ['Qu’est-ce qu’un alexandrin ?', 'Un vers français noble de douze syllabes.'],
+      ['Quelle est la différence entre comparaison et métaphore ?', 'La comparaison utilise un outil comparatif (comme, pareil à) alors que la métaphore l’omet.'],
+      ['Qu’est-ce qu’un haïku ?', 'Un poème d’origine japonaise très court de 3 vers (5-7-5 syllabes) évoquant un instant de saison.'],
+      ['Qu’est-ce qu’un calligramme ?', 'Un poème dont la disposition visuelle des mots forme un dessin en lien avec le sujet.'],
+      ['Qu’est-ce qu’une strophe en poésie ?', 'Un paragraphe poétique regroupant plusieurs vers délimité par des blancs.']
+    ],
+    exam: {
+      title: 'Évaluation F6 : La musique des mots et les images poétiques', mins: 50,
+      parts: [
+        ['Analyse métrique et formelle', 'Compter les syllabes et identifier les rimes', 6, 'Dans la strophe de Victor Hugo proposée, compte les syllabes des quatre vers, donne leur nom et indique le schéma des rimes.', '4 alexandrins réguliers (12 syllabes chacun) en rimes croisées ABAB.'],
+        ['Repérage des figures de style', 'Identifier métaphores et personnifications', 4, 'Relève dans le texte deux figures d’images différentes et analyse l’effet poétique produit.', 'Personnification du ruisseau qui chante ; métaphore comparant la forêt à une cathédrale d’ombres. Cela donne une dimension sacrée à la nature.'],
+        ['Vocabulaire poétique', 'Définir et réemployer les termes', 4, 'Définis ce qu’est une strophe, un alexandrin et un calligramme.', 'Définitions complètes et précises conformes au cours.'],
+        ['Écriture poétique sous contrainte', 'Composer deux haïkus originaux', 6, 'Écris deux haïkus (5 / 7 / 5 syllabes) sur le thème de l’automne ou de la mer en intégrant une métaphore.', 'Deux haïkus respectant scrupuleusement le décompte syllabique 5/7/5, avec évocation d’une saison, image poétique forte et calligraphie soignée.']
+      ],
+      rubric: [['Exactitude du décompte métrique', 5], ['Compréhension des images poétiques', 6], ['Qualité poétique et respect des règles', 5], ['Orthographe et présentation soignée', 4]]
+    }
+  });
+
+  /* ======================================================================== F7 */
+  B.add({
+    id: 'F7', disc: 'fr', tri: [3], weeks: '5 semaines', skills: ['6e.fr.classes-grammaticales', '6e.fr.fonctions', '6e.fr.temps-recit', '6e.fr.accord-sujet-verbe'],
+    title: 'Étude de la langue : grammaire, conjugaison et orthographe',
+    comp: 'Maîtriser les classes de mots, les fonctions fondamentales de la phrase, les temps du récit et les accords réguliers.',
+    enjeu: 'Consolider les repères linguistiques du Cycle 3 indispensables pour s’exprimer avec clarté, précision et élégance.',
+    eval: 'Épreuve bilan d’étude de la langue : analyse grammaticale, dictée préparée et réécriture.',
+    pre: 'Connaître les classes grammaticales courantes et la conjugaison du présent de l’indicatif.',
+    voc: 'classe grammaticale, fonction, sujet, COD, COI, attribut, passé simple, imparfait, accord, homophone',
+    allo: 'Tableau des terminaisons du passé simple en couleur, repères visuels pour repérer le verbe et son sujet.',
+    mat: 'Fiches de manipulation syntaxique, corpus de phrases littéraires, tableaux de conjugaison.',
+    competences: [
+      ['Distinguer classe et fonction', 'Identifier la nature fixe d’un mot et son rôle dans la phrase.'],
+      ['Repérer les fonctions essentielles', 'Identifier sujet, compléments d’objet (COD, COI) et compléments circonstanciels.'],
+      ['Maîtriser les temps du récit', 'Employer l’imparfait (arrière-plan, durée) et le passé simple (action de premier plan).'],
+      ['Orthographier sans faute', 'Accorder le verbe avec son sujet et respecter les accords au sein du groupe nominal.']
+    ],
+    notions: ['Nature vs Fonction', 'Le système des temps du récit au passé', 'Les terminaisons du passé simple', 'L’accord du participe passé avec être et avoir'],
+    seances: [
+      z(1, 'Nature et fonction : la carte d’identité des mots', 55,
+        ['Ne pas confondre la nature invariable d’un mot et sa fonction dans la phrase.', 'Identifier les neuf classes grammaticales fondamentales.'],
+        'Cartes de mots colorées : noms, verbes, adjectifs, pronoms, prépositions.',
+        [['Rappel', 10, 'Analogie : un individu a un métier (fonction) mais reste toujours un être humain (nature).'], ['Manipulation', 20, 'Classer 10 mots dans le tableau des classes grammaticales.'], ['Mise en phrase', 15, 'Montrer qu’un même nom peut être sujet, COD ou complément de phrase.'], ['Trace', 10, 'Fiche outil « Classe vs Fonction » et tableau récapitulatif.']],
+        ['Tableau à deux colonnes pré-imprimé avec définitions.', 'Trouver un mot qui peut changer de classe selon la phrase (ex : le dîner / nous dînons).'],
+        'Critère : distinction claire entre nature (ce que le mot est) et fonction (ce qu’il fait).', 'Tableau des 9 classes grammaticales.',
+        'La classe grammaticale d’un mot est son identité définitive dans le dictionnaire ; sa fonction est le rôle qu’il joue dans une phrase particulière.',
+        [T(['Classe grammaticale (Nature)', 'Exemple', 'Questions pour l’identifier'], [['Nom', 'navire, Ulysse, courage', 'Désigne un être, une chose, une idée'], ['Verbe', 'naviguer, était, bondit', 'Exprime une action ou un état'], ['Adjectif', 'audacieux, terrible', 'Précise une qualité du nom'], ['Déterminant', 'le, un, ces, leur', 'Introduit le nom et donne son genre/nombre'], ['Pronom', 'il, celle-ci, nous, qui', 'Remplace un nom déjà cité']], 'Les principales classes grammaticales')],
+        [Q('Quelle est la nature du mot « courageux » ?', ['Un verbe', 'Un adjectif qualificatif', 'Un nom propre', 'Un adverbe'], 1, 'C’est un adjectif qui qualifie un nom.'),
+          Q('Dans « Ulysse écoute le chant des sirènes », quelle est la fonction de « le chant des sirènes » ?', ['Sujet', 'Complément d’objet direct (COD)', 'Attribut du sujet', 'Complément circonstanciel'], 1, 'Il répond à la question : Ulysse écoute quoi ?')],
+        [['Classe grammaticale', 'Catégorie à laquelle appartient un mot (nom, verbe, adjectif...) quelle que soit la phrase.']]),
+      z(2, 'Les temps du récit : imparfait et passé simple', 55,
+        ['Comprendre la complémentarité de l’imparfait et du passé simple dans un récit au passé.', 'Identifier l’arrière-plan et le premier plan.'],
+        'Extrait de roman avec surlignage bicolore (imparfait en bleu, passé simple en rouge).',
+        [['Observation', 10, 'Lecture d’un extrait : « Le vent soufflait doucement quand soudain un coup de tonnerre retentit ».'], ['Analyse des valeurs', 20, 'Imparfait = décor, durée, habitude ; Passé simple = action soudaine, brève, qui fait avancer l’histoire.'], ['Entraînement', 15, 'Justifier le choix du temps dans six phrases littéraires.'], ['Trace', 10, 'Règle du duo imparfait / passé simple.']],
+        ['Code couleur systématique et flèches de temps.', 'Transposer un court texte du présent au passé simple et imparfait.'],
+        'Critère : justification exacte du choix des temps dans un récit au passé.', 'Fiche de conjugaison « Les temps du récit ».',
+        'Dans un récit au passé, l’imparfait plante le décor et décrit ce qui dure, tandis que le passé simple fait surgir les actions de premier plan.',
+        [T(['Temps', 'Valeurs principales', 'Indices typiques dans le texte'], [['Imparfait', 'Description, décor, habitude, action inachevée', 'Tous les jours, souvent, tandis que, pendant que'], ['Passé simple', 'Action soudaine, délimitée dans le temps, événement nouveau', 'Soudain, tout à coup, un beau matin, aussitôt']], 'Les deux grands temps du récit')],
+        [Q('Dans « La pluie tombait sans arrêt lorsqu’un éclair déchira la nuit », quel verbe indique l’action soudaine ?', ['tombait (imparfait)', 'déchira (passé simple)', 'les deux', 'aucun'], 1, 'Le passé simple déchira marque la rupture dans le décor continu.'),
+          Q('Pour décrire le paysage d’un château ancien, quel temps utilise-t-on ?', ['Le futur', 'L’imparfait', 'Le passé simple', 'Le subjonctif'], 1, 'L’imparfait est le temps de la description. (décor)')],
+        [['Premier plan', 'Actions principales successives qui font avancer l’intrigue.']]),
+      z(3, 'Conjuguer au passé simple : les quatre terminaisons', 55,
+        ['Mémoriser les quatre séries de terminaisons du passé simple.', 'Éviter les confusions entre terminaisons en -a, -i, -u et -in.'],
+        'Tableaux de conjugaison comparatifs pour les 3 groupes de verbes.',
+        [['Observation', 10, 'Repérer les terminaisons sur des exemples : chanta, finit, voulut, vint.'], ['Structuration', 20, 'Les 4 familles : voyelle -a (1er groupe), voyelle -i (2e et certains 3e), voyelle -u (avoir, être, courir, lire), -in (tenir, venir).'], ['Manipulation', 15, 'Exercices sur ardoise à la 3e personne du singulier et du pluriel.'], ['Trace', 10, 'Tableau récapitulatif des terminaisons du passé simple.']],
+        ['Bandeau aide-mémoire collé sur la table.', 'Conjuguer à toutes les personnes les verbes être, avoir, faire et aller.'],
+        'Critère : 8 formes correctes sur 10 à la 3e personne.', 'Tableau des terminaisons du passé simple.',
+        'Le passé simple comporte quatre modèles de terminaisons selon la voyelle caractéristique : -a, -i, -u ou -in.',
+        [T(['Famille', 'Verbes concernés', 'Terminaisons (3e sing. / 3e plur.)'], [['En -a', '1er groupe + verbe aller', '-a / -èrent (il chanta, ils chantèrent)'], ['En -i', '2e groupe + dire, faire, voir, prendre...', '-it / -irent (il finit, ils finirent)'], ['En -u', 'Avoir, être, pouvoir, vouloir, savoir...', '-ut / -urent (il eut, ils eurent / il fut, ils furent)'], ['En -in', 'Venir, tenir et leurs composés', '-int / -inrent (il vint, ils vinrent)']], 'Les 4 terminaisons du passé simple')],
+        [Q('Quelle est la forme correcte au passé simple pour le verbe faire à la 3e personne du singulier ?', ['Il faisa', 'Il fit', 'Il fut', 'Il faisait'], 1, 'Faire donne il fit, ils firent.'),
+          Q('Quelle est la forme au passé simple du verbe aller à la 3e personne du pluriel ?', ['Ils allèrent', 'Ils allirent', 'Ils sont allés', 'Ils allaient'], 0, 'Les verbes en -er et aller prennent -èrent au pluriel.')],
+        [['Passé simple', 'Temps du passé réservé à l’écrit littéraire exprimant une action achevée.']]),
+      z(4, 'Orthographe et accords fondamentaux', 55,
+        ['Maîtriser les accords sujet-verbe, y compris avec sujet inversé ou éloigné.', 'Accorder correctement les adjectifs dans le groupe nominal.'],
+        'Phrases pièges avec pronoms compléments intercalés (« Les sirènes les séduisent »).',
+        [['Défi du jour', 10, 'Trouver l’erreur dans : « Les marins que le monstre terrorise tremble d’effroi ».'], ['Analyse', 20, 'Méthode en 3 étapes : 1. Trouver le verbe, 2. Poser la question « Qui est-ce qui ? », 3. Accorder avec le vrai sujet.'], ['Entraînement', 15, 'Phrases d’entraînement avec sujets inversés et pronoms écrans.'], ['Synthèse', 10, 'Trace écrite sur les pièges de l’accord.']],
+        ['Flèches tracées en rouge reliant le vrai sujet au verbe.', 'Justifier par écrit la terminaison de cinq verbes complexes.'],
+        'Critère : identification sans erreur du sujet réel et accord correct du verbe.', 'Fiche réflexe d’auto-correction orthographique.',
+        'Le verbe s’accorde toujours avec son sujet, même si celui-ci est placé après le verbe ou séparé par un pronom complément d’objet.',
+        [W('Ne pas accorder le verbe avec le pronom qui le précède immédiatement ! Dans « Les vagues les emportent », le sujet est « les vagues » (ils), pas « les » !')],
+        [Q('Dans « Dans la caverne résonnent les cris du Cyclope », quel est le sujet de résonnent ?', ['la caverne', 'les cris du Cyclope', 'le Cyclope', 'dans'], 1, 'C’est un sujet inversé : qui est-ce qui résonne ? Les cris !'),
+          Q('Dans « Le roi les écoute avec attention », comment s’accorde le verbe écouter ?', ['Avec « les » (écoute-nt)', 'Avec « Le roi » (écoute)', 'Au pluriel', 'À l’infinitif'], 1, 'Le sujet est « Le roi » (3e pers. sing.), « les » est le COD.')],
+        [['Pronom écran', 'Pronom personnel placé entre le sujet et le verbe qui peut tromper lors de l’accord.']])
+    ],
+    ex: [
+      X('Quelle est la fonction du mot « immobile » dans : « Le guerrier resta immobile » ?', 'attribut du sujet', 'Après le verbe d’état rester.', 'Attribut du sujet le guerrier.', ['COD', 'attribut du sujet', 'complément circonstanciel', 'épithète']),
+      X('Conjugue le verbe « prendre » au passé simple à la 3e personne du pluriel :', 'prirent', 'Prendre fait partie des verbes en -i au passé simple.', 'prirent (ils prirent leurs armes).', ['prenaient', 'prirent', 'prendront', 'ont pris']),
+      X('Accorde le verbe chanter : « Les oiseaux que nous entendons (...) dans les arbres. »', 'chantent', 'Le sujet est les oiseaux.', 'chantent (sujet pluriel les oiseaux).')
+    ],
+    cards: [
+      ['Quelle est la différence entre nature et fonction d’un mot ?', 'La nature est la catégorie grammaticale invariable du mot ; la fonction est son rôle précis dans la phrase.'],
+      ['Quelles sont les valeurs de l’imparfait dans un récit ?', 'La description du décor, les actions longues, les habitudes et l’arrière-plan.'],
+      ['Quelles sont les valeurs du passé simple dans un récit ?', 'Les actions soudaines, brèves, successives de premier plan qui font avancer l’histoire.'],
+      ['Quelles sont les quatre terminaisons du passé simple à la 3e personne du singulier ?', '-a, -it, -ut, -int.'],
+      ['Qu’appelle-t-on un sujet inversé ?', 'Un sujet placé après son verbe, fréquent dans les descriptions ou après un complément de lieu.']
+    ],
+    exam: {
+      title: 'Évaluation F7 : Bilan de langue, conjugaison et accords', mins: 50,
+      parts: [
+        ['Analyse grammaticale complète', 'Distinguer natures et fonctions syntaxiques', 6, 'Dans la phrase « Le jeune archer décocha une flèche argentée vers la cible lointaine », donne la nature et la fonction des groupes soulignés.', 'Le jeune archer : groupe nominal, sujet de décocha ; une flèche argentée : groupe nominal, COD ; vers la cible lointaine : groupe prépositionnel, CC de lieu.'],
+        ['Conjugaison des temps du passé', 'Maîtriser passé simple et imparfait', 4, 'Conjugue au passé simple : il (venir), ils (prendre), elle (être), ils (vouloir), elle (chanter), ils (finir).', 'il vint, ils prirent, elle fut, ils voulurent, elle chanta, ils finirent.'],
+        ['Justification des temps dans le récit', 'Expliquer l’emploi des temps', 4, 'Explique pourquoi le verbe « brillait » est à l’imparfait et « retentit » est au passé simple dans : « La lune brillait calmement quand un cri retentit. »', 'Brillait est à l’imparfait car il décrit l’arrière-plan et le décor paisible continu ; retentit est au passé simple car c’est un événement soudain et imprévu de premier plan.'],
+        ['Dictée et accords', 'Appliquer les règles d’orthographe grammaticale', 6, 'Dictée d’un texte de 40 mots comportant des sujets inversés et des accords dans le groupe nominal.', 'Texte fidèle, accords du verbe avec sujet inversé respectés, accords au féminin et pluriel du groupe nominal maîtrisés.']
+      ],
+      rubric: [['Rigueur de l’analyse syntaxique', 5], ['Exactitude des conjugaisons', 6], ['Justification des valeurs d’emploi', 5], ['Orthographe et accords', 4]]
+    }
+  });
+
+})(typeof window !== 'undefined' ? window : globalThis);

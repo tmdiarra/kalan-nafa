@@ -466,16 +466,20 @@
   /* ======================================================================= money: pay with rand notes and coins */
   var COINS = [20000, 10000, 5000, 2000, 1000, 500, 200, 100, 50, 20, 10];
   var cname = function (c) { return c >= 100 ? 'R' + c / 100 : c + ' c'; };
+  /* p.cur === 'eur': euro notes and coins (CE1, CE2) instead of rands; notes from 5 €. */
+  var ECOINS = [5000, 2000, 1000, 500, 200, 100, 50, 20, 10, 5, 2, 1];
+  var ename = function (c) { return c >= 100 ? c / 100 + ' €' : c + ' c'; };
   def('money', {
     init: function () { return { got: [] }; },
     view: function (s, p) {
+      var eur = p.cur === 'eur', CS = eur ? ECOINS : COINS, nm = eur ? ename : cname, U = eur ? ' €' : ' R', note = function (c) { return c >= (eur ? 500 : 1000); };
       var target = Math.round((p.pay ? p.pay - p.price : p.price) * 100), tot = s.got.reduce(function (a, x) { return a + x; }, 0);
-      var h = '<p class="vz-big">' + (p.pay ? 'Rends la monnaie : ' + nf(p.price) + ' R payés avec ' + nf(p.pay) + ' R' : 'Paie exactement ' + nf(p.price) + ' R') + '</p>';
-      h += '<div class="vz-coins">' + COINS.map(function (c) { return b('add', cname(c), c, c >= 1000 ? 'note' : 'coin', 'Ajouter ' + cname(c)); }).join('') + '</div>';
-      h += '<div class="vz-purse">' + (s.got.length ? s.got.map(function (c) { return '<span class="vz-m ' + (c >= 1000 ? 'note' : 'coin') + '">' + cname(c) + '</span>'; }).join('') : '<small>Touche les billets et les pièces.</small>') + '</div>';
+      var h = '<p class="vz-big">' + (p.pay ? 'Rends la monnaie : ' + nf(p.price) + U + ' payés avec ' + nf(p.pay) + U : 'Paie exactement ' + nf(p.price) + U) + '</p>';
+      h += '<div class="vz-coins">' + CS.map(function (c) { return b('add', nm(c), c, note(c) ? 'note' : 'coin', 'Ajouter ' + nm(c)); }).join('') + '</div>';
+      h += '<div class="vz-purse">' + (s.got.length ? s.got.map(function (c) { return '<span class="vz-m ' + (note(c) ? 'note' : 'coin') + '">' + nm(c) + '</span>'; }).join('') : '<small>Touche les billets et les pièces.</small>') + '</div>';
       h += row(b('undo', '↩ Retirer la dernière', '', 'alt') + b('clr', 'Vider', '', 'alt'));
       var diff = target - tot;
-      return h + '<p class="vz-big">Total : ' + nf(tot / 100) + ' R</p>' + (diff === 0 ? ok('Exactement ' + nf(target / 100) + ' R ! Bravo.') : diff > 0 ? info('Il manque encore ' + nf(diff / 100) + ' R.') : info('Trop : ' + nf(-diff / 100) + ' R de plus que nécessaire.'));
+      return h + '<p class="vz-big">Total : ' + nf(tot / 100) + U + '</p>' + (diff === 0 ? ok('Exactement ' + nf(target / 100) + U + ' ! Bravo.') : diff > 0 ? info('Il manque encore ' + nf(diff / 100) + U + '.') : info('Trop : ' + nf(-diff / 100) + U + ' de plus que nécessaire.'));
     },
     act: function (s, a, v) { if (a === 'add' && s.got.length < 30) s.got.push(+v); if (a === 'undo') s.got.pop(); if (a === 'clr') s.got = []; }
   });

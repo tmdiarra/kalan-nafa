@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /* Generates docs/CURRICULUM_<LEVEL>.md from a level's curriculum files (the source of truth), in the load order given in
-   build.py. Usage: node tools/curriculum-doc.js 5e   (or cm1, 4e, 3e)
+   build.py. Usage: node tools/curriculum-doc.js 5e   (or cm1, 4e, 3e, ce1, ce2, 6e)
    Section 2 holds the progression table that tests/<level>-curriculum.test.js checks against the data. */
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const level = process.argv[2];
 const ROOT = path.join(__dirname, '..');
-const LISTS = { '5e': 'C5_CURRICULUM', cm1: 'CM1_CURRICULUM', '4e': 'C4_CURRICULUM', '3e': 'C3_CURRICULUM' };   // docs/CURRICULUM_CM2.md is written by hand: never generate it
+const LISTS = { '6e': 'C6_CURRICULUM', '5e': 'C5_CURRICULUM', cm1: 'CM1_CURRICULUM', ce2: 'CE2_CURRICULUM', ce1: 'CE1_CURRICULUM', '4e': 'C4_CURRICULUM', '3e': 'C3_CURRICULUM', ce1: 'CE1_CURRICULUM', ce2: 'CE2_CURRICULUM', '6e': 'C6_CURRICULUM' };   // docs/CURRICULUM_CM2.md is written by hand: never generate it
 if (!LISTS[level]) { console.error('usage: node tools/curriculum-doc.js ' + Object.keys(LISTS).join('|')); process.exit(1); }
 const order = fs.readFileSync(path.join(ROOT, 'build.py'), 'utf8').match(new RegExp(LISTS[level] + ' = \\(([^)]*)\\)'))[1].match(/'([^']+)'/g).map(x => x.slice(1, -1));
 const dir = path.join(ROOT, 'modules', level, 'src/curriculum');

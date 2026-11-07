@@ -68,18 +68,22 @@
       "status": "ready",
       "path": "ce1/",
       "title": "Cap CE1",
-      "tagline": "Le programme de CE1 par compétences : leçons, exercices et révision espacée.",
+      "tagline": "Tout le programme de CE1 : 104 séances avec leçon et fiche, illustrations interactives, exercices et évaluations.",
       "accent": "#d9822b",
       "subjects": [
         "Français",
         "Mathématiques",
         "Questionner le monde",
-        "Anglais"
+        "EMC",
+        "Anglais",
+        "Arts",
+        "EPS",
+        "EVAR"
       ],
       "storage": {
         "kind": "kn"
       },
-      "offer": "brouillon",
+      "offer": "complet",
       "links": [
         {
           "label": "Ouvrir",
@@ -99,18 +103,22 @@
       "status": "ready",
       "path": "ce2/",
       "title": "Cap CE2",
-      "tagline": "Le programme de CE2 par compétences : leçons, exercices et révision espacée.",
+      "tagline": "Tout le programme de CE2 : 101 séances avec leçon et fiche, illustrations interactives, exercices et évaluations.",
       "accent": "#c97a2b",
       "subjects": [
         "Français",
         "Mathématiques",
         "Questionner le monde",
-        "Anglais"
+        "EMC",
+        "Anglais",
+        "Arts",
+        "EPS",
+        "EVAR"
       ],
       "storage": {
         "kind": "kn"
       },
-      "offer": "brouillon",
+      "offer": "complet",
       "links": [
         {
           "label": "Ouvrir",
@@ -203,19 +211,22 @@
       "status": "ready",
       "path": "6e/",
       "title": "Cap 6e",
-      "tagline": "Le programme de sixième par compétences : leçons, exercices et révision espacée.",
+      "tagline": "Tout le programme de 6e : 108 séances avec cours, fiches de séance, illustrations interactives, exercices et devoirs corrigés.",
       "accent": "#2563a8",
       "subjects": [
         "Français",
         "Mathématiques",
+        "Sciences et technologie",
         "Histoire-géographie",
-        "Sciences",
-        "Anglais"
+        "EMC",
+        "Anglais",
+        "Arts",
+        "EPS"
       ],
       "storage": {
         "kind": "kn"
       },
-      "offer": "brouillon",
+      "offer": "complet",
       "links": [
         {
           "label": "Ouvrir",
