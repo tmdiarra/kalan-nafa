@@ -1,0 +1,46 @@
+// DRAFT, NOT YET RUN AGAINST THE EMULATOR. Replaces the Cap Lycée rules once the shared learner record is live.
+// tests/rules.test.js holds the cases; run `npm run test:rules` on a machine with Java and firebase-tools (the emulator
+// jar could not be downloaded in the build environment). Rename this file to firestore.rules only after it passes. Use an EU region.
+//
+// Model
+//   accounts/{uid}                    parent profile and consent flag        owner only
+//   accounts/{uid}/children/{cid}     { rec: learner record }                owner only
+//   summaries/{cid}                   { ownerUid, teacherUids[], summary }   owner writes; listed teachers read
+//   classes/{classId}                 { teacherUid, name, code }             that teacher only
+//   classPublic/{code}                { classId, name, teacherName }         any signed-in user (needs the code)
+// Roles: teacher status is a custom claim (request.auth.token.role == 'teacher') set by an administrator,
+// never chosen by the user at sign-up.
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+    function isTeacher() { return signedIn() && request.auth.token.role == 'teacher'; }
+    function small() { return request.resource.size() < 900 * 1024; }
+    // The parent's consent flag (accounts/{uid}.consent.sync) is enforced here, not only in the app: no consent, no cloud copy.
+    function consented(uid) { return get(/databases/$(db)/documents/accounts/$(uid)).data.consent.sync == true; }
+
+    match /accounts/{uid} {
+      allow read, write: if isOwner(uid);
+      match /children/{cid} {
+        allow read: if isOwner(uid);
+        allow create, update: if isOwner(uid) && consented(uid) && small() && request.resource.data.rec.id == cid;
+        allow delete: if isOwner(uid);
+      }
+    }
+    match /summaries/{cid} {
+      allow read: if signedIn() && (resource.data.ownerUid == request.auth.uid || request.auth.uid in resource.data.teacherUids);
+      allow create: if signedIn() && request.resource.data.ownerUid == request.auth.uid && small();
+      allow update: if signedIn() && resource.data.ownerUid == request.auth.uid && request.resource.data.ownerUid == request.auth.uid && small();
+      allow delete: if signedIn() && resource.data.ownerUid == request.auth.uid;
+    }
+    match /classes/{classId} {
+      allow read, write: if isTeacher() && (resource == null ? request.resource.data.teacherUid == request.auth.uid : resource.data.teacherUid == request.auth.uid);
+    }
+    match /classPublic/{code} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow write: if isTeacher();
+    }
+  }
+}

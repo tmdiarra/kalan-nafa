@@ -1,0 +1,742 @@
+[
+ {
+  "id": "3e.ma.arithmetique",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Arithmétique : diviseurs, nombres premiers, PGCD, fractions irréductibles",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.puissances",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Puissances et écriture scientifique",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.racines-carrees",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Racines carrées",
+  "prereq": [
+   "3e.ma.puissances"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.calcul-litteral",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Calcul littéral : développer et factoriser",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.identites-remarquables",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Identités remarquables",
+  "prereq": [
+   "3e.ma.calcul-litteral"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.equations",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Équations du premier degré et équations-produits",
+  "prereq": [
+   "3e.ma.calcul-litteral"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.inequations",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Inéquations du premier degré",
+  "prereq": [
+   "3e.ma.equations"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.systemes",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Systèmes de deux équations à deux inconnues",
+  "prereq": [
+   "3e.ma.equations"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.fonctions-notion",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Notion de fonction : image, antécédent, tableau, courbe",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.fonctions-lineaires-affines",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Fonctions linéaires et affines",
+  "prereq": [
+   "3e.ma.fonctions-notion"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.proportionnalite-pourcentages",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Proportionnalité, pourcentages et évolutions",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.grandeurs-composees",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Grandeurs composées : vitesse, débit, masse volumique",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.pythagore",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Théorème de Pythagore et sa réciproque",
+  "prereq": [
+   "3e.ma.racines-carrees"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.thales",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Théorème de Thalès et sa réciproque",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.trigonometrie",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Trigonométrie dans le triangle rectangle",
+  "prereq": [
+   "3e.ma.pythagore"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.transformations",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Transformations : translation, rotation, homothétie, symétries",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.agrandissement-reduction",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Agrandissement et réduction",
+  "prereq": [
+   "3e.ma.thales"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.solides-volumes",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Volumes : pyramide, cône, boule, sections de solides",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.statistiques",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Statistiques : moyenne, médiane, quartiles, étendue",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.probabilites",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Probabilités : vocabulaire, calcul, expériences à deux épreuves",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.ma.algorithmique",
+  "level": "3e",
+  "subject": "ma",
+  "title": "Algorithmique et programmation : variables, boucles, fonctions",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.phrase-complexe",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Phrase complexe : propositions indépendantes, coordonnées, subordonnées",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.subordonnees",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Propositions subordonnées : relatives, complétives, circonstancielles",
+  "prereq": [
+   "3e.fr.phrase-complexe"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.modes-temps",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Valeurs des temps et des modes : subjonctif, conditionnel, plus-que-parfait",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.discours-rapporte",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Discours direct, indirect et indirect libre",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.figures-style",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Figures de style et registres",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.orthographe-participes",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Orthographe : accord du participe passé et homophones",
+  "prereq": [
+   "3e.fr.modes-temps"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.reecriture",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Réécriture : modifier le temps, le nombre, la personne",
+  "prereq": [
+   "3e.fr.orthographe-participes"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.dictee-brevet",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Dictée du brevet : méthode et relecture",
+  "prereq": [
+   "3e.fr.orthographe-participes"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.analyse-texte",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Analyser un texte littéraire : questions, citations, interprétation",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.argumentation",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Argumenter : thèse, arguments, exemples, connecteurs",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.redaction",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Rédaction : sujet d’imagination et sujet de réflexion",
+  "prereq": [
+   "3e.fr.argumentation"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.fr.lecture-oeuvre",
+  "level": "3e",
+  "subject": "fr",
+  "title": "Lire une œuvre intégrale : roman, théâtre, poésie, autobiographie",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.hg.hist-premiere-guerre",
+  "level": "3e",
+  "subject": "hg",
+  "title": "Histoire : l’Europe et le monde dans la Première Guerre mondiale",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.hg.hist-totalitarismes",
+  "level": "3e",
+  "subject": "hg",
+  "title": "Histoire : régimes totalitaires (nazisme, stalinisme) dans l’entre-deux-guerres",
+  "prereq": [
+   "3e.hg.hist-premiere-guerre"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.hg.hist-seconde-guerre",
+  "level": "3e",
+  "subject": "hg",
+  "title": "Histoire : la Seconde Guerre mondiale, Shoah et crimes de masse",
+  "prereq": [
+   "3e.hg.hist-totalitarismes"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.hg.hist-guerre-froide",
+  "level": "3e",
+  "subject": "hg",
+  "title": "Histoire : la guerre froide et la décolonisation",
+  "prereq": [
+   "3e.hg.hist-seconde-guerre"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.hg.hist-france-1945",
+  "level": "3e",
+  "subject": "hg",
+  "title": "Histoire : la France de 1945 à nos jours, de la IVe à la Ve République",
+  "prereq": [
+   "3e.hg.hist-seconde-guerre"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.hg.geo-amenagement-france",
+  "level": "3e",
+  "subject": "hg",
+  "title": "Géographie : aménager le territoire français",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.hg.geo-metropoles-france",
+  "level": "3e",
+  "subject": "hg",
+  "title": "Géographie : dynamiques territoriales, métropolisation et espaces ruraux",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.hg.geo-france-europe-monde",
+  "level": "3e",
+  "subject": "hg",
+  "title": "Géographie : la France et l’Union européenne dans le monde",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.hg.emc",
+  "level": "3e",
+  "subject": "hg",
+  "title": "Enseignement moral et civique : citoyenneté, défense et engagement",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.svt.genetique",
+  "level": "3e",
+  "subject": "svt",
+  "title": "Génétique : ADN, chromosomes, gènes et hérédité",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.svt.evolution",
+  "level": "3e",
+  "subject": "svt",
+  "title": "Évolution et sélection naturelle",
+  "prereq": [
+   "3e.svt.genetique"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.svt.corps-sante",
+  "level": "3e",
+  "subject": "svt",
+  "title": "Corps humain et santé : système nerveux, immunité, microbiote",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.svt.climat-environnement",
+  "level": "3e",
+  "subject": "svt",
+  "title": "Climat, ressources et responsabilité environnementale",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.svt.risques-naturels",
+  "level": "3e",
+  "subject": "svt",
+  "title": "Risques naturels : séismes, volcans et prévention",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.pc.atomes-ions",
+  "level": "3e",
+  "subject": "pc",
+  "title": "Atomes, ions et molécules",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.pc.reactions-chimiques",
+  "level": "3e",
+  "subject": "pc",
+  "title": "Transformations chimiques et pH",
+  "prereq": [
+   "3e.pc.atomes-ions"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.pc.mouvement-forces",
+  "level": "3e",
+  "subject": "pc",
+  "title": "Mouvement, vitesse et forces",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.pc.electricite",
+  "level": "3e",
+  "subject": "pc",
+  "title": "Électricité : tension, intensité, résistance, puissance et énergie",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.pc.lumiere-signaux",
+  "level": "3e",
+  "subject": "pc",
+  "title": "Lumière, ondes et signaux",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.pc.energie-conversions",
+  "level": "3e",
+  "subject": "pc",
+  "title": "Énergie : formes, conversions et conservation",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.an.an-comprendre-oral",
+  "level": "3e",
+  "subject": "an",
+  "title": "Comprendre un document oral authentique",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.an.an-comprendre-ecrit",
+  "level": "3e",
+  "subject": "an",
+  "title": "Comprendre un texte écrit authentique",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.an.an-temps",
+  "level": "3e",
+  "subject": "an",
+  "title": "Temps du passé et du futur : prétérit, present perfect, will, going to",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.an.an-conditionnel-passif",
+  "level": "3e",
+  "subject": "an",
+  "title": "Conditionnel, voix passive et discours rapporté",
+  "prereq": [
+   "3e.an.an-temps"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "3e.an.an-exprimer",
+  "level": "3e",
+  "subject": "an",
+  "title": "S’exprimer à l’oral et à l’écrit : décrire, raconter, donner son avis",
+  "prereq": [
+   "3e.an.an-temps"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ }
+]

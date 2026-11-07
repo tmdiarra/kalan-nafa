@@ -1,0 +1,163 @@
+[
+ {
+  "id": "ce2.imparfait-passe-compose-lecon",
+  "skill": "ce2.fr.imparfait-passe-compose",
+  "title": "L’imparfait",
+  "minutes": 8,
+  "summary": "L’imparfait décrit le décor et les habitudes dans le passé.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "À l’imparfait, les terminaisons sont : -ais, -ais, -ait, -ions, -iez, -aient. On part du radical de « nous » au présent."
+   },
+   {
+    "kind": "example",
+    "title": "Exemple",
+    "text": "jouer : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient."
+   }
+  ]
+ },
+ {
+  "id": "ce2.tables-lecon",
+  "skill": "ce2.ma.tables",
+  "title": "Les tables de multiplication",
+  "minutes": 8,
+  "summary": "Apprendre les tables aide au calcul mental.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour 7 × 8, on peut utiliser 5 × 8 = 40 puis 2 × 8 = 16, et 40 + 16 = 56. On dit : 7 fois 8, 56."
+   }
+  ]
+ },
+ {
+  "id": "ce2.nombres-10000-lecon",
+  "skill": "ce2.ma.nombres-10000",
+  "title": "Les nombres jusqu’à 10 000",
+  "minutes": 8,
+  "summary": "Unités, dizaines, centaines, milliers.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Dans 4 372 : 4 milliers, 3 centaines, 7 dizaines et 2 unités. 4 372 = 4 000 + 300 + 70 + 2."
+   }
+  ]
+ },
+ {
+  "id": "ce2.addition-soustraction-lecon",
+  "skill": "ce2.ma.addition-soustraction",
+  "title": "Additions et soustractions posées",
+  "minutes": 8,
+  "summary": "On aligne les chiffres et on calcule de droite à gauche.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "On écrit les nombres en colonnes, unités sous unités. On additionne ou on soustrait en partant de la droite, en gérant les retenues. On vérifie avec un ordre de grandeur."
+   }
+  ]
+ },
+ {
+  "id": "ce2.multiplication-posee-lecon",
+  "skill": "ce2.ma.multiplication-posee",
+  "title": "Multiplication posée",
+  "minutes": 8,
+  "summary": "On multiplie chaque chiffre, de droite à gauche.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "243 × 3 : 3 × 3 = 9 ; 3 × 4 = 12, on écrit 2 et on retient 1 ; 3 × 2 + 1 = 7. Résultat : 729."
+   }
+  ]
+ },
+ {
+  "id": "ce2.division-lecon",
+  "skill": "ce2.ma.division",
+  "title": "La division",
+  "minutes": 8,
+  "summary": "Diviser, c’est partager ou grouper en parts égales.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "36 ÷ 4 = 9 car 4 × 9 = 36. On s’aide des tables de multiplication."
+   }
+  ]
+ },
+ {
+  "id": "ce2.fractions-lecon",
+  "skill": "ce2.ma.fractions",
+  "title": "Fractions simples",
+  "minutes": 8,
+  "summary": "Le numérateur compte les parts prises, le dénominateur le nombre de parts du tout.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "3/4 signifie 3 parts sur 4 parts égales. Le demi s’écrit 1/2, le tiers 1/3, le quart 1/4, le dixième 1/10."
+   }
+  ]
+ },
+ {
+  "id": "ce2.mesures-longueurs-masses-lecon",
+  "skill": "ce2.ma.mesures-longueurs-masses",
+  "title": "Longueurs, masses, contenances",
+  "minutes": 8,
+  "summary": "1 km = 1 000 m ; 1 m = 100 cm ; 1 kg = 1 000 g ; 1 L = 100 cL.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour convertir, on utilise les relations entre unités : 3 km = 3 000 m ; 2 m = 200 cm ; 4 kg = 4 000 g."
+   }
+  ]
+ },
+ {
+  "id": "ce2.durees-lecon",
+  "skill": "ce2.ma.durees",
+  "title": "Durées",
+  "minutes": 8,
+  "summary": "1 h = 60 min.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour calculer une durée, on compte de l’heure de début à l’heure de fin. De 14 h 15 à 16 h 45, il s’écoule 2 h 30."
+   }
+  ]
+ },
+ {
+  "id": "ce2.monnaie-lecon",
+  "skill": "ce2.ma.monnaie",
+  "title": "Euros et centimes",
+  "minutes": 8,
+  "summary": "1 € = 100 centimes.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour calculer avec des euros et des centimes, on peut tout convertir en centimes : 2 € 50 = 250 centimes."
+   }
+  ]
+ },
+ {
+  "id": "ce2.perimetre-lecon",
+  "skill": "ce2.ma.perimetre",
+  "title": "Le périmètre",
+  "minutes": 8,
+  "summary": "Le périmètre est la longueur du tour d’une figure.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Le périmètre d’un rectangle est 2 × (longueur + largeur). Celui d’un carré est 4 × côté."
+   }
+  ]
+ },
+ {
+  "id": "ce2.figures-solides-lecon",
+  "skill": "ce2.ma.figures-solides",
+  "title": "Figures et solides",
+  "minutes": 8,
+  "summary": "Un cube a 6 faces ; un pavé droit aussi.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Un cube a 6 faces carrées, 12 arêtes et 8 sommets. Un pavé droit a 6 faces rectangulaires."
+   }
+  ]
+ }
+]

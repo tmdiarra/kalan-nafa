@@ -1,0 +1,1458 @@
+[
+ {
+  "id": "5e.d01-fr",
+  "skill": "5e.fr.classes-grammaticales",
+  "title": "Diagnostic : Récit de voyage, classes de mots et temps du récit",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours (Diagnostic T1) :</strong> En 5e, l'étude du récit s'appuie sur deux grands questionnements : <em>« L'être humain est-il maître de la nature ? »</em> et <em>« Avec autrui : familles, amis, réseaux »</em>. Dans un récit au passé, l'<strong>imparfait</strong> plante le décor et décrit les habitudes (arrière-plan), tandis que le <strong>passé simple</strong> exprime les actions soudaines qui font avancer l'histoire (premier plan)."
+   },
+   {
+    "kind": "schema",
+    "text": "[Récit au passé] ──► Arrière-plan / Description = IMPARFAIT (-ais, -ait, -ions, -iez, -aient)\n                 ──► Action soudaine / Premier plan = PASSÉ SIMPLE (-ai/-is/-us, -a/-it/-ut, -èrent/-irent/-urent)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Pour trouver la classe grammaticale (nature) d'un mot, regarde-le dans le dictionnaire (nom, verbe, adjectif, déterminant, adverbe...). Sa fonction dépend de son rôle dans la phrase !"
+   }
+  ],
+  "legacy": {
+   "day": 1,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d01-ma",
+  "skill": "5e.ma.priorites-operatoires",
+  "title": "Diagnostic : Priorités opératoires, relatifs, fractions et géométrie",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours (Diagnostic T1) :</strong> Dans un calcul sans parenthèses, les <strong>multiplications et divisions</strong> sont prioritaires sur les additions et soustractions. S'il y a des parenthèses, on commence toujours par les calculs situés à l'intérieur des parenthèses les plus internes."
+   },
+   {
+    "kind": "schema",
+    "text": "Priorité 1 : ( Parenthèses )  ──►  Priorité 2 : × et ÷  ──►  Priorité 3 : + et - (de gauche à droite)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Retiens le mot <strong>PMAS</strong> : Parenthèses → Multiplications/Divisions → Additions/Soustractions."
+   }
+  ],
+  "legacy": {
+   "day": 1,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d01-ch",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "title": "Diagnostic : États de la matière, mélanges et sécurité",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours (Diagnostic Chimie T1) :</strong> La matière existe sous trois états physiques : <strong>solide</strong> (forme propre et volume propre), <strong>liquide</strong> (pas de forme propre, prend la forme du récipient, surface libre plane et horizontale au repos) et <strong>gazeux</strong> (ni forme propre, ni volume propre : il occupe tout l'espace disponible)."
+   },
+   {
+    "kind": "schema",
+    "text": "SOLIDE (forme propre)  ◄──Fusion / Solidification──►  LIQUIDE (surface libre horizontale)  ◄──Vaporisation / Liquéfaction──►  GAZ (compressible)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : La buée ou le brouillard ne sont PAS des gaz, ce sont de minuscules gouttelettes d'eau à l'état liquide !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Expérience Maison (10 min) :</strong> Prends trois verres transparents : mets un glaçon dans le premier, de l'eau dans le deuxième, et incline doucement le deuxième verre. Observe comment la surface libre de l'eau reste toujours horizontale !"
+   }
+  ],
+  "legacy": {
+   "day": 1,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d01-ph",
+  "skill": "5e.ph.securite-laboratoire",
+  "title": "Diagnostic : Sécurité au laboratoire, verrerie et unités (masse/volume)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours (Diagnostic Physique T1) :</strong> Au laboratoire de physique-chimie, la sécurité est prioritaire : blouse en coton boutonnée, lunettes de protection, cheveux attachés. La <strong>masse</strong> (quantité de matière) se mesure avec une <strong>balance</strong> en kilogramme ($kg$) ou gramme ($g$). Le <strong>volume</strong> (espace occupé) se mesure avec une <strong>éprouvette graduée</strong> en litre ($L$) ou millilitre ($mL$)."
+   },
+   {
+    "kind": "schema",
+    "text": "Grandeur : MASSE (m)    ──► Instrument : Balance            ──► Unité légale : kilogramme (kg) / usuelle : gramme (g)\nGrandeur : VOLUME (V)   ──► Instrument : Éprouvette graduée ──► Unité légale : mètre cube (m³) / usuelle : litre (L), mL"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : $1\\text{ L} = 1\\text{ dm}^3 = 1000\\text{ mL} = 1000\\text{ cm}^3$, donc $1\\text{ mL} = 1\\text{ cm}^3$ exactement !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Observation Maison :</strong> Regarde les étiquettes d'une bouteille d'eau ($1,5\\text{ L}$ ou $500\\text{ mL}$) et d'un paquet de farine ($1\\text{ kg}$). Repère bien quelles étiquettes indiquent un volume et lesquelles indiquent une masse."
+   }
+  ],
+  "legacy": {
+   "day": 1,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d02-ma",
+  "skill": "5e.ma.priorites-operatoires",
+  "title": "Priorités opératoires : calculs avec et sans parenthèses",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong><br>1. Sans parenthèses : on effectue d'abord les multiplications et les divisions. S'il n'y a que des additions et soustractions, on calcule de <strong>gauche à droite</strong>.<br>2. Un trait de fraction joue le rôle de parenthèses : $\\frac{12 + 8}{5} = (12 + 8) \\div 5 = 20 \\div 5 = 4$."
+   },
+   {
+    "kind": "schema",
+    "text": "A = 25 - 4 × 3 + 2\nA = 25 -  12   + 2   (multiplication prioritaire)\nA =   13       + 2   (de gauche à droite : 25 - 12 d'abord !)\nA = 15"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Ne tombe jamais dans le piège de calculer $12 + 2$ avant $25 - 12$ ! Quand il ne reste que des $+$ et des $-$, on lit comme en français : de gauche à droite."
+   }
+  ],
+  "legacy": {
+   "day": 2,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d02-fr",
+  "skill": "5e.fr.classes-grammaticales",
+  "title": "Classes grammaticales (natures) et écriture descriptive d’un paysage aquatique",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> On distingue 5 classes de mots <strong>variables</strong> (Nom, Déterminant, Adjectif qualificatif, Pronom, Verbe) et 4 classes de mots <strong>invariables</strong> (Adverbe, Préposition, Conjonction de coordination, Conjonction de subordination - plus les interjections)."
+   },
+   {
+    "kind": "schema",
+    "text": "MOTS VARIABLES (changent en genre/nombre/personne) : Nom | Déterminant | Adjectif | Pronom | Verbe\nMOTS INVARIABLES (s'écrivent toujours pareil)     : Adverbe | Préposition (à, dans, par, pour, en, vers...) | Conjonction (mais, ou, et, donc, or, ni, car)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Phrase magique des prépositions : « Adam part pour Anvers avec cent sous sûrs, entre derrière chez Decoster » (à, dans, par, pour, en, vers, avec, sans, sous, sur, entre, derrière, chez, de, contre)."
+   }
+  ],
+  "legacy": {
+   "day": 2,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d02-ph",
+  "skill": "5e.ph.mesure-des-volumes",
+  "title": "Mesurer le volume d’un liquide : éprouvette graduée et ménisque",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Dans une éprouvette graduée, la surface de l'eau est légèrement courbée sur les bords : c'est le <strong>ménisque</strong>. Pour lire sans erreur de parallaxe :<br>1. Poser l'éprouvette sur une table plane.<br>2. Déterminer la valeur d'une petite division.<br>3. Placer son œil à la hauteur du <strong>bas du ménisque</strong>."
+   },
+   {
+    "kind": "schema",
+    "text": "Paroi  |\\          /| Paroi\n       | \\________/ |  ◄─── Bas du ménisque ─── 👁️ Œil bien en face (horizontalement)\n       |            |"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Pour trouver la valeur d'une petite graduation, calcule la différence entre deux grandes graduations consécutives (ex. $20 - 10 = 10\\text{ mL}$) et divise par le nombre d'intervalles entre elles (ex. $10 \\div 5 = 2\\text{ mL}$ par trait)."
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>TP Maison :</strong> Prends un verre doseur en cuisine, pose-le sur le plan de travail, remplis-le d'eau et baisse-toi pour mettre tes yeux exactement au niveau de la surface de l'eau."
+   }
+  ],
+  "legacy": {
+   "day": 2,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d02-ch",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "title": "Les 3 états physiques de l’eau et leurs propriétés macroscopiques",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong><br>• <strong>Solide compact</strong> (glaçon, caillou) : possède une forme propre, on peut le saisir.<br>• <strong>Solide divisé</strong> (sable, farine, sel en poudre) : chaque grain a une forme propre, mais l'ensemble prend la forme du récipient ; sa surface libre n'est pas plane (elle forme un tas).<br>• <strong>Liquide</strong> : coule, prend la forme du récipient, surface libre plane et horizontale au repos."
+   },
+   {
+    "kind": "schema",
+    "text": "[Verre penché contenant un liquide] ──► La surface libre reste TOUJOURS horizontale (parallèle à la table) !"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Pour tracer la surface libre d'un liquide au repos, utilise toujours ta règle parallèlement au sol (ou au bas de ta feuille), même si le verre est penché !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Expérience Maison :</strong> Verse deux cuillères de sucre en poudre dans une assiette : tu observes un petit monticule (surface non plane = solide divisé). Verse ensuite un peu d'eau dans un verre : la surface est parfaitement plate et horizontale."
+   }
+  ],
+  "legacy": {
+   "day": 2,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d03-fr",
+  "skill": "5e.fr.temps-du-recit",
+  "title": "Le système des temps du récit : Imparfait et Passé simple",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong><br>• <strong>Imparfait</strong> : terminaisons identiques pour tous les groupes : <em>-ais, -ais, -ait, -ions, -iez, -aient</em>.<br>• <strong>Passé simple</strong> : 1er groupe (et <em>aller</em>) en <em>-ai, -as, -a, -âmes, -âtes, -èrent</em> ; 2e groupe et nombreux verbes du 3e groupe en <em>-is, -is, -it, -îmes, -îtes, -irent</em> ; autres verbes du 3e groupe en <em>-us, -us, -ut, -ûmes, -ûtes, -urent</em> (et <em>venir/tenir</em> en <em>-ins, -ins, -int, -înmes, -întes, -inrent</em>)."
+   },
+   {
+    "kind": "schema",
+    "text": "Imparfait (durée, décor) : \"La neige recouvrait (-ait) le sommet...\"\nPassé simple (action soudaine) : \"...quand soudain un aigle surgit (-it) des nuages.\""
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : À la 1re personne du singulier, ne confonds pas <em>je marchai</em> (passé simple = action unique) et <em>je marchais</em> (imparfait = habitude ou description)."
+   }
+  ],
+  "legacy": {
+   "day": 3,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d03-ma",
+  "skill": "5e.ma.nombres-relatifs",
+  "title": "Nombres relatifs (1) : repérage sur une droite graduée et comparaison",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Un nombre relatif est formé d'un signe ($+$ ou $-$) et d'une <strong>distance à zéro</strong>. Deux nombres de même distance à zéro mais de signes contraires sont dits <strong>opposés</strong> (ex. $-4,5$ et $+4,5$).<br>• Tout nombre négatif est inférieur à tout nombre positif.<br>• Si deux nombres sont négatifs, le plus petit est celui qui a la plus grande distance à zéro (ex. $-8 < -3$ car il fait plus froid à $-8^\\circ\\text{C}$ qu'à $-3^\\circ\\text{C}$)."
+   },
+   {
+    "kind": "schema",
+    "text": "◄──────┼──────┼──────┼──────┼──────┼──────┼──────►\n      -5     -3      0     +2     +3     +5\n   (-5 < -3)        Origine     (+2 < +5)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Pense au thermomètre ou aux étages d'un ascenseur : $-12$ est plus bas que $-4$, donc $-12 < -4$."
+   }
+  ],
+  "legacy": {
+   "day": 3,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d03-ch",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "title": "Les changements d’état de la matière et leur vocabulaire précis",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Le passage d'un état physique à un autre s'appelle un changement d'état :<br>• Solide $\\rightarrow$ Liquide : <strong>Fusion</strong> | Liquide $\\rightarrow$ Solide : <strong>Solidification</strong>.<br>• Liquide $\\rightarrow$ Gaz : <strong>Vaporisation</strong> (par ébullition ou évaporation) | Gaz $\\rightarrow$ Liquide : <strong>Liquéfaction</strong> (ou condensation liquide).<br>Pour l'eau pure à pression normale, la fusion et la solidification se font à un palier de température de $0^\\circ\\text{C}$, et l'ébullition à $100^\\circ\\text{C}$."
+   },
+   {
+    "kind": "schema",
+    "text": "SOLIDE ──Fusion (0°C)──► LIQUIDE ──Vaporisation (100°C)──► GAZ\nSOLIDE ◄─Solidification── LIQUIDE ◄─Liquéfaction──────────── GAZ"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Attention, en chimie, un glaçon qui fond ne « dissout » pas : il subit une <strong>fusion</strong> ! La dissolution nécessite deux substances (ex. du sel dans de l'eau)."
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Expérience Maison :</strong> Sors un glaçon du congélateur et pose-le dans une coupelle : tu observes la fusion. Respire sur un miroir froid : la vapeur d'eau (gaz) de ton souffle subit une liquéfaction et forme de la buée (liquide)."
+   }
+  ],
+  "legacy": {
+   "day": 3,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d03-ph",
+  "skill": "5e.ph.demarche-scientifique",
+  "title": "Mesure de température, lecture d’échelles et démarche scientifique",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> La démarche scientifique suit 4 étapes rigoureuses :<br>1. <strong>Problème / Observation</strong> (Que cherche-t-on à comprendre ?)<br>2. <strong>Hypothèse</strong> (Proposition de réponse commençant par « Je suppose que... »)<br>3. <strong>Expérience / Mesures</strong> (Protocole, schémas, tableau de mesures avec unités)<br>4. <strong>Interprétation et Conclusion</strong> (Validation ou rejet de l'hypothèse)."
+   },
+   {
+    "kind": "schema",
+    "text": "Observation ──► Hypothèse (\"Je pense que...\") ──► Expérience (Mesures en °C, g, mL) ──► Conclusion"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Sur un thermomètre à liquide, certaines graduations descendent sous $0^\\circ\\text{C}$ : attention à compter de $0$ vers le bas pour les températures négatives !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Protocole Maison :</strong> Formule une hypothèse : « Un glaçon fond-il plus vite dans un verre d'eau froide ou posé dans une assiette sèche à l'air libre ? » Fais le test avec deux glaçons identiques et chronomètre !"
+   }
+  ],
+  "legacy": {
+   "day": 3,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d04-ma",
+  "skill": "5e.ma.symetrie-centrale",
+  "title": "Symétrie centrale : symétrique d’un point, d’un segment, d’une figure",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Deux figures sont symétriques par rapport à un point $O$ si elles se superposent en effectuant un <strong>demi-tour</strong> ($180^\\circ$) autour de $O$.<br><strong>Définition mathématique :</strong> Dire que le point $A'$ est le symétrique du point $A$ par rapport au centre $O$ signifie que le point <strong>$O$ est le milieu du segment $[AA']$</strong>.<br><strong>Propriétés de conservation :</strong> La symétrie centrale conserve les longueurs, l'alignement, les mesures d'angles et les aires. Le symétrique d'une droite est une droite parallèle."
+   },
+   {
+    "kind": "schema",
+    "text": "A ●───────────────● O ───────────────● A'\n        //                  //\n(AO = OA' et les points A, O, A' sont alignés : O est le milieu de [AA'])"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Dans un exercice de démonstration, dès qu'on te dit « $A'$ est le symétrique de $A$ par rapport à $O$ », écris immédiatement : « Donc $O$ est le milieu de $[AA']$ »."
+   }
+  ],
+  "legacy": {
+   "day": 4,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d04-fr",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "title": "Les fonctions essentielles dans la phrase : Sujet, COD, COI, Attribut du sujet",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong><br>• Le <strong>Sujet</strong> commande l'accord du verbe (<em>Qui est-ce qui ?</em>).<br>• Le <strong>COD</strong> (Complément d'Objet Direct) complète un verbe d'action directement sans préposition.<br>• Le <strong>COI</strong> est relié au verbe par une préposition (<em>à, de...</em>).<br>• L'<strong>Attribut du sujet</strong> exprime une caractéristique du sujet par l'intermédiaire d'un <strong>verbe d'état</strong> (<em>être, paraître, sembler, devenir, rester, demeurer, avoir l'air</em>)."
+   },
+   {
+    "kind": "schema",
+    "text": "Verbe d'action + Qui/Quoi ? ──► COD (\"L'architecte dessine [un pont].\")\nVerbe d'état + Caractéristique du sujet ──► Attribut du sujet (\"Ce pont semble [solide].\")"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Ne confonds jamais COD et Attribut du sujet ! Avec un verbe d'état (être, sembler, devenir...), le groupe qui suit est TOUJOURS attribut du sujet (il désigne la même personne ou chose que le sujet)."
+   }
+  ],
+  "legacy": {
+   "day": 4,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d04-ph",
+  "skill": "5e.ph.mesure-des-masses",
+  "title": "Mesurer la masse : balance électronique, fonction Tare et conversions",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Pour peser un liquide ou une poudre, on ne les pose jamais directement sur le plateau de la balance :<br>1. Allumer la balance et vérifier qu'elle affiche $0\\text{ g}$.<br>2. Poser le récipient vide (bécher ou coupelle) sur le plateau.<br>3. Appuyer sur le bouton <strong>TARE</strong> : l'affichage revient à $0\\text{ g}$ (la masse du récipient est soustraite automatiquement).<br>4. Verser la substance et lire directement sa masse."
+   },
+   {
+    "kind": "schema",
+    "text": "Tableau de conversion des masses :\n|  t  |  q  |  .  |  kg  |  hg  | dag |  g  |  dg  |  cg  |  mg  |\n                                1     0     0     0   (1 kg = 1000 g)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Si tu oublies d'appuyer sur TARE, tu dois faire une soustraction : $\\text{Masse du liquide} = \\text{Masse totale} - \\text{Masse du récipient vide}$."
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>TP Maison :</strong> Sur la balance de cuisine, pèse un verre vide, note sa masse, appuie sur TARE, puis verse de l'eau dedans pour vérifier le fonctionnement de la tare."
+   }
+  ],
+  "legacy": {
+   "day": 4,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d04-ch",
+  "skill": "5e.ch.modele-particulaire",
+  "title": "Le modèle particulaire de la matière (solide, liquide, gaz)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Toute matière est constituée de particules infiniment petites, indéformables et identiques pour un corps pur :<br>• <strong>État solide</strong> : particules très proches (<strong>compact</strong>), liées entre elles et rangées régulièrement (<strong>ordonné</strong>).<br>• <strong>État liquide</strong> : particules très proches (<strong>compact</strong>), mais peu liées qui glissent les unes sur les autres (<strong>désordonné</strong>).<br>• <strong>État gazeux</strong> : particules très éloignées (<strong>dispersé</strong>) et agitées en tous sens (<strong>désordonné</strong>)."
+   },
+   {
+    "kind": "schema",
+    "text": "SOLIDE : [○○○○]\n         [○○○○] (Compact & Ordonné)  │  LIQUIDE : [○ ○○○] (Compact & Désordonné)  │  GAZ : [○    ○] (Dispersé & Désordonné)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Lors d'un changement d'état, les particules ne grossissent JAMAIS et leur nombre ne change PAS : c'est uniquement leur organisation (espacement et ordre) qui change !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Modélisation Maison :</strong> Dans une petite boîte plate, range 15 billes ou grains de maïs bien alignés et serrés (état solide). Secoue légèrement la boîte en la gardant penchée (état liquide). Enlève la moitié des billes et secoue fort (état gazeux)."
+   }
+  ],
+  "legacy": {
+   "day": 4,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d05-fr",
+  "skill": "5e.fr.temps-du-recit",
+  "title": "Accords complexes dans le groupe nominal et accords sujet-verbe",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong><br>• Dans le groupe nominal (GN), le déterminant et tous les adjectifs qualificatifs s'accordent en <strong>genre</strong> et en <strong>nombre</strong> avec le nom noyau.<br>• Le verbe s'accorde toujours avec son <strong>sujet</strong>, même si le sujet est inversé (<em>Dans la vallée serpentent deux rivières</em>) ou séparé du verbe par un pronom écran (<em>Je les écoute</em> $\\rightarrow$ le sujet est <em>Je</em>, pas <em>les</em> !)."
+   },
+   {
+    "kind": "schema",
+    "text": "Méfiez-vous du pronom écran : \"Les oiseaux que le voyageur observait...\"\nQui est-ce qui observait ? ──► \"le voyageur\" (singulier) ──► observait (-ait) !"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Quand un nom a un complément du nom (« Une troupe d'éléphants traverse la plaine »), cherche bien le chef du groupe sujet (*Une troupe* = singulier) !"
+   }
+  ],
+  "legacy": {
+   "day": 5,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d05-ma",
+  "skill": "5e.ma.fractions",
+  "title": "Fractions (1) : égalité de fractions, simplification et comparaison",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> La valeur d'une fraction ne change pas si l'on multiplie ou si l'on divise son numérateur et son dénominateur par un <strong>même nombre non nul</strong> :<br>$$\\frac{a}{b} = \\frac{a \\times k}{b \\times k} = \\frac{a \\div k}{b \\div k}$$<br>Pour comparer deux fractions, on les réduit au même dénominateur (ou on les compare au nombre $1$)."
+   },
+   {
+    "kind": "schema",
+    "text": "Comparer 3/4 et 11/12 :\nOn met sur 12 : 3/4 = (3 × 3) / (4 × 3) = 9/12.\nComme 9 < 11, on conclut que 3/4 < 11/12."
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Une fraction dont le numérateur est plus petit que le dénominateur (ex. $\\frac{5}{7}$) est inférieure à $1$. Si le numérateur est plus grand (ex. $\\frac{9}{7}$), elle est supérieure à $1$ !"
+   }
+  ],
+  "legacy": {
+   "day": 5,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d05-ch",
+  "skill": "5e.ch.melanges-et-separation",
+  "title": "Mélanges homogènes et hétérogènes : décantation et filtration",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong><br>• <strong>Mélange hétérogène</strong> : on peut distinguer au moins deux constituants à l'œil nu après agitation (ex. eau boueuse, eau + huile).<br>• <strong>Mélange homogène</strong> : on ne distingue pas les différents constituants à l'œil nu (ex. eau salée, sirop de menthe à l'eau).<br>• <strong>Décantation</strong> : on laisse reposer un mélange hétérogène pour que les particules lourdes tombent au fond.<br>• <strong>Filtration</strong> : on fait passer le mélange à travers un filtre qui retient les particules solides et laisse passer le <strong>filtrat</strong> (liquide homogène)."
+   },
+   {
+    "kind": "schema",
+    "text": "Mélange hétérogène (eau + terre) ──► [Décantation : repos] ──► [Filtration : entonnoir + filtre] ──► Filtrat limpide (homogène)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Une eau limpide (transparente) obtenue après filtration n'est PAS forcément pure : elle contient encore des substances dissoutes (c'est un mélange homogène) !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>TP Maison :</strong> Mélange de l'eau et une cuillère de marc de café ou de terre. Laisse reposer 5 minutes (décantation), puis verse doucement à travers un filtre à café posé sur un verre (filtration)."
+   }
+  ],
+  "legacy": {
+   "day": 5,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d05-ph",
+  "skill": "5e.ph.mesure-des-volumes",
+  "title": "Mesurer le volume d’un solide par déplacement d’eau",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Pour mesurer le volume d'un solide de forme quelconque (caillou, bille, clé) qui coule et ne se dissout pas dans l'eau :<br>1. Verser un volume initial d'eau $V_1$ dans une éprouvette graduée.<br>2. Plonger délicatement le solide dans l'éprouvette inclinée (sans éclabousser).<br>3. Lire le nouveau volume total $V_2$.<br>4. Calculer le volume du solide : $V_{\\text{solide}} = V_2 - V_1$."
+   },
+   {
+    "kind": "schema",
+    "text": "Éprouvette seule : V₁ = 50 mL  ──►  Éprouvette + Caillou : V₂ = 68 mL\nVolume du caillou : V = V₂ - V₁ = 68 - 50 = 18 mL = 18 cm³"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Comme il s'agit d'un solide, on exprime souvent le résultat final en $\\text{cm}^3$ en utilisant l'égalité $1\\text{ mL} = 1\\text{ cm}^3$."
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>TP Maison :</strong> Dans un verre doseur rempli à $200\\text{ mL}$, plonge une pomme de terre moyenne et mesure de combien le niveau d'eau monte !"
+   }
+  ],
+  "legacy": {
+   "day": 5,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d06-ma",
+  "skill": "5e.ma.symetrie-centrale",
+  "title": "Défi Calcul Mental Chronométré & Pavages Symétriques sur Canevas",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Atelier Week-end :</strong> Entraînement intensif au calcul mental rapide (priorités opératoires et fractions simples) et construction interactive de figures symétriques sur la grille géométrique."
+   },
+   {
+    "kind": "schema",
+    "text": "Astuce de symétrie sur quadrillage : Compte les carreaux horizontalement et verticalement du point A jusqu'au centre O, puis reporte exactement le même déplacement de l'autre côté de O !"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Si tu te déplaces de « 3 carreaux à droite et 2 carreaux vers le bas » pour aller de $A$ à $O$, refais « 3 carreaux à droite et 2 carreaux vers le bas » à partir de $O$ pour placer $A'$."
+   }
+  ],
+  "legacy": {
+   "day": 6,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d06-fr",
+  "skill": "5e.fr.ecriture-et-oral",
+  "title": "Atelier d’écriture créative et d’oral : Seul face à la nature sauvage",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Atelier Week-end :</strong> Aujourd'hui, tu mobilises tes acquis de la semaine dans un défi d'écriture courte et de mise en voix expressive. Un bon lecteur à voix haute respecte la ponctuation, articule et fait varier son intonation pour captiver son auditoire."
+   },
+   {
+    "kind": "schema",
+    "text": "Grille d'oral : 1. Articulation claire │ 2. Pauses aux virgules et aux points │ 3. Intonation vivante │ 4. Rythme maîtrisé"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Lis d'abord le texte dans ta tête pour repérer les mots difficiles avant d'enregistrer ta voix."
+   }
+  ],
+  "legacy": {
+   "day": 6,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d06-ch",
+  "skill": "5e.ch.melanges-et-separation",
+  "title": "Expérience ludique : La chromatographie des feutres à l’eau",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Atelier Week-end :</strong> L'encre d'un feutre noir ou vert est-elle un corps pur ou un mélange homogène de plusieurs colorants ? La <strong>chromatographie</strong> permet de séparer les colorants d'un mélange homogène grâce à leur vitesse de migration différente sur un papier filtre."
+   },
+   {
+    "kind": "schema",
+    "text": "Bande de filtre à café + point de feutre à 2 cm du bas ──► Tremper juste le bas dans 1 cm d'eau ──► L'eau monte et sépare les couleurs !"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Le point de feutre ne doit jamais tremper directement dans l'eau du fond du verre, sinon l'encre se dilue dans l'eau au lieu de monter sur le papier !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Défi Maison :</strong> Découpe une bande de filtre à café (ou d'essuie-tout épais). Dessine un gros point avec un feutre noir ou marron lavable à $2\\text{ cm}$ du bas. Fais tremper le bas de la bande dans un fond d'eau et observe les couleurs apparaître !"
+   }
+  ],
+  "legacy": {
+   "day": 6,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d06-ph",
+  "skill": "5e.ph.conversions-unites",
+  "title": "Défi Métrologie en Cuisine : Verres doseurs et conversions rapides",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Atelier Week-end :</strong> En physique comme en pâtisserie, savoir convertir instantanément entre litres, millilitres, centilitres et décilitres est indispensable."
+   },
+   {
+    "kind": "schema",
+    "text": "|   L   |  dL   |  cL   |  mL   |\n    1       0       0       0     (1 L = 10 dL = 100 cL = 1000 mL)\n    0   ,   2       5       0     (0,25 L = 2,5 dL = 25 cL = 250 mL)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Une canette standard contient $33\\text{ cL}$, soit $330\\text{ mL}$ ou $0,33\\text{ L}$. Un quart de litre vaut $25\\text{ cL} = 250\\text{ mL}$."
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Jeu Maison :</strong> Sans regarder les graduations, essaie de verser exactement $150\\text{ g}$ d'eau dans un verre, puis vérifie sur la balance de cuisine à combien de grammes près tu es tombé !"
+   }
+  ],
+  "legacy": {
+   "day": 6,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d07-fr",
+  "skill": "5e.fr.temps-du-recit",
+  "title": "Évaluation Intermédiaire Français (Notée sur 20)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Consignes d'évaluation (30 min d'épreuve + 25 min de correction accompagnée) :</strong> Réponds sans aide extérieure aux questions ci-dessous et réalise la dictée et le mini-exercice d'écriture. Ta note sur 20 sera calculée automatiquement."
+   },
+   {
+    "kind": "schema",
+    "text": "Barème : Exercices & Grammaire (8 pts) + Mini-évaluation notée (8 pts) + Dictée & Écriture (4 pts) = 20 points"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Relis toujours tes accords sujet-verbe et les terminaisons de l'imparfait / passé simple avant de valider."
+   }
+  ],
+  "legacy": {
+   "day": 7,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d07-ma",
+  "skill": "5e.ma.nombres-relatifs",
+  "title": "Évaluation Intermédiaire Mathématiques (Notée sur 20)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Consignes d'évaluation (30 min d'épreuve + 25 min de correction accompagnée) :</strong> Cette évaluation porte sur les priorités opératoires, la comparaison des nombres relatifs, l'égalité de fractions et la symétrie centrale."
+   },
+   {
+    "kind": "schema",
+    "text": "Barème : Exercices gradués ★/★★/★★★ (10 pts) + Mini-contrôle chronométré (10 pts) = 20 points"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Écris tes étapes intermédiaires sur ton brouillon avant de saisir ta réponse finale."
+   }
+  ],
+  "legacy": {
+   "day": 7,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d07-ch",
+  "skill": "5e.ch.modele-particulaire",
+  "title": "Évaluation Intermédiaire Chimie (Notée sur 20)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Consignes d'évaluation (25 min d'épreuve + 15 min de correction) :</strong> Contrôle des connaissances sur les états de la matière, les changements d'état, le modèle particulaire et la séparation des mélanges hétérogènes."
+   },
+   {
+    "kind": "schema",
+    "text": "Barème : Exercices d'application (10 pts) + QCM de contrôle (10 pts) = 20 points"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Utilise le vocabulaire scientifique exact : fusion, solidification, vaporisation, liquéfaction, filtrat, résidu."
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Auto-vérification expérimentale :</strong> Schématise sur ton cahier un dispositif de filtration complet avec ses 4 légendes (mélange hétérogène, filtre + entonnoir, résidu, filtrat)."
+   }
+  ],
+  "legacy": {
+   "day": 7,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d07-ph",
+  "skill": "5e.ph.mesure-des-volumes",
+  "title": "Évaluation Intermédiaire Physique (Notée sur 20)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Consignes d'évaluation (25 min d'épreuve + 15 min de correction) :</strong> Contrôle sur la sécurité au laboratoire, la lecture d'une éprouvette graduée, l'utilisation de la balance (tare), le déplacement d'eau et les conversions d'unités."
+   },
+   {
+    "kind": "schema",
+    "text": "Barème : Exercices de calcul et protocole (10 pts) + QCM de contrôle (10 pts) = 20 points"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 N'oublie jamais de vérifier que les volumes sont exprimés dans la même unité avant de les soustraire !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Vérification pratique :</strong> Explique à voix haute à l'un de tes parents pourquoi on lit le bas du ménisque et à quoi sert le bouton Tare."
+   }
+  ],
+  "legacy": {
+   "day": 7,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d08-ma",
+  "skill": "5e.ma.nombres-relatifs",
+  "title": "Nombres relatifs (2) : Additionner deux nombres relatifs",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong><br>• <strong>Règle 1 (Même signe) :</strong> Pour additionner deux nombres relatifs de même signe, on garde le signe commun et on <strong>additionne</strong> leurs distances à zéro. Ex : $(-7) + (-5) = -12$.<br>• <strong>Règle 2 (Signes contraires) :</strong> Pour additionner deux nombres relatifs de signes contraires, on prend le signe de celui qui a la <strong>plus grande distance à zéro</strong> et on <strong>soustrait</strong> la petite distance à zéro de la grande. Ex : $(-9) + (+4) = -5$ ; $(-3) + (+11) = +8$."
+   },
+   {
+    "kind": "schema",
+    "text": "Même signe : (-6) + (-4) = -(6 + 4) = -10\nSignes contraires : (-8) + (+3) = -(8 - 3) = -5  (car 8 > 3, le signe \"-\" l'emporte !)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Pense à un jeu vidéo : $(+4)$ = tu gagnes $4$ points ; $(-9)$ = tu perds $9$ points. Au bilan, tu as perdu $5$ points, soit $(-5)$ !"
+   }
+  ],
+  "legacy": {
+   "day": 8,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d08-fr",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "title": "Les compléments circonstanciels (Temps, Lieu, Manière, Cause, Moyen)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Contrairement aux compléments d'objet (COD/COI) qui sont essentiels, les <strong>compléments circonstanciels (CC)</strong> sont <strong>déplaçables</strong> et <strong>supprimables</strong>. Ils précisent les circonstances de l'action :<br>• <strong>CC de Lieu (CCL)</strong> : <em>Où ?</em> | <strong>CC de Temps (CCT)</strong> : <em>Quand ?</em><br>• <strong>CC de Manière (CCM)</strong> : <em>Comment ?</em> | <strong>CC de Moyen</strong> : <em>Avec quoi ?</em> | <strong>CC de Cause</strong> : <em>Pourquoi ?</em>"
+   },
+   {
+    "kind": "schema",
+    "text": "[À l'aube (CCT)], le sous-marin plonge [lentement (CCM)] [dans la fosse océanique (CCL)]."
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Attention aux verbes de déplacement comme <em>aller</em> ou <em>habiter</em> : dans « J'habite à Johannesburg », on ne peut pas supprimer « à Johannesburg » !"
+   }
+  ],
+  "legacy": {
+   "day": 8,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d08-ph",
+  "skill": "5e.ph.mesure-des-masses",
+  "title": "Conservation de la masse lors d’une dissolution et d’un changement d’état",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Lors d'un changement d'état (ex. fusion d'un glaçon) ou d'une dissolution (ex. sucre dans l'eau), <strong>la masse totale se conserve</strong> car le nombre total de particules reste strictement identique :<br>$$m_{\\text{solution}} = m_{\\text{solvant}} + m_{\\text{soluté}}$$<br>Exemple : $100\\text{ g}$ d'eau + $15\\text{ g}$ de sucre dissous donnent exactement $115\\text{ g}$ d'eau sucrée !"
+   },
+   {
+    "kind": "schema",
+    "text": "Avant dissolution : Balance = 100 g (eau) + 12 g (sel) = 112 g\nAprès dissolution : Balance = 112 g (eau salée) ──► CONSERVATION DE LA MASSE !"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Même si le sel « disparaît à l'œil nu » dans l'eau, ses particules sont toujours là : sa masse ne disparaît JAMAIS !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>TP Maison :</strong> Sur la balance de cuisine, pose un verre d'eau et un morceau de sucre à côté sur le plateau. Note la masse totale. Mets le sucre dans l'eau, remue jusqu'à dissolution complète et repose le verre : la masse est identique !"
+   }
+  ],
+  "legacy": {
+   "day": 8,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d08-ch",
+  "skill": "5e.ch.dissolution",
+  "title": "Dissolution, solutions aqueuses, soluté, solvant et saturation",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Lorsqu'on dissout du sel dans de l'eau :<br>• L'eau est le <strong>solvant</strong> (constituant majoritaire qui dissout).<br>• Le sel est le <strong>soluté</strong> (substance dissoute).<br>• Le mélange homogène obtenu est une <strong>solution aqueuse</strong>.<br>• Si l'on ajoute trop de sel et qu'il ne peut plus se dissoudre après agitation, la solution est <strong>saturée</strong> (le mélange devient hétérogène)."
+   },
+   {
+    "kind": "schema",
+    "text": "SOLUTÉ (sel solide) + SOLVANT (eau liquide) ──Dissolution──► SOLUTION AQUEUSE (eau salée homogène)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : La limite de masse de soluté que l'on peut dissoudre dans $1\\text{ L}$ d'eau s'appelle la <strong>solubilité</strong> (environ $360\\text{ g/L}$ pour le sel à $20^\\circ\\text{C}$)."
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>TP Maison :</strong> Dans un petit verre d'eau ($100\\text{ mL}$), ajoute une demi-cuillère de sel et remue : tout se dissout (solution non saturée). Ajoute ensuite 5 grosses cuillères de sel et remue : du sel reste au fond (solution saturée) !"
+   }
+  ],
+  "legacy": {
+   "day": 8,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d09-fr",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "title": "Phrase simple et phrase complexe (juxtaposition, coordination, subordination)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong><br>• Une <strong>phrase simple</strong> contient un seul verbe conjugué (une seule proposition).<br>• Une <strong>phrase complexe</strong> contient au moins deux verbes conjugués (autant de propositions que de verbes conjugués).<br>• Les propositions peuvent être reliées par <strong>juxtaposition</strong> (virgule, point-virgule, deux-points), par <strong>coordination</strong> (<em>mais, ou, et, donc, or, ni, car</em>) ou par <strong>subordination</strong> (<em>que, qui, quand, parce que, comme...</em>)."
+   },
+   {
+    "kind": "schema",
+    "text": "1 verbe conjugué = Phrase simple\n2+ verbes conjugués = Phrase complexe ──► [, ; :] Juxtaposition │ [mais, ou, et...] Coordination │ [qui, que, quand...] Subordination"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Commence toujours par souligner les verbes conjugués dans la phrase pour compter le nombre de propositions !"
+   }
+  ],
+  "legacy": {
+   "day": 9,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d09-ma",
+  "skill": "5e.ma.triangles",
+  "title": "Triangles (1) : Somme des angles d’un triangle et triangles particuliers",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Dans <strong>tout triangle</strong>, la somme des mesures des trois angles est toujours égale à <strong>$180^\\circ$</strong> :<br>$$\\widehat{A} + \\widehat{B} + \\widehat{C} = 180^\\circ$$<br>• <strong>Triangle rectangle</strong> : possède un angle droit ($90^\\circ$).<br>• <strong>Triangle isocèle</strong> : possède deux côtés de même longueur ; ses deux angles à la base ont la <strong>même mesure</strong>.<br>• <strong>Triangle équilatéral</strong> : possède trois côtés de même longueur et trois angles de <strong>$60^\\circ$</strong> chacun."
+   },
+   {
+    "kind": "schema",
+    "text": "Dans le triangle ABC : Â + B̂ + Ĉ = 180°\nSi Â = 50° et B̂ = 70°, alors Ĉ = 180° - (50° + 70°) = 180° - 120° = 60°."
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Dans un triangle isocèle en $A$, le sommet principal est $A$, donc ce sont les angles $\\widehat{B}$ et $\\widehat{C}$ qui sont égaux !"
+   }
+  ],
+  "legacy": {
+   "day": 9,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d09-ch",
+  "skill": "5e.ch.melanges-et-separation",
+  "title": "Séparer les constituants d’un mélange homogène : évaporation et distillation",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> La filtration ne permet PAS de séparer le sel dissous dans l'eau salée (car le sel passe à travers le filtre). Pour récupérer le soluté ou le solvant :<br>• <strong>Vaporisation (évaporation/ébullition)</strong> : on chauffe l'eau salée ; l'eau se vaporise et on récupère les cristaux de sel au fond.<br>• <strong>Distillation</strong> : c'est une vaporisation suivie d'une <strong>liquéfaction</strong> dans un réfrigérant. Le liquide recueilli à la sortie s'appelle le <strong>distillat</strong> (eau quasi pure)."
+   },
+   {
+    "kind": "schema",
+    "text": "Eau salée ──[Chauffage : Vaporisation]──► Vapeur d'eau ──[Réfrigérant : Liquéfaction]──► Distillat (Eau pure)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : C'est par évaporation de l'eau de mer grâce au Soleil et au vent que l'on récolte le sel dans les marais salants !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Observation Maison :</strong> Verse deux cuillères à soupe d'eau très salée dans une petite soucoupe plate et pose-la au soleil sur le rebord d'une fenêtre : quand l'eau s'est évaporée, observe les cristaux blancs de sel !"
+   }
+  ],
+  "legacy": {
+   "day": 9,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d09-ph",
+  "skill": "5e.ph.conversions-unites",
+  "title": "Masse et volume de l’eau : relation physique et proportionnalité",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> À température ambiante ($20^\\circ\\text{C}$), la masse de $1\\text{ litre}$ ($1000\\text{ mL}$) d'eau liquide pure est égale à <strong>$1\\text{ kilogramme}$</strong> ($1000\\text{ g}$).<br>Par conséquent, pour l'eau liquide : <strong>$1\\text{ mL}$ d'eau a une masse de $1\\text{ g}$</strong>.<br>Attention : cette égalité numérique n'est vraie que pour l'eau ! $1\\text{ L}$ d'huile ne pèse qu'environ $900\\text{ g}$."
+   },
+   {
+    "kind": "schema",
+    "text": "Pour l'EAU LIQUIDE pure :\n1 L (1 dm³)  ◄────►  1 kg (1000 g)\n1 mL (1 cm³) ◄────►  1 g"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Si tu connais le volume d'eau en $\\text{mL}$ (ex. $250\\text{ mL}$), tu connais immédiatement sa masse en grammes ($250\\text{ g}$) !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Vérification Maison :</strong> Pèse exactement $200\\text{ mL}$ d'eau mesurés au verre doseur sur ta balance de cuisine (après avoir fait la tare du verre) : tu trouves environ $200\\text{ g}$."
+   }
+  ],
+  "legacy": {
+   "day": 9,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d10-ma",
+  "skill": "5e.ma.nombres-relatifs",
+  "title": "Nombres relatifs (3) : Soustraction de relatifs et introduction à la multiplication",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong><br>• <strong>Règle d'or de la soustraction :</strong> Soustraire un nombre relatif revient à <strong>ajouter son opposé</strong> !<br>Exemples :<br>$$(+5) - (+8) = (+5) + (-8) = -3$$<br>$$(-4) - (-9) = (-4) + (+9) = +5$$<br>• <strong>Multiplication introduite :</strong> Le produit de deux nombres de même signe est positif ; le produit de deux nombres de signes contraires est négatif."
+   },
+   {
+    "kind": "schema",
+    "text": "A = (-7) - (-10)\nOn transforme la soustraction en addition de l'opposé de (-10), qui est (+10) :\nA = (-7) + (+10) = +3"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Deux signes « moins » qui se suivent dans $- (-9)$ se transforment en $+ (+9)$ !"
+   }
+  ],
+  "legacy": {
+   "day": 10,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d10-fr",
+  "skill": "5e.fr.lecture-litteraire",
+  "title": "Lexique, champ lexical de la nature et figures de style (comparaison, métaphore)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong><br>• Un <strong>champ lexical</strong> est l'ensemble des mots (noms, verbes, adjectifs) qui se rapportent à un même thème ou une même idée.<br>• Une <strong>comparaison</strong> rapproche deux éléments à l'aide d'un outil de comparaison (<em>comme, tel que, semblable à, pareil à, ressembler à</em>).<br>• Une <strong>métaphore</strong> rapproche deux éléments directement, <strong>sans outil de comparaison</strong> (ex. <em>Ce désert est un océan de sable</em>)."
+   },
+   {
+    "kind": "schema",
+    "text": "\"Le soleil brillait COMME un disque d'or\" ──► Comparaison (outil : \"comme\")\n\"Un disque d'or brûlait dans le ciel\"     ──► Métaphore (sans outil de comparaison)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Comparaison = 3 éléments (comparé + comparant + outil). Métaphore = pas d'outil comparatif !"
+   }
+  ],
+  "legacy": {
+   "day": 10,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d10-ph",
+  "skill": "5e.ph.demarche-scientifique",
+  "title": "Volume et compression d’un gaz dans une seringue : protocole et mesures",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Lorsqu'on enferme un volume d'air dans une seringue en bouchant l'embout avec le doigt :<br>• Si l'on <strong>pousse le piston</strong> : le volume de l'air diminue, les particules se rapprochent et la pression augmente (compression).<br>• Si l'on <strong>tire le piston</strong> : le volume de l'air augmente, les particules s'éloignent et la pression diminue (expansion/détente).<br>• La masse de l'air enfermé ne change pas car aucune particule n'est entrée ni sortie !"
+   },
+   {
+    "kind": "schema",
+    "text": "Piston poussé (embout bouché) : Volume V diminue ↘ │ Nombre de particules = constant │ Masse m = constante"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Si l'on remplit la seringue d'eau liquide au lieu d'air, il est impossible d'enfoncer le piston : un liquide est <strong>incompressible</strong>."
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>TP Maison (Sécurité) :</strong> Si tu as une seringue médicale en plastique <strong>sans aiguille</strong> (comme celles des sirops pour enfants), aspire de l'air, bouche le bout avec ton doigt et appuie sur le piston : tu sens l'élasticité de l'air comprimé !"
+   }
+  ],
+  "legacy": {
+   "day": 10,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d10-ch",
+  "skill": "5e.ch.air-et-gaz",
+  "title": "L’air et les propriétés physiques des gaz",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> L'air qui nous entoure est un <strong>mélange homogène de gaz</strong> (environ $78\\%$ de diazote et $21\\%$ de dioxygène, plus $1\\%$ d'autres gaz).<br>• Un gaz est <strong>compressible</strong> (son volume peut diminuer quand on le comprime) et <strong>expansible</strong> (il occupe tout le volume disponible).<br>• L'air possède une <strong>masse</strong> : à pression et température ambiantes, $1\\text{ L}$ d'air pèse environ <strong>$1,2\\text{ g}$</strong>."
+   },
+   {
+    "kind": "schema",
+    "text": "Composition de l'air sec : [███████████████ 78% Diazote] + [████ 21% Dioxygène] + [1% Autres gaz]"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Pourquoi un gaz est-il compressible alors qu'un liquide ne l'est pas ? Parce que dans un gaz, les particules sont très éloignées les unes des autres (état dispersé) !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Expérience de pensée / Maison :</strong> Un ballon de football bien gonflé est légèrement plus lourd qu'un ballon dégonflé (environ $5\\text{ g}$ de plus si on lui a ajouté $4\\text{ L}$ d'air)."
+   }
+  ],
+  "legacy": {
+   "day": 10,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d11-fr",
+  "skill": "5e.fr.ecriture-et-oral",
+  "title": "Rédaction narrative complète : schéma narratif et cohérence du texte",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Pour réussir une rédaction narrative en 5e :<br>1. <strong>Situation initiale</strong> (à l'imparfait : qui ? où ? quand ?).<br>2. <strong>Élément perturbateur</strong> (introduit par <em>Soudain, Tout à coup, Un jour...</em> + passé simple).<br>3. <strong>Péripéties</strong> (actions, sentiments, courtes descriptions).<br>4. <strong>Dénouement et situation finale</strong>.<br>Soigne les reprises pronominales et lexicales pour éviter les répétitions !"
+   },
+   {
+    "kind": "schema",
+    "text": "Situation initiale (Imparfait) ──► Élément perturbateur (\"Soudain\" + Passé simple) ──► Péripéties ──► Situation finale"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Fais un alinéa (retrait de deux carreaux) à chaque nouvelle étape du récit ou changement de lieu/temps."
+   }
+  ],
+  "legacy": {
+   "day": 11,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d11-ma",
+  "skill": "5e.ma.triangles",
+  "title": "Triangles (2) : Inégalité triangulaire et constructibilité d’un triangle",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours (Inégalité triangulaire) :</strong> Dans un triangle, la longueur de chaque côté est inférieure à la somme des longueurs des deux autres côtés.<br><strong>Méthode pratique pour savoir si un triangle est constructible :</strong><br>On repère le <strong>plus grand côté</strong> et on le compare à la somme des deux plus petits :<br>• Si $\\text{Plus grand côté} < \\text{Somme des deux autres}$ : le triangle est <strong>constructible</strong>.<br>• Si $\\text{Plus grand côté} = \\text{Somme des deux autres}$ : les trois points sont <strong>alignés</strong> (triangle aplati).<br>• Si $\\text{Plus grand côté} > \\text{Somme des deux autres}$ : le triangle est <strong>impossible à construire</strong>."
+   },
+   {
+    "kind": "schema",
+    "text": "Peut-on construire ABC avec AB = 9 cm, BC = 4 cm, AC = 6 cm ?\nPlus grand côté : AB = 9 cm. Somme des deux autres : 4 + 6 = 10 cm.\nComme 9 < 10, le triangle ABC est constructible !"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Le chemin direct d'un point $A$ à un point $B$ est toujours plus court que le détour passant par un point $C$ : $AB \\leqslant AC + CB$."
+   }
+  ],
+  "legacy": {
+   "day": 11,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d11-ch",
+  "skill": "5e.ch.dissolution",
+  "title": "Conservation de la masse et variation du volume lors de la solidification",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Lorsque l'eau liquide gèle (solidification) :<br>• Sa <strong>masse ne change pas</strong> (conservation de la masse : le nombre de particules d'eau reste le même).<br>• Son <strong>volume augmente</strong> d'environ $9\\%$ (la glace occupe plus de place que l'eau liquide car les particules d'eau s'écartent légèrement pour former une structure cristalline régulière)."
+   },
+   {
+    "kind": "schema",
+    "text": "100 mL d'eau liquide (masse = 100 g) ──Solidification au congélateur──► ~109 mL de glace (masse = TOUJOURS 100 g !)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : C'est pour cette raison qu'il ne faut jamais mettre une bouteille en verre remplie d'eau à ras bord au congélateur : en gelant, le volume de la glace augmente et fait éclater le verre !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Expérience Maison (avec accord parent) :</strong> Dans un petit gobelet en plastique souple, verse de l'eau à mi-hauteur et trace un trait au feutre au niveau de l'eau. Place-le au congélateur 4 heures : le haut du glaçon dépasse le trait !"
+   }
+  ],
+  "legacy": {
+   "day": 11,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d11-ph",
+  "skill": "5e.ph.mesure-des-masses",
+  "title": "Comparer des matériaux : masse à volume égal et flottabilité",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Deux objets de même volume mais faits de matériaux différents n'ont pas la même masse :<br>• $1\\text{ L}$ d'eau pèse $1000\\text{ g}$.<br>• $1\\text{ L}$ d'huile végétale pèse environ $920\\text{ g}$ (moins lourd que l'eau à volume égal $\\rightarrow$ l'huile flotte sur l'eau).<br>• $1\\text{ cm}^3$ de fer pèse $7,8\\text{ g}$ (alors que $1\\text{ cm}^3$ d'eau pèse $1\\text{ g}$ $\\rightarrow$ le fer coule dans l'eau)."
+   },
+   {
+    "kind": "schema",
+    "text": "[Verre : Eau + Huile] ──► L'huile surnage au-dessus de l'eau car à volume égal, sa masse est inférieure à celle de l'eau."
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : À la question « Qu'est-ce qui est le plus lourd : $1\\text{ kg}$ de plomb ou $1\\text{ kg}$ de plumes ? », la réponse est qu'ils ont la <strong>même masse</strong> ($1\\text{ kg}$), mais le $1\\text{ kg}$ de plumes occupe un <strong>volume</strong> beaucoup plus grand !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>TP Maison :</strong> Dans un petit verre d'eau, verse une cuillère à café d'huile de cuisine : observe les deux phases (mélange hétérogène) et vérifie que l'huile surnage."
+   }
+  ],
+  "legacy": {
+   "day": 11,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d12-ma",
+  "skill": "5e.ma.fractions",
+  "title": "Fractions (2) : Additionner, soustraire et multiplier des fractions",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong><br>• <strong>Addition / Soustraction :</strong> On ne peut additionner ou soustraire deux fractions que si elles ont le <strong>même dénominateur</strong>. On additionne alors les numérateurs et on <strong>garde le dénominateur commun</strong> : $\\frac{a}{d} + \\frac{b}{d} = \\frac{a+b}{d}$.<br>• <strong>Multiplication :</strong> Pas besoin de même dénominateur ! On multiplie les numérateurs entre eux et les dénominateurs entre eux : $\\frac{a}{b} \\times \\frac{c}{d} = \\frac{a \\times c}{b \\times d}$."
+   },
+   {
+    "kind": "schema",
+    "text": "Addition : 2/7 + 3/7 = (2 + 3)/7 = 5/7   (NE JAMAIS additionner les dénominateurs !)\nMultiplication : 2/5 × 3/7 = (2 × 3)/(5 × 7) = 6/35"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Si un dénominateur est multiple de l'autre (ex. $\\frac{1}{3} + \\frac{2}{9}$), transforme d'abord $\\frac{1}{3}$ en $\\frac{3}{9}$, puis calcule $\\frac{3}{9} + \\frac{2}{9} = \\frac{5}{9}$."
+   }
+  ],
+  "legacy": {
+   "day": 12,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d12-fr",
+  "skill": "5e.fr.temps-du-recit",
+  "title": "Chasse aux fautes et maîtrise de la lecture expressive",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Atelier Week-end :</strong> Aujourd'hui, tu joues le rôle du professeur correcteur ! Repérer et corriger des erreurs d'orthographe dans un texte est l'un des meilleurs entraînements pour ne plus les commettre en dictée ou en rédaction."
+   },
+   {
+    "kind": "schema",
+    "text": "Checklist relecture : 1. Majuscules/Points │ 2. Accords dans le GN (pluriels en -s/-x) │ 3. Sujet-Verbe │ 4. Homophones (a/à, et/est, son/sont, ce/se)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Remplace mentalement « a » par « avait », « est » par « était », « sont » par « étaient ». Si la phrase garde son sens, c'est le verbe !"
+   }
+  ],
+  "legacy": {
+   "day": 12,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d12-ch",
+  "skill": "5e.ch.melanges-et-separation",
+  "title": "Enquête au Laboratoire : Identifier des substances et schématiser un protocole",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Atelier Week-end :</strong> En chimie, on identifie des mélanges et des corps purs grâce à des tests d'aspect, de solubilité et de changement d'état."
+   },
+   {
+    "kind": "schema",
+    "text": "Protocole de séparation complète d'une eau boueuse salée :\n1. Décantation ──► 2. Filtration (enlève la boue) ──► 3. Distillation ou Évaporation (sépare l'eau et le sel dissous)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Sur un schéma de chimie, les traits de légende doivent toujours être tracés à la règle et horizontalement !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Défi Enquête Maison :</strong> Demande à un parent de préparer 3 petits verres d'eau contenant soit du sel, soit de la farine, soit de l'huile. Sans goûter (règle d'or de sécurité au labo : on ne goûte jamais !), identifie chaque verre par l'observation et l'agitation."
+   }
+  ],
+  "legacy": {
+   "day": 12,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d12-ph",
+  "skill": "5e.ph.conversions-unites",
+  "title": "Chasse aux erreurs de comptes rendus et conversions $m^3 / dm^3 / cm^3$",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Rappel de cours :</strong> Dans le tableau des volumes en mètres cubes ($m^3, dm^3, cm^3$), <strong>chaque unité comporte 3 colonnes</strong> (centaines, dizaines, unités) :<br>• $1\\text{ m}^3 = 1000\\text{ dm}^3 = 1000\\text{ L}$.<br>• $1\\text{ dm}^3 = 1\\text{ L} = 1000\\text{ cm}^3 = 1000\\text{ mL}$."
+   },
+   {
+    "kind": "schema",
+    "text": "|    m³    |    dm³   |    cm³   |\n| c  d  u  | c  d  u  | c  d  u  |\n|          |    L  dL | cL mL    |\n|       1  | 0  0  0  |          |  (1 m³ = 1000 dm³ = 1000 L)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Place toujours le mot « Litre ($L$) » dans la colonne des unités de $\\text{dm}^3$, et le mot « $\\text{mL}$ » dans la colonne des unités de $\\text{cm}^3$ !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Défi Mesure :</strong> Mesure avec une règle la longueur, la largeur et la hauteur (en $\\text{cm}$) d'une brique de jus de fruit de $1\\text{ L}$. Multiplie ces trois nombres : tu trouves environ $1000\\text{ cm}^3$, soit $1\\text{ L}$ !"
+   }
+  ],
+  "legacy": {
+   "day": 12,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d13-fr",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "title": "Synthèse Générale Français T1 : Grammaire, Conjugaison, Lecture et Rédaction",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Fiche de Synthèse Finale Français T1 :</strong><br>1. <strong>Nature vs Fonction</strong> : « <em>le grand lion</em> » = Groupe Nominal (nature) ; il peut être Sujet ou COD selon la phrase (fonction).<br>2. <strong>Temps du récit</strong> : Imparfait (description, durée) / Passé simple (action soudaine de premier plan).<br>3. <strong>Terminaisons en [é]</strong> : remplace le verbe par un verbe du 3e groupe comme <em>mordre</em> ou <em>prendre</em> (<em>Il a mordu</em> $\\rightarrow$ participe passé en <strong>-é</strong> ; <em>Il va mordre</em> $\\rightarrow$ infinitif en <strong>-er</strong> ; <em>Il mordait</em> $\\rightarrow$ imparfait en <strong>-ait</strong>)."
+   },
+   {
+    "kind": "schema",
+    "text": "Test infaillible [-é / -er / -ait] : Remplacer par PRENDRE ou MORDRE !\n\"Il a (pris) mangé\" │ \"Il veut (prendre) manger\" │ \"Il (prenait) mangeait\""
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Avec un verbe en <em>-ger</em> (manger, nager, voyager), n'oublie pas le <strong>e</strong> après le <strong>g</strong> devant <em>a</em> et <em>o</em> : <em>nous mangeons, il voyageait</em> !"
+   }
+  ],
+  "legacy": {
+   "day": 13,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d13-ma",
+  "skill": "5e.ma.priorites-operatoires",
+  "title": "Synthèse Générale Mathématiques T1 : Priorités, Relatifs, Fractions, Symétrie, Triangles",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Fiche de Synthèse Finale Mathématiques T1 :</strong><br>• <strong>Priorités</strong> : Parenthèses $\\rightarrow \\times / \\div \\rightarrow + / -$ de gauche à droite.<br>• <strong>Relatifs</strong> : $(-a) + (-b) = -(a+b)$ ; soustraire un relatif = ajouter son opposé.<br>• <strong>Fractions</strong> : Même dénominateur obligatoire pour $+$ et $-$, mais pas pour $\\times$.<br>• <strong>Symétrie centrale</strong> : $A'$ symétrique de $A$ par rapport à $O \\iff O$ milieu de $[AA']$.<br>• <strong>Triangles</strong> : Somme des angles $= 180^\\circ$ ; Inégalité triangulaire (plus grand côté $<$ somme des deux autres)."
+   },
+   {
+    "kind": "schema",
+    "text": "5 piliers du Trimestre 1 :\n[1. Priorités]  [2. Relatifs]  [3. Fractions]  [4. Symétrie centrale]  [5. Triangles (180° & Inégalité)]"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Dans toute question de géométrie (« Justifier que... »), structure ta réponse en 3 étapes : <strong>On sait que... Or (propriété du cours)... Donc...</strong>"
+   }
+  ],
+  "legacy": {
+   "day": 13,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d13-ch",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "title": "Synthèse Générale Chimie T1 : Matière, Modèle Particulaire et Mélanges",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Fiche de Synthèse Finale Chimie T1 :</strong><br>• <strong>3 états</strong> : Solide (compact, ordonné, forme propre), Liquide (compact, désordonné, surface libre plane et horizontale), Gaz (dispersé, désordonné, compressible).<br>• <strong>Changements d'état de l'eau pure</strong> : Fusion/Solidification à $0^\\circ\\text{C}$ ; Ébullition/Liquéfaction à $100^\\circ\\text{C}$.<br>• <strong>Séparations</strong> : Décantation et Filtration (mélanges hétérogènes) ; Évaporation et Distillation (mélanges homogènes).<br>• <strong>Dissolution & Changement d'état</strong> : Conservation de la masse."
+   },
+   {
+    "kind": "schema",
+    "text": "Mélange hétérogène ──► Filtration (Filtrat) │ Mélange homogène (Solution = Solvant + Soluté) ──► Distillation (Distillat)"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Relis bien la différence entre <strong>fusion</strong> (changement d'état solide $\\rightarrow$ liquide sous l'effet de la chaleur) et <strong>dissolution</strong> (mélange d'un soluté dans un solvant)."
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Révision active :</strong> Refais de mémoire sur une feuille blanche les 3 schémas du modèle particulaire (solide, liquide, gaz) en utilisant des petits ronds de même taille."
+   }
+  ],
+  "legacy": {
+   "day": 13,
+   "subject": "CH"
+  }
+ },
+ {
+  "id": "5e.d13-ph",
+  "skill": "5e.ph.conversions-unites",
+  "title": "Synthèse Générale Physique T1 : Sécurité, Verrerie, Masse, Volume et Conversions",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Fiche de Synthèse Finale Physique T1 :</strong><br>• <strong>Masse ($m$)</strong> : mesurée avec une balance (bouton Tare), unités $kg, g, mg$ ($1\\text{ kg} = 1000\\text{ g}$).<br>• <strong>Volume ($V$)</strong> : mesuré avec une éprouvette graduée (lecture au bas du ménisque) ou par déplacement d'eau ($V = V_2 - V_1$), unités $m^3, dm^3, cm^3, L, mL$.<br>• <strong>Correspondances clés</strong> : $1\\text{ L} = 1\\text{ dm}^3 = 1000\\text{ mL} = 1000\\text{ cm}^3$ et $1\\text{ mL} = 1\\text{ cm}^3$. Pour l'eau liquide : $1\\text{ L}$ pèse $1\\text{ kg}$ ($1\\text{ mL}$ pèse $1\\text{ g}$)."
+   },
+   {
+    "kind": "schema",
+    "text": "Égalités fondamentales à connaître par cœur :\n1 L = 1 dm³ = 1000 mL = 1000 cm³  │  1 mL = 1 cm³  │  1 m³ = 1000 L  │  1 L d'eau = 1 kg"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Astuce Mémo : Écris toujours l'unité à côté de chaque résultat numérique : en physique, un nombre sans unité perd la moitié des points !"
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Auto-test rapide :</strong> Entraîne-toi à convertir sans hésiter : $250\\text{ mL} = 0,25\\text{ L} = 250\\text{ cm}^3$ et $1,5\\text{ kg} = 1500\\text{ g}$."
+   }
+  ],
+  "legacy": {
+   "day": 13,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d14-ma",
+  "skill": "5e.ma.fractions",
+  "title": "Contrôle Final de Fin de Trimestre 1 – Mathématiques (Noté sur 20)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Contrôle Bilan de Fin de Trimestre 1 – Mathématiques :</strong> Ce sujet bilan évalue les 5 compétences du Trimestre 1 : priorités opératoires, opérations sur les nombres relatifs, calculs fractionnaires, symétrie centrale et géométrie du triangle."
+   },
+   {
+    "kind": "schema",
+    "text": "Barème officiel J14 : Problèmes et exercices gradués (10 pts) + QCM Bilan (10 pts) = 20 points"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Vérifie le signe de chaque nombre relatif et pense à simplifier tes fractions quand c'est demandé."
+   }
+  ],
+  "legacy": {
+   "day": 14,
+   "subject": "MA"
+  }
+ },
+ {
+  "id": "5e.d14-fr",
+  "skill": "5e.fr.lecture-litteraire",
+  "title": "Contrôle Final de Fin de Trimestre 1 – Français (Noté sur 20)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Contrôle Bilan de Fin de Trimestre 1 (Coefficients officiels) :</strong> Prends ton temps, applique toutes les méthodes vues pendant les 14 jours et relis soigneusement tes réponses avant de valider."
+   },
+   {
+    "kind": "schema",
+    "text": "Barème officiel J14 : Étude de la langue & Lecture (10 pts) + Contrôle QCM bilan (6 pts) + Dictée & Rédaction finale (4 pts) = 20 points"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Courage ! Tu as révisé méthodiquement pendant deux semaines, fais-toi confiance."
+   }
+  ],
+  "legacy": {
+   "day": 14,
+   "subject": "FR"
+  }
+ },
+ {
+  "id": "5e.d14-ph",
+  "skill": "5e.ph.demarche-scientifique",
+  "title": "Contrôle Final de Fin de Trimestre 1 – Physique (Noté sur 20)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Contrôle Bilan de Fin de Trimestre 1 – Physique :</strong> Évaluation finale sur la sécurité, la démarche scientifique, les mesures de masse et de volume, le déplacement d'eau et les conversions d'unités."
+   },
+   {
+    "kind": "schema",
+    "text": "Barème officiel J14 : Exercices de mesures et calculs (10 pts) + QCM Bilan (10 pts) = 20 points"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Vérifie systématiquement la présence des unités et la cohérence de tes ordres de grandeur."
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Bilan méthode :</strong> Assure-toi d'avoir complété ton journal de bord pour générer le Bilan Final des 14 jours dans l'Espace Parent."
+   }
+  ],
+  "legacy": {
+   "day": 14,
+   "subject": "PH"
+  }
+ },
+ {
+  "id": "5e.d14-ch",
+  "skill": "5e.ch.dissolution",
+  "title": "Contrôle Final de Fin de Trimestre 1 – Chimie (Noté sur 20)",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Rappel de cours",
+    "text": "<strong>Contrôle Bilan de Fin de Trimestre 1 – Chimie :</strong> Évaluation finale sur l'organisation et les transformations de la matière (états, changements d'état, modèle particulaire, mélanges, solutions, conservation de la masse, air et gaz)."
+   },
+   {
+    "kind": "schema",
+    "text": "Barème officiel J14 : Exercices de synthèse (10 pts) + QCM Bilan (10 pts) = 20 points"
+   },
+   {
+    "kind": "memo",
+    "text": "💡 Relis attentivement les questions portant sur la conservation de la masse et le modèle particulaire."
+   },
+   {
+    "kind": "experiment",
+    "text": "<strong>Bilan expérimental :</strong> Rédige dans le journal de séance la conclusion générale sur ce que tu as préféré expérimenter pendant ces deux semaines."
+   }
+  ],
+  "legacy": {
+   "day": 14,
+   "subject": "CH"
+  }
+ }
+]

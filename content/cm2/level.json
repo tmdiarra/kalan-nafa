@@ -1,0 +1,38 @@
+{
+ "id": "cm2",
+ "label": "CM2",
+ "cycle": 3,
+ "ages": "10–11 ans",
+ "mode": "plan",
+ "theme": "junior",
+ "locale": "fr",
+ "audio": true,
+ "subjects": [
+  {
+   "id": "ma",
+   "name": "Mathématiques"
+  },
+  {
+   "id": "fr",
+   "name": "Français"
+  }
+ ],
+ "activities": [
+  "choice",
+  "typed",
+  "open",
+  "dictation"
+ ],
+ "tools": [
+  "dictation",
+  "journal"
+ ],
+ "scoring": {
+  "scale": "stars"
+ },
+ "parent": {
+  "view": "dashboard",
+  "pin": false
+ },
+ "status": "review"
+}

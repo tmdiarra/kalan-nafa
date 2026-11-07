@@ -1,0 +1,428 @@
+[
+ {
+  "id": "cm2.ma.grands-nombres",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Les grands nombres jusqu'au milliard",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 1
+  }
+ },
+ {
+  "id": "cm2.ma.comparer-et-arrondir",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Comparer, ranger, encadrer, arrondir",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 2
+  }
+ },
+ {
+  "id": "cm2.ma.addition-soustraction",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Addition et soustraction posées",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 3
+  }
+ },
+ {
+  "id": "cm2.ma.multiplication",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "La multiplication posée",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 4
+  }
+ },
+ {
+  "id": "cm2.ma.division-euclidienne",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "La division euclidienne",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 5
+  }
+ },
+ {
+  "id": "cm2.ma.multiples-et-diviseurs",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Multiples, diviseurs et critères de divisibilité",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 6
+  }
+ },
+ {
+  "id": "cm2.ma.fractions-sens",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Les fractions : le sens",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 8
+  }
+ },
+ {
+  "id": "cm2.ma.fractions-droite-graduee",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Fractions : droite graduée, comparaison, fractions égales",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 9
+  }
+ },
+ {
+  "id": "cm2.ma.fractions-decimales",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Fractions décimales et nombres à virgule",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 10
+  }
+ },
+ {
+  "id": "cm2.ma.perimetres-et-longueurs",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Périmètres et unités de longueur",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 11
+  }
+ },
+ {
+  "id": "cm2.ma.aires",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Aires",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 12
+  }
+ },
+ {
+  "id": "cm2.ma.resolution-de-problemes",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Résolution de problèmes",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "m",
+   "day": 13
+  }
+ },
+ {
+  "id": "cm2.fr.conte-et-recit",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Le conte et le récit d'aventure",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 1
+  }
+ },
+ {
+  "id": "cm2.fr.present-futur-imperatif",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Présent, futur et impératif",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 2
+  }
+ },
+ {
+  "id": "cm2.fr.imparfait-passe-simple",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "L'imparfait et le passé simple",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 3
+  }
+ },
+ {
+  "id": "cm2.fr.passe-compose-et-accord",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Passé composé, plus-que-parfait et accord avec être",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 4
+  }
+ },
+ {
+  "id": "cm2.fr.phrase-et-ponctuation",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "La phrase : simple, complexe, ponctuation",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 5
+  }
+ },
+ {
+  "id": "cm2.fr.fonctions",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Les fonctions : sujet, COD, COI, attribut, compléments",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 6
+  }
+ },
+ {
+  "id": "cm2.fr.accords",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Les accords dans le groupe nominal et sujet-verbe",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 8
+  }
+ },
+ {
+  "id": "cm2.fr.homophones",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Les homophones grammaticaux",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 9
+  }
+ },
+ {
+  "id": "cm2.fr.lexique",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Le lexique : champs lexicaux, synonymes, familles de mots",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 10
+  }
+ },
+ {
+  "id": "cm2.fr.lire-pour-comprendre",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Lire pour comprendre : explicite et implicite",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 11
+  }
+ },
+ {
+  "id": "cm2.fr.ecrire-un-recit",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Écrire un récit : planifier, rédiger, réviser",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 12
+  }
+ },
+ {
+  "id": "cm2.fr.conditionnel-et-oral",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Le conditionnel et l'oral",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "subject": "f",
+   "day": 13
+  }
+ },
+ {
+  "id": "cm2.ma.calcul-mental",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Calcul mental",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "generated": true
+  }
+ },
+ {
+  "id": "cm2.fr.dictee",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Dictée",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {}
+ },
+ {
+  "id": "cm2.fr.production-ecrit",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Production d'écrit",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {}
+ },
+ {
+  "id": "cm2.ma.evaluation",
+  "level": "cm2",
+  "subject": "ma",
+  "title": "Évaluation de mathématiques",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "note": "Covers several lessons; questions are not yet mapped to lesson skills."
+  }
+ },
+ {
+  "id": "cm2.fr.evaluation",
+  "level": "cm2",
+  "subject": "fr",
+  "title": "Évaluation de français",
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cahier de vacances CM2. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "note": "Covers several lessons; questions are not yet mapped to lesson skills."
+  }
+ }
+]

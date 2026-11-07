@@ -1,0 +1,6081 @@
+[
+ {
+  "id": "5e.fr-01",
+  "skill": "5e.fr.classes-grammaticales",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Dans la phrase « Les éléphants traversent lentement la rivière », quelle est la classe grammaticale (nature) du mot « lentement » ?",
+  "answer": "adverbe",
+  "solution": "« Lentement » est un adverbe de manière (mot invariable formé sur l'adjectif lent).",
+  "trap": "Ne confonds pas adjectif qualificatif (variable) et adverbe en -ment (invariable).",
+  "tags": [
+   "Identification"
+  ],
+  "legacy": {
+   "id": "FR_01",
+   "day": 1,
+   "type": "Identification",
+   "comp": "FR_C1"
+  },
+  "accept": [
+   "adverbe",
+   "un adverbe"
+  ]
+ },
+ {
+  "id": "5e.fr-02",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Conjugue le verbe « franchir » à la 3e personne du pluriel (ils) au passé simple de l’indicatif (écris uniquement le verbe conjugué).",
+  "answer": "franchirent",
+  "solution": "« Franchir » est un verbe du 2e groupe : au passé simple, ses terminaisons sont -is, -is, -it, -îmes, -îtes, -irent → ils franchirent.",
+  "trap": "Erreur fréquente : écrire « franchissent » (qui est du présent ou du subjonctif imparfait sans accent).",
+  "tags": [
+   "Conjugaison"
+  ],
+  "legacy": {
+   "id": "FR_02",
+   "day": 1,
+   "type": "Conjugaison",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "franchirent",
+   "ils franchirent"
+  ]
+ },
+ {
+  "id": "5e.fr-03",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 7,
+  "prompt": "Dans « Sur la colline poussaient de grands acacias », quel est le groupe nominal sujet du verbe « poussaient » ?",
+  "answer": "de grands acacias",
+  "solution": "Qui est-ce qui poussaient sur la colline ? Ce sont « de grands acacias » (sujet inversé placé après le verbe).",
+  "trap": "Piège classique : croire que « Sur la colline » est le sujet parce qu'il est placé en début de phrase (c'est un CC de lieu).",
+  "tags": [
+   "Analyse"
+  ],
+  "legacy": {
+   "id": "FR_03",
+   "day": 1,
+   "type": "Analyse",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "de grands acacias",
+   "les grands acacias",
+   "acacias"
+  ]
+ },
+ {
+  "id": "5e.fr-04",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Lecture : « Face au fleuve en crue, le vieux guide observa le courant, puis il renonça à traverser et inclina la tête devant la puissance de l’eau. » Ce passage illustre-t-il que l’humain domine la nature ou qu’il doit la respecter ? Réponds par un mot-clé : « domine » ou « respecter ».",
+  "answer": "respecter",
+  "solution": "Le guide renonce à traverser et s'incline devant la puissance du fleuve : le texte montre que l'être humain n'est pas maître absolu de la nature et doit la respecter.",
+  "trap": "Bien s'appuyer sur les indices lexicaux du texte (« renonça », « inclina la tête », « puissance »).",
+  "tags": [
+   "Lecture"
+  ],
+  "legacy": {
+   "id": "FR_04",
+   "day": 1,
+   "type": "Lecture",
+   "comp": "FR_C4"
+  },
+  "accept": [
+   "respecter",
+   "respecte",
+   "il doit la respecter",
+   "humilité"
+  ]
+ },
+ {
+  "id": "5e.fr-05",
+  "skill": "5e.fr.classes-grammaticales",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Parmi les mots suivants : « voyage, rapide, sous, partir », lequel est une préposition ?",
+  "answer": "sous",
+  "solution": "« Sous » est une préposition (mot invariable). « Voyage » est un nom, « rapide » un adjectif, « partir » un verbe.",
+  "trap": "Retiens la liste « à, dans, par, pour, en, vers, avec, de, sans, sous, sur ».",
+  "tags": [
+   "Nature"
+  ],
+  "legacy": {
+   "id": "FR_05",
+   "day": 2,
+   "type": "Nature",
+   "comp": "FR_C1"
+  },
+  "accept": [
+   "sous"
+  ]
+ },
+ {
+  "id": "5e.fr-06",
+  "skill": "5e.fr.classes-grammaticales",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Dans « Cette eau limpide rafraîchit les marcheurs », quelle est la classe grammaticale du mot « Cette » ?",
+  "answer": "déterminant démonstratif",
+  "solution": "« Cette » précède le nom « eau » et permet de le désigner : c'est un déterminant démonstratif.",
+  "trap": "Ne confonds pas « cette » (déterminant démonstratif placé devant un nom) et « celle » (pronom démonstratif).",
+  "tags": [
+   "Nature"
+  ],
+  "legacy": {
+   "id": "FR_06",
+   "day": 2,
+   "type": "Nature",
+   "comp": "FR_C1"
+  },
+  "accept": [
+   "déterminant démonstratif",
+   "déterminant",
+   "determinant demonstratif"
+  ]
+ },
+ {
+  "id": "5e.fr-07",
+  "skill": "5e.fr.classes-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 7,
+  "prompt": "Forme l’adverbe de manière correspondant à l’adjectif « prudent ».",
+  "answer": "prudemment",
+  "solution": "Les adjectifs terminés par -ent forment leur adverbe en -emment (prononcé [aman]) : prudent → prudemment.",
+  "trap": "Erreur fréquente : écrire « prudamment » avec un a ou un seul m.",
+  "tags": [
+   "Transformation"
+  ],
+  "legacy": {
+   "id": "FR_07",
+   "day": 2,
+   "type": "Transformation",
+   "comp": "FR_C1"
+  },
+  "accept": [
+   "prudemment"
+  ]
+ },
+ {
+  "id": "5e.fr-08",
+  "skill": "5e.fr.classes-grammaticales",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Dans la phrase « Les rapides du fleuve portent bien leur nom : l’eau y est très rapide », le mot « rapides » (le premier) est-il un nom ou un adjectif ?",
+  "answer": "nom",
+  "solution": "Précédé du déterminant « Les », « rapides » est ici un nom commun masculin pluriel désignant la partie agitée d'un cours d'eau.",
+  "trap": "Un même mot peut changer de classe grammaticale selon son emploi (le second « rapide » est adjectif).",
+  "tags": [
+   "Analyse"
+  ],
+  "legacy": {
+   "id": "FR_08",
+   "day": 2,
+   "type": "Analyse",
+   "comp": "FR_C1"
+  },
+  "accept": [
+   "nom",
+   "un nom",
+   "nom commun"
+  ]
+ },
+ {
+  "id": "5e.fr-09",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Conjugue le verbe « observer » à la 1re personne du pluriel (nous) à l’imparfait de l’indicatif.",
+  "answer": "observions",
+  "solution": "À l'imparfait avec « nous », la terminaison est toujours -ions : nous observions.",
+  "trap": "Ne pas oublier le -i- de la terminaison -ions (sinon c'est du présent : nous observons).",
+  "tags": [
+   "Conjugaison"
+  ],
+  "legacy": {
+   "id": "FR_09",
+   "day": 3,
+   "type": "Conjugaison",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "observions",
+   "nous observions"
+  ]
+ },
+ {
+  "id": "5e.fr-10",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Conjugue le verbe « prendre » à la 3e personne du singulier (il) au passé simple.",
+  "answer": "prit",
+  "solution": "« Prendre » a son passé simple en -is, -is, -it, -îmes, -îtes, -irent : il prit.",
+  "trap": "Ne pas écrire « prena » ni « prendit ».",
+  "tags": [
+   "Conjugaison"
+  ],
+  "legacy": {
+   "id": "FR_10",
+   "day": 3,
+   "type": "Conjugaison",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "prit",
+   "il prit"
+  ]
+ },
+ {
+  "id": "5e.fr-11",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 7,
+  "prompt": "Dans « La neige tombait doucement quand soudain un rocher se détacha », quelle est la valeur du passé simple « se détacha » : « description » ou « action de premier plan » ?",
+  "answer": "action de premier plan",
+  "solution": "Introduit par « soudain », le passé simple « se détacha » exprime une action brève et soudaine de premier plan.",
+  "trap": "C'est l'imparfait « tombait » qui exprime l'arrière-plan / la description.",
+  "tags": [
+   "Valeur des temps"
+  ],
+  "legacy": {
+   "id": "FR_11",
+   "day": 3,
+   "type": "Valeur des temps",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "action de premier plan",
+   "premier plan",
+   "action soudaine"
+  ]
+ },
+ {
+  "id": "5e.fr-12",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Conjugue le verbe « venir » à la 3e personne du pluriel (ils) au passé simple.",
+  "answer": "vinrent",
+  "solution": "Les verbes venir et tenir (et leurs composés) ont un passé simple en -ins, -ins, -int, -înmes, -întes, -inrent : ils vinrent.",
+  "trap": "Attention à ne pas confondre avec « ils virent » (verbe voir).",
+  "tags": [
+   "Conjugaison"
+  ],
+  "legacy": {
+   "id": "FR_12",
+   "day": 3,
+   "type": "Conjugaison",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "vinrent",
+   "ils vinrent"
+  ]
+ },
+ {
+  "id": "5e.fr-13",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Dans « L’architecte dessine les plans du pont », quelle est la fonction du groupe « les plans du pont » ? (Réponds par le sigle : COD, COI ou Attribut)",
+  "answer": "COD",
+  "solution": "L'architecte dessine quoi ? → « les plans du pont ». C'est un Complément d'Objet Direct (COD) du verbe d'action dessiner.",
+  "trap": "Vérifie toujours que le verbe n'est pas un verbe d'état avant de répondre COD.",
+  "tags": [
+   "Fonction"
+  ],
+  "legacy": {
+   "id": "FR_13",
+   "day": 4,
+   "type": "Fonction",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "cod",
+   "complément d'objet direct",
+   "complement d'objet direct"
+  ]
+ },
+ {
+  "id": "5e.fr-14",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Dans « Cette voûte de pierre paraît très ancienne », quelle est la fonction du groupe adjectival « très ancienne » ?",
+  "answer": "attribut du sujet",
+  "solution": "« Paraître » est un verbe d'état. Le groupe « très ancienne » caractérise le sujet « Cette voûte de pierre » : c'est un attribut du sujet.",
+  "trap": "Ne jamais appeler COD le groupe qui suit un verbe d'état (être, paraître, sembler, devenir, rester).",
+  "tags": [
+   "Fonction"
+  ],
+  "legacy": {
+   "id": "FR_14",
+   "day": 4,
+   "type": "Fonction",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "attribut du sujet",
+   "attribut"
+  ]
+ },
+ {
+  "id": "5e.fr-15",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 7,
+  "prompt": "Dans « Le guide parle souvent de ses expéditions », quelle est la fonction de « de ses expéditions » ? (COD ou COI)",
+  "answer": "COI",
+  "solution": "Le guide parle de quoi ? → « de ses expéditions ». Le groupe est introduit par la préposition « de » : c'est un COI.",
+  "trap": "Ne confonds pas COI (complète un verbe : parler de...) et complément du nom (complète un nom).",
+  "tags": [
+   "Fonction"
+  ],
+  "legacy": {
+   "id": "FR_15",
+   "day": 4,
+   "type": "Fonction",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "coi",
+   "complément d'objet indirect",
+   "complement d'objet indirect"
+  ]
+ },
+ {
+  "id": "5e.fr-16",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Dans « Les touristes leur posent des questions », quelle est la fonction du pronom « leur » ? (COD ou COI)",
+  "answer": "COI",
+  "solution": "Les touristes posent des questions à qui ? → « à eux » (« leur »). Le pronom « leur » est donc COI (ou COS).",
+  "trap": "Devant un verbe, « leur » est un pronom personnel COI (invariable, ne prend jamais de -s !).",
+  "tags": [
+   "Analyse"
+  ],
+  "legacy": {
+   "id": "FR_16",
+   "day": 4,
+   "type": "Analyse",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "coi",
+   "complément d'objet indirect",
+   "cos"
+  ]
+ },
+ {
+  "id": "5e.fr-17",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Accorde correctement l’adjectif entre parenthèses : « Des eaux (clair) et (limpide) » (écris uniquement les deux adjectifs accordés séparés par « et »).",
+  "answer": "claires et limpides",
+  "solution": "« Eau » est un nom féminin. Au pluriel (« Des eaux »), on accorde au féminin pluriel : claires et limpides.",
+  "trap": "Attention au genre du nom « eau » (féminin : une eau claire).",
+  "tags": [
+   "Orthographe"
+  ],
+  "legacy": {
+   "id": "FR_17",
+   "day": 5,
+   "type": "Orthographe",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "claires et limpides"
+  ]
+ },
+ {
+  "id": "5e.fr-18",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Conjugue le verbe entre parenthèses au présent : « Une foule de curieux (observer) le départ du navire. »",
+  "answer": "observe",
+  "solution": "Le noyau du groupe nominal sujet est « Une foule » (3e personne du singulier) → observe.",
+  "trap": "Ne pas accorder avec « curieux » qui n'est que le complément du nom « foule ».",
+  "tags": [
+   "Accord SV"
+  ],
+  "legacy": {
+   "id": "FR_18",
+   "day": 5,
+   "type": "Accord SV",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "observe"
+  ]
+ },
+ {
+  "id": "5e.fr-19",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 7,
+  "prompt": "Conjugue le verbe entre parenthèses à l’imparfait : « Les voyageurs les (écouter) avec attention. »",
+  "answer": "écoutaient",
+  "solution": "Qui est-ce qui écoutaient ? Ce sont « Les voyageurs » (3e personne du pluriel) → écoutaient.",
+  "trap": "Le pronom « les » est COD placé devant le verbe, mais le sujet reste « Les voyageurs ».",
+  "tags": [
+   "Accord SV"
+  ],
+  "legacy": {
+   "id": "FR_19",
+   "day": 5,
+   "type": "Accord SV",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "écoutaient",
+   "ecoutaient"
+  ]
+ },
+ {
+  "id": "5e.fr-20",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Complète avec la bonne forme de « leur » ou « leurs » : « Les guides ont donné ___ conseils aux randonneurs, puis ils ___ ont souhaité bonne route. » (Écris les deux mots séparés par un espace).",
+  "answer": "leurs leur",
+  "solution": "Premier : déterminant possessif devant le nom pluriel « conseils » → leurs. Second : pronom personnel devant le verbe « ont souhaité » (invariable) → leur.",
+  "trap": "Devant un verbe, « leur » signifie « à eux » et ne prend JAMAIS de -s.",
+  "tags": [
+   "Orthographe"
+  ],
+  "legacy": {
+   "id": "FR_20",
+   "day": 5,
+   "type": "Orthographe",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "leurs leur",
+   "leurs, leur"
+  ]
+ },
+ {
+  "id": "5e.fr-21",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Quel préfixe ajoute-t-on à l’adjectif « lisible » pour former son antonyme (contraire) ?",
+  "answer": "il-",
+  "solution": "Devant un mot commençant par la lettre l, le préfixe privatif in- s'assimile en il- : illisible (avec deux l).",
+  "trap": "Pense à doubler le l dans illisible, illégal, illettré.",
+  "tags": [
+   "Vocabulaire"
+  ],
+  "legacy": {
+   "id": "FR_21",
+   "day": 6,
+   "type": "Vocabulaire",
+   "comp": "FR_C4"
+  },
+  "accept": [
+   "il",
+   "il-",
+   "illisible"
+  ]
+ },
+ {
+  "id": "5e.fr-22",
+  "skill": "5e.fr.ecriture-et-oral",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Dans un dialogue de récit, quel signe de ponctuation place-t-on au début d’une nouvelle ligne pour indiquer qu’un personnage change de prise de parole ?",
+  "answer": "tiret",
+  "solution": "Le tiret (—) marque le changement d'interlocuteur à l'intérieur d'un dialogue.",
+  "trap": "Les guillemets encadrent l'ensemble du dialogue, mais ce sont les tirets qui marquent chaque changement de personnage.",
+  "tags": [
+   "Oral / Ponctuation"
+  ],
+  "legacy": {
+   "id": "FR_22",
+   "day": 6,
+   "type": "Oral / Ponctuation",
+   "comp": "FR_C5"
+  },
+  "accept": [
+   "tiret",
+   "un tiret",
+   "le tiret",
+   "-"
+  ]
+ },
+ {
+  "id": "5e.fr-23",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 7,
+  "prompt": "Dans « Robinson partagea son dernier pain avec Vendredi et lui sourit fraternellement », quel questionnement du programme de 5e est illustré : « nature » ou « autrui » ?",
+  "answer": "autrui",
+  "solution": "Le geste de partage et de fraternité entre Robinson et Vendredi illustre le questionnement « Avec autrui : familles, amis, réseaux ».",
+  "trap": "Bien repérer le thème de la relation à l'autre.",
+  "tags": [
+   "Lecture"
+  ],
+  "legacy": {
+   "id": "FR_23",
+   "day": 6,
+   "type": "Lecture",
+   "comp": "FR_C4"
+  },
+  "accept": [
+   "autrui",
+   "avec autrui",
+   "familles, amis, réseaux"
+  ]
+ },
+ {
+  "id": "5e.fr-24",
+  "skill": "5e.fr.ecriture-et-oral",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Réécris au pluriel : « Le cheval traverse le torrent glacial. »",
+  "answer": "Les chevaux traversent les torrents glaciaux.",
+  "solution": "Cheval → chevaux ; traverse → traversent ; torrent → torrents ; glacial → glaciaux (exception des adjectifs en -al).",
+  "trap": "Attention au pluriel de l'adjectif « glacial » qui fait « glaciaux » au masculin pluriel (contrairement à fatal, naval, bancal).",
+  "tags": [
+   "Réécriture"
+  ],
+  "legacy": {
+   "id": "FR_24",
+   "day": 6,
+   "type": "Réécriture",
+   "comp": "FR_C5"
+  },
+  "accept": [
+   "les chevaux traversent les torrents glaciaux",
+   "les chevaux traversent les torrents glaciaux."
+  ]
+ },
+ {
+  "id": "5e.fr-25",
+  "skill": "5e.fr.classes-grammaticales",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "[Éval J7] Quelle est la classe grammaticale du mot « courageusement » ?",
+  "answer": "adverbe",
+  "solution": "« Courageusement » est un adverbe de manière (invariable).",
+  "trap": "Ne pas confondre avec l'adjectif « courageux ».",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "FR_25",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "FR_C1"
+  },
+  "accept": [
+   "adverbe",
+   "un adverbe"
+  ]
+ },
+ {
+  "id": "5e.fr-26",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "[Éval J7] Conjugue le verbe « apercevoir » à la 3e personne du singulier (elle) au passé simple.",
+  "answer": "aperçut",
+  "solution": "Apercevoir se conjugue comme recevoir au passé simple (-çus, -çus, -çut, -çûmes, -çûtes, -çurent) : elle aperçut (avec une cédille sous le c devant u !).",
+  "trap": "Oublier la cédille devant la voyelle u changerait le son [s] en [k].",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "FR_26",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "aperçut",
+   "elle aperçut"
+  ]
+ },
+ {
+  "id": "5e.fr-27",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "[Éval J7] Dans « La forêt tropicale demeure mystérieuse », quelle est la fonction de l’adjectif « mystérieuse » ?",
+  "answer": "attribut du sujet",
+  "solution": "« Demeurer » est un verbe d'état : « mystérieuse » est donc attribut du sujet « La forêt tropicale ».",
+  "trap": "Retiens la liste complète des verbes d'état : être, paraître, sembler, devenir, rester, demeurer, avoir l'air.",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "FR_27",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "attribut du sujet",
+   "attribut"
+  ]
+ },
+ {
+  "id": "5e.fr-28",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "[Éval J7] Conjugue au présent : « Au loin (briller) les lumières de Johannesburg. »",
+  "answer": "brillent",
+  "solution": "Sujet inversé : « les lumières de Johannesburg » (3e personne du pluriel) → brillent.",
+  "trap": "Toujours poser la question « Qu'est-ce qui brille au loin ? ».",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "FR_28",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "brillent"
+  ]
+ },
+ {
+  "id": "5e.fr-29",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "[Éval J7] Dans « Tandis que la brume enveloppait la vallée, un cri retentit », quel verbe exprime l’action de premier plan ?",
+  "answer": "retentit",
+  "solution": "« Retentit » (au passé simple) exprime l'événement soudain de premier plan, alors que « enveloppait » (à l'imparfait) décrit l'arrière-plan.",
+  "trap": "Bien associer passé simple = premier plan.",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "FR_29",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "FR_C4"
+  },
+  "accept": [
+   "retentit"
+  ]
+ },
+ {
+  "id": "5e.fr-30",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Dans « Dès le lever du soleil, la caravane quitte le campement », quelle est la fonction précise du groupe « Dès le lever du soleil » ? (CCT, CCL ou CCM)",
+  "answer": "CCT",
+  "solution": "Ce groupe répond à la question « Quand ? », il est déplaçable et supprimable : c'est un Complément Circonstanciel de Temps (CCT).",
+  "trap": "Ne confonds pas CCT (Quand ?) et CCL (Où ?).",
+  "tags": [
+   "Fonction CC"
+  ],
+  "legacy": {
+   "id": "FR_30",
+   "day": 8,
+   "type": "Fonction CC",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "cct",
+   "complément circonstanciel de temps",
+   "complement circonstanciel de temps"
+  ]
+ },
+ {
+  "id": "5e.fr-31",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Dans « Le marin répare sa voile avec une grosse aiguille », le groupe « avec une grosse aiguille » est-il un CC de manière ou un CC de moyen ?",
+  "answer": "CC de moyen",
+  "solution": "Il répond à la question « Avec quoi / au moyen de quel objet ? » : c'est un CC de moyen (l'aiguille est un instrument concret).",
+  "trap": "« Avec courage » est un CC de manière (abstrait), mais « avec une aiguille / avec un marteau » est un CC de moyen.",
+  "tags": [
+   "Fonction CC"
+  ],
+  "legacy": {
+   "id": "FR_31",
+   "day": 8,
+   "type": "Fonction CC",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "cc de moyen",
+   "moyen",
+   "complément circonstanciel de moyen",
+   "complement circonstanciel de moyen"
+  ]
+ },
+ {
+  "id": "5e.fr-32",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 7,
+  "prompt": "Dans « Les explorateurs tremblaient de froid », quelle circonstance exprime le groupe « de froid » : lieu, temps ou cause ?",
+  "answer": "cause",
+  "solution": "Ils tremblaient « à cause du froid / pourquoi ? » : c'est un complément circonstanciel de cause.",
+  "trap": "Toujours interroger le sens du groupe par rapport au verbe.",
+  "tags": [
+   "Fonction CC"
+  ],
+  "legacy": {
+   "id": "FR_32",
+   "day": 8,
+   "type": "Fonction CC",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "cause",
+   "cc de cause",
+   "complément circonstanciel de cause"
+  ]
+ },
+ {
+  "id": "5e.fr-33",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Dans « Marco Polo se rendit en Asie », peut-on supprimer « en Asie » sans rendre la phrase incorrecte ou changer complètement le sens du verbe « se rendre » ? (oui ou non)",
+  "answer": "non",
+  "solution": "Avec un verbe de mouvement comme « aller » ou « se rendre », le complément de lieu est essentiel à la construction du verbe : on ne peut pas le supprimer.",
+  "trap": "Tous les compléments indiquant un lieu ne sont pas supprimables !",
+  "tags": [
+   "Distinction"
+  ],
+  "legacy": {
+   "id": "FR_33",
+   "day": 8,
+   "type": "Distinction",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "non"
+  ]
+ },
+ {
+  "id": "5e.fr-34",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Combien y a-t-il de propositions dans la phrase : « Le vent souffle, les vagues grossissent et le navire tangue » ? (Réponds par un chiffre)",
+  "answer": "3",
+  "solution": "Il y a 3 verbes conjugués (souffle, grossissent, tangue), donc il y a 3 propositions.",
+  "trap": "Règle d'or : 1 verbe conjugué = 1 proposition.",
+  "tags": [
+   "Phrase complexe"
+  ],
+  "legacy": {
+   "id": "FR_34",
+   "day": 9,
+   "type": "Phrase complexe",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "3",
+   "trois"
+  ]
+ },
+ {
+  "id": "5e.fr-35",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Dans « L’orage éclate : les randonneurs s’abritent sous la tente », les deux propositions sont-elles « juxtaposées », « coordonnées » ou « subordonnées » ?",
+  "answer": "juxtaposées",
+  "solution": "Les deux propositions sont séparées par un signe de ponctuation (les deux-points « : ») sans mot de liaison : elles sont juxtaposées.",
+  "trap": "La virgule, le point-virgule et les deux-points marquent la juxtaposition.",
+  "tags": [
+   "Reliage"
+  ],
+  "legacy": {
+   "id": "FR_35",
+   "day": 9,
+   "type": "Reliage",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "juxtaposées",
+   "juxtaposees",
+   "juxtaposition"
+  ]
+ },
+ {
+  "id": "5e.fr-36",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 7,
+  "prompt": "Dans « Le navigateur consulte sa boussole car le brouillard cache la côte », quelle est la classe grammaticale du mot « car » ?",
+  "answer": "conjonction de coordination",
+  "solution": "« Car » fait partie de la liste « mais, ou, et, donc, or, ni, car » : c'est une conjonction de coordination.",
+  "trap": "Ne confonds pas « car » (conjonction de coordination) et « parce que » (locution conjonctive de subordination).",
+  "tags": [
+   "Reliage"
+  ],
+  "legacy": {
+   "id": "FR_36",
+   "day": 9,
+   "type": "Reliage",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "conjonction de coordination",
+   "conjonction"
+  ]
+ },
+ {
+  "id": "5e.fr-37",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Dans « Le guide qui connaît la montagne ouvre la marche », recopie exactement la proposition subordonnée relative.",
+  "answer": "qui connaît la montagne",
+  "solution": "La proposition subordonnée relative est introduite par le pronom relatif « qui » et complète le nom antécédent « Le guide » : « qui connaît la montagne ».",
+  "trap": "Ne prends pas le verbe « ouvre » qui est le verbe de la proposition principale (« Le guide ouvre la marche »).",
+  "tags": [
+   "Subordination"
+  ],
+  "legacy": {
+   "id": "FR_37",
+   "day": 9,
+   "type": "Subordination",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "qui connaît la montagne",
+   "qui connait la montagne"
+  ]
+ },
+ {
+  "id": "5e.fr-38",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Dans « Ce navigateur a dévoré tous les récits d’exploration de la bibliothèque », le verbe « a dévoré » est-il employé au sens « propre » ou au sens « figuré » ?",
+  "answer": "figuré",
+  "solution": "On ne mange pas réellement des livres : « dévorer un livre » signifie le lire avec passion, c'est le sens figuré.",
+  "trap": "Le sens propre est le sens premier, concret (« Le lion dévore sa proie »).",
+  "tags": [
+   "Lexique"
+  ],
+  "legacy": {
+   "id": "FR_38",
+   "day": 10,
+   "type": "Lexique",
+   "comp": "FR_C4"
+  },
+  "accept": [
+   "figuré",
+   "figure",
+   "sens figuré"
+  ]
+ },
+ {
+  "id": "5e.fr-39",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Quelle figure de style reconnais-tu dans : « La cascade bondissait telle un ruban d’argent » ? (comparaison ou métaphore)",
+  "answer": "comparaison",
+  "solution": "Le rapprochement entre « la cascade » et « un ruban d'argent » utilise l'outil comparatif « telle » : c'est une comparaison.",
+  "trap": "Repère bien les outils comparatifs : comme, tel, semblable à, pareil à, ressembler à.",
+  "tags": [
+   "Figures de style"
+  ],
+  "legacy": {
+   "id": "FR_39",
+   "day": 10,
+   "type": "Figures de style",
+   "comp": "FR_C4"
+  },
+  "accept": [
+   "comparaison",
+   "une comparaison"
+  ]
+ },
+ {
+  "id": "5e.fr-40",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 7,
+  "prompt": "Quelle figure de style reconnais-tu dans : « Une forêt de mâts remplissait le port » ? (comparaison ou métaphore)",
+  "answer": "métaphore",
+  "solution": "Les mâts nombreux des bateaux sont rapprochés d'une « forêt » directement, sans aucun outil de comparaison : c'est une métaphore.",
+  "trap": "Absence d'outil de comparaison = métaphore.",
+  "tags": [
+   "Figures de style"
+  ],
+  "legacy": {
+   "id": "FR_40",
+   "day": 10,
+   "type": "Figures de style",
+   "comp": "FR_C4"
+  },
+  "accept": [
+   "métaphore",
+   "metaphore",
+   "une métaphore"
+  ]
+ },
+ {
+  "id": "5e.fr-41",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Les mots « dune, oasis, aridité, mirage, sable, erg » forment le champ lexical de quel milieu naturel ?",
+  "answer": "désert",
+  "solution": "Tous ces noms se rapportent au thème du désert : ils constituent le champ lexical du désert.",
+  "trap": "Ne confonds pas champ lexical (mots d'un même thème) et famille de mots (mots partageant le même radical).",
+  "tags": [
+   "Lexique"
+  ],
+  "legacy": {
+   "id": "FR_41",
+   "day": 10,
+   "type": "Lexique",
+   "comp": "FR_C4"
+  },
+  "accept": [
+   "désert",
+   "le désert",
+   "desert",
+   "du désert"
+  ]
+ },
+ {
+  "id": "5e.fr-42",
+  "skill": "5e.fr.ecriture-et-oral",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Comment appelle-t-on l’étape du schéma narratif qui vient bouleverser le calme de la situation initiale (souvent introduite par « Soudain » ou « Un jour ») ?",
+  "answer": "élément perturbateur",
+  "solution": "C'est l'élément perturbateur (ou déclencheur) qui lance l'action et les péripéties.",
+  "trap": "Ne pas confondre avec le dénouement (qui résout le problème à la fin).",
+  "tags": [
+   "Récit"
+  ],
+  "legacy": {
+   "id": "FR_42",
+   "day": 11,
+   "type": "Récit",
+   "comp": "FR_C5"
+  },
+  "accept": [
+   "élément perturbateur",
+   "element perturbateur",
+   "l'élément perturbateur",
+   "élément déclencheur"
+  ]
+ },
+ {
+  "id": "5e.fr-43",
+  "skill": "5e.fr.ecriture-et-oral",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Dans « Thabo observa le léopard. Le félin se cachait dans les branches », quel procédé est utilisé avec « Le félin » pour éviter de répéter « le léopard » : « pronom » ou « substitut lexical » ?",
+  "answer": "substitut lexical",
+  "solution": "Remplacer un nom par un synonyme ou un terme générique (« Le félin ») est une reprise nominale / un substitut lexical.",
+  "trap": "Un substitut pronominal utiliserait un pronom (« Il se cachait »).",
+  "tags": [
+   "Cohérence"
+  ],
+  "legacy": {
+   "id": "FR_43",
+   "day": 11,
+   "type": "Cohérence",
+   "comp": "FR_C5"
+  },
+  "accept": [
+   "substitut lexical",
+   "reprise nominale",
+   "reprise lexicale"
+  ]
+ },
+ {
+  "id": "5e.fr-44",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 7,
+  "prompt": "Conjugue le verbe « lancer » à la 1re personne du pluriel (nous) à l’imparfait.",
+  "answer": "lancions",
+  "solution": "Devant la voyelle i, la lettre c se prononce déjà [s] : on n'ajoute PAS de cédille → nous lancions.",
+  "trap": "Piège classique : mettre une cédille devant i ou e (la cédille ne se met que devant a, o, u : il lançait, nous lançons).",
+  "tags": [
+   "Orthographe"
+  ],
+  "legacy": {
+   "id": "FR_44",
+   "day": 11,
+   "type": "Orthographe",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "lancions",
+   "nous lancions"
+  ]
+ },
+ {
+  "id": "5e.fr-45",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Conjugue le verbe « plonger » à la 3e personne du singulier (il) au passé simple.",
+  "answer": "plongea",
+  "solution": "Devant la terminaison -a du passé simple, il faut ajouter un e après le g pour conserver le son [ʒ] : il plongea.",
+  "trap": "Écrire « il plonga » se prononcerait [plõga].",
+  "tags": [
+   "Orthographe"
+  ],
+  "legacy": {
+   "id": "FR_45",
+   "day": 11,
+   "type": "Orthographe",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "plongea",
+   "il plongea"
+  ]
+ },
+ {
+  "id": "5e.fr-46",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Complète par « a » ou « à » : « Le voyageur ___ dressé sa tente ___ l’abri du vent. » (Écris les deux mots séparés par un espace).",
+  "answer": "a à",
+  "solution": "Premier : auxiliaire avoir (« avait dressé ») → a sans accent. Second : préposition → à avec accent grave.",
+  "trap": "Fais toujours le test de remplacement par « avait ».",
+  "tags": [
+   "Homophones"
+  ],
+  "legacy": {
+   "id": "FR_46",
+   "day": 12,
+   "type": "Homophones",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "a à",
+   "a, à"
+  ]
+ },
+ {
+  "id": "5e.fr-47",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Complète par « ce » ou « se » : « ___ matin, le soleil ___ lève derrière les collines. » (Écris les deux mots séparés par un espace).",
+  "answer": "Ce se",
+  "solution": "Devant le nom « matin », c'est le déterminant démonstratif « Ce ». Devant le verbe pronominal « se lève », c'est le pronom réfléchi « se ».",
+  "trap": "Devant un verbe, c'est toujours « se » (ou « s' »).",
+  "tags": [
+   "Homophones"
+  ],
+  "legacy": {
+   "id": "FR_47",
+   "day": 12,
+   "type": "Homophones",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "ce se",
+   "Ce, se"
+  ]
+ },
+ {
+  "id": "5e.fr-48",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 7,
+  "prompt": "Complète la terminaison du verbe : « Les marins ont hiss___ la grand-voile pour profit___ du vent. » (Écris les deux verbes complets séparés par un espace).",
+  "answer": "hissé profiter",
+  "solution": "« ont mordu » → participe passé « hissé » ; « pour mordre » (après une préposition) → infinitif « profiter ».",
+  "trap": "Après une préposition (à, de, pour, sans, par), le verbe qui suit est TOUJOURS à l'infinitif !",
+  "tags": [
+   "Terminaisons [é]"
+  ],
+  "legacy": {
+   "id": "FR_48",
+   "day": 12,
+   "type": "Terminaisons [é]",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "hissé profiter"
+  ]
+ },
+ {
+  "id": "5e.fr-49",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Corrige le mot mal orthographié dans cette phrase : « Les chevals galopaient librement dans la plaine. » (Écris uniquement le mot corrigé).",
+  "answer": "chevaux",
+  "solution": "Les noms en -al font leur pluriel en -aux (sauf bal, carnaval, chacal, festival, récital, régal) : des chevaux.",
+  "trap": "Bien mémoriser la règle des noms en -al → -aux.",
+  "tags": [
+   "Chasse aux fautes"
+  ],
+  "legacy": {
+   "id": "FR_49",
+   "day": 12,
+   "type": "Chasse aux fautes",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "chevaux",
+   "les chevaux"
+  ]
+ },
+ {
+  "id": "5e.fr-50",
+  "skill": "5e.fr.classes-grammaticales",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "Dans « Nous avons admiré ces magnifiques paysages », quelle est la classe grammaticale de « magnifiques » ?",
+  "answer": "adjectif qualificatif",
+  "solution": "« Magnifiques » s'accorde avec le nom « paysages » qu'il qualifie : c'est un adjectif qualificatif.",
+  "trap": "Ne confonds pas sa nature (adjectif qualificatif) et sa fonction (épithète du nom paysages).",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "FR_50",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "FR_C1"
+  },
+  "accept": [
+   "adjectif qualificatif",
+   "adjectif"
+  ]
+ },
+ {
+  "id": "5e.fr-51",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Dans « L’exploratrice raconte son voyage aux élèves », quelle est la fonction de « son voyage » ? (COD ou COI)",
+  "answer": "COD",
+  "solution": "Elle raconte quoi ? → « son voyage » (COD). « aux élèves » (à qui ?) est le COI / COS.",
+  "trap": "Poser la question « quoi ? » après un verbe d'action donne le COD.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "FR_51",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "cod",
+   "complément d'objet direct"
+  ]
+ },
+ {
+  "id": "5e.fr-52",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Conjugue le verbe « pouvoir » à la 3e personne du singulier (il) au passé simple.",
+  "answer": "put",
+  "solution": "Le verbe « pouvoir » a un passé simple en -us, -us, -ut, -ûmes, -ûtes, -urent : il put.",
+  "trap": "Pas d'accent circonflexe à la 3e personne du singulier du passé simple de l'indicatif (il put, il sut, il dut).",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "FR_52",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "put",
+   "il put"
+  ]
+ },
+ {
+  "id": "5e.fr-53",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "Conjugue le verbe « voir » à la 3e personne du pluriel (elles) au passé simple.",
+  "answer": "virent",
+  "solution": "Le verbe « voir » fait au passé simple : je vis, tu vis, il vit, nous vîmes, vous vîtes, elles virent.",
+  "trap": "Ne pas confondre « elles virent » (voir) et « elles vinrent » (venir).",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "FR_53",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "virent",
+   "elles virent"
+  ]
+ },
+ {
+  "id": "5e.fr-54",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "Dans « Les étoiles veillaient sur les voyageurs endormis », attribuer une action humaine (« veillaient ») aux étoiles est une figure de style appelée une ... ?",
+  "answer": "personnification",
+  "solution": "Attribuer des comportements ou des sentiments humains à un élément de la nature ou à un objet est une personnification (ou métaphore humanisante).",
+  "trap": "Repère le radical « personne » dans personnification.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "FR_54",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "FR_C4"
+  },
+  "accept": [
+   "personnification",
+   "une personnification",
+   "métaphore"
+  ]
+ },
+ {
+  "id": "5e.fr-55",
+  "skill": "5e.fr.classes-grammaticales",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "[Contrôle J14] Dans « Ils marchèrent longtemps sans parler », quelle est la classe grammaticale du mot « sans » ?",
+  "answer": "préposition",
+  "solution": "« Sans » est une préposition introduisant ici l'infinitif « parler ».",
+  "trap": "« Longtemps » est un adverbe, mais « sans » est une préposition.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "FR_55",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "FR_C1"
+  },
+  "accept": [
+   "préposition",
+   "preposition",
+   "une préposition"
+  ]
+ },
+ {
+  "id": "5e.fr-56",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "[Contrôle J14] Dans « Après trois heures de marche, les randonneurs semblaient épuisés », quelle est la fonction de « épuisés » ?",
+  "answer": "attribut du sujet",
+  "solution": "« Sembler » est un verbe d'état : l'adjectif « épuisés » est donc attribut du sujet « les randonneurs ».",
+  "trap": "Toujours vérifier la nature du verbe (verbe d'état → attribut du sujet).",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "FR_56",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "attribut du sujet",
+   "attribut"
+  ]
+ },
+ {
+  "id": "5e.fr-57",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "[Contrôle J14] Conjugue le verbe « commencer » à la 3e personne du singulier (il) au passé simple.",
+  "answer": "commença",
+  "solution": "Devant la terminaison -a du passé simple, le verbe en -cer prend une cédille pour garder le son [s] : il commença.",
+  "trap": "Ne jamais oublier la cédille sous le c devant a, o, u.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "FR_57",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "commença",
+   "il commença"
+  ]
+ },
+ {
+  "id": "5e.fr-58",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "[Contrôle J14] Dans « Près de la cascade, l’air frais revigore les marcheurs », quelle est la fonction du groupe « Près de la cascade » ? (CCT, CCL ou COD)",
+  "answer": "CCL",
+  "solution": "Il répond à la question « Où ? », est déplaçable et supprimable : c'est un Complément Circonstanciel de Lieu (CCL).",
+  "trap": "Bien distinguer le CCL en tête de phrase du sujet (« l'air frais »).",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "FR_58",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "FR_C2"
+  },
+  "accept": [
+   "ccl",
+   "complément circonstanciel de lieu",
+   "complement circonstanciel de lieu"
+  ]
+ },
+ {
+  "id": "5e.fr-59",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "[Contrôle J14] Accorde correctement le verbe au présent : « C’est moi qui (porter) la boussole aujourd’hui. »",
+  "answer": "porte",
+  "solution": "Le pronom relatif « qui » a pour antécédent « moi » (1re personne du singulier) → qui porte.",
+  "trap": "Avec « C'est moi qui... », on accorde à la 1re personne du singulier (je porte).",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "FR_59",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "FR_C3"
+  },
+  "accept": [
+   "porte"
+  ]
+ },
+ {
+  "id": "5e.fr-60",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "[Contrôle J14] Dans « Le fleuve rugissait comme un lion en colère », quelle figure de style met en valeur la violence de la nature ?",
+  "answer": "comparaison",
+  "solution": "Le fleuve est comparé à « un lion en colère » grâce à l'outil comparatif « comme » : c'est une comparaison.",
+  "trap": "Présence de « comme » = comparaison.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "FR_60",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "FR_C4"
+  },
+  "accept": [
+   "comparaison",
+   "une comparaison"
+  ]
+ },
+ {
+  "id": "5e.ma-01",
+  "skill": "5e.ma.priorites-operatoires",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Calcule en respectant les priorités opératoires : A = 18 - 3 × 4.",
+  "answer": "6",
+  "solution": "La multiplication est prioritaire : 3 × 4 = 12, puis A = 18 - 12 = 6.",
+  "trap": "Erreur classique : calculer 18 - 3 = 15 puis 15 × 4 = 60 (faux !).",
+  "tags": [
+   "Calcul"
+  ],
+  "legacy": {
+   "id": "MA_01",
+   "day": 1,
+   "type": "Calcul",
+   "comp": "MA_C1"
+  },
+  "accept": [
+   "6"
+  ]
+ },
+ {
+  "id": "5e.ma-02",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Quel est le plus petit des deux nombres relatifs suivants : -7 ou -2 ?",
+  "answer": "-7",
+  "solution": "Parmi deux nombres négatifs, le plus petit est celui qui a la plus grande distance à zéro : -7 < -2.",
+  "trap": "Ne pas se laisser piéger par 7 > 2 : sur la droite graduée, -7 est situé à gauche de -2.",
+  "tags": [
+   "Relatifs"
+  ],
+  "legacy": {
+   "id": "MA_02",
+   "day": 1,
+   "type": "Relatifs",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "-7"
+  ]
+ },
+ {
+  "id": "5e.ma-03",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Simplifie au maximum la fraction 15/20 (écris sous la forme a/b).",
+  "answer": "3/4",
+  "solution": "15 et 20 sont tous deux divisibles par 5 : (15 ÷ 5) / (20 ÷ 5) = 3/4.",
+  "trap": "Diviser numérateur et dénominateur par le même diviseur commun (ici 5).",
+  "tags": [
+   "Fractions"
+  ],
+  "legacy": {
+   "id": "MA_03",
+   "day": 1,
+   "type": "Fractions",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "3/4"
+  ]
+ },
+ {
+  "id": "5e.ma-04",
+  "skill": "5e.ma.triangles",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "Dans un triangle ABC, on sait que Â = 40° et B̂ = 80°. Quelle est la mesure (en degrés) de l’angle Ĉ ? (Écris uniquement le nombre).",
+  "answer": "60",
+  "solution": "La somme des angles d'un triangle vaut 180° : Ĉ = 180° - (40° + 80°) = 180° - 120° = 60°.",
+  "trap": "Toujours soustraire de 180°.",
+  "tags": [
+   "Géométrie"
+  ],
+  "legacy": {
+   "id": "MA_04",
+   "day": 1,
+   "type": "Géométrie",
+   "comp": "MA_C5"
+  },
+  "accept": [
+   "60",
+   "60°"
+  ]
+ },
+ {
+  "id": "5e.ma-05",
+  "skill": "5e.ma.priorites-operatoires",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Calcule : B = 30 - 12 + 5.",
+  "answer": "23",
+  "solution": "Quand il n'y a que des additions et des soustractions, on calcule de gauche à droite : 30 - 12 = 18, puis 18 + 5 = 23.",
+  "trap": "Piège très fréquent : faire 12 + 5 = 17 puis 30 - 17 = 13 (faux !).",
+  "tags": [
+   "Priorités"
+  ],
+  "legacy": {
+   "id": "MA_05",
+   "day": 2,
+   "type": "Priorités",
+   "comp": "MA_C1"
+  },
+  "accept": [
+   "23"
+  ]
+ },
+ {
+  "id": "5e.ma-06",
+  "skill": "5e.ma.priorites-operatoires",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Calcule : C = 50 - (8 + 2 × 6).",
+  "answer": "30",
+  "solution": "Dans la parenthèse, la multiplication est prioritaire : 2 × 6 = 12, puis 8 + 12 = 20, et enfin C = 50 - 20 = 30.",
+  "trap": "Même à l'intérieur d'une parenthèse, la multiplication reste prioritaire sur l'addition !",
+  "tags": [
+   "Priorités"
+  ],
+  "legacy": {
+   "id": "MA_06",
+   "day": 2,
+   "type": "Priorités",
+   "comp": "MA_C1"
+  },
+  "accept": [
+   "30"
+  ]
+ },
+ {
+  "id": "5e.ma-07",
+  "skill": "5e.ma.priorites-operatoires",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Calcule le quotient : D = (24 + 16) / (13 - 5).",
+  "answer": "5",
+  "solution": "Le trait de fraction joue le rôle de parenthèses : Numérateur = 24 + 16 = 40 ; Dénominateur = 13 - 5 = 8 ; D = 40 ÷ 8 = 5.",
+  "trap": "Calculer séparément le numérateur entier et le dénominateur entier avant de diviser.",
+  "tags": [
+   "Priorités"
+  ],
+  "legacy": {
+   "id": "MA_07",
+   "day": 2,
+   "type": "Priorités",
+   "comp": "MA_C1"
+  },
+  "accept": [
+   "5"
+  ]
+ },
+ {
+  "id": "5e.ma-08",
+  "skill": "5e.ma.priorites-operatoires",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Thabo achète 3 cahiers à 25 Rands l’unité et 2 stylos à 10 Rands l’unité. Il paie avec un billet de 200 Rands. Combien lui rend-on (en Rands) ?",
+  "answer": "105",
+  "solution": "Expression : 200 - (3 × 25 + 2 × 10) = 200 - (75 + 20) = 200 - 95 = 105 Rands.",
+  "trap": "Bien regrouper le total des achats entre parenthèses avant de soustraire de 200.",
+  "tags": [
+   "Problème"
+  ],
+  "legacy": {
+   "id": "MA_08",
+   "day": 2,
+   "type": "Problème",
+   "comp": "MA_C1"
+  },
+  "accept": [
+   "105",
+   "105 rands"
+  ]
+ },
+ {
+  "id": "5e.ma-09",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Quel est l’opposé du nombre relatif -14,5 ?",
+  "answer": "14,5",
+  "solution": "Deux nombres opposés ont la même distance à zéro mais des signes contraires : l'opposé de -14,5 est +14,5 (ou 14,5).",
+  "trap": "La distance à zéro est toujours positive, et l'opposé change le signe.",
+  "tags": [
+   "Relatifs"
+  ],
+  "legacy": {
+   "id": "MA_09",
+   "day": 3,
+   "type": "Relatifs",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "14,5",
+   "+14,5",
+   "14.5",
+   "+14.5"
+  ]
+ },
+ {
+  "id": "5e.ma-10",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Compare les nombres -4,8 et -4,25 en répondant uniquement par le symbole < ou > (dans l’ordre : -4,8 ___ -4,25).",
+  "answer": "<",
+  "solution": "4,8 > 4,25 donc pour les nombres négatifs l'ordre est inversé : -4,8 < -4,25.",
+  "trap": "Ne pas comparer 8 et 25 : 4,8 = 4,80, et comme 4,80 > 4,25, on a -4,80 < -4,25.",
+  "tags": [
+   "Relatifs"
+  ],
+  "legacy": {
+   "id": "MA_10",
+   "day": 3,
+   "type": "Relatifs",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "<"
+  ]
+ },
+ {
+  "id": "5e.ma-11",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Sur une droite graduée, le point A a pour abscisse -3 et le point B a pour abscisse +5. Quelle est la distance entre A et B ?",
+  "answer": "8",
+  "solution": "Pour aller de -3 à 0 il y a 3 unités, et de 0 à +5 il y a 5 unités : 3 + 5 = 8 unités.",
+  "trap": "Une distance est toujours un nombre positif !",
+  "tags": [
+   "Droite graduée"
+  ],
+  "legacy": {
+   "id": "MA_11",
+   "day": 3,
+   "type": "Droite graduée",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "8"
+  ]
+ },
+ {
+  "id": "5e.ma-12",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "Quel est l’abscisse du milieu M du segment [AB] si A(-6) et B(+2) ?",
+  "answer": "-2",
+  "solution": "La distance entre -6 et +2 est 8 unités (la moitié est 4). En avançant de 4 unités depuis -6 (ou en reculant de 4 depuis +2), on arrive à -2.",
+  "trap": "On peut aussi calculer la moyenne des abscisses : (-6 + 2) ÷ 2 = -4 ÷ 2 = -2.",
+  "tags": [
+   "Relatifs"
+  ],
+  "legacy": {
+   "id": "MA_12",
+   "day": 3,
+   "type": "Relatifs",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "-2"
+  ]
+ },
+ {
+  "id": "5e.ma-13",
+  "skill": "5e.ma.symetrie-centrale",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Si le point M’ est le symétrique du point M par rapport au point O, que représente le point O pour le segment [MM’] ? (Réponds par un mot : « milieu » ou « extrémité »).",
+  "answer": "milieu",
+  "solution": "Par définition de la symétrie centrale, le centre O est le milieu du segment [MM'].",
+  "trap": "C'est la propriété fondamentale à citer dans toutes les démonstrations de 5e.",
+  "tags": [
+   "Symétrie"
+  ],
+  "legacy": {
+   "id": "MA_13",
+   "day": 4,
+   "type": "Symétrie",
+   "comp": "MA_C4"
+  },
+  "accept": [
+   "milieu",
+   "le milieu"
+  ]
+ },
+ {
+  "id": "5e.ma-14",
+  "skill": "5e.ma.symetrie-centrale",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Le segment [AB] mesure 7,4 cm. Son symétrique par rapport à un point O est le segment [A’B’]. Quelle est la longueur (en cm) du segment [A’B’] ?",
+  "answer": "7,4",
+  "solution": "La symétrie centrale conserve les longueurs : A'B' = AB = 7,4 cm.",
+  "trap": "Ne jamais multiplier ou diviser par 2 : la figure symétrique a exactement les mêmes dimensions !",
+  "tags": [
+   "Symétrie"
+  ],
+  "legacy": {
+   "id": "MA_14",
+   "day": 4,
+   "type": "Symétrie",
+   "comp": "MA_C4"
+  },
+  "accept": [
+   "7,4",
+   "7.4",
+   "7,4 cm"
+  ]
+ },
+ {
+  "id": "5e.ma-15",
+  "skill": "5e.ma.symetrie-centrale",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Soit une droite (d) et un point O n’appartenant pas à (d). La droite (d’) est la symétrique de (d) par rapport à O. Que peut-on dire des droites (d) et (d’) ? (Réponds par : « parallèles » ou « perpendiculaires »).",
+  "answer": "parallèles",
+  "solution": "Propriété du cours : le symétrique d'une droite par rapport à un point est une droite qui lui est parallèle.",
+  "trap": "Retenir cette propriété clé pour prouver que deux droites sont parallèles.",
+  "tags": [
+   "Symétrie"
+  ],
+  "legacy": {
+   "id": "MA_15",
+   "day": 4,
+   "type": "Symétrie",
+   "comp": "MA_C4"
+  },
+  "accept": [
+   "parallèles",
+   "paralleles",
+   "elles sont parallèles"
+  ]
+ },
+ {
+  "id": "5e.ma-16",
+  "skill": "5e.ma.symetrie-centrale",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Un triangle ABC a une aire de 15 cm² et un angle Â de 52°. Son symétrique par rapport à O est A’B’C’. Quelle est la somme de la valeur de l’aire de A’B’C’ (en cm²) et de la mesure de l’angle Â’ (en degrés) ? (Calcul : 15 + 52)",
+  "answer": "67",
+  "solution": "La symétrie centrale conserve les aires (Aire = 15 cm²) et les mesures d'angles (Â' = 52°). On a bien 15 + 52 = 67.",
+  "trap": "Toutes les grandeurs géométriques (longueurs, angles, périmètres, aires) sont conservées.",
+  "tags": [
+   "Symétrie"
+  ],
+  "legacy": {
+   "id": "MA_16",
+   "day": 4,
+   "type": "Symétrie",
+   "comp": "MA_C4"
+  },
+  "accept": [
+   "67"
+  ]
+ },
+ {
+  "id": "5e.ma-17",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Complète l’égalité de fractions : 3/5 = ?/35 (écris uniquement le numérateur manquant).",
+  "answer": "21",
+  "solution": "Pour passer de 5 à 35 au dénominateur, on multiplie par 7 (5 × 7 = 35). On multiplie donc le numérateur par 7 : 3 × 7 = 21.",
+  "trap": "Multiplier le numérateur et le dénominateur par le MÊME nombre.",
+  "tags": [
+   "Fractions"
+  ],
+  "legacy": {
+   "id": "MA_17",
+   "day": 5,
+   "type": "Fractions",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "21"
+  ]
+ },
+ {
+  "id": "5e.ma-18",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Compare les fractions 7/8 et 9/7 sans même les mettre au même dénominateur : laquelle est la plus grande ? (Écris 7/8 ou 9/7).",
+  "answer": "9/7",
+  "solution": "7/8 < 1 (car 7 < 8) alors que 9/7 > 1 (car 9 > 7). Donc 9/7 > 7/8 !",
+  "trap": "Astuce gain de temps : toujours regarder d'abord si l'une des fractions est inférieure à 1 et l'autre supérieure à 1.",
+  "tags": [
+   "Fractions"
+  ],
+  "legacy": {
+   "id": "MA_18",
+   "day": 5,
+   "type": "Fractions",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "9/7"
+  ]
+ },
+ {
+  "id": "5e.ma-19",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Parmi 5/6 et 19/24, quelle est la fraction la plus grande ? (Écris 5/6 ou 19/24).",
+  "answer": "5/6",
+  "solution": "On met 5/6 sur le dénominateur 24 : 5/6 = (5 × 4)/(6 × 4) = 20/24. Or 20/24 > 19/24, donc 5/6 > 19/24.",
+  "trap": "Ne pas croire que 19/24 est plus grand juste parce que 19 et 24 sont de plus grands nombres.",
+  "tags": [
+   "Fractions"
+  ],
+  "legacy": {
+   "id": "MA_19",
+   "day": 5,
+   "type": "Fractions",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "5/6"
+  ]
+ },
+ {
+  "id": "5e.ma-20",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Rend irréductible (simplifie au maximum) la fraction 42/56 (écris sous la forme a/b).",
+  "answer": "3/4",
+  "solution": "42 = 14 × 3 et 56 = 14 × 4 (ou en divisant par 7 puis par 2) : 42/56 = 6/8 = 3/4.",
+  "trap": "Vérifie toujours si la fraction obtenue peut encore être simplifiée (6/8 se simplifie encore par 2).",
+  "tags": [
+   "Fractions"
+  ],
+  "legacy": {
+   "id": "MA_20",
+   "day": 5,
+   "type": "Fractions",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "3/4"
+  ]
+ },
+ {
+  "id": "5e.ma-21",
+  "skill": "5e.ma.priorites-operatoires",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Calcul mental rapide : 7 + 8 × 5 = ?",
+  "answer": "47",
+  "solution": "8 × 5 = 40, puis 7 + 40 = 47.",
+  "trap": "Priorité à la multiplication !",
+  "tags": [
+   "Calcul mental"
+  ],
+  "legacy": {
+   "id": "MA_21",
+   "day": 6,
+   "type": "Calcul mental",
+   "comp": "MA_C1"
+  },
+  "accept": [
+   "47"
+  ]
+ },
+ {
+  "id": "5e.ma-22",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Prendre les 2/3 de 27 Rands, cela représente combien de Rands ?",
+  "answer": "18",
+  "solution": "(2/3) × 27 = (27 ÷ 3) × 2 = 9 × 2 = 18 Rands.",
+  "trap": "Pour prendre une fraction d'une quantité, on divise par le dénominateur puis on multiplie par le numérateur.",
+  "tags": [
+   "Fractions"
+  ],
+  "legacy": {
+   "id": "MA_22",
+   "day": 6,
+   "type": "Fractions",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "18",
+   "18 rands"
+  ]
+ },
+ {
+  "id": "5e.ma-23",
+  "skill": "5e.ma.symetrie-centrale",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Parmi les lettres majuscules suivantes : « A, N, E, T », laquelle possède un centre de symétrie ?",
+  "answer": "N",
+  "solution": "En faisant tourner la lettre N d'un demi-tour (180°), elle se superpose exactement à elle-même : elle possède un centre de symétrie (comme S, Z, H, I, O, X).",
+  "trap": "A, E et T ont un axe de symétrie (pliage), mais pas de centre de symétrie (demi-tour) !",
+  "tags": [
+   "Symétrie"
+  ],
+  "legacy": {
+   "id": "MA_23",
+   "day": 6,
+   "type": "Symétrie",
+   "comp": "MA_C4"
+  },
+  "accept": [
+   "N",
+   "la lettre N"
+  ]
+ },
+ {
+  "id": "5e.ma-24",
+  "skill": "5e.ma.priorites-operatoires",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "En ajoutant le double de 9 et le quotient de 45 par 5, quel résultat obtient-on ?",
+  "answer": "27",
+  "solution": "Le double de 9 est 2 × 9 = 18. Le quotient de 45 par 5 est 45 ÷ 5 = 9. La somme vaut 18 + 9 = 27.",
+  "trap": "Bien traduire le vocabulaire : somme (+), différence (-), produit (×), quotient (÷).",
+  "tags": [
+   "Problème"
+  ],
+  "legacy": {
+   "id": "MA_24",
+   "day": 6,
+   "type": "Problème",
+   "comp": "MA_C1"
+  },
+  "accept": [
+   "27"
+  ]
+ },
+ {
+  "id": "5e.ma-25",
+  "skill": "5e.ma.priorites-operatoires",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "[Éval J7] Calcule : E = 40 - 6 × (9 - 4).",
+  "answer": "10",
+  "solution": "Parenthèse d'abord : 9 - 4 = 5. Puis multiplication : 6 × 5 = 30. Enfin : 40 - 30 = 10.",
+  "trap": "Ne jamais faire 40 - 6 au début.",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "MA_25",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "MA_C1"
+  },
+  "accept": [
+   "10"
+  ]
+ },
+ {
+  "id": "5e.ma-26",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Éval J7] Range dans l’ordre croissant (du plus petit au plus grand, séparés par des espaces) : -2 ; -9 ; 0 ; -5.",
+  "answer": "-9 -5 -2 0",
+  "solution": "Du plus petit au plus grand : -9 < -5 < -2 < 0.",
+  "trap": "Croissant = du plus petit au plus grand (-9 est le plus petit).",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "MA_26",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "-9 -5 -2 0",
+   "-9 ; -5 ; -2 ; 0",
+   "-9 < -5 < -2 < 0"
+  ]
+ },
+ {
+  "id": "5e.ma-27",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "[Éval J7] Simplifie au maximum la fraction 36/45 (sous la forme a/b).",
+  "answer": "4/5",
+  "solution": "36 et 45 sont dans la table de 9 : (36 ÷ 9)/(45 ÷ 9) = 4/5.",
+  "trap": "Penser au critère de divisibilité par 9 (somme des chiffres = 9).",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "MA_27",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "4/5"
+  ]
+ },
+ {
+  "id": "5e.ma-28",
+  "skill": "5e.ma.symetrie-centrale",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "[Éval J7] Si O est le milieu de [EF] et que EO = 4,5 cm, combien mesure le segment [EF] tout entier (en cm) ?",
+  "answer": "9",
+  "solution": "Puisque O est le milieu de [EF], on a EF = 2 × EO = 2 × 4,5 = 9 cm.",
+  "trap": "Ne pas confondre la demi-longueur EO et la longueur totale EF.",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "MA_28",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "MA_C4"
+  },
+  "accept": [
+   "9",
+   "9 cm"
+  ]
+ },
+ {
+  "id": "5e.ma-29",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "[Éval J7] Dans une classe de 28 élèves, les 3/4 pratiquent un sport. Combien d’élèves pratiquent un sport ?",
+  "answer": "21",
+  "solution": "(3/4) × 28 = (28 ÷ 4) × 3 = 7 × 3 = 21 élèves.",
+  "trap": "Diviser 28 par 4 (= 7) puis multiplier par 3 (= 21).",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "MA_29",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "21",
+   "21 élèves"
+  ]
+ },
+ {
+  "id": "5e.ma-30",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Calcule la somme : (-8) + (-6).",
+  "answer": "-14",
+  "solution": "Deux nombres négatifs ont le même signe : on garde le signe - et on additionne les distances à zéro (8 + 6 = 14) → -14.",
+  "trap": "Ne pas confondre avec la règle des signes de la multiplication : additionner deux pertes donne une perte plus grande !",
+  "tags": [
+   "Relatifs (+)"
+  ],
+  "legacy": {
+   "id": "MA_30",
+   "day": 8,
+   "type": "Relatifs (+)",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "-14"
+  ]
+ },
+ {
+  "id": "5e.ma-31",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Calcule la somme : (-15) + (+9).",
+  "answer": "-6",
+  "solution": "Signes contraires : la plus grande distance à zéro est 15 (signe -), et on soustrait 15 - 9 = 6 → -6.",
+  "trap": "Bien regarder lequel des deux nombres a la plus grande distance à zéro pour trouver le signe du résultat.",
+  "tags": [
+   "Relatifs (+)"
+  ],
+  "legacy": {
+   "id": "MA_31",
+   "day": 8,
+   "type": "Relatifs (+)",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "-6"
+  ]
+ },
+ {
+  "id": "5e.ma-32",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Calcule la somme : (+13) + (-5) + (-13).",
+  "answer": "-5",
+  "solution": "Astuce : (+13) et (-13) sont opposés, leur somme vaut 0 ! Il reste donc directement -5.",
+  "trap": "Toujours repérer les nombres opposés dans une somme de plusieurs termes.",
+  "tags": [
+   "Relatifs (+)"
+  ],
+  "legacy": {
+   "id": "MA_32",
+   "day": 8,
+   "type": "Relatifs (+)",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "-5"
+  ]
+ },
+ {
+  "id": "5e.ma-33",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "Un sous-marin se trouve à -120 m de profondeur. Il remonte de 45 m, puis redescend de 30 m. À quelle altitude/profondeur (nombre relatif en m) se trouve-t-il ?",
+  "answer": "-105",
+  "solution": "Calcul : (-120) + (+45) + (-30) = (-75) + (-30) = -105 m.",
+  "trap": "Remonter = ajouter un nombre positif (+45) ; redescendre = ajouter un nombre négatif (-30).",
+  "tags": [
+   "Problème Relatifs"
+  ],
+  "legacy": {
+   "id": "MA_33",
+   "day": 8,
+   "type": "Problème Relatifs",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "-105",
+   "-105 m"
+  ]
+ },
+ {
+  "id": "5e.ma-34",
+  "skill": "5e.ma.triangles",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Dans un triangle RST, R̂ = 90° et Ŝ = 35°. Combien mesure l’angle T̂ (en degrés) ?",
+  "answer": "55",
+  "solution": "T̂ = 180° - (90° + 35°) = 180° - 125° = 55° (dans un triangle rectangle, les deux angles aigus ont une somme de 90° : 90° - 35° = 55°).",
+  "trap": "Astuce triangle rectangle : les deux angles aigus sont complémentaires (somme = 90°).",
+  "tags": [
+   "Angles Triangle"
+  ],
+  "legacy": {
+   "id": "MA_34",
+   "day": 9,
+   "type": "Angles Triangle",
+   "comp": "MA_C5"
+  },
+  "accept": [
+   "55",
+   "55°"
+  ]
+ },
+ {
+  "id": "5e.ma-35",
+  "skill": "5e.ma.triangles",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Soit un triangle ABC isocèle en A tel que l’angle à la base B̂ mesure 65°. Combien mesure l’angle au sommet principal Â (en degrés) ?",
+  "answer": "50",
+  "solution": "Comme ABC est isocèle en A, les deux angles à la base sont égaux : Ĉ = B̂ = 65°. Donc Â = 180° - (65° + 65°) = 180° - 130° = 50°.",
+  "trap": "Identifier d'abord quels sont les deux angles égaux (ceux de la base [BC]).",
+  "tags": [
+   "Triangle isocèle"
+  ],
+  "legacy": {
+   "id": "MA_35",
+   "day": 9,
+   "type": "Triangle isocèle",
+   "comp": "MA_C5"
+  },
+  "accept": [
+   "50",
+   "50°"
+  ]
+ },
+ {
+  "id": "5e.ma-36",
+  "skill": "5e.ma.triangles",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Soit un triangle DEF isocèle en D tel que l’angle au sommet principal D̂ mesure 40°. Combien mesure l’angle Ê (en degrés) ?",
+  "answer": "70",
+  "solution": "Les deux angles à la base Ê et F̂ sont égaux et se partagent ce qu'il reste pour atteindre 180° : (180° - 40°) ÷ 2 = 140° ÷ 2 = 70°.",
+  "trap": "Ne pas confondre le cas où l'on connaît un angle à la base et le cas où l'on connaît l'angle au sommet principal !",
+  "tags": [
+   "Triangle isocèle"
+  ],
+  "legacy": {
+   "id": "MA_36",
+   "day": 9,
+   "type": "Triangle isocèle",
+   "comp": "MA_C5"
+  },
+  "accept": [
+   "70",
+   "70°"
+  ]
+ },
+ {
+  "id": "5e.ma-37",
+  "skill": "5e.ma.triangles",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Dans un triangle MNP, on sait que M̂ = 42° et N̂ = 48°. Quelle est la nature précise du triangle MNP ? (Réponds par : « rectangle », « isocèle » ou « équilatéral »).",
+  "answer": "rectangle",
+  "solution": "Calculons le 3e angle : P̂ = 180° - (42° + 48°) = 180° - 90° = 90°. Comme P̂ = 90°, le triangle MNP est rectangle en P.",
+  "trap": "Toujours calculer le troisième angle avant de conclure sur la nature d'un triangle !",
+  "tags": [
+   "Nature d’un triangle"
+  ],
+  "legacy": {
+   "id": "MA_37",
+   "day": 9,
+   "type": "Nature d’un triangle",
+   "comp": "MA_C5"
+  },
+  "accept": [
+   "rectangle",
+   "triangle rectangle",
+   "rectangle en P"
+  ]
+ },
+ {
+  "id": "5e.ma-38",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Calcule la différence : (+4) - (+11).",
+  "answer": "-7",
+  "solution": "Soustraire (+11) revient à ajouter son opposé (-11) : (+4) + (-11) = -7.",
+  "trap": "Transformer systématiquement la soustraction en addition de l'opposé.",
+  "tags": [
+   "Relatifs (-)"
+  ],
+  "legacy": {
+   "id": "MA_38",
+   "day": 10,
+   "type": "Relatifs (-)",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "-7"
+  ]
+ },
+ {
+  "id": "5e.ma-39",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Calcule la différence : (-6) - (-15).",
+  "answer": "9",
+  "solution": "Soustraire (-15) revient à ajouter (+15) : (-6) + (+15) = +9.",
+  "trap": "Attention : - (-15) devient + (+15) !",
+  "tags": [
+   "Relatifs (-)"
+  ],
+  "legacy": {
+   "id": "MA_39",
+   "day": 10,
+   "type": "Relatifs (-)",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "9",
+   "+9"
+  ]
+ },
+ {
+  "id": "5e.ma-40",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Multiplication introduite : quel est le résultat du produit (-4) × (+6) ?",
+  "answer": "-24",
+  "solution": "Le produit d'un nombre négatif par un nombre positif est négatif (4 fois une perte de 6) : (-4) × (+6) = -24.",
+  "trap": "Signes contraires dans une multiplication → résultat négatif.",
+  "tags": [
+   "Relatifs (×)"
+  ],
+  "legacy": {
+   "id": "MA_40",
+   "day": 10,
+   "type": "Relatifs (×)",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "-24"
+  ]
+ },
+ {
+  "id": "5e.ma-41",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Calcule l’enchaînement : S = (-10) - (+5) + (-3) - (-12).",
+  "answer": "-6",
+  "solution": "On transforme tout en additions : S = (-10) + (-5) + (-3) + (+12) = (-18) + (+12) = -6.",
+  "trap": "Méthode sûre : transformer toutes les soustractions en additions avant de regrouper les positifs et les négatifs.",
+  "tags": [
+   "Somme algébrique"
+  ],
+  "legacy": {
+   "id": "MA_41",
+   "day": 10,
+   "type": "Somme algébrique",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "-6"
+  ]
+ },
+ {
+  "id": "5e.ma-42",
+  "skill": "5e.ma.triangles",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Peut-on construire un triangle ABC tel que AB = 11 cm, BC = 4 cm et AC = 5 cm ? (Réponds par « oui » ou « non »).",
+  "answer": "non",
+  "solution": "Le plus grand côté est AB = 11 cm. La somme des deux autres vaut 4 + 5 = 9 cm. Comme 11 > 9, l'inégalité triangulaire n'est pas vérifiée : construction impossible !",
+  "trap": "Les deux arcs de cercle de rayons 4 cm et 5 cm ne se croiseront jamais si A et B sont distants de 11 cm.",
+  "tags": [
+   "Inégalité triangulaire"
+  ],
+  "legacy": {
+   "id": "MA_42",
+   "day": 11,
+   "type": "Inégalité triangulaire",
+   "comp": "MA_C5"
+  },
+  "accept": [
+   "non"
+  ]
+ },
+ {
+  "id": "5e.ma-43",
+  "skill": "5e.ma.triangles",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Peut-on construire un triangle (non aplati) de côtés 7 cm, 8 cm et 13 cm ? (Réponds par « oui » ou « non »).",
+  "answer": "oui",
+  "solution": "Plus grand côté : 13 cm. Somme des deux autres : 7 + 8 = 15 cm. Comme 13 < 15, le triangle est constructible.",
+  "trap": "Comparer uniquement le PLUS GRAND côté à la somme des deux plus petits.",
+  "tags": [
+   "Inégalité triangulaire"
+  ],
+  "legacy": {
+   "id": "MA_43",
+   "day": 11,
+   "type": "Inégalité triangulaire",
+   "comp": "MA_C5"
+  },
+  "accept": [
+   "oui"
+  ]
+ },
+ {
+  "id": "5e.ma-44",
+  "skill": "5e.ma.triangles",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Trois points R, S, T vérifient RS = 4,2 cm, ST = 5,8 cm et RT = 10 cm. Le point S appartient-il au segment [RT] ? (oui ou non)",
+  "answer": "oui",
+  "solution": "On a RS + ST = 4,2 + 5,8 = 10 cm = RT. C'est le cas d'égalité de l'inégalité triangulaire : les points R, S, T sont alignés et S appartient au segment [RT].",
+  "trap": "Quand le grand côté est exactement égal à la somme des deux autres, les trois points sont alignés.",
+  "tags": [
+   "Points alignés"
+  ],
+  "legacy": {
+   "id": "MA_44",
+   "day": 11,
+   "type": "Points alignés",
+   "comp": "MA_C5"
+  },
+  "accept": [
+   "oui"
+  ]
+ },
+ {
+  "id": "5e.ma-45",
+  "skill": "5e.ma.triangles",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Un triangle isocèle a deux côtés qui mesurent 3 cm et 8 cm. Quelle est obligatoirement la longueur (en cm) de son troisième côté ?",
+  "answer": "8",
+  "solution": "Comme le triangle est isocèle, le 3e côté mesure soit 3 cm, soit 8 cm. S'il mesurait 3 cm, on aurait 3 + 3 = 6 < 8 (impossible !). Il mesure donc obligatoirement 8 cm (car 8 < 8 + 3 = 11).",
+  "trap": "Superbe problème classique de 5e combinant triangle isocèle et inégalité triangulaire !",
+  "tags": [
+   "Problème Triangle"
+  ],
+  "legacy": {
+   "id": "MA_45",
+   "day": 11,
+   "type": "Problème Triangle",
+   "comp": "MA_C5"
+  },
+  "accept": [
+   "8",
+   "8 cm"
+  ]
+ },
+ {
+  "id": "5e.ma-46",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Calcule et donne le résultat sous forme de fraction : 2/9 + 5/9.",
+  "answer": "7/9",
+  "solution": "Les dénominateurs sont identiques (9) : on additionne les numérateurs (2 + 5 = 7) et on garde le dénominateur 9 → 7/9.",
+  "trap": "Ne JAMAIS additionner les dénominateurs (ne pas écrire 7/18).",
+  "tags": [
+   "Fractions (+)"
+  ],
+  "legacy": {
+   "id": "MA_46",
+   "day": 12,
+   "type": "Fractions (+)",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "7/9"
+  ]
+ },
+ {
+  "id": "5e.ma-47",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Calcule : 1/4 + 5/12 et simplifie le résultat au maximum (sous la forme a/b).",
+  "answer": "2/3",
+  "solution": "On met 1/4 au dénominateur 12 : 1/4 = 3/12. Puis 3/12 + 5/12 = 8/12 = (8 ÷ 4)/(12 ÷ 4) = 2/3.",
+  "trap": "Penser à simplifier le résultat final 8/12 par 4 pour obtenir 2/3.",
+  "tags": [
+   "Fractions (+)"
+  ],
+  "legacy": {
+   "id": "MA_47",
+   "day": 12,
+   "type": "Fractions (+)",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "2/3",
+   "8/12"
+  ]
+ },
+ {
+  "id": "5e.ma-48",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Calcule le produit : (3/5) × (4/7) (écris sous la forme a/b).",
+  "answer": "12/35",
+  "solution": "Pour multiplier deux fractions, on multiplie les numérateurs entre eux (3 × 4 = 12) et les dénominateurs entre eux (5 × 7 = 35) → 12/35.",
+  "trap": "Ne pas chercher à mettre au même dénominateur pour une multiplication.",
+  "tags": [
+   "Fractions (×)"
+  ],
+  "legacy": {
+   "id": "MA_48",
+   "day": 12,
+   "type": "Fractions (×)",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "12/35"
+  ]
+ },
+ {
+  "id": "5e.ma-49",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "Lors d’une randonnée, Lerato boit 1/3 de sa gourde le matin, puis 5/12 de sa gourde l’après-midi. Quelle fraction de sa gourde lui reste-t-il à la fin ? (Simplifie au maximum sous la forme a/b).",
+  "answer": "1/4",
+  "solution": "Fraction bue : 1/3 + 5/12 = 4/12 + 5/12 = 9/12. Fraction restante : 1 - 9/12 = 12/12 - 9/12 = 3/12 = 1/4.",
+  "trap": "La gourde entière est représentée par le nombre 1 = 12/12.",
+  "tags": [
+   "Problème Fractions"
+  ],
+  "legacy": {
+   "id": "MA_49",
+   "day": 12,
+   "type": "Problème Fractions",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "1/4",
+   "3/12"
+  ]
+ },
+ {
+  "id": "5e.ma-50",
+  "skill": "5e.ma.priorites-operatoires",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Calcule : 100 - 4 × (12 + 8).",
+  "answer": "20",
+  "solution": "12 + 8 = 20, puis 4 × 20 = 80, puis 100 - 80 = 20.",
+  "trap": "Priorité aux parenthèses puis à la multiplication.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "MA_50",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "MA_C1"
+  },
+  "accept": [
+   "20"
+  ]
+ },
+ {
+  "id": "5e.ma-51",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Calcule : (-12) - (-7) + (-4).",
+  "answer": "-9",
+  "solution": "(-12) + (+7) + (-4) = (-5) + (-4) = -9.",
+  "trap": "Bien transformer - (-7) en + (+7).",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "MA_51",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "-9"
+  ]
+ },
+ {
+  "id": "5e.ma-52",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Calcule en respectant les priorités : 1/2 + (3/4) × (1/2) (écris sous la forme a/b).",
+  "answer": "7/8",
+  "solution": "La multiplication est prioritaire : (3/4) × (1/2) = 3/8. Puis 1/2 + 3/8 = 4/8 + 3/8 = 7/8.",
+  "trap": "Les priorités opératoires s'appliquent aussi aux fractions (multiplication avant addition) !",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "MA_52",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "7/8"
+  ]
+ },
+ {
+  "id": "5e.ma-53",
+  "skill": "5e.ma.symetrie-centrale",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Les segments [AB] et [CD] sont symétriques par rapport à un point O. Si AB = 6 cm, que peut-on affirmer sur la longueur CD (en cm) ?",
+  "answer": "6",
+  "solution": "La symétrie centrale conserve les longueurs, donc CD = AB = 6 cm.",
+  "trap": "Citer systématiquement la propriété de conservation des longueurs.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "MA_53",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "MA_C4"
+  },
+  "accept": [
+   "6",
+   "6 cm"
+  ]
+ },
+ {
+  "id": "5e.ma-54",
+  "skill": "5e.ma.triangles",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "Un triangle équilatéral a trois angles égaux. Combien mesure chacun de ses angles (en degrés) ?",
+  "answer": "60",
+  "solution": "180° ÷ 3 = 60°.",
+  "trap": "Propriété à connaître par cœur : chaque angle d'un triangle équilatéral mesure 60°.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "MA_54",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "MA_C5"
+  },
+  "accept": [
+   "60",
+   "60°"
+  ]
+ },
+ {
+  "id": "5e.ma-55",
+  "skill": "5e.ma.priorites-operatoires",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 5,
+  "prompt": "[Contrôle J14] Calcule : M = 45 ÷ (14 - 5) + 3 × 7.",
+  "answer": "26",
+  "solution": "14 - 5 = 9 ; puis 45 ÷ 9 = 5 et 3 × 7 = 21 ; enfin M = 5 + 21 = 26.",
+  "trap": "Effectuer la parenthèse, puis la division et la multiplication avant l'addition finale.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "MA_55",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "MA_C1"
+  },
+  "accept": [
+   "26"
+  ]
+ },
+ {
+  "id": "5e.ma-56",
+  "skill": "5e.ma.nombres-relatifs",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "[Contrôle J14] à Johannesburg, la température minimale d’une nuit d’hiver a été de -3 °C et la maximale l’après-midi de +16 °C. Quelle est l’amplitude thermique (écart entre max et min : (+16) - (-3)) en °C ?",
+  "answer": "19",
+  "solution": "Écart = (+16) - (-3) = (+16) + (+3) = 19 °C.",
+  "trap": "Pour aller de -3 °C à 0 °C il y a 3 °C, plus 16 °C pour aller à +16 °C : 3 + 16 = 19 °C.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "MA_56",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "MA_C2"
+  },
+  "accept": [
+   "19",
+   "19°C",
+   "+19"
+  ]
+ },
+ {
+  "id": "5e.ma-57",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "[Contrôle J14] Calcule : 7/15 - 1/5 et donne le résultat sous forme de fraction irréductible (a/b).",
+  "answer": "4/15",
+  "solution": "1/5 = 3/15, donc 7/15 - 3/15 = 4/15.",
+  "trap": "Mettre 1/5 sur le dénominateur 15 en multipliant par 3.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "MA_57",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "4/15"
+  ]
+ },
+ {
+  "id": "5e.ma-58",
+  "skill": "5e.ma.fractions",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "[Contrôle J14] Calcule et simplifie au maximum : (5/6) × (3/10) (sous la forme a/b).",
+  "answer": "1/4",
+  "solution": "(5 × 3) / (6 × 10) = 15/60 = (15 ÷ 15) / (60 ÷ 15) = 1/4.",
+  "trap": "Astuce : simplifier avant de multiplier ou diviser 15 et 60 par 15.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "MA_58",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "MA_C3"
+  },
+  "accept": [
+   "1/4",
+   "15/60"
+  ]
+ },
+ {
+  "id": "5e.ma-59",
+  "skill": "5e.ma.symetrie-centrale",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "[Contrôle J14] Dans un triangle ABC, O est le milieu de [BC] et A’ est le symétrique de A par rapport à O. Si l’angle ABC mesure 72°, combien mesure son angle symétrique A’CB (en degrés) ?",
+  "answer": "72",
+  "solution": "Par symétrie centrale de centre O (milieu de [BC]), le symétrique de B est C et le symétrique de C est B. L'angle symétrique conserve la même mesure : 72°.",
+  "trap": "La symétrie centrale conserve les mesures d'angles.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "MA_59",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "MA_C4"
+  },
+  "accept": [
+   "72",
+   "72°"
+  ]
+ },
+ {
+  "id": "5e.ma-60",
+  "skill": "5e.ma.triangles",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 8,
+  "prompt": "[Contrôle J14] Dans un triangle IJK isocèle en I, l’angle Î mesure 36°. Combien mesure l’angle Ĵ (en degrés) ?",
+  "answer": "72",
+  "solution": "Comme IJK est isocèle en I, les angles Ĵ et K̂ sont égaux : Ĵ = (180° - 36°) ÷ 2 = 144° ÷ 2 = 72°.",
+  "trap": "Soustraire 36° de 180° puis diviser par 2.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "MA_60",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "MA_C5"
+  },
+  "accept": [
+   "72",
+   "72°"
+  ]
+ },
+ {
+  "id": "5e.ch-01",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Sous quel état physique (solide, liquide ou gaz) se trouve la vapeur d’eau invisible présente dans l’air ?",
+  "answer": "gaz",
+  "solution": "La vapeur d'eau est de l'eau à l'état gazeux (totalement invisible à l'œil nu).",
+  "trap": "Ne pas confondre vapeur d'eau (gaz invisible) et buée/brouillard (fines gouttelettes d'eau liquide).",
+  "tags": [
+   "États"
+  ],
+  "legacy": {
+   "id": "CH_01",
+   "day": 1,
+   "type": "États",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "gaz",
+   "gazeux",
+   "état gazeux"
+  ]
+ },
+ {
+  "id": "5e.ch-02",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Une boisson gazeuse dans laquelle on voit des bulles monter est-elle un mélange « homogène » ou « hétérogène » ?",
+  "answer": "hétérogène",
+  "solution": "Puisqu'on distingue à l'œil nu au moins deux constituants (le liquide et les bulles de gaz), c'est un mélange hétérogène.",
+  "trap": "Un mélange hétérogène peut aussi être constitué d'un liquide et d'un gaz visible (bulles) !",
+  "tags": [
+   "Mélanges"
+  ],
+  "legacy": {
+   "id": "CH_02",
+   "day": 1,
+   "type": "Mélanges",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "hétérogène",
+   "heterogene"
+  ]
+ },
+ {
+  "id": "5e.ch-03",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Comment s’appelle le passage de l’état solide à l’état liquide ?",
+  "answer": "fusion",
+  "solution": "Le passage de l'état solide à l'état liquide (ex. un glaçon qui fond) s'appelle la fusion.",
+  "trap": "Ne jamais confondre fusion (changement d'état) et dissolution (mélange avec un solvant).",
+  "tags": [
+   "Changements d’état"
+  ],
+  "legacy": {
+   "id": "CH_03",
+   "day": 1,
+   "type": "Changements d’état",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "fusion",
+   "la fusion"
+  ]
+ },
+ {
+  "id": "5e.ch-04",
+  "skill": "5e.ch.modele-particulaire",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Dans quel état physique les particules sont-elles à la fois « très espacées (dispersées) » et « très agitées (désordonnées) » ?",
+  "answer": "gaz",
+  "solution": "L'état gazeux est à la fois dispersé et désordonné.",
+  "trap": "Les états solide et liquide sont tous deux compacts (particules proches).",
+  "tags": [
+   "Modèle particulaire"
+  ],
+  "legacy": {
+   "id": "CH_04",
+   "day": 1,
+   "type": "Modèle particulaire",
+   "comp": "CH_C2"
+  },
+  "accept": [
+   "gaz",
+   "gazeux",
+   "état gazeux"
+  ]
+ },
+ {
+  "id": "5e.ch-05",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Un solide en poudre comme la farine ou le sable est appelé un solide « compact » ou un solide « divisé » ?",
+  "answer": "divisé",
+  "solution": "La farine ou le sable est constitué d'une multitude de petits grains : c'est un solide divisé (ou en poudre).",
+  "trap": "Bien qu'un solide divisé prenne la forme du récipient, sa surface libre n'est pas plane et horizontale comme celle d'un liquide.",
+  "tags": [
+   "Propriétés"
+  ],
+  "legacy": {
+   "id": "CH_05",
+   "day": 2,
+   "type": "Propriétés",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "divisé",
+   "divise",
+   "solide divisé"
+  ]
+ },
+ {
+  "id": "5e.ch-06",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Au repos, comment est toujours la surface libre d’un liquide : « plane et horizontale » ou « perpendiculaire aux parois du verre » ?",
+  "answer": "plane et horizontale",
+  "solution": "Au repos, la surface libre d'un liquide est toujours plane et horizontale, même si le récipient est incliné.",
+  "trap": "Dans un verre penché, ne trace jamais la surface de l'eau perpendiculairement aux bords du verre !",
+  "tags": [
+   "Surface libre"
+  ],
+  "legacy": {
+   "id": "CH_06",
+   "day": 2,
+   "type": "Surface libre",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "plane et horizontale",
+   "horizontale"
+  ]
+ },
+ {
+  "id": "5e.ch-07",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Quel état physique ne possède NI forme propre NI volume propre ?",
+  "answer": "gaz",
+  "solution": "Un gaz prend la forme et occupe tout le volume du récipient qui le contient : il n'a ni forme propre ni volume propre.",
+  "trap": "Un liquide n'a pas de forme propre, mais il possède un volume propre (incompressible).",
+  "tags": [
+   "États"
+  ],
+  "legacy": {
+   "id": "CH_07",
+   "day": 2,
+   "type": "États",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "gaz",
+   "gazeux",
+   "l'état gazeux"
+  ]
+ },
+ {
+  "id": "5e.ch-08",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Sous quel état physique se trouvent les gouttelettes qui forment les nuages blancs dans le ciel : « liquide » ou « gaz » ?",
+  "answer": "liquide",
+  "solution": "Un nuage est visible : il est constitué de fines gouttelettes d'eau liquide (et parfois de cristaux de glace en haute altitude) en suspension dans l'air.",
+  "trap": "La vapeur d'eau (gaz) est 100 % invisible ! Dès qu'on voit un nuage ou de la buée, c'est de l'eau liquide.",
+  "tags": [
+   "Analyse"
+  ],
+  "legacy": {
+   "id": "CH_08",
+   "day": 2,
+   "type": "Analyse",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "liquide",
+   "solide et liquide"
+  ]
+ },
+ {
+  "id": "5e.ch-09",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Comment appelle-t-on le changement d’état de l’eau liquide qui devient de la glace solide au congélateur ?",
+  "answer": "solidification",
+  "solution": "Le passage de l'état liquide à l'état solide est la solidification.",
+  "trap": "C'est la transformation inverse de la fusion.",
+  "tags": [
+   "Vocabulaire"
+  ],
+  "legacy": {
+   "id": "CH_09",
+   "day": 3,
+   "type": "Vocabulaire",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "solidification",
+   "la solidification"
+  ]
+ },
+ {
+  "id": "5e.ch-10",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "À quelle température (en °C, à pression atmosphérique normale) l’eau pure bout-elle (ébullition) ? (Écris uniquement le nombre).",
+  "answer": "100",
+  "solution": "Sous pression normale, la température d'ébullition de l'eau pure est de 100 °C.",
+  "trap": "Pendant toute la durée de l'ébullition de l'eau pure, la température reste constante à 100 °C (palier).",
+  "tags": [
+   "Températures"
+  ],
+  "legacy": {
+   "id": "CH_10",
+   "day": 3,
+   "type": "Températures",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "100",
+   "100°C",
+   "100 °C"
+  ]
+ },
+ {
+  "id": "5e.ch-11",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Lorsque la vapeur d’eau chaude de la douche touche le miroir froid, elle forme de la buée liquide. Comment s’appelle ce changement d’état (gaz → liquide) ?",
+  "answer": "liquéfaction",
+  "solution": "Le passage de l'état gazeux à l'état liquide s'appelle la liquéfaction (ou condensation liquide).",
+  "trap": "Ne pas confondre avec la vaporisation (liquide → gaz).",
+  "tags": [
+   "Vocabulaire"
+  ],
+  "legacy": {
+   "id": "CH_11",
+   "day": 3,
+   "type": "Vocabulaire",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "liquéfaction",
+   "liquefaction",
+   "la liquéfaction",
+   "condensation"
+  ]
+ },
+ {
+  "id": "5e.ch-12",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "À pression normale, une substance pure fond à 0 °C et bout à 100 °C. À la température de -15 °C, sous quel état physique se trouve-t-elle ?",
+  "answer": "solide",
+  "solution": "Puisque -15 °C est inférieur à sa température de fusion (0 °C), cette substance (l'eau) est à l'état solide.",
+  "trap": "En dessous de T_fusion = solide ; entre T_fusion et T_ébullition = liquide ; au-dessus de T_ébullition = gaz.",
+  "tags": [
+   "Raisonnement"
+  ],
+  "legacy": {
+   "id": "CH_12",
+   "day": 3,
+   "type": "Raisonnement",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "solide",
+   "état solide"
+  ]
+ },
+ {
+  "id": "5e.ch-13",
+  "skill": "5e.ch.modele-particulaire",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Dans le modèle particulaire, quel état physique est à la fois « compact » (particules proches) et « ordonné » (particules bien alignées) ?",
+  "answer": "solide",
+  "solution": "Dans un solide cristallin, les particules sont serrées (compact) et régulièrement rangées (ordonné).",
+  "trap": "Dans un liquide, l'état est compact mais désordonné.",
+  "tags": [
+   "Modèle particulaire"
+  ],
+  "legacy": {
+   "id": "CH_13",
+   "day": 4,
+   "type": "Modèle particulaire",
+   "comp": "CH_C2"
+  },
+  "accept": [
+   "solide",
+   "état solide"
+  ]
+ },
+ {
+  "id": "5e.ch-14",
+  "skill": "5e.ch.modele-particulaire",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Lorsqu’un glaçon fond pour donner de l’eau liquide, la taille des particules d’eau change-t-elle ? (oui ou non)",
+  "answer": "non",
+  "solution": "Les particules sont indéformables : ni leur taille, ni leur forme, ni leur nombre ne changent lors d'un changement d'état !",
+  "trap": "Erreur fréquente : dessiner des particules plus grosses ou plus petites après la fusion.",
+  "tags": [
+   "Modèle particulaire"
+  ],
+  "legacy": {
+   "id": "CH_14",
+   "day": 4,
+   "type": "Modèle particulaire",
+   "comp": "CH_C2"
+  },
+  "accept": [
+   "non"
+  ]
+ },
+ {
+  "id": "5e.ch-15",
+  "skill": "5e.ch.modele-particulaire",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Dans un mélange de deux substances différentes (ex. eau et sel), doit-on dessiner un seul type de particules ou deux types de particules différentes ? (Réponds par « un » ou « deux »).",
+  "answer": "deux",
+  "solution": "Un corps pur est modélisé par des particules toutes identiques, tandis qu'un mélange de deux substances comporte deux sortes de particules différentes.",
+  "trap": "C'est ainsi qu'on distingue un corps pur d'un mélange sur un schéma particulaire !",
+  "tags": [
+   "Modèle particulaire"
+  ],
+  "legacy": {
+   "id": "CH_15",
+   "day": 4,
+   "type": "Modèle particulaire",
+   "comp": "CH_C2"
+  },
+  "accept": [
+   "deux",
+   "2"
+  ]
+ },
+ {
+  "id": "5e.ch-16",
+  "skill": "5e.ch.modele-particulaire",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Pourquoi un liquide coule-t-il et prend-il la forme du récipient selon le modèle particulaire : parce que ses particules sont « fixes » ou parce qu’elles « glissent les unes sur les autres » ?",
+  "answer": "glissent les unes sur les autres",
+  "solution": "Dans un liquide, les particules restent proches mais sont faiblement liées et glissent les unes sur les autres, ce qui permet au liquide de couler.",
+  "trap": "Dans un solide, les particules sont fortement liées et ne peuvent pas se déplacer librement.",
+  "tags": [
+   "Modèle particulaire"
+  ],
+  "legacy": {
+   "id": "CH_16",
+   "day": 4,
+   "type": "Modèle particulaire",
+   "comp": "CH_C2"
+  },
+  "accept": [
+   "glissent les unes sur les autres",
+   "glissent",
+   "elles glissent"
+  ]
+ },
+ {
+  "id": "5e.ch-17",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Lorsqu’on laisse reposer un jus d’orange avec pulpe et que la pulpe tombe lentement au fond du verre, comment s’appelle cette technique de séparation ?",
+  "answer": "décantation",
+  "solution": "Laisser reposer un mélange hétérogène pour que les particules solides plus denses se déposent au fond s'appelle la décantation.",
+  "trap": "La décantation utilise uniquement le repos (gravité), sans filtre.",
+  "tags": [
+   "Séparation"
+  ],
+  "legacy": {
+   "id": "CH_17",
+   "day": 5,
+   "type": "Séparation",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "décantation",
+   "decantation",
+   "la décantation"
+  ]
+ },
+ {
+  "id": "5e.ch-18",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Lors d’une filtration, comment appelle-t-on le liquide limpide (homogène) que l’on recueille dans le bécher ou l’erlenmeyer sous le filtre ?",
+  "answer": "filtrat",
+  "solution": "Le liquide limpide obtenu après le passage à travers le filtre s'appelle le filtrat (le solide retenu dans le filtre est le résidu).",
+  "trap": "Ne pas confondre « filtrat » (obtenu par filtration) et « distillat » (obtenu par distillation).",
+  "tags": [
+   "Filtration"
+  ],
+  "legacy": {
+   "id": "CH_18",
+   "day": 5,
+   "type": "Filtration",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "filtrat",
+   "le filtrat"
+  ]
+ },
+ {
+  "id": "5e.ch-19",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Une eau minérale limpide achetée en bouteille est-elle un « corps pur » ou un « mélange homogène » ?",
+  "answer": "mélange homogène",
+  "solution": "L'eau minérale contient de l'eau et de nombreux sels minéraux dissous invisibles à l'œil nu : c'est un mélange homogène.",
+  "trap": "En chimie, « eau pure » ne veut pas dire « eau potable ou propre », mais « constituée uniquement de particules d'eau ».",
+  "tags": [
+   "Mélanges"
+  ],
+  "legacy": {
+   "id": "CH_19",
+   "day": 5,
+   "type": "Mélanges",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "mélange homogène",
+   "melange homogene",
+   "un mélange homogène"
+  ]
+ },
+ {
+  "id": "5e.ch-20",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "L’eau et l’huile forment deux couches distinctes après agitation : on dit que ces deux liquides sont « miscibles » ou « non miscibles » ?",
+  "answer": "non miscibles",
+  "solution": "Deux liquides qui ne se mélangent pas et forment un mélange hétérogène sont dits non miscibles (contrairement à l'eau et au sirop qui sont miscibles).",
+  "trap": "On emploie « soluble » pour un solide dans un liquide, et « miscible » pour deux liquides entre eux !",
+  "tags": [
+   "Liquides miscibles"
+  ],
+  "legacy": {
+   "id": "CH_20",
+   "day": 5,
+   "type": "Liquides miscibles",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "non miscibles",
+   "immiscibles"
+  ]
+ },
+ {
+  "id": "5e.ch-21",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Quelle technique permet de séparer et d’identifier les différents colorants contenus dans l’encre d’un feutre sur du papier filtre ?",
+  "answer": "chromatographie",
+  "solution": "La chromatographie sur papier sépare les constituants colorés d'un mélange homogène selon leur vitesse d'entraînement par l'eau.",
+  "trap": "Retenir l'orthographe : chroma- (couleur) + -graphie.",
+  "tags": [
+   "Chromatographie"
+  ],
+  "legacy": {
+   "id": "CH_21",
+   "day": 6,
+   "type": "Chromatographie",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "chromatographie",
+   "la chromatographie"
+  ]
+ },
+ {
+  "id": "5e.ch-22",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Lors d’une chromatographie, l’encre d’un feutre vert fait apparaître une tache bleue et une tache jaune. Cette encre verte est-elle un corps pur ou un mélange ?",
+  "answer": "mélange",
+  "solution": "Puisque deux taches de couleurs différentes apparaissent, l'encre verte contient au moins deux colorants : c'est un mélange.",
+  "trap": "Un colorant pur ne donne qu'une seule tache sur le chromatogramme.",
+  "tags": [
+   "Chromatographie"
+  ],
+  "legacy": {
+   "id": "CH_22",
+   "day": 6,
+   "type": "Chromatographie",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "mélange",
+   "melange",
+   "un mélange"
+  ]
+ },
+ {
+  "id": "5e.ch-23",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Au laboratoire ou à la maison, a-t-on le droit de goûter un liquide inconnu limpide pour savoir s’il s’agit d’eau salée ? (oui ou non)",
+  "answer": "non",
+  "solution": "Règle absolue de sécurité en chimie : on ne goûte et on ne sent JAMAIS directement un produit chimique au laboratoire.",
+  "trap": "Un liquide parfaitement transparent et inodore peut être toxique ou corrosif.",
+  "tags": [
+   "Sécurité"
+  ],
+  "legacy": {
+   "id": "CH_23",
+   "day": 6,
+   "type": "Sécurité",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "non",
+   "jamais"
+  ]
+ },
+ {
+  "id": "5e.ch-24",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Avec quel instrument du laboratoire sépare-t-on deux liquides non miscibles comme l’eau et l’huile : une « ampoule à décanter » ou un « papier filtre » ?",
+  "answer": "ampoule à décanter",
+  "solution": "L'ampoule à décanter (munie d'un robinet en bas) permet de faire couler le liquide le plus dense (l'eau) et de retenir le liquide le moins dense (l'huile).",
+  "trap": "Un papier filtre ne sépare pas deux liquides non miscibles.",
+  "tags": [
+   "Séparation"
+  ],
+  "legacy": {
+   "id": "CH_24",
+   "day": 6,
+   "type": "Séparation",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "ampoule à décanter",
+   "ampoule a decanter",
+   "une ampoule à décanter"
+  ]
+ },
+ {
+  "id": "5e.ch-25",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "[Éval J7] Comment s’appelle le passage de l’état liquide à l’état gazeux ?",
+  "answer": "vaporisation",
+  "solution": "Le passage de l'état liquide à l'état gazeux est la vaporisation (qui peut se faire par évaporation lente ou par ébullition).",
+  "trap": "Bien retenir le terme général : vaporisation.",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "CH_25",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "vaporisation",
+   "la vaporisation",
+   "ébullition",
+   "évaporation"
+  ]
+ },
+ {
+  "id": "5e.ch-26",
+  "skill": "5e.ch.modele-particulaire",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Éval J7] Quel état de la matière est modélisé par des particules « proches (compact) mais désordonnées » ?",
+  "answer": "liquide",
+  "solution": "C'est l'état liquide qui est à la fois compact et désordonné.",
+  "trap": "Solide = compact et ordonné ; Gaz = dispersé et désordonné.",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "CH_26",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "CH_C2"
+  },
+  "accept": [
+   "liquide",
+   "état liquide"
+  ]
+ },
+ {
+  "id": "5e.ch-27",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Éval J7] Si l’on filtre de l’eau sucrée (mélange homogène), le sucre reste-t-il bloqué dans le filtre ? (oui ou non)",
+  "answer": "non",
+  "solution": "Dans une solution homogène, les particules de sucre dissoutes sont infiniment petites et traversent le filtre avec l'eau.",
+  "trap": "La filtration ne retient que les particules solides non dissoutes (mélanges hétérogènes).",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "CH_27",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "non"
+  ]
+ },
+ {
+  "id": "5e.ch-28",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Éval J7] Lors de la fusion d’un glaçon d’eau pure à pression normale, la température reste constante à quelle valeur (en °C) ? (Écris uniquement le nombre).",
+  "answer": "0",
+  "solution": "Le palier de fusion (et de solidification) de l'eau pure à pression normale est de 0 °C.",
+  "trap": "Pendant toute la durée où coexistent glace et eau liquide, la température stagne à 0 °C.",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "CH_28",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "0",
+   "0°C",
+   "0 °C"
+  ]
+ },
+ {
+  "id": "5e.ch-29",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "[Éval J7] Comment appelle-t-on le dépôt solide qui reste bloqué dans le papier filtre après une filtration ?",
+  "answer": "résidu",
+  "solution": "Le solide retenu par le filtre est le résidu, tandis que le liquide qui traverse est le filtrat.",
+  "trap": "Bien distinguer résidu (solide retenu) et filtrat (liquide recueilli).",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "CH_29",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "résidu",
+   "residu",
+   "le résidu"
+  ]
+ },
+ {
+  "id": "5e.ch-30",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Lorsqu’on dissout un morceau de sucre dans de l’eau, comment appelle-t-on le sucre : le « soluté » ou le « solvant » ?",
+  "answer": "soluté",
+  "solution": "Le corps qui se dissout (le sucre) est le soluté ; le liquide qui dissout (l'eau) est le solvant.",
+  "trap": "Solvant = constituant majoritaire (l'eau) ; Soluté = substance dissoute.",
+  "tags": [
+   "Dissolution"
+  ],
+  "legacy": {
+   "id": "CH_30",
+   "day": 8,
+   "type": "Dissolution",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "soluté",
+   "solute",
+   "le soluté"
+  ]
+ },
+ {
+  "id": "5e.ch-31",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Comment appelle-t-on une solution dans laquelle le solvant est l’eau ?",
+  "answer": "solution aqueuse",
+  "solution": "Du latin aqua (eau), une solution dont le solvant est l'eau est appelée une solution aqueuse.",
+  "trap": "Retenir l'adjectif scientifique « aqueux / aqueuse ».",
+  "tags": [
+   "Dissolution"
+  ],
+  "legacy": {
+   "id": "CH_31",
+   "day": 8,
+   "type": "Dissolution",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "solution aqueuse",
+   "aqueuse",
+   "une solution aqueuse"
+  ]
+ },
+ {
+  "id": "5e.ch-32",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Lorsqu’on ajoute tellement de sel dans l’eau qu’il ne peut plus se dissoudre et reste au fond après agitation, on dit que la solution est ... ?",
+  "answer": "saturée",
+  "solution": "Lorsque la limite de solubilité est dépassée, le soluté en excès ne se dissout plus : la solution est saturée.",
+  "trap": "Une solution saturée avec dépôt au fond forme un mélange hétérogène.",
+  "tags": [
+   "Saturation"
+  ],
+  "legacy": {
+   "id": "CH_32",
+   "day": 8,
+   "type": "Saturation",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "saturée",
+   "saturee",
+   "une solution saturée"
+  ]
+ },
+ {
+  "id": "5e.ch-33",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "La solubilité du sel dans l’eau est d’environ 360 g/L. Quelle masse maximale de sel (en g) peut-on dissoudre dans un demi-litre (0,5 L) d’eau ?",
+  "answer": "180",
+  "solution": "Dans 1 L on peut dissoudre 360 g, donc dans 0,5 L on peut dissoudre la moitié : 360 ÷ 2 = 180 g.",
+  "trap": "La masse maximale dissoute est proportionnelle au volume d'eau.",
+  "tags": [
+   "Solubilité"
+  ],
+  "legacy": {
+   "id": "CH_33",
+   "day": 8,
+   "type": "Solubilité",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "180",
+   "180 g",
+   "180g"
+  ]
+ },
+ {
+  "id": "5e.ch-34",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Comment appelle-t-on le liquide quasi pur recueilli à la sortie du réfrigérant lors d’une distillation ?",
+  "answer": "distillat",
+  "solution": "Le liquide obtenu par distillation (vaporisation suivie de liquéfaction) s'appelle le distillat.",
+  "trap": "Filtration → filtrat ; Distillation → distillat.",
+  "tags": [
+   "Distillation"
+  ],
+  "legacy": {
+   "id": "CH_34",
+   "day": 9,
+   "type": "Distillation",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "distillat",
+   "le distillat"
+  ]
+ },
+ {
+  "id": "5e.ch-35",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Quels sont les deux changements d’état successifs qui ont lieu dans un montage de distillation : « fusion puis solidification » ou « vaporisation puis liquéfaction » ?",
+  "answer": "vaporisation puis liquéfaction",
+  "solution": "Dans le ballon chauffé, l'eau subit une vaporisation (ébullition), puis dans le réfrigérant, la vapeur subit une liquéfaction.",
+  "trap": "Suivre le trajet de l'eau : liquide chauffé → vapeur → liquide refroidi.",
+  "tags": [
+   "Distillation"
+  ],
+  "legacy": {
+   "id": "CH_35",
+   "day": 9,
+   "type": "Distillation",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "vaporisation puis liquéfaction",
+   "vaporisation puis liquefaction",
+   "vaporisation et liquéfaction"
+  ]
+ },
+ {
+  "id": "5e.ch-36",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Dans les marais salants, quel phénomène naturel permet de récupérer le sel solide contenu dans l’eau de mer ?",
+  "answer": "évaporation",
+  "solution": "Sous l'action du soleil et du vent, l'eau s'évapore lentement (vaporisation) et le sel cristallise.",
+  "trap": "Le sel ne s'évapore pas, seule l'eau passe à l'état de vapeur.",
+  "tags": [
+   "Marais salants"
+  ],
+  "legacy": {
+   "id": "CH_36",
+   "day": 9,
+   "type": "Marais salants",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "évaporation",
+   "evaporation",
+   "l'évaporation",
+   "vaporisation"
+  ]
+ },
+ {
+  "id": "5e.ch-37",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "On chauffe deux liquides incolores A et B. Le liquide A bout à une température constante de 100 °C, tandis que la température de B augmente entre 102 °C et 106 °C pendant l’ébullition. Lequel est de l’eau pure : A ou B ?",
+  "answer": "A",
+  "solution": "Un corps pur possède un palier de changement d'état horizontal à température constante (100 °C pour l'eau pure) : c'est donc le liquide A (B est un mélange comme l'eau salée).",
+  "trap": "Seul un corps pur change d'état à température constante !",
+  "tags": [
+   "Corps pur"
+  ],
+  "legacy": {
+   "id": "CH_37",
+   "day": 9,
+   "type": "Corps pur",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "A",
+   "le liquide A",
+   "liquide A"
+  ]
+ },
+ {
+  "id": "5e.ch-38",
+  "skill": "5e.ch.air-et-gaz",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Quel est le gaz le plus abondant dans l’air que nous respirons (environ 78 % du volume de l’air) ?",
+  "answer": "diazote",
+  "solution": "L'air sec est composé d'environ 78 % de diazote et 21 % de dioxygène (plus 1 % d'autres gaz).",
+  "trap": "Piège classique : croire que le dioxygène est majoritaire parce qu'il est indispensable à la respiration (il ne représente que 21 %).",
+  "tags": [
+   "Air et Gaz"
+  ],
+  "legacy": {
+   "id": "CH_38",
+   "day": 10,
+   "type": "Air et Gaz",
+   "comp": "CH_C5"
+  },
+  "accept": [
+   "diazote",
+   "le diazote",
+   "azote"
+  ]
+ },
+ {
+  "id": "5e.ch-39",
+  "skill": "5e.ch.air-et-gaz",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Quel gaz de l’air (environ 21 %) est indispensable à la vie et aux combustions ?",
+  "answer": "dioxygène",
+  "solution": "C'est le dioxygène (21 % de l'air) qui permet la respiration des êtres vivants et les combustions.",
+  "trap": "En chimie au cycle 4, utilise bien les noms « dioxygène » et « diazote ».",
+  "tags": [
+   "Air et Gaz"
+  ],
+  "legacy": {
+   "id": "CH_39",
+   "day": 10,
+   "type": "Air et Gaz",
+   "comp": "CH_C5"
+  },
+  "accept": [
+   "dioxygène",
+   "dioxygene",
+   "le dioxygène",
+   "oxygène"
+  ]
+ },
+ {
+  "id": "5e.ch-40",
+  "skill": "5e.ch.air-et-gaz",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Lorsqu’on peut réduire le volume d’un gaz en appuyant sur le piston d’une seringue bouchée, quelle propriété des gaz met-on en évidence : un gaz est « compressible » ou « incompressible » ?",
+  "answer": "compressible",
+  "solution": "Un gaz est compressible (son volume peut diminuer) et expansible (son volume peut augmenter), contrairement aux liquides et aux solides.",
+  "trap": "Liquide = incompressible ; Gaz = compressible.",
+  "tags": [
+   "Propriétés des gaz"
+  ],
+  "legacy": {
+   "id": "CH_40",
+   "day": 10,
+   "type": "Propriétés des gaz",
+   "comp": "CH_C5"
+  },
+  "accept": [
+   "compressible"
+  ]
+ },
+ {
+  "id": "5e.ch-41",
+  "skill": "5e.ch.air-et-gaz",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Sachant que 1 litre d’air a une masse d’environ 1,2 g, quelle est la masse (en g) de 5 litres d’air ?",
+  "answer": "6",
+  "solution": "Masse = 5 × 1,2 g = 6 g.",
+  "trap": "Même s'il est invisible, un gaz possède une masse !",
+  "tags": [
+   "Masse de l’air"
+  ],
+  "legacy": {
+   "id": "CH_41",
+   "day": 10,
+   "type": "Masse de l’air",
+   "comp": "CH_C5"
+  },
+  "accept": [
+   "6",
+   "6 g",
+   "6g",
+   "6,0"
+  ]
+ },
+ {
+  "id": "5e.ch-42",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Un glaçon de 35 g fond complètement dans un verre. Quelle est la masse (en g) de l’eau liquide obtenue ?",
+  "answer": "35",
+  "solution": "Lors d'un changement d'état, la masse se conserve car le nombre de particules d'eau ne change pas : la masse reste égale à 35 g.",
+  "trap": "Le volume change légèrement, mais la masse reste strictement identique (35 g).",
+  "tags": [
+   "Conservation"
+  ],
+  "legacy": {
+   "id": "CH_42",
+   "day": 11,
+   "type": "Conservation",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "35",
+   "35 g",
+   "35g"
+  ]
+ },
+ {
+  "id": "5e.ch-43",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Lorsque l’eau liquide se solidifie en glace au congélateur, son volume « augmente », « diminue » ou « reste constant » ?",
+  "answer": "augmente",
+  "solution": "Contrairement à la plupart des autres substances, le volume de l'eau augmente d'environ 9 % lorsqu'elle gèle (solidification).",
+  "trap": "Masse constante, mais volume qui augmente en gelant !",
+  "tags": [
+   "Volume glace"
+  ],
+  "legacy": {
+   "id": "CH_43",
+   "day": 11,
+   "type": "Volume glace",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "augmente",
+   "il augmente"
+  ]
+ },
+ {
+  "id": "5e.ch-44",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "On dissout 12 g de sel dans 150 g d’eau. Quelle est la masse totale (en g) de la solution d’eau salée obtenue ?",
+  "answer": "162",
+  "solution": "Lors d'une dissolution, la masse totale se conserve : m_solution = m_eau + m_sel = 150 + 12 = 162 g.",
+  "trap": "Le sel devient invisible à l'œil nu mais sa masse s'ajoute intégralement à celle de l'eau.",
+  "tags": [
+   "Dissolution masse"
+  ],
+  "legacy": {
+   "id": "CH_44",
+   "day": 11,
+   "type": "Dissolution masse",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "162",
+   "162 g",
+   "162g"
+  ]
+ },
+ {
+  "id": "5e.ch-45",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Lorsque 100 mL de glace fondent pour devenir de l’eau liquide, le volume d’eau liquide obtenu est-il « inférieur à 100 mL » ou « supérieur à 100 mL » ?",
+  "answer": "inférieur à 100 mL",
+  "solution": "Puisque la glace occupe plus de volume que l'eau liquide, lorsqu'elle fond (fusion), le volume diminue (environ 91 mL).",
+  "trap": "Bien distinguer le sens du changement d'état : solidification → volume augmente ; fusion de la glace → volume diminue.",
+  "tags": [
+   "Raisonnement"
+  ],
+  "legacy": {
+   "id": "CH_45",
+   "day": 11,
+   "type": "Raisonnement",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "inférieur à 100 ml",
+   "inferieur a 100 ml",
+   "inférieur",
+   "plus petit"
+  ]
+ },
+ {
+  "id": "5e.ch-46",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "L’eau boueuse est-elle un mélange « homogène » ou « hétérogène » ?",
+  "answer": "hétérogène",
+  "solution": "On distingue des particules solides de terre en suspension dans l'eau : c'est un mélange hétérogène.",
+  "trap": "Dès qu'un liquide est trouble ou contient des particules visibles, il est hétérogène.",
+  "tags": [
+   "Mélanges"
+  ],
+  "legacy": {
+   "id": "CH_46",
+   "day": 12,
+   "type": "Mélanges",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "hétérogène",
+   "heterogene"
+  ]
+ },
+ {
+  "id": "5e.ch-47",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Pour obtenir de l’eau limpide à partir d’une eau boueuse, vaut-il mieux réaliser une « décantation suivie d’une filtration » ou l’inverse ?",
+  "answer": "décantation suivie d’une filtration",
+  "solution": "On réalise d'abord une décantation pour déposer les grosses particules au fond et éviter de boucher le filtre, puis une filtration pour retenir les fines particules.",
+  "trap": "Toujours décanter AVANT de filtrer.",
+  "tags": [
+   "Protocole"
+  ],
+  "legacy": {
+   "id": "CH_47",
+   "day": 12,
+   "type": "Protocole",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "décantation suivie d'une filtration",
+   "decantation suivie d'une filtration",
+   "décantation puis filtration"
+  ]
+ },
+ {
+  "id": "5e.ch-48",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Un gaz (comme le dioxygène ou le dioxyde de carbone) peut-il se dissoudre dans l’eau ? (oui ou non)",
+  "answer": "oui",
+  "solution": "Oui, les gaz sont solubles dans l'eau : c'est grâce au dioxygène dissous dans l'eau que les poissons peuvent respirer !",
+  "trap": "Les solutés ne sont pas uniquement des solides : les gaz peuvent aussi être des solutés.",
+  "tags": [
+   "Gaz dissous"
+  ],
+  "legacy": {
+   "id": "CH_48",
+   "day": 12,
+   "type": "Gaz dissous",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "oui"
+  ]
+ },
+ {
+  "id": "5e.ch-49",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "On récupère le filtrat limpide d’une eau de mer filtrée, puis on le chauffe jusqu’à évaporation complète : un dépôt blanc apparaît au fond. Que prouve ce dépôt blanc : que le filtrat était un « corps pur » ou un « mélange homogène » ?",
+  "answer": "mélange homogène",
+  "solution": "Le dépôt blanc (sel) prouve que le filtrat limpide contenait encore des substances dissoutes : c'était donc un mélange homogène et non de l'eau pure.",
+  "trap": "Expérience fondamentale du programme de 5e.",
+  "tags": [
+   "Synthèse labo"
+  ],
+  "legacy": {
+   "id": "CH_49",
+   "day": 12,
+   "type": "Synthèse labo",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "mélange homogène",
+   "melange homogene",
+   "un mélange homogène"
+  ]
+ },
+ {
+  "id": "5e.ch-50",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Quel est le nom du changement d’état inverse de la vaporisation (passage de l’état gazeux à l’état liquide) ?",
+  "answer": "liquéfaction",
+  "solution": "Le passage de gaz à liquide est la liquéfaction.",
+  "trap": "Ne pas confondre avec la solidification (liquide → solide).",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "CH_50",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "liquéfaction",
+   "liquefaction",
+   "la liquéfaction"
+  ]
+ },
+ {
+  "id": "5e.ch-51",
+  "skill": "5e.ch.modele-particulaire",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Lorsqu’on comprime de l’air dans une seringue bouchée, le nombre de particules d’air à l’intérieur « augmente », « diminue » ou « reste constant » ?",
+  "answer": "reste constant",
+  "solution": "Comme la seringue est bouchée, aucune particule ne sort ni n'entre : le nombre de particules reste constant, c'est seulement la distance entre elles qui diminue.",
+  "trap": "Compression = rapprochement des particules à nombre constant.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "CH_51",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "CH_C2"
+  },
+  "accept": [
+   "reste constant",
+   "constant",
+   "ne change pas",
+   "il reste constant"
+  ]
+ },
+ {
+  "id": "5e.ch-52",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Le sirop de grenadine mélangé à l’eau forme un liquide coloré uniforme : on dit que l’eau et le sirop sont deux liquides ... ?",
+  "answer": "miscibles",
+  "solution": "Deux liquides qui forment un mélange homogène sont dits miscibles.",
+  "trap": "Eau + sirop = miscibles ; Eau + huile = non miscibles.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "CH_52",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "miscibles"
+  ]
+ },
+ {
+  "id": "5e.ch-53",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Dans un thé sucré chaud, quel constituant joue le rôle de solvant ?",
+  "answer": "eau",
+  "solution": "L'eau est le constituant liquide majoritaire qui dissout le sucre et les arômes du thé : c'est le solvant.",
+  "trap": "Le sucre et les substances extraites des feuilles de thé sont les solutés.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "CH_53",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "eau",
+   "l'eau"
+  ]
+ },
+ {
+  "id": "5e.ch-54",
+  "skill": "5e.ch.air-et-gaz",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Quel est le pourcentage approximatif de dioxygène dans l’air sec ? (Écris uniquement le nombre).",
+  "answer": "21",
+  "solution": "L'air sec contient environ 21 % de dioxygène (et 78 % de diazote).",
+  "trap": "78 % diazote / 21 % dioxygène / 1 % autres gaz.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "CH_54",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "CH_C5"
+  },
+  "accept": [
+   "21",
+   "21%",
+   "21 %",
+   "20"
+  ]
+ },
+ {
+  "id": "5e.ch-55",
+  "skill": "5e.ch.etats-de-la-matiere",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "[Contrôle J14] Quel état physique possède un volume propre mais pas de forme propre (il prend la forme du récipient) ?",
+  "answer": "liquide",
+  "solution": "C'est l'état liquide (contrairement au solide qui a une forme propre, et au gaz qui n'a ni forme propre ni volume propre).",
+  "trap": "Bien croiser les deux critères : forme propre et volume propre.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "CH_55",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "CH_C1"
+  },
+  "accept": [
+   "liquide",
+   "état liquide",
+   "l'état liquide"
+  ]
+ },
+ {
+  "id": "5e.ch-56",
+  "skill": "5e.ch.modele-particulaire",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Contrôle J14] Comment qualifie-t-on l’état solide dans le modèle particulaire : « compact et ordonné » ou « compact et désordonné » ?",
+  "answer": "compact et ordonné",
+  "solution": "Dans un solide, les particules sont très proches (compact) et régulièrement rangées (ordonné).",
+  "trap": "« Compact et désordonné » correspond à l'état liquide.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "CH_56",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "CH_C2"
+  },
+  "accept": [
+   "compact et ordonné",
+   "compact et ordonne",
+   "ordonné et compact"
+  ]
+ },
+ {
+  "id": "5e.ch-57",
+  "skill": "5e.ch.melanges-et-separation",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Contrôle J14] Quelle méthode permet d’obtenir de l’eau pure à partir d’eau salée en récupérant la vapeur d’eau refroidie : la « filtration » ou la « distillation » ?",
+  "answer": "distillation",
+  "solution": "La distillation vaporise l'eau puis la liquéfie dans le réfrigérant pour donner un distillat d'eau pure.",
+  "trap": "La filtration ne sépare jamais les constituants d'un mélange homogène.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "CH_57",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "CH_C3"
+  },
+  "accept": [
+   "distillation",
+   "la distillation"
+  ]
+ },
+ {
+  "id": "5e.ch-58",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Contrôle J14] On pèse un bécher contenant 200 g d’eau et une coupelle contenant 8 g de sucre. Après avoir dissous tout le sucre dans l’eau, quelle est la masse (en g) de la solution sucrée seule (sans la coupelle) ?",
+  "answer": "208",
+  "solution": "Par conservation de la masse au cours de la dissolution : 200 g + 8 g = 208 g.",
+  "trap": "Bien lire l'énoncé : on demande la masse de la solution (eau + sucre).",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "CH_58",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "208",
+   "208 g",
+   "208g"
+  ]
+ },
+ {
+  "id": "5e.ch-59",
+  "skill": "5e.ch.dissolution",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "[Contrôle J14] La solubilité du sucre dans l’eau à 20 °C est de 2000 g/L. Si l’on verse 150 g de sucre dans 100 mL (0,1 L) d’eau et qu’on agite longuement, la solution obtenue est-elle « saturée » ou « non saturée » ?",
+  "answer": "non saturée",
+  "solution": "Dans 0,1 L d'eau, on peut dissoudre au maximum 2000 × 0,1 = 200 g de sucre. Comme 150 g < 200 g, tout le sucre se dissout : la solution est non saturée !",
+  "trap": "Calculer d'abord la masse maximale soluble dans 0,1 L (200 g) avant de conclure.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "CH_59",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "CH_C4"
+  },
+  "accept": [
+   "non saturée",
+   "non saturee"
+  ]
+ },
+ {
+  "id": "5e.ch-60",
+  "skill": "5e.ch.air-et-gaz",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "[Contrôle J14] Pourquoi l’air est-il considéré comme un mélange et non comme un corps pur : parce qu’il contient « plusieurs gaz différents » ou parce qu’il est « invisible » ?",
+  "answer": "plusieurs gaz différents",
+  "solution": "L'air contient plusieurs constituants différents (diazote, dioxygène, argon, dioxyde de carbone...) : c'est donc un mélange gazeux homogène.",
+  "trap": "Un corps pur ne contient qu'une seule espèce chimique.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "CH_60",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "CH_C5"
+  },
+  "accept": [
+   "plusieurs gaz différents",
+   "plusieurs gaz",
+   "il contient plusieurs gaz"
+  ]
+ },
+ {
+  "id": "5e.ph-01",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Quel instrument utilise-t-on au laboratoire pour mesurer la masse d’un objet ?",
+  "answer": "balance",
+  "solution": "La masse se mesure à l'aide d'une balance.",
+  "trap": "Ne pas confondre la masse (balance) et le volume (éprouvette graduée).",
+  "tags": [
+   "Mesures"
+  ],
+  "legacy": {
+   "id": "PH_01",
+   "day": 1,
+   "type": "Mesures",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "balance",
+   "une balance",
+   "la balance",
+   "balance électronique"
+  ]
+ },
+ {
+  "id": "5e.ph-02",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Quel instrument de verrerie gradué est le plus précis pour mesurer le volume d’un liquide au laboratoire : un « bécher » ou une « éprouvette graduée » ?",
+  "answer": "éprouvette graduée",
+  "solution": "L'éprouvette graduée, étroite et finement graduée, est un instrument de mesure précis du volume, alors que les graduations d'un bécher ou d'un erlenmeyer sont purement indicatives.",
+  "trap": "Au laboratoire, on ne mesure JAMAIS un volume précis avec un bécher !",
+  "tags": [
+   "Mesures"
+  ],
+  "legacy": {
+   "id": "PH_02",
+   "day": 1,
+   "type": "Mesures",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "éprouvette graduée",
+   "eprouvette graduee",
+   "une éprouvette graduée",
+   "éprouvette"
+  ]
+ },
+ {
+  "id": "5e.ph-03",
+  "skill": "5e.ph.securite-laboratoire",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Au laboratoire, de quelle matière doit être faite la blouse pour ne pas fondre au contact de la chaleur ou d’un produit chimique : « coton » ou « synthétique (polyester/nylon) » ?",
+  "answer": "coton",
+  "solution": "La blouse de laboratoire doit être en coton (et boutonnée), car les fibres synthétiques fondent et collent à la peau en cas de brûlure.",
+  "trap": "Toujours vérifier l'étiquette de sa blouse de chimie/physique : 100 % coton.",
+  "tags": [
+   "Sécurité"
+  ],
+  "legacy": {
+   "id": "PH_03",
+   "day": 1,
+   "type": "Sécurité",
+   "comp": "PH_C1"
+  },
+  "accept": [
+   "coton",
+   "en coton",
+   "100% coton"
+  ]
+ },
+ {
+  "id": "5e.ph-04",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Convertis 1,5 L en millilitres (mL) (écris uniquement le nombre).",
+  "answer": "1500",
+  "solution": "1 L = 1000 mL, donc 1,5 L = 1,5 × 1000 = 1500 mL.",
+  "trap": "Multiplier par 1000 pour passer des litres aux millilitres.",
+  "tags": [
+   "Conversions"
+  ],
+  "legacy": {
+   "id": "PH_04",
+   "day": 1,
+   "type": "Conversions",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "1500",
+   "1 500",
+   "1500 mL"
+  ]
+ },
+ {
+  "id": "5e.ph-05",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Comment s’appelle la courbure formée par la surface libre de l’eau dans une éprouvette graduée ?",
+  "answer": "ménisque",
+  "solution": "La surface libre courbée du liquide sur les parois du tube s'appelle le ménisque.",
+  "trap": "Pour lire correctement le volume, on vise toujours le BAS du ménisque.",
+  "tags": [
+   "Verrerie"
+  ],
+  "legacy": {
+   "id": "PH_05",
+   "day": 2,
+   "type": "Verrerie",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "ménisque",
+   "menisque",
+   "le ménisque"
+  ]
+ },
+ {
+  "id": "5e.ph-06",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Sur une éprouvette graduée, entre la graduation 20 mL et la graduation 30 mL, on compte 5 intervalles (divisions) égaux. Quelle est la valeur (en mL) d’une seule petite division ?",
+  "answer": "2",
+  "solution": "Différence = 30 - 20 = 10 mL. On divise par les 5 intervalles : 10 ÷ 5 = 2 mL par division.",
+  "trap": "Compter le nombre d'intervalles (espaces) entre deux nombres, et non le nombre de petits traits !",
+  "tags": [
+   "Lecture d’échelle"
+  ],
+  "legacy": {
+   "id": "PH_06",
+   "day": 2,
+   "type": "Lecture d’échelle",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "2",
+   "2 mL",
+   "2ml"
+  ]
+ },
+ {
+  "id": "5e.ph-07",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Sur cette même éprouvette (1 division = 2 mL), le bas du ménisque se situe 3 petites divisions au-dessus de 40 mL. Quel est le volume de liquide (en mL) ?",
+  "answer": "46",
+  "solution": "V = 40 + 3 × 2 = 40 + 6 = 46 mL.",
+  "trap": "Erreur classique : répondre 43 mL sans avoir calculé la valeur d'une division (qui vaut ici 2 mL et non 1 mL).",
+  "tags": [
+   "Lecture d’échelle"
+  ],
+  "legacy": {
+   "id": "PH_07",
+   "day": 2,
+   "type": "Lecture d’échelle",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "46",
+   "46 mL",
+   "46ml"
+  ]
+ },
+ {
+  "id": "5e.ph-08",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Si un élève regarde l’éprouvette par-dessus (de haut en bas) au lieu de placer son œil bien en face du bas du ménisque, quelle erreur commet-il : une erreur de « parallaxe » ou une erreur de « tare » ?",
+  "answer": "parallaxe",
+  "solution": "Une mauvaise alignement de l'œil par rapport à la graduation et au ménisque s'appelle une erreur de parallaxe.",
+  "trap": "La tare concerne la balance, tandis que la parallaxe concerne la lecture d'une graduation.",
+  "tags": [
+   "Erreur de mesure"
+  ],
+  "legacy": {
+   "id": "PH_08",
+   "day": 2,
+   "type": "Erreur de mesure",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "parallaxe",
+   "erreur de parallaxe"
+  ]
+ },
+ {
+  "id": "5e.ph-09",
+  "skill": "5e.ph.demarche-scientifique",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Dans la démarche scientifique, comment appelle-t-on la proposition de réponse (« Je pense que... ») que l’on formule AVANT de réaliser l’expérience pour la tester ?",
+  "answer": "hypothèse",
+  "solution": "Une explication provisoire que l'on soumet au test de l'expérience est une hypothèse.",
+  "trap": "Ne pas confondre l'hypothèse (avant l'expérience) et la conclusion (après l'expérience).",
+  "tags": [
+   "Démarche scientifique"
+  ],
+  "legacy": {
+   "id": "PH_09",
+   "day": 3,
+   "type": "Démarche scientifique",
+   "comp": "PH_C5"
+  },
+  "accept": [
+   "hypothèse",
+   "hypothese",
+   "une hypothèse"
+  ]
+ },
+ {
+  "id": "5e.ph-10",
+  "skill": "5e.ph.demarche-scientifique",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Sur un thermomètre gradué de 1 °C en 1 °C, le liquide coloré se trouve 4 graduations EN DESSOUS de 0 °C. Quelle température (en °C) indique-t-il ?",
+  "answer": "-4",
+  "solution": "En dessous de zéro, les températures sont négatives : 4 graduations sous 0 °C correspondent à -4 °C.",
+  "trap": "Ne pas oublier le signe moins (-) pour les températures inférieures à 0 °C.",
+  "tags": [
+   "Température"
+  ],
+  "legacy": {
+   "id": "PH_10",
+   "day": 3,
+   "type": "Température",
+   "comp": "PH_C5"
+  },
+  "accept": [
+   "-4",
+   "-4°C",
+   "-4 °C"
+  ]
+ },
+ {
+  "id": "5e.ph-11",
+  "skill": "5e.ph.securite-laboratoire",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Un flacon porte un pictogramme représentant une flamme au-dessus d’un trait noir. Ce produit est-il « corrosif » ou « inflammable » ?",
+  "answer": "inflammable",
+  "solution": "Le pictogramme de la flamme indique un produit inflammable (qui peut prendre feu facilement).",
+  "trap": "Le pictogramme « corrosif » représente deux tubes à essai versant un liquide qui attaque une main et une plaque de métal.",
+  "tags": [
+   "Sécurité"
+  ],
+  "legacy": {
+   "id": "PH_11",
+   "day": 3,
+   "type": "Sécurité",
+   "comp": "PH_C1"
+  },
+  "accept": [
+   "inflammable"
+  ]
+ },
+ {
+  "id": "5e.ph-12",
+  "skill": "5e.ph.securite-laboratoire",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Pour protéger ses yeux contre les projections d’un produit portant le pictogramme « corrosif », quel équipement est obligatoire au laboratoire ?",
+  "answer": "lunettes de protection",
+  "solution": "Le port des lunettes de protection est obligatoire dès que l'on manipule des produits chimiques corrosifs ou que l'on chauffe un liquide.",
+  "trap": "Les lunettes de vue personnelles ne suffisent pas : il faut des lunettes de protection couvrantes.",
+  "tags": [
+   "Sécurité"
+  ],
+  "legacy": {
+   "id": "PH_12",
+   "day": 3,
+   "type": "Sécurité",
+   "comp": "PH_C1"
+  },
+  "accept": [
+   "lunettes de protection",
+   "lunettes",
+   "des lunettes",
+   "lunettes de sécurité"
+  ]
+ },
+ {
+  "id": "5e.ph-13",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Sur quel bouton de la balance électronique appuie-t-on après avoir posé le récipient vide pour remettre l’affichage à zéro ?",
+  "answer": "tare",
+  "solution": "Le bouton TARE remet la balance à zéro pour ne peser ensuite que le contenu ajouté dans le récipient.",
+  "trap": "Si on n'utilise pas la tare, la balance affiche la masse totale (récipient + contenu).",
+  "tags": [
+   "Balance"
+  ],
+  "legacy": {
+   "id": "PH_13",
+   "day": 4,
+   "type": "Balance",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "tare",
+   "bouton tare",
+   "la tare",
+   "t"
+  ]
+ },
+ {
+  "id": "5e.ph-14",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Un bécher vide a une masse de 85 g. On y verse de l’huile sans avoir appuyé sur Tare : la balance indique alors 175 g. Quelle est la masse (en g) de l’huile seule ?",
+  "answer": "90",
+  "solution": "m_huile = m_totale - m_bécher = 175 - 85 = 90 g.",
+  "trap": "Toujours soustraire la masse du récipient vide si la tare n'a pas été faite.",
+  "tags": [
+   "Calcul masse"
+  ],
+  "legacy": {
+   "id": "PH_14",
+   "day": 4,
+   "type": "Calcul masse",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "90",
+   "90 g",
+   "90g"
+  ]
+ },
+ {
+  "id": "5e.ph-15",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Convertis 2,4 kg en grammes (g) (écris uniquement le nombre).",
+  "answer": "2400",
+  "solution": "1 kg = 1000 g, donc 2,4 kg = 2,4 × 1000 = 2400 g.",
+  "trap": "Préfixe kilo- (k) = fois 1000.",
+  "tags": [
+   "Conversions masse"
+  ],
+  "legacy": {
+   "id": "PH_15",
+   "day": 4,
+   "type": "Conversions masse",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "2400",
+   "2 400",
+   "2400 g"
+  ]
+ },
+ {
+  "id": "5e.ph-16",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Un comprimé de médicament contient 500 mg de principe actif. Combien cela représente-t-il en grammes (g) ?",
+  "answer": "0,5",
+  "solution": "1 g = 1000 mg, donc 500 mg = 500 ÷ 1000 = 0,5 g.",
+  "trap": "Préfixe milli- (m) = millième (diviser par 1000).",
+  "tags": [
+   "Conversions masse"
+  ],
+  "legacy": {
+   "id": "PH_16",
+   "day": 4,
+   "type": "Conversions masse",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "0,5",
+   "0.5",
+   "0,5 g"
+  ]
+ },
+ {
+  "id": "5e.ph-17",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Une éprouvette contient V₁ = 40 mL d’eau. On y plonge un boulon en acier : le niveau monte à V₂ = 54 mL. Quel est le volume du boulon (en mL ou cm³) ?",
+  "answer": "14",
+  "solution": "V_boulon = V₂ - V₁ = 54 - 40 = 14 mL = 14 cm³.",
+  "trap": "Soustraire le volume initial V₁ du volume final V₂.",
+  "tags": [
+   "Déplacement d’eau"
+  ],
+  "legacy": {
+   "id": "PH_17",
+   "day": 5,
+   "type": "Déplacement d’eau",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "14",
+   "14 mL",
+   "14 cm3",
+   "14 cm³"
+  ]
+ },
+ {
+  "id": "5e.ph-18",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "À combien de centimètres cubes (cm³) est égal 1 millilitre (1 mL) ? (Écris uniquement le nombre).",
+  "answer": "1",
+  "solution": "1 L = 1 dm³ = 1000 cm³ et 1 L = 1000 mL, donc 1 mL = 1 cm³ exactement !",
+  "trap": "Égalité fondamentale à connaître par cœur : 1 mL = 1 cm³.",
+  "tags": [
+   "Conversions volumes"
+  ],
+  "legacy": {
+   "id": "PH_18",
+   "day": 5,
+   "type": "Conversions volumes",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "1",
+   "1 cm3",
+   "1 cm³"
+  ]
+ },
+ {
+  "id": "5e.ph-19",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Peut-on mesurer le volume d’un morceau de sucre par déplacement d’eau dans une éprouvette remplie d’eau ? (oui ou non)",
+  "answer": "non",
+  "solution": "Non, car le sucre est soluble dans l'eau : il va se dissoudre au lieu de simplement déplacer son volume d'eau !",
+  "trap": "La méthode par déplacement d'eau exige que le solide coule et soit insoluble dans le liquide utilisé.",
+  "tags": [
+   "Déplacement d’eau"
+  ],
+  "legacy": {
+   "id": "PH_19",
+   "day": 5,
+   "type": "Déplacement d’eau",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "non"
+  ]
+ },
+ {
+  "id": "5e.ph-20",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 7,
+  "prompt": "Une éprouvette contient 50 mL d’eau. On y plonge 3 billes identiques : le niveau monte à 74 mL. Quel est le volume (en cm³) d’UNE SEULE bille ?",
+  "answer": "8",
+  "solution": "Volume des 3 billes = 74 - 50 = 24 mL = 24 cm³. Volume d'une seule bille = 24 ÷ 3 = 8 cm³.",
+  "trap": "Bien diviser le volume déplacé par le nombre de billes identiques (3).",
+  "tags": [
+   "Déplacement d’eau"
+  ],
+  "legacy": {
+   "id": "PH_20",
+   "day": 5,
+   "type": "Déplacement d’eau",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "8",
+   "8 cm3",
+   "8 cm³",
+   "8 mL"
+  ]
+ },
+ {
+  "id": "5e.ph-21",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Une recette demande 25 cL de lait. Combien cela fait-il en millilitres (mL) ?",
+  "answer": "250",
+  "solution": "1 cL = 10 mL, donc 25 cL = 250 mL (soit un quart de litre).",
+  "trap": "Dans le tableau L | dL | cL | mL, il y a un rang entre cL et mL.",
+  "tags": [
+   "Conversions cuisine"
+  ],
+  "legacy": {
+   "id": "PH_21",
+   "day": 6,
+   "type": "Conversions cuisine",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "250",
+   "250 mL",
+   "250ml"
+  ]
+ },
+ {
+  "id": "5e.ph-22",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Convertis 75 cL en litres (L) (écris le nombre décimal).",
+  "answer": "0,75",
+  "solution": "1 L = 100 cL, donc 75 cL = 75 ÷ 100 = 0,75 L.",
+  "trap": "Placer le 5 dans la colonne des cL et le 7 dans celle des dL → 0,75 L.",
+  "tags": [
+   "Conversions"
+  ],
+  "legacy": {
+   "id": "PH_22",
+   "day": 6,
+   "type": "Conversions",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "0,75",
+   "0.75",
+   "0,75 L"
+  ]
+ },
+ {
+  "id": "5e.ph-23",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Comment s’appelle le récipient de chimie à fond plat et à col étroit (conique) qui permet d’agiter un liquide sans risque d’éclaboussure : un « erlenmeyer » ou un « verre à pied » ?",
+  "answer": "erlenmeyer",
+  "solution": "C'est l'erlenmeyer : sa forme conique à col rétréci évite les projections lorsqu'on agite le mélange.",
+  "trap": "Le bécher est cylindrique à ouverture large, tandis que l'erlenmeyer est conique.",
+  "tags": [
+   "Verrerie"
+  ],
+  "legacy": {
+   "id": "PH_23",
+   "day": 6,
+   "type": "Verrerie",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "erlenmeyer",
+   "un erlenmeyer"
+  ]
+ },
+ {
+  "id": "5e.ph-24",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Avec une bouteille de 1,5 L de jus de fruit, combien de verres de 150 mL peut-on remplir complètement ?",
+  "answer": "10",
+  "solution": "On convertit dans la même unité : 1,5 L = 1500 mL. Nombre de verres = 1500 ÷ 150 = 10 verres.",
+  "trap": "Toujours convertir toutes les grandeurs dans la même unité avant de diviser !",
+  "tags": [
+   "Calcul"
+  ],
+  "legacy": {
+   "id": "PH_24",
+   "day": 6,
+   "type": "Calcul",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "10",
+   "10 verres"
+  ]
+ },
+ {
+  "id": "5e.ph-25",
+  "skill": "5e.ph.securite-laboratoire",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "[Éval J7] Quelle est l’unité légale (du Système International) de la masse : le « gramme (g) » ou le « kilogramme (kg) » ?",
+  "answer": "kilogramme",
+  "solution": "L'unité légale internationale de masse est le kilogramme (kg), même si le gramme (g) est très utilisé au laboratoire.",
+  "trap": "Attention : c'est la seule unité de base du Système International qui comporte un préfixe (kilo) !",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "PH_25",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "PH_C1"
+  },
+  "accept": [
+   "kilogramme",
+   "kg",
+   "le kilogramme",
+   "kilogramme (kg)"
+  ]
+ },
+ {
+  "id": "5e.ph-26",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Éval J7] Sur une éprouvette, il y a 10 divisions entre 50 mL et 100 mL. Quelle est la valeur d’une division (en mL) ?",
+  "answer": "5",
+  "solution": "(100 - 50) ÷ 10 = 50 ÷ 10 = 5 mL par division.",
+  "trap": "Toujours calculer (Grande graduation - Petite graduation) ÷ Nombre d'intervalles.",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "PH_26",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "5",
+   "5 mL",
+   "5ml"
+  ]
+ },
+ {
+  "id": "5e.ph-27",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Éval J7] On pose une coupelle de 18 g sur la balance, on appuie sur TARE, puis on ajoute du sel jusqu’à lire 12 g. Si l’on retire la coupelle pleine et qu’on éteint puis rallume la balance sans tare, quelle masse totale (en g) affichera-t-elle si on repose la coupelle pleine ?",
+  "answer": "30",
+  "solution": "Masse totale = Masse de la coupelle (18 g) + Masse du sel (12 g) = 30 g.",
+  "trap": "Bien comprendre ce que fait la tare : elle masque les 18 g de la coupelle.",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "PH_27",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "30",
+   "30 g",
+   "30g"
+  ]
+ },
+ {
+  "id": "5e.ph-28",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Éval J7] Convertis 350 mL en litres (L).",
+  "answer": "0,35",
+  "solution": "350 mL = 350 ÷ 1000 = 0,35 L.",
+  "trap": "1 L = 1000 mL.",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "PH_28",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "0,35",
+   "0.35",
+   "0,350",
+   "0,35 L"
+  ]
+ },
+ {
+  "id": "5e.ph-29",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "[Éval J7] Un caillou de volume 22 cm³ est plongé dans une éprouvette contenant déjà 65 mL d’eau. À quelle graduation (en mL) va monter le niveau de l’eau ?",
+  "answer": "87",
+  "solution": "Comme 22 cm³ = 22 mL, le nouveau volume lu sera V₂ = V₁ + V_caillou = 65 + 22 = 87 mL.",
+  "trap": "Utiliser 1 cm³ = 1 mL puis additionner au volume initial.",
+  "tags": [
+   "Éval J7"
+  ],
+  "legacy": {
+   "id": "PH_29",
+   "day": 7,
+   "type": "Éval J7",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "87",
+   "87 mL",
+   "87ml"
+  ]
+ },
+ {
+  "id": "5e.ph-30",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "On pose sur une balance un verre contenant de l’eau et un glaçon qui flotte : la balance indique 240 g. Quand le glaçon a entièrement fondu, quelle masse (en g) indique la balance ?",
+  "answer": "240",
+  "solution": "La masse se conserve lors de la fusion : la balance indique toujours exactement 240 g.",
+  "trap": "Ne pas confondre variation de volume et conservation de la masse.",
+  "tags": [
+   "Conservation masse"
+  ],
+  "legacy": {
+   "id": "PH_30",
+   "day": 8,
+   "type": "Conservation masse",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "240",
+   "240 g",
+   "240g"
+  ]
+ },
+ {
+  "id": "5e.ph-31",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Après avoir dissous un sachet de sucre dans 200 g d’eau, la solution pèse 207,5 g. Quelle était la masse (en g) du sucre contenu dans le sachet ?",
+  "answer": "7,5",
+  "solution": "Par conservation de la masse : m_sucre = m_solution - m_eau = 207,5 - 200 = 7,5 g.",
+  "trap": "Soustraire la masse du solvant de la masse de la solution.",
+  "tags": [
+   "Calcul dissolution"
+  ],
+  "legacy": {
+   "id": "PH_31",
+   "day": 8,
+   "type": "Calcul dissolution",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "7,5",
+   "7.5",
+   "7,5 g"
+  ]
+ },
+ {
+  "id": "5e.ph-32",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Additionne ces deux masses en donnant le résultat en grammes (g) : 1,2 kg + 350 g.",
+  "answer": "1550",
+  "solution": "1,2 kg = 1200 g, puis 1200 g + 350 g = 1550 g.",
+  "trap": "Ne jamais additionner deux nombres qui n'ont pas la même unité !",
+  "tags": [
+   "Conversions"
+  ],
+  "legacy": {
+   "id": "PH_32",
+   "day": 8,
+   "type": "Conversions",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "1550",
+   "1 550",
+   "1550 g"
+  ]
+ },
+ {
+  "id": "5e.ph-33",
+  "skill": "5e.ph.demarche-scientifique",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Lorsqu’on dissout une petite cuillère de sel fin dans 100 mL d’eau, le volume de la solution reste quasiment égal à 100 mL alors que la masse augmente. Pourquoi : parce que les particules de sel « se glissent entre les particules d’eau » ou parce que le sel « s’évapore » ?",
+  "answer": "se glissent entre les particules d’eau",
+  "solution": "Les particules de sel se dispersent et se logent dans les petits espaces entre les particules d'eau, ce qui n'augmente presque pas le volume total alors que leurs masses s'additionnent.",
+  "trap": "Excellente question reliant mesure physique et modèle particulaire.",
+  "tags": [
+   "Protocole dissolution"
+  ],
+  "legacy": {
+   "id": "PH_33",
+   "day": 8,
+   "type": "Protocole dissolution",
+   "comp": "PH_C5"
+  },
+  "accept": [
+   "se glissent entre les particules d'eau",
+   "se glissent",
+   "elles se glissent entre les particules d'eau"
+  ]
+ },
+ {
+  "id": "5e.ph-34",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Quelle est la masse (en kg) de 1 litre d’eau liquide pure ?",
+  "answer": "1",
+  "solution": "1 L d'eau liquide pure a une masse de 1 kg (soit 1000 g).",
+  "trap": "Repère fondamental : 1 L d'eau = 1 kg.",
+  "tags": [
+   "Masse de l’eau"
+  ],
+  "legacy": {
+   "id": "PH_34",
+   "day": 9,
+   "type": "Masse de l’eau",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "1",
+   "1 kg",
+   "1kg"
+  ]
+ },
+ {
+  "id": "5e.ph-35",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Quelle est la masse (en grammes) de 320 mL d’eau liquide pure ?",
+  "answer": "320",
+  "solution": "Puisque 1000 mL d'eau pèsent 1000 g, 1 mL d'eau pèse 1 g : donc 320 mL d'eau ont une masse de 320 g.",
+  "trap": "Pour l'eau pure, la valeur en mL est égale à la valeur en g.",
+  "tags": [
+   "Masse de l’eau"
+  ],
+  "legacy": {
+   "id": "PH_35",
+   "day": 9,
+   "type": "Masse de l’eau",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "320",
+   "320 g",
+   "320g"
+  ]
+ },
+ {
+  "id": "5e.ph-36",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 6,
+  "prompt": "Une gourde de randonnée vide pèse 150 g. On la remplit avec 0,6 L (600 mL) d’eau. Quelle est la masse totale (en g) de la gourde pleine ?",
+  "answer": "750",
+  "solution": "600 mL d'eau ont une masse de 600 g. Masse totale = 150 g + 600 g = 750 g.",
+  "trap": "Ne pas oublier d'additionner la masse de la gourde vide (150 g) et celle de l'eau (600 g).",
+  "tags": [
+   "Problème gourde"
+  ],
+  "legacy": {
+   "id": "PH_36",
+   "day": 9,
+   "type": "Problème gourde",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "750",
+   "750 g",
+   "750g"
+  ]
+ },
+ {
+  "id": "5e.ph-37",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "On pèse 100 mL d’un liquide incolore inconnu : la balance (après tare) affiche 79 g. Ce liquide peut-il être de l’eau pure ? (oui ou non)",
+  "answer": "non",
+  "solution": "Non, car 100 mL d'eau pure ont une masse de 100 g. Ce liquide (79 g pour 100 mL, comme l'alcool/éthanol) n'est donc pas de l'eau pure !",
+  "trap": "Mesurer la masse d'un volume connu permet d'identifier si un liquide est de l'eau pure ou non.",
+  "tags": [
+   "Comparaison liquides"
+  ],
+  "legacy": {
+   "id": "PH_37",
+   "day": 9,
+   "type": "Comparaison liquides",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "non"
+  ]
+ },
+ {
+  "id": "5e.ph-38",
+  "skill": "5e.ph.demarche-scientifique",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "On enferme 30 mL d’air dans une seringue en bouchant l’embout, puis on pousse le piston jusqu’à la graduation 15 mL. Le volume de l’air a-t-il « diminué » ou « augmenté » ?",
+  "answer": "diminué",
+  "solution": "Le volume est passé de 30 mL à 15 mL : il a diminué de moitié (compression).",
+  "trap": "Bien lire les graduations de volume sur le corps de la seringue.",
+  "tags": [
+   "Gaz seringue"
+  ],
+  "legacy": {
+   "id": "PH_38",
+   "day": 10,
+   "type": "Gaz seringue",
+   "comp": "PH_C5"
+  },
+  "accept": [
+   "diminué",
+   "diminue",
+   "il a diminué"
+  ]
+ },
+ {
+  "id": "5e.ph-39",
+  "skill": "5e.ph.demarche-scientifique",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Lors de cette compression de l’air de 30 mL à 15 mL dans la seringue bouchée, la pression de l’air à l’intérieur a-t-elle « augmenté » ou « diminué » ?",
+  "answer": "augmenté",
+  "solution": "Comme les particules d'air sont resserrées dans un espace plus petit, elles frappent plus souvent les parois : la pression augmente.",
+  "trap": "Quand on comprime un gaz, son volume diminue mais sa pression augmente !",
+  "tags": [
+   "Gaz seringue"
+  ],
+  "legacy": {
+   "id": "PH_39",
+   "day": 10,
+   "type": "Gaz seringue",
+   "comp": "PH_C5"
+  },
+  "accept": [
+   "augmenté",
+   "augmente",
+   "elle a augmenté"
+  ]
+ },
+ {
+  "id": "5e.ph-40",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Toujours lors de cette compression de 30 mL à 15 mL (seringue bouchée), la masse de l’air enfermé a-t-elle « augmenté », « diminué » ou « est restée la même » ?",
+  "answer": "est restée la même",
+  "solution": "Aucune particule d'air n'est entrée ni sortie de la seringue bouchée : la masse d'air reste strictement la même.",
+  "trap": "Ne jamais croire que la masse change quand le volume d'un gaz est comprimé.",
+  "tags": [
+   "Gaz seringue"
+  ],
+  "legacy": {
+   "id": "PH_40",
+   "day": 10,
+   "type": "Gaz seringue",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "est restée la même",
+   "restée la même",
+   "la même",
+   "constante",
+   "reste constante",
+   "ne change pas"
+  ]
+ },
+ {
+  "id": "5e.ph-41",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Au laboratoire, pour recueillir et mesurer le volume d’un gaz produit par une boisson pétillante dans une éprouvette retournée sur une cuve à eau, quelle méthode utilise-t-on : le « déplacement d’eau » ou la « filtration » ?",
+  "answer": "déplacement d’eau",
+  "solution": "Le gaz monte en bulles dans l'éprouvette retournée et chasse l'eau vers le bas : c'est le recueil de gaz par déplacement d'eau.",
+  "trap": "Le déplacement d'eau sert à la fois pour le volume d'un solide immergé et pour recueillir un gaz !",
+  "tags": [
+   "Recueil de gaz"
+  ],
+  "legacy": {
+   "id": "PH_41",
+   "day": 10,
+   "type": "Recueil de gaz",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "déplacement d'eau",
+   "deplacement d'eau",
+   "par déplacement d'eau"
+  ]
+ },
+ {
+  "id": "5e.ph-42",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "On compare 1 kg de fer et 1 kg de polystyrène. Lequel des deux a la plus grande masse : le « fer », le « polystyrène » ou ont-ils la « même masse » ?",
+  "answer": "même masse",
+  "solution": "Ils pèsent tous les deux 1 kg : ils ont donc exactement la même masse ! C'est leur volume qui est très différent.",
+  "trap": "Ne pas confondre la masse (identique ici : 1 kg) et la densité / le volume.",
+  "tags": [
+   "Masse vs Volume"
+  ],
+  "legacy": {
+   "id": "PH_42",
+   "day": 11,
+   "type": "Masse vs Volume",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "même masse",
+   "meme masse",
+   "la même masse",
+   "égale"
+  ]
+ },
+ {
+  "id": "5e.ph-43",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "100 mL d’eau pèsent 100 g et 100 mL d’huile pèsent 92 g. Lorsqu’on verse de l’huile et de l’eau dans un tube à essai, quel liquide se place au-dessus (surnage) ?",
+  "answer": "huile",
+  "solution": "À volume égal (100 mL), l'huile a une masse plus faible (92 g < 100 g) : elle est moins dense que l'eau et surnage donc au-dessus.",
+  "trap": "Le liquide le plus léger à volume égal flotte toujours sur le plus lourd.",
+  "tags": [
+   "Flottabilité"
+  ],
+  "legacy": {
+   "id": "PH_43",
+   "day": 11,
+   "type": "Flottabilité",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "huile",
+   "l'huile"
+  ]
+ },
+ {
+  "id": "5e.ph-44",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Un cube de bois de volume 10 cm³ a une masse de 7 g (alors que 10 cm³ d’eau pèsent 10 g). Ce cube de bois va-t-il « flotter » ou « couler » dans l’eau ?",
+  "answer": "flotter",
+  "solution": "À volume égal (10 cm³), le bois a une masse inférieure à celle de l'eau (7 g < 10 g) : il flotte.",
+  "trap": "Si la masse de l'objet est inférieure à celle du même volume d'eau, il flotte ; si elle est supérieure, il coule.",
+  "tags": [
+   "Flottabilité"
+  ],
+  "legacy": {
+   "id": "PH_44",
+   "day": 11,
+   "type": "Flottabilité",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "flotter",
+   "il flotte",
+   "il va flotter"
+  ]
+ },
+ {
+  "id": "5e.ph-45",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Un morceau d’aluminium a un volume de 10 cm³. Sachant que 1 cm³ d’aluminium a une masse de 2,7 g, quelle est la masse (en g) de ce morceau ?",
+  "answer": "27",
+  "solution": "Masse = 10 × 2,7 g = 27 g.",
+  "trap": "Comme 27 g > 10 g (masse de 10 cm³ d'eau), l'aluminium coule dans l'eau.",
+  "tags": [
+   "Calcul"
+  ],
+  "legacy": {
+   "id": "PH_45",
+   "day": 11,
+   "type": "Calcul",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "27",
+   "27 g",
+   "27g"
+  ]
+ },
+ {
+  "id": "5e.ph-46",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Combien y a-t-il de litres (L) dans 1 décimètre cube (1 dm³) ? (Écris uniquement le nombre).",
+  "answer": "1",
+  "solution": "Un cube de 1 dm (10 cm) de côté a une contenance exacte de 1 litre : 1 dm³ = 1 L.",
+  "trap": "Pont indispensable entre les unités en mètres cubes et les unités en litres : 1 dm³ = 1 L.",
+  "tags": [
+   "Volumes m³"
+  ],
+  "legacy": {
+   "id": "PH_46",
+   "day": 12,
+   "type": "Volumes m³",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "1",
+   "1 L",
+   "1L"
+  ]
+ },
+ {
+  "id": "5e.ph-47",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Combien y a-t-il de litres (L) dans 1 mètre cube (1 m³) ? (Écris uniquement le nombre).",
+  "answer": "1000",
+  "solution": "Dans le tableau des volumes (3 colonnes par unité), 1 m³ = 1000 dm³ = 1000 L.",
+  "trap": "Ne pas répondre 10 ou 100 : pour les volumes au cube (³), on décale de 3 rangs (× 1000) !",
+  "tags": [
+   "Volumes m³"
+  ],
+  "legacy": {
+   "id": "PH_47",
+   "day": 12,
+   "type": "Volumes m³",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "1000",
+   "1 000",
+   "1000 L"
+  ]
+ },
+ {
+  "id": "5e.ph-48",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Convertis 250 cm³ en millilitres (mL) (écris uniquement le nombre).",
+  "answer": "250",
+  "solution": "Puisque 1 cm³ = 1 mL, on a directement 250 cm³ = 250 mL.",
+  "trap": "Aucune opération à faire entre cm³ et mL : c'est exactement la même unité !",
+  "tags": [
+   "Volumes"
+  ],
+  "legacy": {
+   "id": "PH_48",
+   "day": 12,
+   "type": "Volumes",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "250",
+   "250 mL"
+  ]
+ },
+ {
+  "id": "5e.ph-49",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Une petite piscine gonflable contient 2,5 m³ d’eau. Quelle est la masse de cette eau en kilogrammes (kg) ?",
+  "answer": "2500",
+  "solution": "2,5 m³ = 2500 dm³ = 2500 L d'eau. Or 1 L d'eau pèse 1 kg, donc 2500 L d'eau pèsent 2500 kg (soit 2,5 tonnes) !",
+  "trap": "Convertir d'abord les m³ en L (× 1000), puis utiliser 1 L d'eau = 1 kg.",
+  "tags": [
+   "Problème piscine"
+  ],
+  "legacy": {
+   "id": "PH_49",
+   "day": 12,
+   "type": "Problème piscine",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "2500",
+   "2 500",
+   "2500 kg"
+  ]
+ },
+ {
+  "id": "5e.ph-50",
+  "skill": "5e.ph.securite-laboratoire",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "Lorsqu’on chauffe un liquide dans un tube à essai, vers où doit-on orienter l’ouverture du tube : « vers soi », « vers son camarade » ou « vers un mur / une zone dégagée » ?",
+  "answer": "vers un mur / une zone dégagée",
+  "solution": "Règle de sécurité : on n'oriente jamais l'ouverture d'un tube chauffé vers soi ou vers quelqu'un d'autre afin d'éviter toute projection bouillante.",
+  "trap": "Règle classique évaluée en TP de 5e.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "PH_50",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "PH_C1"
+  },
+  "accept": [
+   "vers un mur / une zone dégagée",
+   "vers un mur",
+   "vers une zone dégagée",
+   "mur",
+   "personne"
+  ]
+ },
+ {
+  "id": "5e.ph-51",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Pour mesurer 35 mL d’eau avec le plus de précision possible, vaut-il mieux choisir une éprouvette graduée de « 50 mL » ou une éprouvette de « 500 mL » ?",
+  "answer": "50 mL",
+  "solution": "On choisit toujours l'éprouvette dont la capacité maximale est juste supérieure au volume à mesurer (50 mL pour mesurer 35 mL), car ses graduations sont beaucoup plus fines et précises.",
+  "trap": "Plus l'éprouvette est étroite et adaptée au volume, plus la mesure est précise.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "PH_51",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "50 mL",
+   "50ml",
+   "50"
+  ]
+ },
+ {
+  "id": "5e.ph-52",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "Convertis 0,05 L en millilitres (mL).",
+  "answer": "50",
+  "solution": "0,05 × 1000 = 50 mL.",
+  "trap": "Attention à la position des zéros : 0,5 L = 500 mL et 0,05 L = 50 mL.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "PH_52",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "50",
+   "50 mL",
+   "50ml"
+  ]
+ },
+ {
+  "id": "5e.ph-53",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "On veut verser 400 g d’eau pure mais on ne dispose que d’une éprouvette graduée (et pas de balance). Quel volume d’eau (en mL) doit-on mesurer ?",
+  "answer": "400",
+  "solution": "Puisque 1 g d'eau pure occupe un volume de 1 mL, pour avoir 400 g d'eau il suffit de mesurer un volume de 400 mL !",
+  "trap": "Utilité pratique de la correspondance 1 g ↔ 1 mL pour l'eau liquide.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "PH_53",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "400",
+   "400 mL",
+   "400ml"
+  ]
+ },
+ {
+  "id": "5e.ph-54",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "Range ces trois volumes du plus petit au plus grand (séparés par des espaces) : 2 L ; 450 mL ; 1,2 dm³.",
+  "answer": "450 mL 1,2 dm³ 2 L",
+  "solution": "Convertissons tout en mL : 450 mL ; 1,2 dm³ = 1,2 L = 1200 mL ; 2 L = 2000 mL. L'ordre croissant est bien : 450 mL < 1,2 dm³ < 2 L.",
+  "trap": "Tout convertir en mL ou en L avant de comparer.",
+  "tags": [
+   "Synthèse"
+  ],
+  "legacy": {
+   "id": "PH_54",
+   "day": 13,
+   "type": "Synthèse",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "450 mL 1,2 dm³ 2 L",
+   "450 ml 1,2 dm3 2 l",
+   "450 mL < 1,2 dm³ < 2 L"
+  ]
+ },
+ {
+  "id": "5e.ph-55",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 1,
+  "minutes": 4,
+  "prompt": "[Contrôle J14] Quelle grandeur physique exprime l’espace occupé par un objet : sa « masse » ou son « volume » ?",
+  "answer": "volume",
+  "solution": "Le volume mesure l'espace occupé par un corps, tandis que la masse est liée à la quantité de matière qui le constitue.",
+  "trap": "Définition de cours à maîtriser parfaitement.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "PH_55",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "volume",
+   "son volume",
+   "le volume"
+  ]
+ },
+ {
+  "id": "5e.ph-56",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Contrôle J14] Sur une éprouvette graduée, entre 10 mL et 20 mL, il y a 10 divisions. Le bas du ménisque est sur la 7e division au-dessus de 10 mL. Quel est le volume (en mL) ?",
+  "answer": "17",
+  "solution": "Chaque division vaut (20 - 10) ÷ 10 = 1 mL. Le volume vaut donc 10 + 7 × 1 = 17 mL.",
+  "trap": "Toujours vérifier d'abord la valeur d'une division.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "PH_56",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "17",
+   "17 mL",
+   "17ml"
+  ]
+ },
+ {
+  "id": "5e.ph-57",
+  "skill": "5e.ph.mesure-des-volumes",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Contrôle J14] On plonge une clé en laiton dans cette éprouvette qui contenait 17 mL d’eau : le niveau monte à 26 mL. Quel est le volume de la clé (en cm³) ?",
+  "answer": "9",
+  "solution": "V_clé = V₂ - V₁ = 26 - 17 = 9 mL = 9 cm³.",
+  "trap": "Rappel : 1 mL = 1 cm³.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "PH_57",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "PH_C2"
+  },
+  "accept": [
+   "9",
+   "9 cm3",
+   "9 cm³",
+   "9 mL"
+  ]
+ },
+ {
+  "id": "5e.ph-58",
+  "skill": "5e.ph.conversions-unites",
+  "type": "typed",
+  "difficulty": 2,
+  "minutes": 5,
+  "prompt": "[Contrôle J14] Convertis 0,85 kg en grammes (g).",
+  "answer": "850",
+  "solution": "0,85 × 1000 = 850 g.",
+  "trap": "Décaler la virgule de 3 rangs vers la droite.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "PH_58",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "PH_C4"
+  },
+  "accept": [
+   "850",
+   "850 g",
+   "850g"
+  ]
+ },
+ {
+  "id": "5e.ph-59",
+  "skill": "5e.ph.mesure-des-masses",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "[Contrôle J14] Une fiole jaugée vide pèse 62 g. On la remplit avec exactement 250 mL d’eau pure. Quelle masse totale (en g) indiquera la balance si on pèse la fiole pleine ?",
+  "answer": "312",
+  "solution": "250 mL d'eau pure ont une masse de 250 g. Masse totale = 62 g + 250 g = 312 g.",
+  "trap": "Additionner la masse du récipient vide et la masse des 250 mL d'eau.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "PH_59",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "PH_C3"
+  },
+  "accept": [
+   "312",
+   "312 g",
+   "312g"
+  ]
+ },
+ {
+  "id": "5e.ph-60",
+  "skill": "5e.ph.demarche-scientifique",
+  "type": "typed",
+  "difficulty": 3,
+  "minutes": 6,
+  "prompt": "[Contrôle J14] Un aquarium en forme de pavé droit a une contenance de 0,06 m³. Combien de litres (L) d’eau faut-il pour le remplir entièrement ?",
+  "answer": "60",
+  "solution": "1 m³ = 1000 L, donc 0,06 m³ = 0,06 × 1000 = 60 L.",
+  "trap": "Utiliser la relation 1 m³ = 1000 dm³ = 1000 L.",
+  "tags": [
+   "Contrôle J14"
+  ],
+  "legacy": {
+   "id": "PH_60",
+   "day": 14,
+   "type": "Contrôle J14",
+   "comp": "PH_C5"
+  },
+  "accept": [
+   "60",
+   "60 L",
+   "60l"
+  ]
+ },
+ {
+  "id": "5e.dict-d01",
+  "skill": "5e.fr.classes-grammaticales",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 1",
+  "text": "À l'aube, les voyageurs traversèrent la savane silencieuse. Le vent agitait les hautes herbes dorées et les éléphants marchaient calmement vers le point d'eau.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 1
+  }
+ },
+ {
+  "id": "5e.dict-d02",
+  "skill": "5e.fr.classes-grammaticales",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 2",
+  "text": "Le fleuve tumultueux bondissait entre les rochers noirs. Soudain, une pirogue apparut sous le pont de pierre.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 2
+  }
+ },
+ {
+  "id": "5e.dict-d03",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 3",
+  "text": "Le froid glacial enveloppait les montagnes du Drakensberg. Brusquement, nos guides aperçurent un refuge derrière la crête rocheuse.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 3
+  }
+ },
+ {
+  "id": "5e.dict-d04",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 4",
+  "text": "Les colonnes de ce bâtiment paraissent immenses. Les visiteurs admirent la symétrie parfaite de la façade.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 4
+  }
+ },
+ {
+  "id": "5e.dict-d05",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 5",
+  "text": "Les nombreuses espèces d'oiseaux que nous observions près du lac offraient un spectacle merveilleux.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 5
+  }
+ },
+ {
+  "id": "5e.dict-d06",
+  "skill": "5e.fr.ecriture-et-oral",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 6",
+  "text": "Sous les grands acacias, le silence régnait. Seul le chant lointain d'un oiseau troublait la paix du soir.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 6
+  }
+ },
+ {
+  "id": "5e.dict-d07",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 7",
+  "text": "Pendant que la pluie frappait les vitres du train, les passagers contemplaient les collines verdoyantes. Soudain, le convoi ralentit devant la gare.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 7
+  }
+ },
+ {
+  "id": "5e.dict-d08",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 8",
+  "text": "Au fond du lagon, avec une grande prudence, les plongeurs photographiaient les récifs coralliens.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 8
+  }
+ },
+ {
+  "id": "5e.dict-d09",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 9",
+  "text": "Le cartographe trace une route sur son parchemin, mais la tempête approche rapidement car le vent tourne au sud.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 9
+  }
+ },
+ {
+  "id": "5e.dict-d10",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 10",
+  "text": "Le désert du Karoo s'étendait à l'infini comme une mer immobile. À l'horizon, les collines semblaient toucher les nuages.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 10
+  }
+ },
+ {
+  "id": "5e.dict-d11",
+  "skill": "5e.fr.ecriture-et-oral",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 11",
+  "text": "Les ingénieurs vérifiaient la solidité de la passerelle suspendue. Tout à coup, une bourrasque violente fit vibrer les câbles d'acier.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 11
+  }
+ },
+ {
+  "id": "5e.dict-d12",
+  "skill": "5e.fr.temps-du-recit",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 12",
+  "text": "Ce matin-là, les explorateurs ont préparé leur matériel et sont partis à la découverte de la grotte secrète.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 12
+  }
+ },
+ {
+  "id": "5e.dict-d13",
+  "skill": "5e.fr.fonctions-grammaticales",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 13",
+  "text": "En voyageant à travers la réserve naturelle, nous partagions des moments inoubliables et nous admirions la beauté sauvage du paysage.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 13
+  }
+ },
+ {
+  "id": "5e.dict-d14",
+  "skill": "5e.fr.lecture-litteraire",
+  "type": "dictation",
+  "difficulty": 2,
+  "minutes": 10,
+  "prompt": "Dictée du jour 14",
+  "text": "Lorsque la nuit tomba sur le campement, les voyageurs allumèrent un grand feu. Les étoiles brillaient dans le ciel austral et chacun raconta ses souvenirs d'aventure.",
+  "rates": [
+   0.65,
+   0.45
+  ],
+  "legacy": {
+   "day": 14
+  }
+ }
+]

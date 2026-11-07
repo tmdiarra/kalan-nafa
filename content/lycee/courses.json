@@ -1,0 +1,662 @@
+[
+ {
+  "block": "maths-2nde",
+  "note": "Chapitres rédigés d’après le programme officiel de mathématiques de seconde générale et technologique (nouveau programme de 2026, quatre thèmes et trois parties transversales) et recoupés avec les pages Éduscol et BO citées ; vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Bulletin officiel n° 14 du 2 avril 2026 (programmes du lycée)",
+    "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A"
+   ],
+   [
+    "Éduscol — Programmes et ressources en mathématiques, voie GT",
+    "https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ]
+  ]
+ },
+ {
+  "block": "maths-1ere",
+  "note": "Chapitres rédigés d’après le programme officiel de mathématiques de première générale (tronc commun et spécialité, dont le programme 2026 pour la classe de première) et recoupés avec les pages Éduscol et BO citées ; vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Bulletin officiel n° 14 du 2 avril 2026 (programmes du lycée)",
+    "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A"
+   ],
+   [
+    "Éduscol — Programmes et ressources en mathématiques, voie GT",
+    "https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ]
+  ]
+ },
+ {
+  "block": "maths-Tle",
+  "note": "Chapitres rédigés d’après le programme officiel de mathématiques de terminale générale (programme de 2019, maintenu jusqu’à sa refonte annoncée) et recoupés avec les pages Éduscol et BO citées ; vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Programmes et ressources en mathématiques, voie GT",
+    "https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt"
+   ],
+   [
+    "Bulletin officiel n° 14 du 2 avril 2026 (programmes du lycée)",
+    "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ]
+  ]
+ },
+ {
+  "block": "physique-2nde",
+  "note": "Chapitres rédigés d'après le programme officiel de physique-chimie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019), puis recoupés avec les ressources Éduscol.",
+  "sources": [
+   [
+    "Programme de physique-chimie, seconde GT (BO)",
+    "https://www.education.gouv.fr/bo/19/Special1/MENE1901634A.htm"
+   ],
+   [
+    "Éduscol — Programmes et ressources en physique-chimie, voie GT",
+    "https://eduscol.education.fr/1648/programmes-et-ressources-en-physique-chimie-voie-gt"
+   ],
+   [
+    "Éduscol — Seconde générale et technologique",
+    "https://eduscol.education.fr/633/seconde-generale-et-technologique"
+   ]
+  ]
+ },
+ {
+  "block": "physique-1ere",
+  "note": "Chapitres rédigés d'après le programme officiel de l'enseignement de spécialité de physique-chimie de première générale (BO spécial n° 1 du 22 janvier 2019), puis recoupés avec les ressources Éduscol.",
+  "sources": [
+   [
+    "Programme de physique-chimie, spécialité 1re (BO spécial n° 1, 22 janv. 2019)",
+    "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm"
+   ],
+   [
+    "Éduscol — Programmes et ressources en physique-chimie, voie GT",
+    "https://eduscol.education.gouv.fr/5829/programmes-et-ressources-en-physique-chimie-voie-gt"
+   ],
+   [
+    "Éduscol — Physique-chimie, voie GT",
+    "https://eduscol.education.fr/1648/programmes-et-ressources-en-physique-chimie-voie-gt"
+   ]
+  ]
+ },
+ {
+  "block": "physique-Tle",
+  "note": "Chapitres rédigés d'après le programme officiel de l'enseignement de spécialité de physique-chimie de terminale générale (BO spécial n° 8 du 25 juillet 2019), puis recoupés avec les ressources Éduscol.",
+  "sources": [
+   [
+    "Programme de physique-chimie, spécialité terminale (BO spécial n° 8, 25 juil. 2019)",
+    "https://www.education.gouv.fr/bo/19/Special8/MENE1921249A.htm"
+   ],
+   [
+    "Éduscol — Programmes et ressources en physique-chimie, voie GT",
+    "https://eduscol.education.gouv.fr/5829/programmes-et-ressources-en-physique-chimie-voie-gt"
+   ],
+   [
+    "Éduscol — Physique-chimie, voie GT",
+    "https://eduscol.education.fr/1648/programmes-et-ressources-en-physique-chimie-voie-gt"
+   ]
+  ]
+ },
+ {
+  "block": "chimie-2nde",
+  "note": "Chapitres rédigés d'après le programme officiel de physique-chimie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019), puis recoupés avec les ressources Éduscol.",
+  "sources": [
+   [
+    "Programme de physique-chimie, seconde GT (BO)",
+    "https://www.education.gouv.fr/bo/19/Special1/MENE1901634A.htm"
+   ],
+   [
+    "Éduscol — Programmes et ressources en physique-chimie, voie GT",
+    "https://eduscol.education.fr/1648/programmes-et-ressources-en-physique-chimie-voie-gt"
+   ],
+   [
+    "Éduscol — Seconde générale et technologique",
+    "https://eduscol.education.fr/633/seconde-generale-et-technologique"
+   ]
+  ]
+ },
+ {
+  "block": "chimie-1ere",
+  "note": "Chapitres rédigés d'après le programme officiel de l'enseignement de spécialité de physique-chimie de première générale (BO spécial n° 1 du 22 janvier 2019), puis recoupés avec les ressources Éduscol.",
+  "sources": [
+   [
+    "Programme de physique-chimie, spécialité 1re (BO spécial n° 1, 22 janv. 2019)",
+    "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm"
+   ],
+   [
+    "Éduscol — Programmes et ressources en physique-chimie, voie GT",
+    "https://eduscol.education.fr/5829/programmes-et-ressources-en-physique-chimie-voie-gt"
+   ],
+   [
+    "Éduscol — Physique-chimie, voie GT",
+    "https://eduscol.education.fr/1648/programmes-et-ressources-en-physique-chimie-voie-gt"
+   ]
+  ]
+ },
+ {
+  "block": "chimie-Tle",
+  "note": "Chapitres rédigés d'après le programme officiel de l'enseignement de spécialité de physique-chimie de terminale générale (BO spécial n° 8 du 25 juillet 2019), puis recoupés avec les ressources Éduscol.",
+  "sources": [
+   [
+    "Programme de physique-chimie, spécialité terminale (BO spécial n° 8, 25 juil. 2019)",
+    "https://www.education.gouv.fr/bo/19/Special8/MENE1921249A.htm"
+   ],
+   [
+    "Éduscol — Programmes et ressources en physique-chimie, voie GT",
+    "https://eduscol.education.gouv.fr/5829/programmes-et-ressources-en-physique-chimie-voie-gt"
+   ],
+   [
+    "Éduscol — Physique-chimie, voie GT",
+    "https://eduscol.education.fr/1648/programmes-et-ressources-en-physique-chimie-voie-gt"
+   ]
+  ]
+ },
+ {
+  "block": "svt-2nde",
+  "note": "Chapitres rédigés d'après le programme officiel de sciences de la vie et de la Terre de seconde générale et technologique (BOEN, Éduscol) et recoupés avec les ressources officielles citées ; vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique (SVT, seconde)",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Bulletin officiel de l'Éducation nationale",
+    "https://www.education.gouv.fr/bulletin-officiel"
+   ]
+  ]
+ },
+ {
+  "block": "svt-1ere",
+  "note": "Chapitres rédigés d'après le programme officiel de spécialité SVT de première générale (BOEN, Éduscol) et recoupés avec les ressources officielles citées ; vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Bulletin officiel de l'Éducation nationale",
+    "https://www.education.gouv.fr/bulletin-officiel"
+   ]
+  ]
+ },
+ {
+  "block": "svt-Tle",
+  "note": "Chapitres rédigés d'après le programme officiel de spécialité SVT de terminale générale (BOEN, Éduscol) et recoupés avec les ressources officielles citées ; vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Bulletin officiel de l'Éducation nationale",
+    "https://www.education.gouv.fr/bulletin-officiel"
+   ]
+  ]
+ },
+ {
+  "block": "ensci-1ere",
+  "note": "Chapitres rédigés d'après le programme officiel d'enseignement scientifique de première générale (BOEN, Éduscol) et recoupés avec les ressources officielles citées ; vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Bulletin officiel de l'Éducation nationale",
+    "https://www.education.gouv.fr/bulletin-officiel"
+   ]
+  ]
+ },
+ {
+  "block": "ensci-Tle",
+  "note": "Chapitres rédigés d'après le programme officiel d'enseignement scientifique de terminale générale (BOEN, Éduscol) et recoupés avec les ressources officielles citées ; vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Bulletin officiel de l'Éducation nationale",
+    "https://www.education.gouv.fr/bulletin-officiel"
+   ]
+  ]
+ },
+ {
+  "block": "francais-2nde",
+  "note": "Chapitres rédigés d'après le programme officiel de français de seconde générale et technologique (Éduscol) et recoupés avec les sources citées.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — programmes",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Bulletin officiel de l'éducation nationale",
+    "https://bo.education.gouv.fr/"
+   ]
+  ]
+ },
+ {
+  "block": "francais-1ere",
+  "note": "Chapitres rédigés d'après le programme officiel de français de première générale (Éduscol, programme limitatif des œuvres) et recoupés avec les sources citées.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Bulletin officiel — épreuves anticipées de français",
+    "https://www.education.gouv.fr/bo/2024/Hebdo30/MENE2418442N"
+   ],
+   [
+    "Digischool — œuvres au programme du bac de français 2027",
+    "https://www.digischool.fr/articles/lycee/oeuvres-programme-bac-francais-2027/"
+   ]
+  ]
+ },
+ {
+  "block": "philo-Tle",
+  "note": "Chapitres rédigés d'après le programme officiel de philosophie de la classe terminale générale (BOEN, Éduscol) et recoupés avec les sources citées.",
+  "sources": [
+   [
+    "Programme de philosophie en terminale générale (education.gouv.fr)",
+    "https://cache.media.education.gouv.fr/file/CSP/86/8/Tle_Philosophie_Commun_Voie_G_VDEF_1125868.pdf"
+   ],
+   [
+    "Éduscol — philosophie",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale",
+    "https://www.education.gouv.fr/"
+   ]
+  ]
+ },
+ {
+  "block": "anglais-2nde",
+  "note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Langues vivantes (programmes du lycée)",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+    "https://www.coe.int/fr/web/common-european-framework-reference-languages"
+   ],
+   [
+    "Éduscol — Bulletin officiel de l’Éducation nationale",
+    "https://www.education.gouv.fr/bo"
+   ]
+  ]
+ },
+ {
+  "block": "anglais-1ere",
+  "note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Langues vivantes (programmes du lycée)",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+    "https://www.coe.int/fr/web/common-european-framework-reference-languages"
+   ],
+   [
+    "Éduscol — Bulletin officiel de l’Éducation nationale",
+    "https://www.education.gouv.fr/bo"
+   ]
+  ]
+ },
+ {
+  "block": "anglais-Tle",
+  "note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Langues vivantes (programmes du lycée)",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+    "https://www.coe.int/fr/web/common-european-framework-reference-languages"
+   ],
+   [
+    "Éduscol — Bulletin officiel de l’Éducation nationale",
+    "https://www.education.gouv.fr/bo"
+   ]
+  ]
+ },
+ {
+  "block": "espagnol-2nde",
+  "note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Langues vivantes (programmes du lycée)",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+    "https://www.coe.int/fr/web/common-european-framework-reference-languages"
+   ],
+   [
+    "Éduscol — Bulletin officiel de l’Éducation nationale",
+    "https://www.education.gouv.fr/bo"
+   ]
+  ]
+ },
+ {
+  "block": "espagnol-1ere",
+  "note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Langues vivantes (programmes du lycée)",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+    "https://www.coe.int/fr/web/common-european-framework-reference-languages"
+   ],
+   [
+    "Éduscol — Bulletin officiel de l’Éducation nationale",
+    "https://www.education.gouv.fr/bo"
+   ]
+  ]
+ },
+ {
+  "block": "espagnol-Tle",
+  "note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Langues vivantes (programmes du lycée)",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+    "https://www.coe.int/fr/web/common-european-framework-reference-languages"
+   ],
+   [
+    "Éduscol — Bulletin officiel de l’Éducation nationale",
+    "https://www.education.gouv.fr/bo"
+   ]
+  ]
+ },
+ {
+  "block": "histgeo-2nde",
+  "note": "Chapitres rédigés d’après le programme officiel d’histoire-géographie de seconde générale et technologique (BOEN, Éduscol), recoupé avec la page du Bulletin officiel ouverte pour vérifier la structure des thèmes ; les chiffres sont donnés comme ordres de grandeur.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Bulletin officiel (adaptation du programme d’histoire-géographie de seconde)",
+    "https://www.education.gouv.fr/bo/21/Hebdo5/MENE2033864N.htm"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ]
+  ]
+ },
+ {
+  "block": "histgeo-1ere",
+  "note": "Chapitres rédigés d’après le programme officiel d’histoire-géographie de première générale (BOEN, Éduscol) et cohérents avec les contenus du bloc ; dates vérifiées sur des références usuelles, chiffres donnés en ordre de grandeur.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Bulletin officiel",
+    "https://bo.education.gouv.fr/"
+   ]
+  ]
+ },
+ {
+  "block": "histgeo-Tle",
+  "note": "Chapitres rédigés d’après le programme officiel d’histoire-géographie de terminale générale (BOEN, Éduscol) et les contenus du bloc ; dates vérifiées sur des références usuelles ; chiffres donnés en ordre de grandeur.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Bulletin officiel",
+    "https://bo.education.gouv.fr/"
+   ]
+  ]
+ },
+ {
+  "block": "emc-2nde",
+  "note": "Chapitres rédigés d'après le programme officiel d'enseignement moral et civique de seconde (Éduscol / BOEN) et recoupés avec les sources citées.",
+  "sources": [
+   [
+    "Éduscol — enseignement moral et civique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Légifrance — textes de loi",
+    "https://www.legifrance.gouv.fr/"
+   ],
+   [
+    "Vie-publique.fr",
+    "https://www.vie-publique.fr/"
+   ]
+  ]
+ },
+ {
+  "block": "ses-2nde",
+  "note": "Chapitres rédigés d’après le programme officiel de sciences économiques et sociales de seconde (BOEN, Éduscol) ; les repères de programme ont été recoupés avec le site de l’ENS de Lyon dédié aux programmes de SES ; chiffres en ordre de grandeur.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "ENS de Lyon — Ressources pour la classe de SES (programmes)",
+    "https://ses.ens-lyon.fr/enseigner/programmes/les-themes-du-programme-de-ses-en-terminale-rentree-2020"
+   ]
+  ]
+ },
+ {
+  "block": "ses-1ere",
+  "note": "Chapitres rédigés d’après le programme officiel de sciences économiques et sociales de première (BOEN, Éduscol) et les contenus du bloc ; recoupés avec le site de l’ENS de Lyon pour la structure des programmes ; chiffres en ordre de grandeur.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "ENS de Lyon — Ressources pour la classe de SES (programmes)",
+    "https://ses.ens-lyon.fr/enseigner/programmes/les-themes-du-programme-de-ses-en-terminale-rentree-2020"
+   ]
+  ]
+ },
+ {
+  "block": "ses-Tle",
+  "note": "Chapitres rédigés d’après le programme officiel de sciences économiques et sociales de terminale (BOEN, Éduscol), dont la structure en questionnements a été recoupée avec la page de l’ENS de Lyon ouverte pour vérification ; chiffres en ordre de grandeur.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "ENS de Lyon — Les thèmes du programme de SES en terminale",
+    "https://ses.ens-lyon.fr/enseigner/programmes/les-themes-du-programme-de-ses-en-terminale-rentree-2020"
+   ]
+  ]
+ },
+ {
+  "block": "snt-2nde",
+  "note": "Chapitres rédigés d'après le programme officiel de sciences numériques et technologie de seconde (BOEN spécial n°1 du 22 janvier 2019) et recoupés avec les ressources Éduscol ; les exemples de code Python ont été exécutés.",
+  "sources": [
+   [
+    "Éduscol — Programmes de lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — programmes",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Éduscol — SNT, ressources",
+    "https://eduscol.education.fr/sti/"
+   ],
+   [
+    "CNIL — comprendre le RGPD",
+    "https://www.cnil.fr/"
+   ]
+  ]
+ },
+ {
+  "block": "nsi-1ere",
+  "note": "Chapitres rédigés d'après le programme officiel de numérique et sciences informatiques de première (BOEN spécial n°1 du 22 janvier 2019) et recoupés avec les ressources Éduscol ; tous les exemples de code Python, SQL (SQLite) et JavaScript (Node.js) ont été exécutés et leurs résultats reproduits.",
+  "sources": [
+   [
+    "Éduscol — Programmes de lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — programmes",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Éduscol — Numérique et sciences informatiques, voie G",
+    "https://eduscol.education.gouv.fr/2068/programmes-et-ressources-en-numerique-et-sciences-informatiques-voie-g"
+   ],
+   [
+    "Documentation Python",
+    "https://docs.python.org/fr/3/"
+   ]
+  ]
+ },
+ {
+  "block": "nsi-Tle",
+  "note": "Chapitres rédigés d'après le programme officiel de numérique et sciences informatiques de terminale (BOEN spécial n°8 du 25 juillet 2019) et recoupés avec les ressources Éduscol ; tous les exemples de code Python et SQL (SQLite) ont été exécutés et leurs résultats reproduits.",
+  "sources": [
+   [
+    "Éduscol — Programmes de lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — programmes",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Éduscol — Numérique et sciences informatiques, voie G",
+    "https://eduscol.education.gouv.fr/2068/programmes-et-ressources-en-numerique-et-sciences-informatiques-voie-g"
+   ],
+   [
+    "Documentation Python",
+    "https://docs.python.org/fr/3/"
+   ]
+  ]
+ },
+ {
+  "block": "eps-2nde",
+  "note": "Chapitres rédigés d'après le programme officiel d'éducation physique et sportive du lycée général et technologique (BOEN spécial n°1 du 22 janvier 2019) et recoupés avec les ressources Éduscol ; les calculs (VMA, allures, vitesses, fréquence cardiaque, IMC, échelle) ont été vérifiés par un script. Les barèmes d'évaluation varient selon les établissements.",
+  "sources": [
+   [
+    "Éduscol — Programmes de lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — programmes",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Éduscol — EPS, ressources pour le lycée",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Fédération française d'athlétisme",
+    "https://www.athle.fr/"
+   ]
+  ]
+ }
+]

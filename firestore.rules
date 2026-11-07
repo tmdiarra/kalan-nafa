@@ -1,0 +1,55 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+    function teacherOf(classId) {
+      return signedIn() &&
+        get(/databases/$(database)/documents/classes/$(classId)).data.teacherUid == request.auth.uid;
+    }
+
+    // Profile and full learner data: owner only.
+    match /users/{uid}  { allow read, write: if isOwner(uid); }
+    match /states/{uid} { allow read, write: if isOwner(uid); }
+
+    // Progress summary: the student, plus teachers listed in teacherUids.
+    match /summaries/{uid} {
+      allow read: if isOwner(uid) ||
+        (signedIn() && resource.data.teacherUids is list && request.auth.uid in resource.data.teacherUids);
+      allow create, update: if isOwner(uid) && request.resource.data.ownerUid == uid;
+      allow delete: if isOwner(uid);
+    }
+
+    // Parent sharing: the document id is the secret code. Read by get only, never listed.
+    match /shared/{code} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if signedIn() && request.resource.data.ownerUid == request.auth.uid;
+      allow update: if signedIn() && resource.data.ownerUid == request.auth.uid
+                    && request.resource.data.ownerUid == request.auth.uid;
+      allow delete: if signedIn() && resource.data.ownerUid == request.auth.uid;
+    }
+
+    // Public face of a class, found by its join code (name, teacher, assignments).
+    match /classPublic/{code} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if signedIn() && request.resource.data.teacherUid == request.auth.uid;
+      allow update, delete: if signedIn() && resource.data.teacherUid == request.auth.uid;
+    }
+
+    // Private class record and its members.
+    match /classes/{classId} {
+      allow create: if signedIn() && request.resource.data.teacherUid == request.auth.uid;
+      allow read, update, delete: if signedIn() && resource.data.teacherUid == request.auth.uid;
+
+      match /members/{uid} {
+        allow read: if isOwner(uid) || teacherOf(classId);
+        allow create, update: if isOwner(uid) && request.resource.data.uid == uid &&
+          request.resource.data.code == get(/databases/$(database)/documents/classes/$(classId)).data.code;
+        allow delete: if isOwner(uid) || teacherOf(classId);
+      }
+    }
+  }
+}

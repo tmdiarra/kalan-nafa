@@ -1,0 +1,48 @@
+{
+ "id": "ce2",
+ "label": "CE2",
+ "cycle": 2,
+ "ages": "8–9 ans",
+ "mode": "programme",
+ "theme": "junior",
+ "locale": "fr",
+ "audio": false,
+ "subjects": [
+  {
+   "id": "fr",
+   "name": "Français",
+   "color": "#D6336C"
+  },
+  {
+   "id": "ma",
+   "name": "Mathématiques",
+   "color": "#2C6BD8"
+  },
+  {
+   "id": "qm",
+   "name": "Questionner le monde",
+   "color": "#2E9E5B"
+  },
+  {
+   "id": "an",
+   "name": "Anglais",
+   "color": "#7B3FC4"
+  }
+ ],
+ "activities": [
+  "choice",
+  "typed",
+  "fill",
+  "order",
+  "match",
+  "open"
+ ],
+ "scoring": {
+  "scale": "stars"
+ },
+ "parent": {
+  "view": "dashboard",
+  "pin": false
+ },
+ "status": "draft"
+}

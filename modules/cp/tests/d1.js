@@ -1,0 +1,16 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844}});const p=await ctx.newPage();p.setDefaultTimeout(4000);const errs=[];p.on('pageerror',e=>errs.push('PE '+e.message));
+ const st=async l=>console.log(l,JSON.stringify(await p.evaluate(()=>[APP.view,KID,KIDS.list.map(k=>k.id+':'+k.name),APP.tab.ptab])));
+ await p.goto('file://dist/test.html');await p.waitForTimeout(900);
+ await p.click('[data-next]');await p.fill('#nm','Amadou');await p.click('[data-next]');await p.click('[data-skip]');await p.waitForTimeout(400);
+ await p.click('[data-who]');await p.click('[data-addtoggle]');await p.fill('#k_new','Léa');await p.click('[data-kadd]');await p.waitForTimeout(500);
+ await p.click('[data-next]');await p.click('[data-next]');await p.click('[data-skip]');await p.waitForTimeout(400);
+ await p.click('[data-parent]');for(const d of ['2','2','2','2','2','2','2','2'])await p.click('[data-k="'+d+'"]');await p.waitForTimeout(400);
+ await p.click('[data-pt="kids"]');await p.waitForTimeout(200);
+ console.log('del buttons',await p.$$eval('[data-kdel]',e=>e.map(x=>x.dataset.kdel+':'+x.textContent)));
+ await p.screenshot({path:'shots/z0.png'});
+ await p.click('[data-kdel="k1"]');await p.waitForTimeout(300);console.log('dialog',await p.evaluate(()=>!!document.querySelector('.askmore')));await p.screenshot({path:'shots/z1.png'});
+ await p.click('[data-no]');await p.waitForTimeout(200);await st('after cancel');
+ await p.click('[data-kdel="k1"]');await p.click('[data-yes]');await p.waitForTimeout(1200);await st('after delete current-other (k1)');
+ console.log('dialog gone',await p.evaluate(()=>!document.querySelector('.askmore')),'rows',await p.$$eval('.kidrow',e=>e.length));
+ console.log(errs);await b.close();})();

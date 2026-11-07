@@ -1,0 +1,407 @@
+{
+  "app": {
+    "name": "Kalan Nafa",
+    "version": "0.1.0",
+    "lang": "fr",
+    "tagline": "Apprendre, réviser et progresser, du CP à la Terminale"
+  },
+  "cycles": [
+    {
+      "id": "c2",
+      "label": "Cycle 2",
+      "sub": "Apprentissages fondamentaux"
+    },
+    {
+      "id": "c3",
+      "label": "Cycle 3",
+      "sub": "Consolidation"
+    },
+    {
+      "id": "c4",
+      "label": "Cycle 4",
+      "sub": "Approfondissements"
+    },
+    {
+      "id": "lyc",
+      "label": "Lycée",
+      "sub": "Seconde, Première, Terminale"
+    }
+  ],
+  "levels": [
+    {
+      "id": "cp",
+      "cycle": "c2",
+      "label": "CP",
+      "ages": "6–7 ans",
+      "status": "ready",
+      "path": "cp/",
+      "title": "Cap CP",
+      "tagline": "Lire, écrire et compter en trois quêtes par jour, avec voix et espace parent.",
+      "accent": "#e8883a",
+      "subjects": [
+        "Français",
+        "Mathématiques",
+        "Questionner le monde",
+        "Anglais"
+      ],
+      "storage": {
+        "key": "safari-cp-v2",
+        "kind": "cp"
+      },
+      "offer": "complet",
+      "links": [
+        {
+          "label": "Ouvrir",
+          "href": "cp/"
+        },
+        {
+          "label": "🏁 Course aux nombres",
+          "href": "can/index.html#cp"
+        }
+      ]
+    },
+    {
+      "id": "ce1",
+      "cycle": "c2",
+      "label": "CE1",
+      "ages": "7–8 ans",
+      "status": "ready",
+      "path": "ce1/",
+      "title": "Cap CE1",
+      "tagline": "Le programme de CE1 par compétences : leçons, exercices et révision espacée.",
+      "accent": "#d9822b",
+      "subjects": [
+        "Français",
+        "Mathématiques",
+        "Questionner le monde",
+        "Anglais"
+      ],
+      "storage": {
+        "kind": "kn"
+      },
+      "offer": "brouillon",
+      "links": [
+        {
+          "label": "Ouvrir",
+          "href": "ce1/"
+        },
+        {
+          "label": "🏁 Course aux nombres",
+          "href": "can/index.html#ce1"
+        }
+      ]
+    },
+    {
+      "id": "ce2",
+      "cycle": "c2",
+      "label": "CE2",
+      "ages": "8–9 ans",
+      "status": "ready",
+      "path": "ce2/",
+      "title": "Cap CE2",
+      "tagline": "Le programme de CE2 par compétences : leçons, exercices et révision espacée.",
+      "accent": "#c97a2b",
+      "subjects": [
+        "Français",
+        "Mathématiques",
+        "Questionner le monde",
+        "Anglais"
+      ],
+      "storage": {
+        "kind": "kn"
+      },
+      "offer": "brouillon",
+      "links": [
+        {
+          "label": "Ouvrir",
+          "href": "ce2/"
+        },
+        {
+          "label": "🏁 Course aux nombres",
+          "href": "can/index.html#ce2"
+        }
+      ]
+    },
+    {
+      "id": "cm1",
+      "cycle": "c3",
+      "label": "CM1",
+      "ages": "9–10 ans",
+      "status": "ready",
+      "path": "cm1/",
+      "title": "Cap CM1",
+      "tagline": "Tout le programme de CM1 : 174 séances avec leçon et fiche, illustrations interactives, exercices, évaluations et atelier de problèmes.",
+      "accent": "#3a7bbf",
+      "subjects": [
+        "Français",
+        "Mathématiques",
+        "Sciences",
+        "Histoire-géographie",
+        "EMC",
+        "Anglais",
+        "Arts",
+        "EPS",
+        "EVAR"
+      ],
+      "storage": {
+        "kind": "kn"
+      },
+      "offer": "complet",
+      "links": [
+        {
+          "label": "Ouvrir",
+          "href": "cm1/"
+        },
+        {
+          "label": "🏁 Course aux nombres",
+          "href": "can/index.html#cm1"
+        }
+      ]
+    },
+    {
+      "id": "cm2",
+      "cycle": "c3",
+      "label": "CM2",
+      "ages": "10–11 ans",
+      "status": "ready",
+      "path": "cm2/",
+      "title": "Cap CM2",
+      "tagline": "Tout le programme de CM2 : 219 séances avec leçon et fiche, exercices, évaluations et cahier de 14 jours.",
+      "accent": "#2f6fae",
+      "subjects": [
+        "Français",
+        "Mathématiques",
+        "Sciences",
+        "Histoire-géographie",
+        "EMC",
+        "Anglais",
+        "Arts",
+        "EPS",
+        "EVAR"
+      ],
+      "storage": {
+        "key": "cahier-cm2-t1-v1",
+        "kind": "cm2"
+      },
+      "offer": "complet",
+      "links": [
+        {
+          "label": "Ouvrir",
+          "href": "cm2/"
+        },
+        {
+          "label": "🏁 Course aux nombres",
+          "href": "can/index.html#cm2"
+        }
+      ]
+    },
+    {
+      "id": "6e",
+      "cycle": "c3",
+      "label": "6e",
+      "ages": "11–12 ans",
+      "status": "ready",
+      "path": "6e/",
+      "title": "Cap 6e",
+      "tagline": "Le programme de sixième par compétences : leçons, exercices et révision espacée.",
+      "accent": "#2563a8",
+      "subjects": [
+        "Français",
+        "Mathématiques",
+        "Histoire-géographie",
+        "Sciences",
+        "Anglais"
+      ],
+      "storage": {
+        "kind": "kn"
+      },
+      "offer": "brouillon",
+      "links": [
+        {
+          "label": "Ouvrir",
+          "href": "6e/"
+        },
+        {
+          "label": "🏁 Course aux nombres",
+          "href": "can/index.html#6e"
+        }
+      ]
+    },
+    {
+      "id": "5e",
+      "cycle": "c4",
+      "label": "5e",
+      "ages": "12–13 ans",
+      "status": "ready",
+      "path": "5e/",
+      "title": "Cap 5e",
+      "tagline": "Tout le programme de 5e : 190 séances avec leçon et fiche, illustrations interactives, exercices, évaluations, et le cahier de révision 14 jours.",
+      "accent": "#6d4fc4",
+      "subjects": [
+        "Français",
+        "Mathématiques",
+        "Physique-chimie",
+        "SVT",
+        "Technologie",
+        "Histoire-géographie",
+        "EMC",
+        "Anglais",
+        "Espagnol",
+        "Arts",
+        "EPS",
+        "EVARS"
+      ],
+      "storage": {
+        "kind": "kn"
+      },
+      "offer": "complet",
+      "links": [
+        {
+          "label": "Programme complet",
+          "href": "5e/"
+        },
+        {
+          "label": "Révisions 14 jours",
+          "href": "5e/revisions/"
+        },
+        {
+          "label": "🏁 Course aux nombres",
+          "href": "can/index.html#5e"
+        }
+      ]
+    },
+    {
+      "id": "4e",
+      "cycle": "c4",
+      "label": "4e",
+      "ages": "13–14 ans",
+      "status": "ready",
+      "path": "4e/",
+      "title": "Cap 4e",
+      "tagline": "Tout le programme de 4e : 165 séances avec leçon et fiche, illustrations interactives (Pythagore, puissances, cosinus, loi d’Ohm…), exercices, vrais sujets d’évaluation corrigés, impression papier.",
+      "accent": "#7c4fc0",
+      "subjects": [
+        "Français",
+        "Mathématiques",
+        "Physique-chimie",
+        "SVT",
+        "Technologie",
+        "Histoire-géographie",
+        "EMC",
+        "Anglais",
+        "Espagnol",
+        "Arts",
+        "EPS",
+        "EVARS"
+      ],
+      "storage": {
+        "kind": "kn"
+      },
+      "offer": "complet",
+      "links": [
+        {
+          "label": "Programme complet",
+          "href": "4e/"
+        },
+        {
+          "label": "Révisions",
+          "href": "4e/revisions/"
+        },
+        {
+          "label": "🏁 Course aux nombres",
+          "href": "can/index.html#4e"
+        }
+      ]
+    },
+    {
+      "id": "3e",
+      "cycle": "c4",
+      "label": "3e",
+      "ages": "14–15 ans",
+      "status": "ready",
+      "path": "3e/",
+      "title": "Cap 3e",
+      "tagline": "Tout le programme de 3e et la préparation du brevet : 168 séances avec leçon et fiche, illustrations interactives (Thalès, fonctions, trigonométrie, probabilités…), exercices, vrais sujets d’évaluation corrigés, impression papier.",
+      "accent": "#8a4fb8",
+      "subjects": [
+        "Français",
+        "Mathématiques",
+        "Physique-chimie",
+        "SVT",
+        "Technologie",
+        "Histoire-géographie",
+        "EMC",
+        "Anglais",
+        "Espagnol",
+        "Arts",
+        "EPS",
+        "EVARS"
+      ],
+      "storage": {
+        "kind": "kn"
+      },
+      "offer": "complet",
+      "links": [
+        {
+          "label": "Programme complet",
+          "href": "3e/"
+        },
+        {
+          "label": "Révisions",
+          "href": "3e/revisions/"
+        },
+        {
+          "label": "🏁 Course aux nombres",
+          "href": "can/index.html#3e"
+        }
+      ]
+    },
+    {
+      "id": "lycee",
+      "cycle": "lyc",
+      "label": "Seconde · Première · Terminale",
+      "ages": "15–18 ans",
+      "status": "ready",
+      "path": "lycee/",
+      "title": "Cap Lycée",
+      "tagline": "34 cours en 15 disciplines, révision espacée et préparation au Grand oral.",
+      "accent": "#5b3fa8",
+      "subjects": [
+        "Lettres",
+        "Mathématiques",
+        "Sciences",
+        "Langues",
+        "Société",
+        "Numérique"
+      ],
+      "storage": {
+        "key": "CAP_LYCEE_V1",
+        "kind": "lycee"
+      },
+      "offer": "complet",
+      "links": [
+        {
+          "label": "Seconde",
+          "href": "lycee/index.html#/seconde"
+        },
+        {
+          "label": "Première",
+          "href": "lycee/index.html#/premiere"
+        },
+        {
+          "label": "Terminale",
+          "href": "lycee/index.html#/terminale"
+        },
+        {
+          "label": "🏁 Course aux nombres",
+          "href": "can/index.html#2nde"
+        }
+      ]
+    }
+  ],
+  "offers": {
+    "complet": "Programme complet",
+    "revisions": "Révisions",
+    "brouillon": "Brouillon · à relire par un enseignant"
+  }
+}

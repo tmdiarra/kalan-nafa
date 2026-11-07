@@ -1,0 +1,600 @@
+[
+ {
+  "id": "ce2.tables-q1",
+  "skill": "ce2.ma.tables",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 7 × 8.",
+  "answer": "56",
+  "solution": "7 × 8 = 56."
+ },
+ {
+  "id": "ce2.division-q1",
+  "skill": "ce2.ma.division",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 36 ÷ 4.",
+  "answer": "9",
+  "solution": "4 × 9 = 36, donc 36 ÷ 4 = 9."
+ },
+ {
+  "id": "ce2.durees-q1",
+  "skill": "ce2.ma.durees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "1 h 30 min, c’est combien de minutes ?",
+  "answer": "90",
+  "solution": "60 + 30 = 90 minutes."
+ },
+ {
+  "id": "ce2.perimetre-q1",
+  "skill": "ce2.ma.perimetre",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le périmètre, en cm, d’un carré de côté 5 cm ?",
+  "answer": "20",
+  "solution": "4 × 5 = 20 cm."
+ },
+ {
+  "id": "ce2.imparfait-passe-compose-q1",
+  "skill": "ce2.fr.imparfait-passe-compose",
+  "type": "typed",
+  "difficulty": 1,
+  "prompt": "Conjugue « jouer » à l’imparfait : nous …",
+  "answer": "jouions",
+  "solution": "À l’imparfait, « nous » se termine par -ions : nous jouions."
+ },
+ {
+  "id": "ce2.groupe-nominal-q1",
+  "skill": "ce2.fr.groupe-nominal",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Dans « la petite fille », quel mot est l’adjectif ?",
+  "options": [
+   "petite",
+   "la",
+   "fille",
+   "aucun"
+  ],
+  "answer": 0,
+  "solution": "« Petite » décrit la fille : c’est un adjectif."
+ },
+ {
+  "id": "ce2.nombres-10000-q1",
+  "skill": "ce2.ma.nombres-10000",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 5 milliers, 5 centaines, 6 dizaines et 5 unités.",
+  "answer": "5565",
+  "solution": "5000 + 500 + 60 + 5 = 5 565."
+ },
+ {
+  "id": "ce2.nombres-10000-q2",
+  "skill": "ce2.ma.nombres-10000",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 8 milliers, 5 centaines, 0 dizaines et 5 unités.",
+  "answer": "8505",
+  "solution": "8000 + 500 + 0 + 5 = 8 505."
+ },
+ {
+  "id": "ce2.nombres-10000-q3",
+  "skill": "ce2.ma.nombres-10000",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 6 milliers, 4 centaines, 4 dizaines et 8 unités.",
+  "answer": "6448",
+  "solution": "6000 + 400 + 40 + 8 = 6 448."
+ },
+ {
+  "id": "ce2.nombres-10000-q4",
+  "skill": "ce2.ma.nombres-10000",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Quel est le chiffre des centaines dans 3 593 ?",
+  "options": [
+   "5",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Dans 3 593, le chiffre des centaines est 5."
+ },
+ {
+  "id": "ce2.nombres-10000-q5",
+  "skill": "ce2.ma.nombres-10000",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Quel est le chiffre des centaines dans 1 681 ?",
+  "options": [
+   "6",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Dans 1 681, le chiffre des centaines est 6."
+ },
+ {
+  "id": "ce2.nombres-10000-q6",
+  "skill": "ce2.ma.nombres-10000",
+  "type": "order",
+  "difficulty": 2,
+  "prompt": "Range ces nombres du plus petit au plus grand.",
+  "items": [
+   "576",
+   "798",
+   "3 665",
+   "5 706"
+  ],
+  "solution": "576 < 798 < 3 665 < 5 706."
+ },
+ {
+  "id": "ce2.addition-soustraction-q1",
+  "skill": "ce2.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 3 707 + 2 004.",
+  "answer": "5711",
+  "solution": "3 707 + 2 004 = 5 711."
+ },
+ {
+  "id": "ce2.addition-soustraction-q2",
+  "skill": "ce2.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 2 843 + 1 888.",
+  "answer": "4731",
+  "solution": "2 843 + 1 888 = 4 731."
+ },
+ {
+  "id": "ce2.addition-soustraction-q3",
+  "skill": "ce2.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 3 964 + 2 805.",
+  "answer": "6769",
+  "solution": "3 964 + 2 805 = 6 769."
+ },
+ {
+  "id": "ce2.addition-soustraction-q4",
+  "skill": "ce2.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 7 731 − 1 862.",
+  "answer": "5869",
+  "solution": "7 731 − 1 862 = 5 869."
+ },
+ {
+  "id": "ce2.addition-soustraction-q5",
+  "skill": "ce2.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 5 351 − 1 774.",
+  "answer": "3577",
+  "solution": "5 351 − 1 774 = 3 577."
+ },
+ {
+  "id": "ce2.addition-soustraction-q6",
+  "skill": "ce2.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 6 187 − 3 711.",
+  "answer": "2476",
+  "solution": "6 187 − 3 711 = 2 476."
+ },
+ {
+  "id": "ce2.tables-q2",
+  "skill": "ce2.ma.tables",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 8 × 3.",
+  "answer": "24",
+  "solution": "8 × 3 = 24."
+ },
+ {
+  "id": "ce2.tables-q3",
+  "skill": "ce2.ma.tables",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 5 × 5.",
+  "answer": "25",
+  "solution": "5 × 5 = 25."
+ },
+ {
+  "id": "ce2.tables-q4",
+  "skill": "ce2.ma.tables",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 3 × 9.",
+  "answer": "27",
+  "solution": "3 × 9 = 27."
+ },
+ {
+  "id": "ce2.tables-q5",
+  "skill": "ce2.ma.tables",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 8 × 7.",
+  "answer": "56",
+  "solution": "8 × 7 = 56."
+ },
+ {
+  "id": "ce2.multiplication-posee-q1",
+  "skill": "ce2.ma.multiplication-posee",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 783 × 6.",
+  "answer": "4698",
+  "solution": "783 × 6 = 4 698."
+ },
+ {
+  "id": "ce2.multiplication-posee-q2",
+  "skill": "ce2.ma.multiplication-posee",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 614 × 6.",
+  "answer": "3684",
+  "solution": "614 × 6 = 3 684."
+ },
+ {
+  "id": "ce2.multiplication-posee-q3",
+  "skill": "ce2.ma.multiplication-posee",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 784 × 5.",
+  "answer": "3920",
+  "solution": "784 × 5 = 3 920."
+ },
+ {
+  "id": "ce2.multiplication-posee-q4",
+  "skill": "ce2.ma.multiplication-posee",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 833 × 5.",
+  "answer": "4165",
+  "solution": "833 × 5 = 4 165."
+ },
+ {
+  "id": "ce2.division-q2",
+  "skill": "ce2.ma.division",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 9 ÷ 3.",
+  "answer": "3",
+  "solution": "3 × 3 = 9, donc 9 ÷ 3 = 3."
+ },
+ {
+  "id": "ce2.division-q3",
+  "skill": "ce2.ma.division",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 15 ÷ 5.",
+  "answer": "3",
+  "solution": "5 × 3 = 15, donc 15 ÷ 5 = 3."
+ },
+ {
+  "id": "ce2.division-q4",
+  "skill": "ce2.ma.division",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 20 ÷ 4.",
+  "answer": "5",
+  "solution": "4 × 5 = 20, donc 20 ÷ 4 = 5."
+ },
+ {
+  "id": "ce2.division-q5",
+  "skill": "ce2.ma.division",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 30 ÷ 5.",
+  "answer": "6",
+  "solution": "5 × 6 = 30, donc 30 ÷ 5 = 6."
+ },
+ {
+  "id": "ce2.division-q6",
+  "skill": "ce2.ma.division",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "On range 18 billes dans des boîtes de 4. Combien de boîtes pleines peut-on remplir ?",
+  "answer": "4",
+  "solution": "18 = 4 × 4 + 2 : 4 boîtes pleines, et il reste 2 billes."
+ },
+ {
+  "id": "ce2.division-q7",
+  "skill": "ce2.ma.division",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "On range 60 billes dans des boîtes de 8. Combien de boîtes pleines peut-on remplir ?",
+  "answer": "7",
+  "solution": "60 = 8 × 7 + 4 : 7 boîtes pleines, et il reste 4 billes."
+ },
+ {
+  "id": "ce2.division-q8",
+  "skill": "ce2.ma.division",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "On range 17 billes dans des boîtes de 3. Combien de boîtes pleines peut-on remplir ?",
+  "answer": "5",
+  "solution": "17 = 3 × 5 + 2 : 5 boîtes pleines, et il reste 2 billes."
+ },
+ {
+  "id": "ce2.problemes-q1",
+  "skill": "ce2.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "Un livre a 114 pages. Léa en lit 28 puis 28. Combien de pages lui reste-t-il à lire ?",
+  "answer": "58",
+  "solution": "Elle lit 28 + 28 = 56 pages. Il reste 114 − 56 = 58 pages."
+ },
+ {
+  "id": "ce2.problemes-q2",
+  "skill": "ce2.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "Un livre a 129 pages. Léa en lit 13 puis 14. Combien de pages lui reste-t-il à lire ?",
+  "answer": "102",
+  "solution": "Elle lit 13 + 14 = 27 pages. Il reste 129 − 27 = 102 pages."
+ },
+ {
+  "id": "ce2.problemes-q3",
+  "skill": "ce2.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "Un livre a 116 pages. Léa en lit 22 puis 18. Combien de pages lui reste-t-il à lire ?",
+  "answer": "76",
+  "solution": "Elle lit 22 + 18 = 40 pages. Il reste 116 − 40 = 76 pages."
+ },
+ {
+  "id": "ce2.problemes-q4",
+  "skill": "ce2.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "Un livre a 112 pages. Léa en lit 30 puis 23. Combien de pages lui reste-t-il à lire ?",
+  "answer": "59",
+  "solution": "Elle lit 30 + 23 = 53 pages. Il reste 112 − 53 = 59 pages."
+ },
+ {
+  "id": "ce2.fractions-q1",
+  "skill": "ce2.ma.fractions",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est 1/5 de 15 ?",
+  "answer": "3",
+  "solution": "On partage 15 en 5 parts égales : 15 ÷ 5 = 3."
+ },
+ {
+  "id": "ce2.fractions-q2",
+  "skill": "ce2.ma.fractions",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est 1/5 de 35 ?",
+  "answer": "7",
+  "solution": "On partage 35 en 5 parts égales : 35 ÷ 5 = 7."
+ },
+ {
+  "id": "ce2.fractions-q3",
+  "skill": "ce2.ma.fractions",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est 1/4 de 12 ?",
+  "answer": "3",
+  "solution": "On partage 12 en 4 parts égales : 12 ÷ 4 = 3."
+ },
+ {
+  "id": "ce2.mesures-longueurs-masses-q1",
+  "skill": "ce2.ma.mesures-longueurs-masses",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "8 km, c’est combien de m ?",
+  "answer": "8000",
+  "solution": "1 km = 1 000 m, donc 8 km = 8 000 m."
+ },
+ {
+  "id": "ce2.mesures-longueurs-masses-q2",
+  "skill": "ce2.ma.mesures-longueurs-masses",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "4 m, c’est combien de cm ?",
+  "answer": "400",
+  "solution": "1 m = 100 cm, donc 4 m = 400 cm."
+ },
+ {
+  "id": "ce2.mesures-longueurs-masses-q3",
+  "skill": "ce2.ma.mesures-longueurs-masses",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "2 km, c’est combien de m ?",
+  "answer": "2000",
+  "solution": "1 km = 1 000 m, donc 2 km = 2 000 m."
+ },
+ {
+  "id": "ce2.durees-q2",
+  "skill": "ce2.ma.durees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un match dure 3 h 10 min. Combien de minutes dure-t-il ?",
+  "answer": "190",
+  "solution": "3 × 60 + 10 = 190 minutes."
+ },
+ {
+  "id": "ce2.durees-q3",
+  "skill": "ce2.ma.durees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un match dure 4 h 30 min. Combien de minutes dure-t-il ?",
+  "answer": "270",
+  "solution": "4 × 60 + 30 = 270 minutes."
+ },
+ {
+  "id": "ce2.durees-q4",
+  "skill": "ce2.ma.durees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un match dure 2 h 40 min. Combien de minutes dure-t-il ?",
+  "answer": "160",
+  "solution": "2 × 60 + 40 = 160 minutes."
+ },
+ {
+  "id": "ce2.monnaie-q1",
+  "skill": "ce2.ma.monnaie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "2 € 70 centimes, c’est combien de centimes ?",
+  "answer": "270",
+  "solution": "2 × 100 + 70 = 270 centimes."
+ },
+ {
+  "id": "ce2.monnaie-q2",
+  "skill": "ce2.ma.monnaie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "5 € 60 centimes, c’est combien de centimes ?",
+  "answer": "560",
+  "solution": "5 × 100 + 60 = 560 centimes."
+ },
+ {
+  "id": "ce2.monnaie-q3",
+  "skill": "ce2.ma.monnaie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "4 € 70 centimes, c’est combien de centimes ?",
+  "answer": "470",
+  "solution": "4 × 100 + 70 = 470 centimes."
+ },
+ {
+  "id": "ce2.perimetre-q2",
+  "skill": "ce2.ma.perimetre",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le périmètre, en cm, d’un rectangle de 20 cm sur 16 cm ?",
+  "answer": "72",
+  "solution": "2 × (20 + 16) = 72 cm."
+ },
+ {
+  "id": "ce2.perimetre-q3",
+  "skill": "ce2.ma.perimetre",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le périmètre, en cm, d’un rectangle de 5 cm sur 3 cm ?",
+  "answer": "16",
+  "solution": "2 × (5 + 3) = 16 cm."
+ },
+ {
+  "id": "ce2.perimetre-q4",
+  "skill": "ce2.ma.perimetre",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le périmètre, en cm, d’un rectangle de 20 cm sur 15 cm ?",
+  "answer": "70",
+  "solution": "2 × (20 + 15) = 70 cm."
+ },
+ {
+  "id": "ce2.figures-solides-q1",
+  "skill": "ce2.ma.figures-solides",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Combien un cube a-t-il de faces ?",
+  "options": [
+   "6",
+   "4",
+   "8",
+   "12"
+  ],
+  "answer": 0,
+  "solution": "Un cube a 6 faces carrées."
+ },
+ {
+  "id": "ce2.figures-solides-q2",
+  "skill": "ce2.ma.figures-solides",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Combien un cube a-t-il de sommets ?",
+  "options": [
+   "8",
+   "6",
+   "12",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Un cube a 8 sommets."
+ },
+ {
+  "id": "ce2.tableaux-graphiques-q1",
+  "skill": "ce2.ma.tableaux-graphiques",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un diagramme en barres indique les points de trois équipes : 4, 20 et 17. Quel est le total des points ?",
+  "answer": "41",
+  "solution": "4 + 20 + 17 = 41."
+ },
+ {
+  "id": "ce2.tableaux-graphiques-q2",
+  "skill": "ce2.ma.tableaux-graphiques",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un diagramme en barres indique les points de trois équipes : 9, 8 et 4. Quel est le total des points ?",
+  "answer": "21",
+  "solution": "9 + 8 + 4 = 21."
+ },
+ {
+  "id": "ce2.tableaux-graphiques-q3",
+  "skill": "ce2.ma.tableaux-graphiques",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un diagramme en barres indique les points de trois équipes : 8, 13 et 5. Quel est le total des points ?",
+  "answer": "26",
+  "solution": "8 + 13 + 5 = 26."
+ }
+]

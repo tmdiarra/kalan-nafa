@@ -1,0 +1,608 @@
+[
+ {
+  "id": "4e.ma.relatifs-addition",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Nombres relatifs : repérage, comparaison, addition et soustraction",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.relatifs-multiplication",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Multiplication et division de nombres relatifs",
+  "prereq": [
+   "4e.ma.relatifs-addition"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.fractions-operations",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Opérations sur les fractions",
+  "prereq": [
+   "4e.ma.relatifs-addition"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.puissances",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Puissances de 10 et puissances d’exposant entier",
+  "prereq": [
+   "4e.ma.relatifs-multiplication"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.expressions-litterales",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Expressions littérales : réduire, tester une égalité",
+  "prereq": [
+   "4e.ma.relatifs-addition"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.developper",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Développer et factoriser une expression simple",
+  "prereq": [
+   "4e.ma.expressions-litterales"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.equations",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Résoudre une équation du premier degré",
+  "prereq": [
+   "4e.ma.developper"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.proportionnalite",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Proportionnalité, pourcentages et échelles",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.triangles",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Triangles : inégalité triangulaire, droites remarquables, somme des angles",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.pythagore",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Théorème de Pythagore et sa réciproque",
+  "prereq": [
+   "4e.ma.triangles"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.parallelogrammes",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Parallélogrammes et leurs propriétés",
+  "prereq": [
+   "4e.ma.triangles"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.cosinus",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Cosinus d’un angle aigu",
+  "prereq": [
+   "4e.ma.pythagore"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.translation-symetrie",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Translation et symétrie centrale",
+  "prereq": [
+   "4e.ma.parallelogrammes"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.prismes-pyramides",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Volumes : prisme, cylindre, pyramide, cône",
+  "prereq": [
+   "4e.ma.triangles"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.statistiques",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Statistiques : moyenne, médiane, étendue, effectifs",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.probabilites",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Probabilités : expériences aléatoires et fréquences",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.ma.algorithmique",
+  "level": "4e",
+  "subject": "ma",
+  "title": "Algorithmique et programmation : variables, conditions, boucles",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.fr.recit-aventures",
+  "level": "4e",
+  "subject": "fr",
+  "title": "Voyage et aventures : lire un récit d’aventures ou de voyage",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.fr.fait-divers-critique",
+  "level": "4e",
+  "subject": "fr",
+  "title": "Informer et s’informer : article, fait divers, regard critique",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.fr.poesie-ville",
+  "level": "4e",
+  "subject": "fr",
+  "title": "La ville, lieu de tous les possibles : poésie et roman",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.fr.theatre",
+  "level": "4e",
+  "subject": "fr",
+  "title": "Lire et jouer une pièce de théâtre : comédie, tirades, didascalies",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.fr.groupes-fonctions",
+  "level": "4e",
+  "subject": "fr",
+  "title": "Fonctions dans la phrase : COD, COI, COS, attribut, complément circonstanciel",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.fr.subordonnees",
+  "level": "4e",
+  "subject": "fr",
+  "title": "Propositions subordonnées : relative, conjonctive, interrogative indirecte",
+  "prereq": [
+   "4e.fr.groupes-fonctions"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.fr.temps-modes",
+  "level": "4e",
+  "subject": "fr",
+  "title": "Temps et modes : passé simple, plus-que-parfait, subjonctif, impératif",
+  "prereq": [
+   "4e.fr.groupes-fonctions"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.fr.participe-passe",
+  "level": "4e",
+  "subject": "fr",
+  "title": "Accord du participe passé",
+  "prereq": [
+   "4e.fr.temps-modes"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.fr.vocabulaire",
+  "level": "4e",
+  "subject": "fr",
+  "title": "Vocabulaire : mots de la même famille, registres, mélioratif et péjoratif",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.fr.ecrire-argumenter",
+  "level": "4e",
+  "subject": "fr",
+  "title": "Écrire : récit, description, texte argumentatif",
+  "prereq": [
+   "4e.fr.subordonnees"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.hg.hist-xviiie",
+  "level": "4e",
+  "subject": "hg",
+  "title": "Histoire : le XVIIIe siècle, bourgeoisies marchandes, traites négrières et esclavage",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.hg.hist-lumieres",
+  "level": "4e",
+  "subject": "hg",
+  "title": "Histoire : Lumières et révolution française",
+  "prereq": [
+   "4e.hg.hist-xviiie"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.hg.hist-empire",
+  "level": "4e",
+  "subject": "hg",
+  "title": "Histoire : Napoléon, l’Empire et le retour des monarchies",
+  "prereq": [
+   "4e.hg.hist-lumieres"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.hg.hist-industrialisation",
+  "level": "4e",
+  "subject": "hg",
+  "title": "Histoire : l’Europe et le monde au XIXe siècle : industrialisation et société",
+  "prereq": [
+   "4e.hg.hist-empire"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.hg.hist-colonisation",
+  "level": "4e",
+  "subject": "hg",
+  "title": "Histoire : conquêtes et sociétés coloniales",
+  "prereq": [
+   "4e.hg.hist-industrialisation"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.hg.geo-urbanisation",
+  "level": "4e",
+  "subject": "hg",
+  "title": "Géographie : la ville et l’urbanisation dans le monde",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.hg.geo-mobilites",
+  "level": "4e",
+  "subject": "hg",
+  "title": "Géographie : les mobilités humaines transnationales",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.hg.geo-ressources",
+  "level": "4e",
+  "subject": "hg",
+  "title": "Géographie : des ressources limitées, à gérer et à renouveler",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.svt.svt-geologie",
+  "level": "4e",
+  "subject": "svt",
+  "title": "La Terre : tectonique des plaques, séismes et volcans",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.svt.svt-reproduction",
+  "level": "4e",
+  "subject": "svt",
+  "title": "Reproduction humaine, puberté et sexualité",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.svt.svt-immunite",
+  "level": "4e",
+  "subject": "svt",
+  "title": "Microorganismes, défenses de l’organisme et vaccination",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.svt.svt-nutrition",
+  "level": "4e",
+  "subject": "svt",
+  "title": "Nutrition et fonctionnement des organes",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.pc.pc-air-atomes",
+  "level": "4e",
+  "subject": "pc",
+  "title": "L’air, les atomes et les molécules",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.pc.pc-combustions",
+  "level": "4e",
+  "subject": "pc",
+  "title": "Transformations chimiques : combustions, conservation de la masse",
+  "prereq": [
+   "4e.pc.pc-air-atomes"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.pc.pc-electricite",
+  "level": "4e",
+  "subject": "pc",
+  "title": "Électricité : tension, intensité, lois dans les circuits",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.pc.pc-lumiere",
+  "level": "4e",
+  "subject": "pc",
+  "title": "Lumière : sources, propagation, vitesse",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.pc.pc-mouvement",
+  "level": "4e",
+  "subject": "pc",
+  "title": "Mouvement, vitesse et actions mécaniques",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.an.an-comprendre",
+  "level": "4e",
+  "subject": "an",
+  "title": "Comprendre des documents oraux et écrits",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.an.an-temps",
+  "level": "4e",
+  "subject": "an",
+  "title": "Prétérit, present perfect, futur et modaux",
+  "prereq": [],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "4e.an.an-exprimer",
+  "level": "4e",
+  "subject": "an",
+  "title": "Raconter, décrire, donner son opinion",
+  "prereq": [
+   "4e.an.an-temps"
+  ],
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ }
+]

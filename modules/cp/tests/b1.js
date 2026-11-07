@@ -1,0 +1,16 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:420,height:900}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
+await p.goto('file://dist/test.html');await p.waitForTimeout(800);
+await p.evaluate(()=>{S.cfg.placed=1;S.cfg.name='Test';S.cfg.cap=15;S.cfg.capMode='free';const r=dayRec(TODAY());r.learn=16*60;go('home');});await p.waitForTimeout(300);
+console.log(await p.evaluate(()=>({bonus:!!document.querySelector('[data-bonus]'),goal:!!document.querySelector('.goal'),locked:document.querySelectorAll('.mission.lock').length})));
+await p.screenshot({path:'shots/bonus_home.png'});
+await p.evaluate(()=>{S.cfg.capMode='ask';go('home');});await p.waitForTimeout(200);
+await p.click('[data-bonus="new"]');await p.waitForTimeout(300);console.log('ask dialog',await p.evaluate(()=>!!document.querySelector('.askmore')));
+await p.screenshot({path:'shots/ask.png'});await p.click('.askmore [data-y]');await p.waitForTimeout(600);
+console.log(await p.evaluate(()=>({st:APP.view||null,mode:Q&&Q.mode,n:Q&&Q.items.length,t:Q&&Q.title.t})));
+for(let i=0;i<11;i++){await p.evaluate(()=>{Q.lock=false;itemDone('first');});await p.waitForTimeout(450);}await p.waitForTimeout(800);
+console.log(await p.evaluate(()=>({h:document.querySelector('h1')&&document.querySelector('h1').textContent,more:!!document.querySelector('[data-more]'),bonus:dayRec(TODAY()).bonus})));
+await p.screenshot({path:'shots/bonus_res.png'});
+await p.evaluate(()=>{S.cfg.capMode='stop';Q=null;go('home');});await p.waitForTimeout(200);
+console.log('stop',await p.evaluate(()=>({locked:document.querySelectorAll('.mission.lock').length,bonus:!!document.querySelector('[data-bonus]')})));
+console.log(errs);await b.close();})();

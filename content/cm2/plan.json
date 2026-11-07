@@ -1,0 +1,581 @@
+{
+ "id": "cm2.t1",
+ "level": "cm2",
+ "title": "Cahier de vacances : plan de 14 jours",
+ "days": [
+  {
+   "day": 1,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.grands-nombres",
+     "topic": "Les grands nombres jusqu'au milliard",
+     "lesson": "cm2.d01-ma",
+     "activities": [
+      "cm2.d01-ma-x1",
+      "cm2.d01-ma-x2",
+      "cm2.d01-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d01-ma-q1",
+      "cm2.d01-ma-q2",
+      "cm2.d01-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.conte-et-recit",
+     "topic": "Le conte et le récit d'aventure",
+     "lesson": "cm2.d01-fr",
+     "activities": [
+      "cm2.d01-fr-x1",
+      "cm2.d01-fr-x2",
+      "cm2.d01-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d01-fr-q1",
+      "cm2.d01-fr-q2",
+      "cm2.d01-fr-q3"
+     ],
+     "dictation": "cm2.dict-d01"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.comparer-et-arrondir",
+     "topic": "Comparer, ranger, encadrer, arrondir",
+     "lesson": "cm2.d02-ma",
+     "activities": [
+      "cm2.d02-ma-x1",
+      "cm2.d02-ma-x2",
+      "cm2.d02-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d02-ma-q1",
+      "cm2.d02-ma-q2",
+      "cm2.d02-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.present-futur-imperatif",
+     "topic": "Présent, futur et impératif",
+     "lesson": "cm2.d02-fr",
+     "activities": [
+      "cm2.d02-fr-x1",
+      "cm2.d02-fr-x2",
+      "cm2.d02-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d02-fr-q1",
+      "cm2.d02-fr-q2",
+      "cm2.d02-fr-q3"
+     ],
+     "dictation": "cm2.dict-d02"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.addition-soustraction",
+     "topic": "Addition et soustraction posées",
+     "lesson": "cm2.d03-ma",
+     "activities": [
+      "cm2.d03-ma-x1",
+      "cm2.d03-ma-x2",
+      "cm2.d03-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d03-ma-q1",
+      "cm2.d03-ma-q2",
+      "cm2.d03-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.imparfait-passe-simple",
+     "topic": "L'imparfait et le passé simple",
+     "lesson": "cm2.d03-fr",
+     "activities": [
+      "cm2.d03-fr-x1",
+      "cm2.d03-fr-x2",
+      "cm2.d03-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d03-fr-q1",
+      "cm2.d03-fr-q2",
+      "cm2.d03-fr-q3"
+     ],
+     "dictation": "cm2.dict-d03"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.multiplication",
+     "topic": "La multiplication posée",
+     "lesson": "cm2.d04-ma",
+     "activities": [
+      "cm2.d04-ma-x1",
+      "cm2.d04-ma-x2",
+      "cm2.d04-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d04-ma-q1",
+      "cm2.d04-ma-q2",
+      "cm2.d04-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.passe-compose-et-accord",
+     "topic": "Passé composé, plus-que-parfait et accord avec être",
+     "lesson": "cm2.d04-fr",
+     "activities": [
+      "cm2.d04-fr-x1",
+      "cm2.d04-fr-x2",
+      "cm2.d04-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d04-fr-q1",
+      "cm2.d04-fr-q2",
+      "cm2.d04-fr-q3"
+     ],
+     "dictation": "cm2.dict-d04"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.division-euclidienne",
+     "topic": "La division euclidienne",
+     "lesson": "cm2.d05-ma",
+     "activities": [
+      "cm2.d05-ma-x1",
+      "cm2.d05-ma-x2",
+      "cm2.d05-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d05-ma-q1",
+      "cm2.d05-ma-q2",
+      "cm2.d05-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.phrase-et-ponctuation",
+     "topic": "La phrase : simple, complexe, ponctuation",
+     "lesson": "cm2.d05-fr",
+     "activities": [
+      "cm2.d05-fr-x1",
+      "cm2.d05-fr-x2",
+      "cm2.d05-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d05-fr-q1",
+      "cm2.d05-fr-q2",
+      "cm2.d05-fr-q3"
+     ],
+     "dictation": "cm2.dict-d05"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.multiples-et-diviseurs",
+     "topic": "Multiples, diviseurs et critères de divisibilité",
+     "lesson": "cm2.d06-ma",
+     "activities": [
+      "cm2.d06-ma-x1",
+      "cm2.d06-ma-x2",
+      "cm2.d06-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d06-ma-q1",
+      "cm2.d06-ma-q2",
+      "cm2.d06-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.fonctions",
+     "topic": "Les fonctions : sujet, COD, COI, attribut, compléments",
+     "lesson": "cm2.d06-fr",
+     "activities": [
+      "cm2.d06-fr-x1",
+      "cm2.d06-fr-x2",
+      "cm2.d06-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d06-fr-q1",
+      "cm2.d06-fr-q2",
+      "cm2.d06-fr-q3"
+     ],
+     "dictation": "cm2.dict-d06"
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "kind": "evaluation",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.evaluation",
+     "activities": [],
+     "quiz": [
+      "cm2.e07-ma-q01",
+      "cm2.e07-ma-q02",
+      "cm2.e07-ma-q03",
+      "cm2.e07-ma-q04",
+      "cm2.e07-ma-q05",
+      "cm2.e07-ma-q06",
+      "cm2.e07-ma-q07",
+      "cm2.e07-ma-q08",
+      "cm2.e07-ma-q09",
+      "cm2.e07-ma-q10"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.evaluation",
+     "activities": [
+      "cm2.e07-redac"
+     ],
+     "quiz": [
+      "cm2.e07-fr-q01",
+      "cm2.e07-fr-q02",
+      "cm2.e07-fr-q03",
+      "cm2.e07-fr-q04",
+      "cm2.e07-fr-q05",
+      "cm2.e07-fr-q06",
+      "cm2.e07-fr-q07",
+      "cm2.e07-fr-q08",
+      "cm2.e07-fr-q09",
+      "cm2.e07-fr-q10"
+     ],
+     "dictation": "cm2.dict-d07"
+    }
+   ],
+   "theme": "Évaluation 1 : jours 1 à 6"
+  },
+  {
+   "day": 8,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.fractions-sens",
+     "topic": "Les fractions : le sens",
+     "lesson": "cm2.d08-ma",
+     "activities": [
+      "cm2.d08-ma-x1",
+      "cm2.d08-ma-x2",
+      "cm2.d08-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d08-ma-q1",
+      "cm2.d08-ma-q2",
+      "cm2.d08-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.accords",
+     "topic": "Les accords dans le groupe nominal et sujet-verbe",
+     "lesson": "cm2.d08-fr",
+     "activities": [
+      "cm2.d08-fr-x1",
+      "cm2.d08-fr-x2",
+      "cm2.d08-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d08-fr-q1",
+      "cm2.d08-fr-q2",
+      "cm2.d08-fr-q3"
+     ],
+     "dictation": "cm2.dict-d08"
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.fractions-droite-graduee",
+     "topic": "Fractions : droite graduée, comparaison, fractions égales",
+     "lesson": "cm2.d09-ma",
+     "activities": [
+      "cm2.d09-ma-x1",
+      "cm2.d09-ma-x2",
+      "cm2.d09-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d09-ma-q1",
+      "cm2.d09-ma-q2",
+      "cm2.d09-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.homophones",
+     "topic": "Les homophones grammaticaux",
+     "lesson": "cm2.d09-fr",
+     "activities": [
+      "cm2.d09-fr-x1",
+      "cm2.d09-fr-x2",
+      "cm2.d09-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d09-fr-q1",
+      "cm2.d09-fr-q2",
+      "cm2.d09-fr-q3"
+     ],
+     "dictation": "cm2.dict-d09"
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.fractions-decimales",
+     "topic": "Fractions décimales et nombres à virgule",
+     "lesson": "cm2.d10-ma",
+     "activities": [
+      "cm2.d10-ma-x1",
+      "cm2.d10-ma-x2",
+      "cm2.d10-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d10-ma-q1",
+      "cm2.d10-ma-q2",
+      "cm2.d10-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.lexique",
+     "topic": "Le lexique : champs lexicaux, synonymes, familles de mots",
+     "lesson": "cm2.d10-fr",
+     "activities": [
+      "cm2.d10-fr-x1",
+      "cm2.d10-fr-x2",
+      "cm2.d10-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d10-fr-q1",
+      "cm2.d10-fr-q2",
+      "cm2.d10-fr-q3"
+     ],
+     "dictation": "cm2.dict-d10"
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.perimetres-et-longueurs",
+     "topic": "Périmètres et unités de longueur",
+     "lesson": "cm2.d11-ma",
+     "activities": [
+      "cm2.d11-ma-x1",
+      "cm2.d11-ma-x2",
+      "cm2.d11-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d11-ma-q1",
+      "cm2.d11-ma-q2",
+      "cm2.d11-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.lire-pour-comprendre",
+     "topic": "Lire pour comprendre : explicite et implicite",
+     "lesson": "cm2.d11-fr",
+     "activities": [
+      "cm2.d11-fr-x1",
+      "cm2.d11-fr-x2",
+      "cm2.d11-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d11-fr-q1",
+      "cm2.d11-fr-q2",
+      "cm2.d11-fr-q3"
+     ],
+     "dictation": "cm2.dict-d11"
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.aires",
+     "topic": "Aires",
+     "lesson": "cm2.d12-ma",
+     "activities": [
+      "cm2.d12-ma-x1",
+      "cm2.d12-ma-x2",
+      "cm2.d12-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d12-ma-q1",
+      "cm2.d12-ma-q2",
+      "cm2.d12-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.ecrire-un-recit",
+     "topic": "Écrire un récit : planifier, rédiger, réviser",
+     "lesson": "cm2.d12-fr",
+     "activities": [
+      "cm2.d12-fr-x1",
+      "cm2.d12-fr-x2",
+      "cm2.d12-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d12-fr-q1",
+      "cm2.d12-fr-q2",
+      "cm2.d12-fr-q3"
+     ],
+     "dictation": "cm2.dict-d12"
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "kind": "lesson",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.resolution-de-problemes",
+     "topic": "Résolution de problèmes",
+     "lesson": "cm2.d13-ma",
+     "activities": [
+      "cm2.d13-ma-x1",
+      "cm2.d13-ma-x2",
+      "cm2.d13-ma-x3"
+     ],
+     "quiz": [
+      "cm2.d13-ma-q1",
+      "cm2.d13-ma-q2",
+      "cm2.d13-ma-q3"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.conditionnel-et-oral",
+     "topic": "Le conditionnel et l'oral",
+     "lesson": "cm2.d13-fr",
+     "activities": [
+      "cm2.d13-fr-x1",
+      "cm2.d13-fr-x2",
+      "cm2.d13-fr-x3"
+     ],
+     "quiz": [
+      "cm2.d13-fr-q1",
+      "cm2.d13-fr-q2",
+      "cm2.d13-fr-q3"
+     ],
+     "dictation": "cm2.dict-d13"
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "kind": "evaluation",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "cm2.ma.evaluation",
+     "activities": [],
+     "quiz": [
+      "cm2.e14-ma-q01",
+      "cm2.e14-ma-q02",
+      "cm2.e14-ma-q03",
+      "cm2.e14-ma-q04",
+      "cm2.e14-ma-q05",
+      "cm2.e14-ma-q06",
+      "cm2.e14-ma-q07",
+      "cm2.e14-ma-q08",
+      "cm2.e14-ma-q09",
+      "cm2.e14-ma-q10",
+      "cm2.e14-ma-q11",
+      "cm2.e14-ma-q12"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "cm2.fr.evaluation",
+     "activities": [
+      "cm2.e14-redac"
+     ],
+     "quiz": [
+      "cm2.e14-fr-q01",
+      "cm2.e14-fr-q02",
+      "cm2.e14-fr-q03",
+      "cm2.e14-fr-q04",
+      "cm2.e14-fr-q05",
+      "cm2.e14-fr-q06",
+      "cm2.e14-fr-q07",
+      "cm2.e14-fr-q08",
+      "cm2.e14-fr-q09",
+      "cm2.e14-fr-q10",
+      "cm2.e14-fr-q11",
+      "cm2.e14-fr-q12"
+     ],
+     "dictation": "cm2.dict-d14"
+    }
+   ],
+   "theme": "Évaluation finale du trimestre 1"
+  }
+ ]
+}

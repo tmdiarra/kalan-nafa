@@ -1,0 +1,795 @@
+[
+ {
+  "id": "cm1.operations-decimaux-q1",
+  "skill": "cm1.ma.operations-decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 3,5 + 2,25.",
+  "answer": "5.75",
+  "solution": "On aligne les virgules : 3,50 + 2,25 = 5,75."
+ },
+ {
+  "id": "cm1.decimaux-q1",
+  "skill": "cm1.ma.decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris 1/4 sous forme décimale.",
+  "answer": "0.25",
+  "solution": "1 ÷ 4 = 0,25."
+ },
+ {
+  "id": "cm1.division-euclidienne-q1",
+  "skill": "cm1.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le reste de la division euclidienne de 47 par 5 ?",
+  "answer": "2",
+  "solution": "47 = 5 × 9 + 2. Le reste est 2."
+ },
+ {
+  "id": "cm1.division-euclidienne-q2",
+  "skill": "cm1.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le quotient de la division euclidienne de 47 par 5 ?",
+  "answer": "9",
+  "solution": "47 = 5 × 9 + 2. Le quotient est 9."
+ },
+ {
+  "id": "cm1.perimetre-aire-q1",
+  "skill": "cm1.ma.perimetre-aire",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quelle est l’aire, en cm², d’un rectangle de 9 cm sur 4 cm ?",
+  "answer": "36",
+  "solution": "A = 9 × 4 = 36 cm²."
+ },
+ {
+  "id": "cm1.sujet-cod-q1",
+  "skill": "cm1.fr.sujet-cod",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Dans « Les enfants jouent dans la cour », quel est le sujet du verbe ?",
+  "options": [
+   "Les enfants",
+   "jouent",
+   "dans la cour",
+   "la cour"
+  ],
+  "answer": 0,
+  "solution": "On demande « Qui est-ce qui joue ? » : les enfants."
+ },
+ {
+  "id": "cm1.hist-charlemagne-q1",
+  "skill": "cm1.hg.hist-charlemagne",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Qui est couronné empereur à Rome à Noël 800 ?",
+  "options": [
+   "Charlemagne",
+   "Clovis",
+   "Louis XIV",
+   "Napoléon"
+  ],
+  "answer": 0,
+  "solution": "Charlemagne est couronné empereur par le pape Léon III."
+ },
+ {
+  "id": "cm1.st-matiere-q1",
+  "skill": "cm1.st.st-matiere",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "À l’état gazeux, l’eau s’appelle…",
+  "options": [
+   "la vapeur d’eau",
+   "la glace",
+   "la rosée",
+   "la neige"
+  ],
+  "answer": 0,
+  "solution": "L’eau gazeuse est de la vapeur d’eau, invisible."
+ },
+ {
+  "id": "cm1.nombres-million-q1",
+  "skill": "cm1.ma.nombres-million",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 560 mille 534.",
+  "answer": "560534",
+  "solution": "560 milliers et 534 unités : 560 534."
+ },
+ {
+  "id": "cm1.nombres-million-q2",
+  "skill": "cm1.ma.nombres-million",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 647 mille 594.",
+  "answer": "647594",
+  "solution": "647 milliers et 594 unités : 647 594."
+ },
+ {
+  "id": "cm1.nombres-million-q3",
+  "skill": "cm1.ma.nombres-million",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 865 mille 542.",
+  "answer": "865542",
+  "solution": "865 milliers et 542 unités : 865 542."
+ },
+ {
+  "id": "cm1.nombres-million-q4",
+  "skill": "cm1.ma.nombres-million",
+  "type": "order",
+  "difficulty": 2,
+  "prompt": "Range ces nombres du plus petit au plus grand.",
+  "items": [
+   "76 591",
+   "288 862",
+   "580 580",
+   "941 419"
+  ],
+  "solution": "76 591 < 288 862 < 580 580 < 941 419."
+ },
+ {
+  "id": "cm1.nombres-million-q5",
+  "skill": "cm1.ma.nombres-million",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel nombre vient juste avant 57 000 ?",
+  "answer": "56999",
+  "solution": "57 000 − 1 = 56 999."
+ },
+ {
+  "id": "cm1.nombres-million-q6",
+  "skill": "cm1.ma.nombres-million",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel nombre vient juste avant 37 000 ?",
+  "answer": "36999",
+  "solution": "37 000 − 1 = 36 999."
+ },
+ {
+  "id": "cm1.addition-soustraction-q1",
+  "skill": "cm1.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 45 718 + 5 576.",
+  "answer": "51294",
+  "solution": "45 718 + 5 576 = 51 294."
+ },
+ {
+  "id": "cm1.addition-soustraction-q2",
+  "skill": "cm1.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 34 096 + 5 059.",
+  "answer": "39155",
+  "solution": "34 096 + 5 059 = 39 155."
+ },
+ {
+  "id": "cm1.addition-soustraction-q3",
+  "skill": "cm1.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 49 183 + 9 135.",
+  "answer": "58318",
+  "solution": "49 183 + 9 135 = 58 318."
+ },
+ {
+  "id": "cm1.addition-soustraction-q4",
+  "skill": "cm1.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 81 093 − 13 363.",
+  "answer": "67730",
+  "solution": "81 093 − 13 363 = 67 730."
+ },
+ {
+  "id": "cm1.addition-soustraction-q5",
+  "skill": "cm1.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 61 258 − 11 855.",
+  "answer": "49403",
+  "solution": "61 258 − 11 855 = 49 403."
+ },
+ {
+  "id": "cm1.addition-soustraction-q6",
+  "skill": "cm1.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 68 228 − 45 062.",
+  "answer": "23166",
+  "solution": "68 228 − 45 062 = 23 166."
+ },
+ {
+  "id": "cm1.multiplication-q1",
+  "skill": "cm1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 711 × 8.",
+  "answer": "5688",
+  "solution": "711 × 8 = 5 688."
+ },
+ {
+  "id": "cm1.multiplication-q2",
+  "skill": "cm1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 779 × 2.",
+  "answer": "1558",
+  "solution": "779 × 2 = 1 558."
+ },
+ {
+  "id": "cm1.multiplication-q3",
+  "skill": "cm1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 486 × 4.",
+  "answer": "1944",
+  "solution": "486 × 4 = 1 944."
+ },
+ {
+  "id": "cm1.multiplication-q4",
+  "skill": "cm1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 186 × 9.",
+  "answer": "1674",
+  "solution": "186 × 9 = 1 674."
+ },
+ {
+  "id": "cm1.multiplication-q5",
+  "skill": "cm1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 51 × 42.",
+  "answer": "2142",
+  "solution": "51 × 42 = 2 142."
+ },
+ {
+  "id": "cm1.multiplication-q6",
+  "skill": "cm1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 41 × 44.",
+  "answer": "1804",
+  "solution": "41 × 44 = 1 804."
+ },
+ {
+  "id": "cm1.multiplication-q7",
+  "skill": "cm1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 65 × 29.",
+  "answer": "1885",
+  "solution": "65 × 29 = 1 885."
+ },
+ {
+  "id": "cm1.division-euclidienne-q3",
+  "skill": "cm1.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le quotient de la division euclidienne de 645 par 11 ?",
+  "answer": "58",
+  "solution": "645 = 11 × 58 + 7."
+ },
+ {
+  "id": "cm1.division-euclidienne-q4",
+  "skill": "cm1.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le quotient de la division euclidienne de 700 par 8 ?",
+  "answer": "87",
+  "solution": "700 = 8 × 87 + 4."
+ },
+ {
+  "id": "cm1.division-euclidienne-q5",
+  "skill": "cm1.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le quotient de la division euclidienne de 625 par 12 ?",
+  "answer": "52",
+  "solution": "625 = 12 × 52 + 1."
+ },
+ {
+  "id": "cm1.division-euclidienne-q6",
+  "skill": "cm1.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le reste de la division euclidienne de 484 par 9 ?",
+  "answer": "7",
+  "solution": "484 = 9 × 53 + 7."
+ },
+ {
+  "id": "cm1.division-euclidienne-q7",
+  "skill": "cm1.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le reste de la division euclidienne de 266 par 9 ?",
+  "answer": "5",
+  "solution": "266 = 9 × 29 + 5."
+ },
+ {
+  "id": "cm1.division-euclidienne-q8",
+  "skill": "cm1.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le reste de la division euclidienne de 344 par 5 ?",
+  "answer": "4",
+  "solution": "344 = 5 × 68 + 4."
+ },
+ {
+  "id": "cm1.fractions-q1",
+  "skill": "cm1.ma.fractions",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Écris 1/2 sous forme décimale.",
+  "answer": "0.5",
+  "solution": "1 ÷ 2 = 0,5."
+ },
+ {
+  "id": "cm1.fractions-q2",
+  "skill": "cm1.ma.fractions",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Écris 1/4 sous forme décimale.",
+  "answer": "0.25",
+  "solution": "1 ÷ 4 = 0,25."
+ },
+ {
+  "id": "cm1.fractions-q3",
+  "skill": "cm1.ma.fractions",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 2/4 de 8.",
+  "answer": "4",
+  "solution": "8 ÷ 4 = 2, puis × 2 : 4."
+ },
+ {
+  "id": "cm1.fractions-q4",
+  "skill": "cm1.ma.fractions",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 4/8 de 48.",
+  "answer": "24",
+  "solution": "48 ÷ 8 = 6, puis × 4 : 24."
+ },
+ {
+  "id": "cm1.fractions-q5",
+  "skill": "cm1.ma.fractions",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 2/3 de 12.",
+  "answer": "8",
+  "solution": "12 ÷ 3 = 4, puis × 2 : 8."
+ },
+ {
+  "id": "cm1.operations-decimaux-q2",
+  "skill": "cm1.ma.operations-decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 5,93 + 7,37.",
+  "answer": "13.3",
+  "solution": "On aligne les virgules : 5,93 + 7,37 = 13,3."
+ },
+ {
+  "id": "cm1.operations-decimaux-q3",
+  "skill": "cm1.ma.operations-decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 8,92 + 7,58.",
+  "answer": "16.5",
+  "solution": "On aligne les virgules : 8,92 + 7,58 = 16,5."
+ },
+ {
+  "id": "cm1.operations-decimaux-q4",
+  "skill": "cm1.ma.operations-decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 1,39 + 2,8.",
+  "answer": "4.19",
+  "solution": "On aligne les virgules : 1,39 + 2,8 = 4,19."
+ },
+ {
+  "id": "cm1.operations-decimaux-q5",
+  "skill": "cm1.ma.operations-decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 8,73 − 1,78.",
+  "answer": "6.95",
+  "solution": "On aligne les virgules : 8,73 − 1,78 = 6,95."
+ },
+ {
+  "id": "cm1.operations-decimaux-q6",
+  "skill": "cm1.ma.operations-decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 5,88 − 2,67.",
+  "answer": "3.21",
+  "solution": "On aligne les virgules : 5,88 − 2,67 = 3,21."
+ },
+ {
+  "id": "cm1.operations-decimaux-q7",
+  "skill": "cm1.ma.operations-decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 5,22 − 2,11.",
+  "answer": "3.11",
+  "solution": "On aligne les virgules : 5,22 − 2,11 = 3,11."
+ },
+ {
+  "id": "cm1.decimaux-q2",
+  "skill": "cm1.ma.decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris sous forme décimale : 3 dixièmes et 1 centièmes.",
+  "answer": "0.31",
+  "solution": "3 dixièmes = 0,3 et 1 centièmes = 0,01 : 0,31."
+ },
+ {
+  "id": "cm1.decimaux-q3",
+  "skill": "cm1.ma.decimaux",
+  "type": "order",
+  "difficulty": 2,
+  "prompt": "Range ces nombres du plus petit au plus grand.",
+  "items": [
+   "3,76",
+   "4,83",
+   "6,95",
+   "8,61"
+  ],
+  "solution": "3,76 < 4,83 < 6,95 < 8,61."
+ },
+ {
+  "id": "cm1.proportionnalite-q1",
+  "skill": "cm1.ma.proportionnalite",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "2 baguettes coûtent 20 €. Combien coûtent 6 baguettes (en €) ?",
+  "answer": "60",
+  "solution": "Une baguette coûte 20 ÷ 2 = 10 €, donc 6 baguettes coûtent 60 €."
+ },
+ {
+  "id": "cm1.proportionnalite-q2",
+  "skill": "cm1.ma.proportionnalite",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "4 baguettes coûtent 36 €. Combien coûtent 8 baguettes (en €) ?",
+  "answer": "72",
+  "solution": "Une baguette coûte 36 ÷ 4 = 9 €, donc 8 baguettes coûtent 72 €."
+ },
+ {
+  "id": "cm1.proportionnalite-q3",
+  "skill": "cm1.ma.proportionnalite",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "5 baguettes coûtent 20 €. Combien coûtent 10 baguettes (en €) ?",
+  "answer": "40",
+  "solution": "Une baguette coûte 20 ÷ 5 = 4 €, donc 10 baguettes coûtent 40 €."
+ },
+ {
+  "id": "cm1.proportionnalite-q4",
+  "skill": "cm1.ma.proportionnalite",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "6 baguettes coûtent 36 €. Combien coûtent 24 baguettes (en €) ?",
+  "answer": "144",
+  "solution": "Une baguette coûte 36 ÷ 6 = 6 €, donc 24 baguettes coûtent 144 €."
+ },
+ {
+  "id": "cm1.problemes-q1",
+  "skill": "cm1.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "Samir achète 3 cahiers à 8,3 € l’un. Il paie avec 40 €. Combien lui rend-on (en €) ?",
+  "answer": "15.1",
+  "solution": "Prix total : 3 × 8,3 = 24,9 €. Monnaie : 40 − 24,9 = 15,1 €."
+ },
+ {
+  "id": "cm1.problemes-q2",
+  "skill": "cm1.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "Samir achète 2 cahiers à 6,1 € l’un. Il paie avec 30 €. Combien lui rend-on (en €) ?",
+  "answer": "17.8",
+  "solution": "Prix total : 2 × 6,1 = 12,2 €. Monnaie : 30 − 12,2 = 17,8 €."
+ },
+ {
+  "id": "cm1.problemes-q3",
+  "skill": "cm1.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "Samir achète 3 cahiers à 9,8 € l’un. Il paie avec 40 €. Combien lui rend-on (en €) ?",
+  "answer": "10.6",
+  "solution": "Prix total : 3 × 9,8 = 29,4 €. Monnaie : 40 − 29,4 = 10,6 €."
+ },
+ {
+  "id": "cm1.longueurs-masses-q1",
+  "skill": "cm1.ma.longueurs-masses",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "7 m, c’est combien de cm ?",
+  "answer": "700",
+  "solution": "1 m = 100 cm, donc 7 m = 700 cm."
+ },
+ {
+  "id": "cm1.longueurs-masses-q2",
+  "skill": "cm1.ma.longueurs-masses",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "9,7 km, c’est combien de m ?",
+  "answer": "9700",
+  "solution": "1 km = 1 000 m, donc 9,7 km = 9 700 m."
+ },
+ {
+  "id": "cm1.longueurs-masses-q3",
+  "skill": "cm1.ma.longueurs-masses",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "3,6 kg, c’est combien de g ?",
+  "answer": "3600",
+  "solution": "1 kg = 1 000 g, donc 3,6 kg = 3 600 g."
+ },
+ {
+  "id": "cm1.durees-q1",
+  "skill": "cm1.ma.durees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "100 minutes, c’est 1 h combien de minutes ?",
+  "answer": "40",
+  "solution": "100 = 1 × 60 + 40, donc 1 h 40 min."
+ },
+ {
+  "id": "cm1.durees-q2",
+  "skill": "cm1.ma.durees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "220 minutes, c’est 3 h combien de minutes ?",
+  "answer": "40",
+  "solution": "220 = 3 × 60 + 40, donc 3 h 40 min."
+ },
+ {
+  "id": "cm1.durees-q3",
+  "skill": "cm1.ma.durees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "160 minutes, c’est 2 h combien de minutes ?",
+  "answer": "40",
+  "solution": "160 = 2 × 60 + 40, donc 2 h 40 min."
+ },
+ {
+  "id": "cm1.perimetre-aire-q2",
+  "skill": "cm1.ma.perimetre-aire",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le périmètre, en cm, d’un rectangle de 30 cm sur 24 cm ?",
+  "answer": "108",
+  "solution": "P = 2 × (30 + 24) = 108 cm."
+ },
+ {
+  "id": "cm1.perimetre-aire-q3",
+  "skill": "cm1.ma.perimetre-aire",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le périmètre, en cm, d’un rectangle de 7 cm sur 4 cm ?",
+  "answer": "22",
+  "solution": "P = 2 × (7 + 4) = 22 cm."
+ },
+ {
+  "id": "cm1.perimetre-aire-q4",
+  "skill": "cm1.ma.perimetre-aire",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le périmètre, en cm, d’un rectangle de 30 cm sur 23 cm ?",
+  "answer": "106",
+  "solution": "P = 2 × (30 + 23) = 106 cm."
+ },
+ {
+  "id": "cm1.perimetre-aire-q5",
+  "skill": "cm1.ma.perimetre-aire",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quelle est l’aire, en cm², d’un rectangle de 20 cm sur 11 cm ?",
+  "answer": "220",
+  "solution": "A = 20 × 11 = 220 cm²."
+ },
+ {
+  "id": "cm1.perimetre-aire-q6",
+  "skill": "cm1.ma.perimetre-aire",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quelle est l’aire, en cm², d’un rectangle de 19 cm sur 6 cm ?",
+  "answer": "114",
+  "solution": "A = 19 × 6 = 114 cm²."
+ },
+ {
+  "id": "cm1.perimetre-aire-q7",
+  "skill": "cm1.ma.perimetre-aire",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quelle est l’aire, en cm², d’un rectangle de 8 cm sur 11 cm ?",
+  "answer": "88",
+  "solution": "A = 8 × 11 = 88 cm²."
+ },
+ {
+  "id": "cm1.angles-q1",
+  "skill": "cm1.ma.angles",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Un angle plus petit qu’un angle droit est…",
+  "options": [
+   "aigu",
+   "obtus",
+   "plat",
+   "rentrant"
+  ],
+  "answer": 0,
+  "solution": "Moins de 90° : angle aigu."
+ },
+ {
+  "id": "cm1.angles-q2",
+  "skill": "cm1.ma.angles",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Un angle de 110° est…",
+  "options": [
+   "obtus",
+   "aigu",
+   "droit",
+   "nul"
+  ],
+  "answer": 0,
+  "solution": "110° dépasse 90° : angle obtus."
+ },
+ {
+  "id": "cm1.droites-figures-q1",
+  "skill": "cm1.ma.droites-figures",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Deux droites qui forment un angle droit sont…",
+  "options": [
+   "perpendiculaires",
+   "parallèles",
+   "confondues",
+   "obliques"
+  ],
+  "answer": 0,
+  "solution": "Perpendiculaires : elles se coupent à angle droit."
+ },
+ {
+  "id": "cm1.droites-figures-q2",
+  "skill": "cm1.ma.droites-figures",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Quel quadrilatère a quatre côtés égaux ?",
+  "options": [
+   "Le losange",
+   "Le rectangle non carré",
+   "Le trapèze",
+   "Le triangle"
+  ],
+  "answer": 0,
+  "solution": "Le losange a quatre côtés de même longueur."
+ },
+ {
+  "id": "cm1.symetrie-q1",
+  "skill": "cm1.ma.symetrie",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Combien un rectangle (non carré) a-t-il d’axes de symétrie ?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "Deux axes : les médiatrices des côtés."
+ },
+ {
+  "id": "cm1.solides-q1",
+  "skill": "cm1.ma.solides",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Combien d’arêtes a un cube ?",
+  "options": [
+   "12",
+   "8",
+   "6",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Un cube a 12 arêtes."
+ },
+ {
+  "id": "cm1.donnees-q1",
+  "skill": "cm1.ma.donnees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un graphique indique les élèves présents chaque jour : 11, 39, 34, 19. Quel est le total ?",
+  "answer": "103",
+  "solution": "11 + 39 + 34 + 19 = 103."
+ },
+ {
+  "id": "cm1.donnees-q2",
+  "skill": "cm1.ma.donnees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un graphique indique les élèves présents chaque jour : 18, 10, 18, 27. Quel est le total ?",
+  "answer": "73",
+  "solution": "18 + 10 + 18 + 27 = 73."
+ },
+ {
+  "id": "cm1.donnees-q3",
+  "skill": "cm1.ma.donnees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un graphique indique les élèves présents chaque jour : 12, 14, 16, 32. Quel est le total ?",
+  "answer": "74",
+  "solution": "12 + 14 + 16 + 32 = 74."
+ }
+]

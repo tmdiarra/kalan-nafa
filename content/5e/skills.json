@@ -1,0 +1,282 @@
+[
+ {
+  "id": "5e.fr.classes-grammaticales",
+  "level": "5e",
+  "subject": "fr",
+  "title": "Identifier les classes grammaticales (mots variables et invariables)",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "FR_C1"
+  }
+ },
+ {
+  "id": "5e.fr.fonctions-grammaticales",
+  "level": "5e",
+  "subject": "fr",
+  "title": "Analyser les fonctions grammaticales (Sujet, COD, COI, Attribut, CC)",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "FR_C2"
+  }
+ },
+ {
+  "id": "5e.fr.temps-du-recit",
+  "level": "5e",
+  "subject": "fr",
+  "title": "Maîtriser les temps du récit (Imparfait, Passé simple) et les accords",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "FR_C3"
+  }
+ },
+ {
+  "id": "5e.fr.lecture-litteraire",
+  "level": "5e",
+  "subject": "fr",
+  "title": "Comprendre et interpréter un texte littéraire (Récit, Humain & Nature / Autrui)",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "FR_C4"
+  }
+ },
+ {
+  "id": "5e.fr.ecriture-et-oral",
+  "level": "5e",
+  "subject": "fr",
+  "title": "Rédiger et améliorer un texte narratif/descriptif cohérent et pratiquer l'oral",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "FR_C5"
+  }
+ },
+ {
+  "id": "5e.ma.priorites-operatoires",
+  "level": "5e",
+  "subject": "ma",
+  "title": "Respecter les priorités opératoires dans un enchaînement de calculs",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "MA_C1"
+  }
+ },
+ {
+  "id": "5e.ma.nombres-relatifs",
+  "level": "5e",
+  "subject": "ma",
+  "title": "Repérer, comparer, additionner et soustraire des nombres relatifs",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "MA_C2"
+  }
+ },
+ {
+  "id": "5e.ma.fractions",
+  "level": "5e",
+  "subject": "ma",
+  "title": "Comparer, simplifier, additionner, soustraire et multiplier des fractions",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "MA_C3"
+  }
+ },
+ {
+  "id": "5e.ma.symetrie-centrale",
+  "level": "5e",
+  "subject": "ma",
+  "title": "Construire et raisonner avec la symétrie centrale (demi-tour)",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "MA_C4"
+  }
+ },
+ {
+  "id": "5e.ma.triangles",
+  "level": "5e",
+  "subject": "ma",
+  "title": "Utiliser l'inégalité triangulaire et la somme des angles d'un triangle (180°)",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "MA_C5"
+  }
+ },
+ {
+  "id": "5e.ch.etats-de-la-matiere",
+  "level": "5e",
+  "subject": "ch",
+  "title": "Caractériser les trois états de la matière et les changements d'état",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "CH_C1"
+  }
+ },
+ {
+  "id": "5e.ch.modele-particulaire",
+  "level": "5e",
+  "subject": "ch",
+  "title": "Interpréter et légender le modèle particulaire (solide, liquide, gaz)",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "CH_C2"
+  }
+ },
+ {
+  "id": "5e.ch.melanges-et-separation",
+  "level": "5e",
+  "subject": "ch",
+  "title": "Distinguer mélanges homogènes/hétérogènes et choisir une méthode de séparation",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "CH_C3"
+  }
+ },
+ {
+  "id": "5e.ch.dissolution",
+  "level": "5e",
+  "subject": "ch",
+  "title": "Comprendre la dissolution, la solubilité et la conservation de la masse",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "CH_C4"
+  }
+ },
+ {
+  "id": "5e.ch.air-et-gaz",
+  "level": "5e",
+  "subject": "ch",
+  "title": "Identifier les propriétés physiques de l'air et des gaz",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "CH_C5"
+  }
+ },
+ {
+  "id": "5e.ph.securite-laboratoire",
+  "level": "5e",
+  "subject": "ph",
+  "title": "Connaître et appliquer les règles et pictogrammes de sécurité au laboratoire",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "PH_C1"
+  }
+ },
+ {
+  "id": "5e.ph.mesure-des-volumes",
+  "level": "5e",
+  "subject": "ph",
+  "title": "Mesurer le volume d'un liquide (ménisque) et d'un solide (déplacement d'eau)",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "PH_C2"
+  }
+ },
+ {
+  "id": "5e.ph.mesure-des-masses",
+  "level": "5e",
+  "subject": "ph",
+  "title": "Mesurer une masse avec la balance (protocole de tare) et distinguer masse/volume",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "PH_C3"
+  }
+ },
+ {
+  "id": "5e.ph.conversions-unites",
+  "level": "5e",
+  "subject": "ph",
+  "title": "Convertir les unités de masse (kg, g, mg) et de volume (m³, dm³, cm³, L, mL)",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "PH_C4"
+  }
+ },
+ {
+  "id": "5e.ph.demarche-scientifique",
+  "level": "5e",
+  "subject": "ph",
+  "title": "Mettre en œuvre la démarche scientifique (hypothèse, protocole, mesure, conclusion)",
+  "official": {
+   "cycle": 4,
+   "status": "unmapped",
+   "note": "Label taken from the legacy Cap 5e Révisions reference. A teacher must map it to the programme domain and end-of-year expectation."
+  },
+  "legacy": {
+   "id": "PH_C5"
+  }
+ }
+]

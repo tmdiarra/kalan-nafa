@@ -1,0 +1,300 @@
+{
+"general": {
+"Grand oral : format et grille": [
+{
+"t": "p",
+"v": "Le Grand oral dure 20 minutes : 5 minutes de présentation d'une question préparée, 10 minutes d'échange avec le jury, puis 5 minutes consacrées au projet d'orientation. Le jury évalue cinq champs de compétences, chacun situé sur quatre niveaux (très insuffisant, insuffisant, satisfaisant, très satisfaisant), la note sur 20 étant une appréciation globale et non une addition mécanique."
+},
+{
+"t": "tbl",
+"v": [
+[
+"Champ de compétences",
+"Indicateurs observés"
+],
+[
+"Qualité orale de l'épreuve",
+"Voix, débit, vocabulaire précis, aisance, regard"
+],
+[
+"Qualité de la prise de parole en continu",
+"Maîtrise du temps, enchaînement, engagement sans lecture de notes"
+],
+[
+"Qualité des connaissances",
+"Exactitude, profondeur, lien avec les spécialités"
+],
+[
+"Qualité de l'interaction",
+"Écoute, reformulation, capacité à répondre et à argumenter"
+],
+[
+"Qualité et construction de l'argumentation",
+"Structure, exemples, esprit critique, conviction"
+]
+]
+}
+],
+"Exemples de questions de Grand oral": [
+{
+"t": "li",
+"v": "Maths : « En quoi la loi binomiale permet-elle d'évaluer le risque d'un test médical ? »"
+},
+{
+"t": "li",
+"v": "Physique-chimie : « Comment l'effet photoélectrique est-il à l'origine des cellules solaires, et quel est leur rendement maximal ? »"
+},
+{
+"t": "li",
+"v": "SVT : « Comment la sélection génétique transforme-t-elle les plantes cultivées ? »"
+},
+{
+"t": "li",
+"v": "SES : « L'intelligence artificielle détruira-t-elle des emplois ? »"
+},
+{
+"t": "li",
+"v": "HGGSP : « La mer comme enjeu géopolitique : l'exemple de la mer de Chine méridionale. »"
+},
+{
+"t": "li",
+"v": "LLCER anglais ou espagnol : « Comment la littérature postcoloniale reconstruit-elle l'identité ? »"
+}
+],
+"Calendrier annuel d'évaluation (modèle)": [
+{
+"t": "tbl",
+"v": [
+[
+"Période",
+"Évaluation",
+"Niveau concerné"
+],
+[
+"Septembre",
+"Évaluations diagnostiques, tests de positionnement (seconde)",
+"Toutes disciplines"
+],
+[
+"Octobre–novembre",
+"Premier devoir surveillé, TP évalués",
+"Sciences, langues"
+],
+[
+"Décembre",
+"Bac blanc ou devoir commun du 1er semestre",
+"Terminale, première"
+],
+[
+"Janvier–février",
+"Épreuves communes de contrôle continu (selon organisation)",
+"Première"
+],
+[
+"Mars",
+"Épreuves de spécialité (terminale, selon calendrier national)",
+"Terminale"
+],
+[
+"Avril–mai",
+"Bacs blancs, oral de français blanc, orientation",
+"Première, terminale"
+],
+[
+"Juin",
+"Philosophie, Grand oral, épreuves anticipées de français",
+"Terminale, première"
+]
+]
+}
+],
+"Fiche de suivi individuel des compétences": [
+{
+"t": "tbl",
+"v": [
+[
+"Compétence",
+"Acquis (A) / En cours (EC) / Non acquis (NA) – Seconde",
+"Première",
+"Terminale"
+],
+[
+"Résoudre un problème (maths/sciences)",
+"",
+"",
+""
+],
+[
+"Rédiger et argumenter (français/philosophie/histoire)",
+"",
+"",
+""
+],
+[
+"Communiquer en langue étrangère (CECRL)",
+"",
+"",
+""
+],
+[
+"Utiliser le numérique et Python",
+"",
+"",
+""
+],
+[
+"Travailler en autonomie et en groupe",
+"",
+"",
+""
+],
+[
+"S'exprimer à l'oral",
+"",
+"",
+""
+],
+[
+"Esprit critique et éthique",
+"",
+"",
+""
+]
+]
+}
+],
+"Niveaux visés par discipline": [
+{
+"t": "tbl",
+"v": [
+[
+"Discipline",
+"Seconde",
+"Première",
+"Terminale"
+],
+[
+"Mathématiques",
+"Automatismes, fonctions, géométrie",
+"Dérivation, suites, probabilités",
+"Limites, intégrales, espace"
+],
+[
+"Physique-chimie",
+"Initiation à la démarche",
+"Modélisation, titrage",
+"Approfondissement, épreuve pratique"
+],
+[
+"SVT",
+"Cellule, écosystèmes",
+"Génétique, géodynamique",
+"Climats, neurosciences, stress"
+],
+[
+"Anglais LVA",
+"B1",
+"B1+",
+"B2"
+],
+[
+"Anglais LVB / Espagnol LVB",
+"A2",
+"A2+/B1",
+"B1"
+],
+[
+"Français",
+"4 objets d'étude",
+"Épreuve anticipée",
+"Philosophie en terminale"
+]
+]
+}
+],
+"Limites et recommandations d'usage": [
+{
+"t": "p",
+"v": "Les sujets d'examen blanc sont des canevas : les enseignants doivent les compléter par des documents choisis (textes, données, courbes) et un barème détaillé, et les valider avec leur équipe. Les contenus de disciplines moins développées (SES, NSI, EPS, EMC) sont à approfondir à l'aide des programmes officiels sur Éduscol. Le volume du présent rapport reflète les contenus fiables disponibles ; il n'a pas été artificiellement allongé."
+}
+],
+"Sources de référence": [
+{
+"t": "li",
+"v": "Éduscol – Programmes et ressources en physique-chimie, voie GT."
+},
+{
+"t": "li",
+"v": "Éduscol – Programmes et ressources en SVT, voie GT."
+},
+{
+"t": "li",
+"v": "Éduscol – Programmes et ressources en langues vivantes, voie GT ; BO 2025 (arrêté MENE2504621A)."
+},
+{
+"t": "li",
+"v": "Éduscol – Épreuves anticipées de français ; Grand oral (documents consolidés)."
+},
+{
+"t": "li",
+"v": "Académies de Clermont-Ferrand et de Montpellier – nouveaux programmes de mathématiques."
+},
+{
+"t": "li",
+"v": "education.gouv.fr – coefficients et calcul de la note au baccalauréat."
+}
+]
+},
+"extra": [
+[
+"intro:Avertissement méthodologique",
+"Ce document s'appuie sur les programmes officiels publiés par Éduscol et le Bulletin officiel (physique-chimie, SVT, langues vivantes, français, mathématiques) et sur les textes de cadrage du baccalauréat. Les exercices, sujets et grilles sont des productions originales conçues dans l'esprit des épreuves officielles : ils ne sont pas des sujets de la Banque nationale de sujets. Les volumes horaires, coefficients et programmes limitatifs évoluent : à vérifier systématiquement au BOEN avant usage officiel. Points de repère confirmés : niveaux CECRL visés (LVA : B1 en seconde, B2 en fin de terminale ; LVB : A2 puis B1) ; nouveaux programmes de langues vivantes applicables en première et terminale depuis la rentrée 2026 ; quatre thèmes de physique-chimie (matière, mouvement, énergie, ondes) ; trois thématiques de SVT en terminale (Terre-vie-organisation du vivant, enjeux planétaires, corps humain et santé) ; Grand oral évalué selon cinq champs de compétences."
+],
+[
+"intro:Sommaire",
+"Partie A – Mathématiques"
+],
+[
+"intro:Sommaire",
+"Partie B – Physique"
+],
+[
+"intro:Sommaire",
+"Partie C – Chimie"
+],
+[
+"intro:Sommaire",
+"Partie D – Sciences de la vie et de la Terre et enseignement scientifique"
+],
+[
+"intro:Sommaire",
+"Partie E – Français et philosophie"
+],
+[
+"intro:Sommaire",
+"Partie F – Anglais"
+],
+[
+"intro:Sommaire",
+"Partie G – Espagnol"
+],
+[
+"intro:Sommaire",
+"Partie H – Histoire-géographie et EMC"
+],
+[
+"intro:Sommaire",
+"Partie I – SES, SNT/NSI, EPS"
+],
+[
+"intro:Sommaire",
+"Partie J – Grand oral, calendrier d'évaluation, fiches de suivi"
+]
+],
+"header": [
+"Rapport détaillé sur le lycée général français – Volume enrichi par discipline",
+"Seconde (10th grade) – Première (11th grade) – Terminale (12th grade)",
+"Version du 21 octobre 2026. Chaque discipline est traitée par niveau selon un schéma constant : exigences, compétences, contenus, illustration, approfondissement, exercices corrigés, sujet d'examen blanc et fiche d'évaluation critériée.",
+"Avertissement méthodologique"
+]
+}

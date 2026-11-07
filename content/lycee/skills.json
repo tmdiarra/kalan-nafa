@@ -1,0 +1,3932 @@
+[
+ {
+  "id": "lycee.maths.2nde-nombres",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Nombres, intervalles, puissances et racines",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "nombres"
+  }
+ },
+ {
+  "id": "lycee.maths.2nde-equations",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Équations, inéquations et systèmes",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "equations"
+  }
+ },
+ {
+  "id": "lycee.maths.2nde-fonctions",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Fonctions, courbes et fonctions affines",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "fonctions"
+  }
+ },
+ {
+  "id": "lycee.maths.2nde-references",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Fonctions de référence et second degré",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "references"
+  }
+ },
+ {
+  "id": "lycee.maths.2nde-reperee",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Géométrie repérée et géométrie plane",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "reperee"
+  }
+ },
+ {
+  "id": "lycee.maths.2nde-vecteurs",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Vecteurs et colinéarité",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs"
+  }
+ },
+ {
+  "id": "lycee.maths.2nde-stats-proba",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Statistiques, probabilités et échantillonnage",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "stats-proba"
+  }
+ },
+ {
+  "id": "lycee.maths.2nde-algo",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Algorithmique et programmation Python",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "algo"
+  }
+ },
+ {
+  "id": "lycee.maths.1ere-second-degre",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Fonctions polynômes du second degré",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "second-degre"
+  }
+ },
+ {
+  "id": "lycee.maths.1ere-derivation",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Dérivation : nombre dérivé et tangente",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "derivation"
+  }
+ },
+ {
+  "id": "lycee.maths.1ere-variations",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Variations, extremums et optimisation",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "variations"
+  }
+ },
+ {
+  "id": "lycee.maths.1ere-exponentielle",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "La fonction exponentielle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "exponentielle"
+  }
+ },
+ {
+  "id": "lycee.maths.1ere-suites",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Suites numériques",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "suites"
+  }
+ },
+ {
+  "id": "lycee.maths.1ere-trigonometrie",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Trigonométrie et fonctions cosinus et sinus",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "trigonometrie"
+  }
+ },
+ {
+  "id": "lycee.maths.1ere-produit-scalaire",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Produit scalaire, orthogonalité et cercles",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire"
+  }
+ },
+ {
+  "id": "lycee.maths.1ere-probabilites",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Probabilités conditionnelles, variables aléatoires et loi binomiale",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "probabilites"
+  }
+ },
+ {
+  "id": "lycee.maths.tle-suites",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Suites : récurrence et limites",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "suites"
+  }
+ },
+ {
+  "id": "lycee.maths.tle-limites-fonctions",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Limites de fonctions et asymptotes",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "limites-fonctions"
+  }
+ },
+ {
+  "id": "lycee.maths.tle-logarithme",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Fonction logarithme népérien et fonctions composées",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "logarithme"
+  }
+ },
+ {
+  "id": "lycee.maths.tle-continuite-convexite",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Continuité, théorème des valeurs intermédiaires et convexité",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "continuite-convexite"
+  }
+ },
+ {
+  "id": "lycee.maths.tle-primitives-equadiff",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Primitives et équations différentielles",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "primitives-equadiff"
+  }
+ },
+ {
+  "id": "lycee.maths.tle-integrale",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Intégrale, aire et valeur moyenne",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "integrale"
+  }
+ },
+ {
+  "id": "lycee.maths.tle-espace",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Géométrie dans l’espace",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace"
+  }
+ },
+ {
+  "id": "lycee.maths.tle-denombrement-probas",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Dénombrement, loi binomiale et loi des grands nombres",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "denombrement-probas"
+  }
+ },
+ {
+  "id": "lycee.physique.2nde-mouvement",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Décrire un mouvement",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-2nde",
+   "chapter": "mouvement"
+  }
+ },
+ {
+  "id": "lycee.physique.2nde-forces",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Interactions et forces",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-2nde",
+   "chapter": "forces"
+  }
+ },
+ {
+  "id": "lycee.physique.2nde-inertie",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Le principe d'inertie",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-2nde",
+   "chapter": "inertie"
+  }
+ },
+ {
+  "id": "lycee.physique.2nde-energie-meca",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Énergie cinétique, puissance et énergie",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-2nde",
+   "chapter": "energie-meca"
+  }
+ },
+ {
+  "id": "lycee.physique.2nde-circuits",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Circuits électriques et loi d'Ohm",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-2nde",
+   "chapter": "circuits"
+  }
+ },
+ {
+  "id": "lycee.physique.2nde-sons",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Signaux sonores",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-2nde",
+   "chapter": "sons"
+  }
+ },
+ {
+  "id": "lycee.physique.2nde-lumiere",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Lumière, réfraction et spectres",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-2nde",
+   "chapter": "lumiere"
+  }
+ },
+ {
+  "id": "lycee.physique.2nde-mesures",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Mesures, incertitudes et chiffres significatifs",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-2nde",
+   "chapter": "mesures"
+  }
+ },
+ {
+  "id": "lycee.physique.1ere-champs",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Interactions fondamentales et champs",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-1ere",
+   "chapter": "champs"
+  }
+ },
+ {
+  "id": "lycee.physique.1ere-mouvement",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Mouvement d'un système et projectile",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-1ere",
+   "chapter": "mouvement"
+  }
+ },
+ {
+  "id": "lycee.physique.1ere-energie-meca",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Travail et énergie mécanique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-1ere",
+   "chapter": "energie-meca"
+  }
+ },
+ {
+  "id": "lycee.physique.1ere-conversions",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Conversions d'énergie : puissance, effet Joule, rendement",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-1ere",
+   "chapter": "conversions"
+  }
+ },
+ {
+  "id": "lycee.physique.1ere-ondes-meca",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Ondes mécaniques progressives",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-1ere",
+   "chapter": "ondes-meca"
+  }
+ },
+ {
+  "id": "lycee.physique.1ere-ondes-em",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Ondes électromagnétiques et lumière",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-1ere",
+   "chapter": "ondes-em"
+  }
+ },
+ {
+  "id": "lycee.physique.1ere-lentilles",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Lentilles minces convergentes et formation d'images",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-1ere",
+   "chapter": "lentilles"
+  }
+ },
+ {
+  "id": "lycee.physique.1ere-circuits",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Circuits électriques : lois de Kirchhoff, dipôles et capteurs",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-1ere",
+   "chapter": "circuits"
+  }
+ },
+ {
+  "id": "lycee.physique.tle-newton",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Lois de Newton et mouvement dans un champ de pesanteur",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-Tle",
+   "chapter": "newton"
+  }
+ },
+ {
+  "id": "lycee.physique.tle-champ-elec",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Mouvement d'une particule chargée dans un champ électrique uniforme",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-Tle",
+   "chapter": "champ-elec"
+  }
+ },
+ {
+  "id": "lycee.physique.tle-satellites",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Mouvement des satellites et des planètes",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-Tle",
+   "chapter": "satellites"
+  }
+ },
+ {
+  "id": "lycee.physique.tle-fluide",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Mouvement dans un fluide et poussée d'Archimède",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-Tle",
+   "chapter": "fluide"
+  }
+ },
+ {
+  "id": "lycee.physique.tle-thermo",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Énergie, thermodynamique et effet de serre",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-Tle",
+   "chapter": "thermo"
+  }
+ },
+ {
+  "id": "lycee.physique.tle-ondes",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Diffraction, interférences et effet Doppler",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-Tle",
+   "chapter": "ondes"
+  }
+ },
+ {
+  "id": "lycee.physique.tle-quanta",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Lumière et quanta : lunette, effet photoélectrique, laser",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-Tle",
+   "chapter": "quanta"
+  }
+ },
+ {
+  "id": "lycee.physique.tle-rc-rl",
+  "level": "lycee",
+  "subject": "physique",
+  "title": "Dipôles RC, RL et traitement numérique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "physique-Tle",
+   "chapter": "rc-rl"
+  }
+ },
+ {
+  "id": "lycee.chimie.2nde-atome",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "L'atome, le noyau et les ions",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-2nde",
+   "chapter": "atome"
+  }
+ },
+ {
+  "id": "lycee.chimie.2nde-classification",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Cortège électronique, classification périodique et liaisons",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-2nde",
+   "chapter": "classification"
+  }
+ },
+ {
+  "id": "lycee.chimie.2nde-mole",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Quantité de matière et mole",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-2nde",
+   "chapter": "mole"
+  }
+ },
+ {
+  "id": "lycee.chimie.2nde-solutions",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Solutions : concentration, dissolution, dilution et solubilité",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-2nde",
+   "chapter": "solutions"
+  }
+ },
+ {
+  "id": "lycee.chimie.2nde-etat",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "États de la matière et changements d'état",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-2nde",
+   "chapter": "etat"
+  }
+ },
+ {
+  "id": "lycee.chimie.2nde-transformation",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Transformation chimique et équation de réaction",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-2nde",
+   "chapter": "transformation"
+  }
+ },
+ {
+  "id": "lycee.chimie.2nde-chromato",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Chromatographie et couleur des solutions",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-2nde",
+   "chapter": "chromato"
+  }
+ },
+ {
+  "id": "lycee.chimie.2nde-beer",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Absorbance et loi de Beer-Lambert",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-2nde",
+   "chapter": "beer"
+  }
+ },
+ {
+  "id": "lycee.chimie.1ere-lewis",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Schémas de Lewis, géométrie et polarité",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-1ere",
+   "chapter": "lewis"
+  }
+ },
+ {
+  "id": "lycee.chimie.1ere-forces",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Forces intermoléculaires et solvants",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-1ere",
+   "chapter": "forces"
+  }
+ },
+ {
+  "id": "lycee.chimie.1ere-avancement",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Suivi d'une transformation : avancement et taux d'avancement",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-1ere",
+   "chapter": "avancement"
+  }
+ },
+ {
+  "id": "lycee.chimie.1ere-redox",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Oxydoréduction et piles",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-1ere",
+   "chapter": "redox"
+  }
+ },
+ {
+  "id": "lycee.chimie.1ere-titrage",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Titrages : équivalence, colorimétrie, conductimétrie et redox",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-1ere",
+   "chapter": "titrage"
+  }
+ },
+ {
+  "id": "lycee.chimie.1ere-organique",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Chimie organique : alcanes, nomenclature et isomérie",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-1ere",
+   "chapter": "organique"
+  }
+ },
+ {
+  "id": "lycee.chimie.1ere-oxydation",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Réactivité des alcools : oxydation ménagée et tests",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-1ere",
+   "chapter": "oxydation"
+  }
+ },
+ {
+  "id": "lycee.chimie.1ere-energie-chimique",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Énergie des transformations : combustions et bilan énergétique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-1ere",
+   "chapter": "energie-chimique"
+  }
+ },
+ {
+  "id": "lycee.chimie.tle-cinetique",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Évolution temporelle : vitesse de réaction, ordre 1 et catalyse",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-Tle",
+   "chapter": "cinetique"
+  }
+ },
+ {
+  "id": "lycee.chimie.tle-equilibre",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Équilibres chimiques : quotient de réaction et constante d'équilibre",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-Tle",
+   "chapter": "equilibre"
+  }
+ },
+ {
+  "id": "lycee.chimie.tle-acides-bases",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Acides, bases, pH et diagrammes de prédominance",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-Tle",
+   "chapter": "acides-bases"
+  }
+ },
+ {
+  "id": "lycee.chimie.tle-dosages",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Dosages pH-métriques, solutions tampons et indicateurs colorés",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-Tle",
+   "chapter": "dosages"
+  }
+ },
+ {
+  "id": "lycee.chimie.tle-synthese",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Synthèse organique : stratégie, mécanismes, rendement et purification",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-Tle",
+   "chapter": "synthese"
+  }
+ },
+ {
+  "id": "lycee.chimie.tle-spectros",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Analyse spectrale : infrarouge et RMN du proton",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-Tle",
+   "chapter": "spectros"
+  }
+ },
+ {
+  "id": "lycee.chimie.tle-piles",
+  "level": "lycee",
+  "subject": "chimie",
+  "title": "Piles et électrolyses : approche quantitative",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "chimie-Tle",
+   "chapter": "piles"
+  }
+ },
+ {
+  "id": "lycee.svt.2nde-cellule-adn",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "La cellule et l'ADN",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-2nde",
+   "chapter": "cellule-adn"
+  }
+ },
+ {
+  "id": "lycee.svt.2nde-metabolisme",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Métabolisme : photosynthèse et respiration",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-2nde",
+   "chapter": "metabolisme"
+  }
+ },
+ {
+  "id": "lycee.svt.2nde-biodiversite",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Biodiversité, évolution et sélection naturelle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-2nde",
+   "chapter": "biodiversite"
+  }
+ },
+ {
+  "id": "lycee.svt.2nde-ecosystemes",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Écosystèmes, flux de matière et services",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-2nde",
+   "chapter": "ecosystemes"
+  }
+ },
+ {
+  "id": "lycee.svt.2nde-sante",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Corps humain et santé : microbiote, immunité, vaccination",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-2nde",
+   "chapter": "sante"
+  }
+ },
+ {
+  "id": "lycee.svt.2nde-geologie",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "La Terre : structure, tectonique et climat",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-2nde",
+   "chapter": "geologie"
+  }
+ },
+ {
+  "id": "lycee.svt.1ere-replication-mitose",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Réplication de l'ADN et mitose",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-1ere",
+   "chapter": "replication-mitose"
+  }
+ },
+ {
+  "id": "lycee.svt.1ere-expression",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Expression des gènes : transcription et traduction",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-1ere",
+   "chapter": "expression"
+  }
+ },
+ {
+  "id": "lycee.svt.1ere-mutations",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Mutations, variation génétique et épigénétique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-1ere",
+   "chapter": "mutations"
+  }
+ },
+ {
+  "id": "lycee.svt.1ere-tectonique",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "La dynamique interne de la Terre : tectonique des plaques",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-1ere",
+   "chapter": "tectonique"
+  }
+ },
+ {
+  "id": "lycee.svt.1ere-magmatisme-risques",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Magmatisme, séismes et risques",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-1ere",
+   "chapter": "magmatisme-risques"
+  }
+ },
+ {
+  "id": "lycee.svt.1ere-cycles-ecosystemes",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Écosystèmes : cycles biogéochimiques, productivité, perturbations",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-1ere",
+   "chapter": "cycles-ecosystemes"
+  }
+ },
+ {
+  "id": "lycee.svt.1ere-genetique-sante",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Variation génétique et santé : génétique humaine et cancers",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-1ere",
+   "chapter": "genetique-sante"
+  }
+ },
+ {
+  "id": "lycee.svt.1ere-procreation",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Procréation et sexualité : régulations hormonales et contraception",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-1ere",
+   "chapter": "procreation"
+  }
+ },
+ {
+  "id": "lycee.svt.tle-meiose-brassage",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Origine du génotype : méiose, fécondation et brassage génétique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-Tle",
+   "chapter": "meiose-brassage"
+  }
+ },
+ {
+  "id": "lycee.svt.tle-evolution",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Évolution : dérive, sélection, spéciation et transferts horizontaux",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-Tle",
+   "chapter": "evolution"
+  }
+ },
+ {
+  "id": "lycee.svt.tle-passe-geologique",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Le passé géologique : datation relative et absolue, extinctions",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-Tle",
+   "chapter": "passe-geologique"
+  }
+ },
+ {
+  "id": "lycee.svt.tle-plante-domestiquee",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "De la plante sauvage à la plante domestiquée",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-Tle",
+   "chapter": "plante-domestiquee"
+  }
+ },
+ {
+  "id": "lycee.svt.tle-climats",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Les climats de la Terre : passé, effet de serre, futur",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-Tle",
+   "chapter": "climats"
+  }
+ },
+ {
+  "id": "lycee.svt.tle-systeme-nerveux",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Comportement et mouvement : le système nerveux",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-Tle",
+   "chapter": "systeme-nerveux"
+  }
+ },
+ {
+  "id": "lycee.svt.tle-muscle-energie",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Contraction musculaire et métabolisme énergétique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-Tle",
+   "chapter": "muscle-energie"
+  }
+ },
+ {
+  "id": "lycee.svt.tle-stress",
+  "level": "lycee",
+  "subject": "svt",
+  "title": "Comportements et stress : réponses de l'organisme",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "svt-Tle",
+   "chapter": "stress"
+  }
+ },
+ {
+  "id": "lycee.ensci.1ere-univers-elements",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Une longue histoire de la matière : de l'Univers aux éléments",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-1ere",
+   "chapter": "univers-elements"
+  }
+ },
+ {
+  "id": "lycee.ensci.1ere-radioactivite",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Noyaux, radioactivité et demi-vie",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-1ere",
+   "chapter": "radioactivite"
+  }
+ },
+ {
+  "id": "lycee.ensci.1ere-soleil",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Le Soleil, notre source d'énergie : fusion et rayonnement",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-1ere",
+   "chapter": "soleil"
+  }
+ },
+ {
+  "id": "lycee.ensci.1ere-bilan-radiatif",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Bilan radiatif de la Terre et effet de serre",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-1ere",
+   "chapter": "bilan-radiatif"
+  }
+ },
+ {
+  "id": "lycee.ensci.1ere-terre-astre",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "La Terre, un astre singulier : forme, orbite, atmosphère, océans",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-1ere",
+   "chapter": "terre-astre"
+  }
+ },
+ {
+  "id": "lycee.ensci.1ere-histoire-terre",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Son histoire : âge de la Terre, évolution du vivant, radiochronologie",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-1ere",
+   "chapter": "histoire-terre"
+  }
+ },
+ {
+  "id": "lycee.ensci.1ere-climat",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Climat : forçages, rétroactions et scénarios du GIEC",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-1ere",
+   "chapter": "climat"
+  }
+ },
+ {
+  "id": "lycee.ensci.1ere-science-demarche",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Démarche scientifique, preuve et controverses",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-1ere",
+   "chapter": "science-demarche"
+  }
+ },
+ {
+  "id": "lycee.ensci.tle-numerique-algorithmes",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Information numérique, données et algorithmes",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-Tle",
+   "chapter": "numerique-algorithmes"
+  }
+ },
+ {
+  "id": "lycee.ensci.tle-apprentissage",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Intelligence artificielle : apprentissage automatique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-Tle",
+   "chapter": "apprentissage"
+  }
+ },
+ {
+  "id": "lycee.ensci.tle-ia-societe",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "IA et société : biais, vie privée, éthique et énergie",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-Tle",
+   "chapter": "ia-societe"
+  }
+ },
+ {
+  "id": "lycee.ensci.tle-sante-vaccination",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Santé : agents pathogènes, épidémies et vaccination",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-Tle",
+   "chapter": "sante-vaccination"
+  }
+ },
+ {
+  "id": "lycee.ensci.tle-antibiotiques",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Antibiotiques et résistance bactérienne",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-Tle",
+   "chapter": "antibiotiques"
+  }
+ },
+ {
+  "id": "lycee.ensci.tle-energies",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Énergies : puissance, rendement, renouvelables, nucléaire et stockage",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-Tle",
+   "chapter": "energies"
+  }
+ },
+ {
+  "id": "lycee.ensci.tle-climat-transition",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Climat et transition écologique : leviers d'action",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-Tle",
+   "chapter": "climat-transition"
+  }
+ },
+ {
+  "id": "lycee.ensci.tle-science-societe",
+  "level": "lycee",
+  "subject": "ensci",
+  "title": "Science, expertise et société : controverses et esprit critique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ensci-Tle",
+   "chapter": "science-societe"
+  }
+ },
+ {
+  "id": "lycee.francais.2nde-genres-registres",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "Genres, registres et énonciation",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-2nde",
+   "chapter": "genres-registres"
+  }
+ },
+ {
+  "id": "lycee.francais.2nde-poesie",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "La poésie du Moyen Âge au XVIIIe siècle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-2nde",
+   "chapter": "poesie"
+  }
+ },
+ {
+  "id": "lycee.francais.2nde-roman",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "Le roman et le récit",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-2nde",
+   "chapter": "roman"
+  }
+ },
+ {
+  "id": "lycee.francais.2nde-theatre",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "Le théâtre du XVIIe au XXIe siècle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-2nde",
+   "chapter": "theatre"
+  }
+ },
+ {
+  "id": "lycee.francais.2nde-litterature-idees",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "La littérature d'idées du XVIe au XVIIIe siècle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-2nde",
+   "chapter": "litterature-idees"
+  }
+ },
+ {
+  "id": "lycee.francais.2nde-langue",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "La langue : phrase, temps, lexique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-2nde",
+   "chapter": "langue"
+  }
+ },
+ {
+  "id": "lycee.francais.2nde-methodes",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "Méthodes : commentaire, argumentation, écriture, oral",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-2nde",
+   "chapter": "methodes"
+  }
+ },
+ {
+  "id": "lycee.francais.1ere-programme-eaf",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "Le programme de Première et l'épreuve anticipée",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-1ere",
+   "chapter": "programme-eaf"
+  }
+ },
+ {
+  "id": "lycee.francais.1ere-poesie-xix",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "La poésie du XIXe au XXIe siècle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-1ere",
+   "chapter": "poesie-xix"
+  }
+ },
+ {
+  "id": "lycee.francais.1ere-roman-xix",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "Le roman : réalisme, naturalisme et XXe siècle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-1ere",
+   "chapter": "roman-xix"
+  }
+ },
+ {
+  "id": "lycee.francais.1ere-theatre-xvii-xxi",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "Le théâtre du XVIIe au XXIe siècle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-1ere",
+   "chapter": "theatre-xvii-xxi"
+  }
+ },
+ {
+  "id": "lycee.francais.1ere-idees-lumieres",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "La littérature d'idées : Lumières et progrès",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-1ere",
+   "chapter": "idees-lumieres"
+  }
+ },
+ {
+  "id": "lycee.francais.1ere-langue-figures",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "Grammaire, syntaxe et figures de style",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-1ere",
+   "chapter": "langue-figures"
+  }
+ },
+ {
+  "id": "lycee.francais.1ere-commentaire",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "Méthode : le commentaire",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-1ere",
+   "chapter": "commentaire"
+  }
+ },
+ {
+  "id": "lycee.francais.1ere-dissertation-oral",
+  "level": "lycee",
+  "subject": "francais",
+  "title": "Méthode : dissertation et oral",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "francais-1ere",
+   "chapter": "dissertation-oral"
+  }
+ },
+ {
+  "id": "lycee.philo.tle-methode-notions",
+  "level": "lycee",
+  "subject": "philo",
+  "title": "Le programme et l'art de la dissertation",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "philo-Tle",
+   "chapter": "methode-notions"
+  }
+ },
+ {
+  "id": "lycee.philo.tle-sujet",
+  "level": "lycee",
+  "subject": "philo",
+  "title": "Le sujet : conscience, inconscient, autrui, désir",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "philo-Tle",
+   "chapter": "sujet"
+  }
+ },
+ {
+  "id": "lycee.philo.tle-culture",
+  "level": "lycee",
+  "subject": "philo",
+  "title": "La culture : langage, art, technique, histoire",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "philo-Tle",
+   "chapter": "culture"
+  }
+ },
+ {
+  "id": "lycee.philo.tle-raison-reel",
+  "level": "lycee",
+  "subject": "philo",
+  "title": "La raison et le réel",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "philo-Tle",
+   "chapter": "raison-reel"
+  }
+ },
+ {
+  "id": "lycee.philo.tle-politique",
+  "level": "lycee",
+  "subject": "philo",
+  "title": "La politique : justice, droit, État, liberté",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "philo-Tle",
+   "chapter": "politique"
+  }
+ },
+ {
+  "id": "lycee.philo.tle-morale",
+  "level": "lycee",
+  "subject": "philo",
+  "title": "La morale : devoir, bonheur, liberté, vérité",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "philo-Tle",
+   "chapter": "morale"
+  }
+ },
+ {
+  "id": "lycee.philo.tle-explication-texte",
+  "level": "lycee",
+  "subject": "philo",
+  "title": "Méthode : l'explication de texte",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "philo-Tle",
+   "chapter": "explication-texte"
+  }
+ },
+ {
+  "id": "lycee.philo.tle-dissertation-modele",
+  "level": "lycee",
+  "subject": "philo",
+  "title": "Méthode : construire et rédiger la dissertation",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "philo-Tle",
+   "chapter": "dissertation-modele"
+  }
+ },
+ {
+  "id": "lycee.anglais.2nde-identity-present",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Identité, vie quotidienne et temps du présent",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-2nde",
+   "chapter": "identity-present"
+  }
+ },
+ {
+  "id": "lycee.anglais.2nde-past",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Les temps du passé : preterit et present perfect",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-2nde",
+   "chapter": "past"
+  }
+ },
+ {
+  "id": "lycee.anglais.2nde-modals",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Modaux, conditionnel et hypothèses",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-2nde",
+   "chapter": "modals"
+  }
+ },
+ {
+  "id": "lycee.anglais.2nde-passive-reported",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Voix passive et discours indirect",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-2nde",
+   "chapter": "passive-reported"
+  }
+ },
+ {
+  "id": "lycee.anglais.2nde-opinion",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Exprimer son opinion et argumenter : connecteurs",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-2nde",
+   "chapter": "opinion"
+  }
+ },
+ {
+  "id": "lycee.anglais.2nde-themes",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Thèmes : voyages, migrations, jeunesse, sciences, environnement",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-2nde",
+   "chapter": "themes"
+  }
+ },
+ {
+  "id": "lycee.anglais.2nde-methods",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Méthodes : compréhension, notes, reformulation, expression",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-2nde",
+   "chapter": "methods"
+  }
+ },
+ {
+  "id": "lycee.anglais.2nde-culture",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Culture : Royaume-Uni, États-Unis, Inde, Afrique anglophone",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-2nde",
+   "chapter": "culture"
+  }
+ },
+ {
+  "id": "lycee.anglais.1ere-axes",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Les axes culturels de première",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-1ere",
+   "chapter": "axes"
+  }
+ },
+ {
+  "id": "lycee.anglais.1ere-complex",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Structures complexes et subordonnées",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-1ere",
+   "chapter": "complex"
+  }
+ },
+ {
+  "id": "lycee.anglais.1ere-ing",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Formes en -ing : gérondif, participe présent, verbe + -ing ou infinitif",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-1ere",
+   "chapter": "ing"
+  }
+ },
+ {
+  "id": "lycee.anglais.1ere-hypotheses",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Hypothèses, regrets et souhaits : 3e conditionnel et wish",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-1ere",
+   "chapter": "hypotheses"
+  }
+ },
+ {
+  "id": "lycee.anglais.1ere-lexique",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Lexique : argumentation, médias, art et politique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-1ere",
+   "chapter": "lexique"
+  }
+ },
+ {
+  "id": "lycee.anglais.1ere-outils",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Outils : prise de parole de 3 minutes, synthèse, lettre formelle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-1ere",
+   "chapter": "outils"
+  }
+ },
+ {
+  "id": "lycee.anglais.1ere-culture",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Culture : suffragettes, droits civiques, Brexit, Commonwealth",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-1ere",
+   "chapter": "culture"
+  }
+ },
+ {
+  "id": "lycee.anglais.tle-axes",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Les axes de terminale et le niveau B2",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-Tle",
+   "chapter": "axes"
+  }
+ },
+ {
+  "id": "lycee.anglais.tle-emphase",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Mise en relief, inversion et formes emphatiques",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-Tle",
+   "chapter": "emphase"
+  }
+ },
+ {
+  "id": "lycee.anglais.tle-modaux",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Nuances modales : déduction, reproche, regret",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-Tle",
+   "chapter": "modaux"
+  }
+ },
+ {
+  "id": "lycee.anglais.tle-lexique",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Lexique : politique, médias, environnement, justice, intelligence artificielle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-Tle",
+   "chapter": "lexique"
+  }
+ },
+ {
+  "id": "lycee.anglais.tle-essai",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Techniques : essai de 300 mots, synthèse et exposé de 5 minutes",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-Tle",
+   "chapter": "essai"
+  }
+ },
+ {
+  "id": "lycee.anglais.tle-memoire",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Mémoire de l’esclavage, du colonialisme et mouvements civiques",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-Tle",
+   "chapter": "memoire"
+  }
+ },
+ {
+  "id": "lycee.anglais.tle-postcolonial",
+  "level": "lycee",
+  "subject": "anglais",
+  "title": "Littérature postcoloniale et analyse d’une œuvre intégrale",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "anglais-Tle",
+   "chapter": "postcolonial"
+  }
+ },
+ {
+  "id": "lycee.espagnol.2nde-presente",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Le présent de l’indicatif et se présenter",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-2nde",
+   "chapter": "presente"
+  }
+ },
+ {
+  "id": "lycee.espagnol.2nde-serestar",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Ser, estar, haber et description",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-2nde",
+   "chapter": "serestar"
+  }
+ },
+ {
+  "id": "lycee.espagnol.2nde-pasado",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Pretérito indefinido et imperfecto",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-2nde",
+   "chapter": "pasado"
+  }
+ },
+ {
+  "id": "lycee.espagnol.2nde-futuro",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Futuro, condicional et ir a + infinitif",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-2nde",
+   "chapter": "futuro"
+  }
+ },
+ {
+  "id": "lycee.espagnol.2nde-subjuntivo",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Introduction au subjonctif présent",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-2nde",
+   "chapter": "subjuntivo"
+  }
+ },
+ {
+  "id": "lycee.espagnol.2nde-lexico",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Lexique : famille, ville, voyages, loisirs, santé, école",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-2nde",
+   "chapter": "lexico"
+  }
+ },
+ {
+  "id": "lycee.espagnol.2nde-cultura",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Culture : fêtes, musique, gastronomie et poésie",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-2nde",
+   "chapter": "cultura"
+  }
+ },
+ {
+  "id": "lycee.espagnol.2nde-metodos",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Méthodes : dialogues, jeux de rôle, courts textes et compréhension",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-2nde",
+   "chapter": "metodos"
+  }
+ },
+ {
+  "id": "lycee.espagnol.1ere-ejes",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Les axes culturels de première en espagnol",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-1ere",
+   "chapter": "ejes"
+  }
+ },
+ {
+  "id": "lycee.espagnol.1ere-subjuntivo",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Subjonctif présent et imparfait, concordance des temps",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-1ere",
+   "chapter": "subjuntivo"
+  }
+ },
+ {
+  "id": "lycee.espagnol.1ere-imperativo",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "L’impératif affirmatif et négatif",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-1ere",
+   "chapter": "imperativo"
+  }
+ },
+ {
+  "id": "lycee.espagnol.1ere-condicional",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Conditionnel et hypothèses (si + subjonctif imparfait)",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-1ere",
+   "chapter": "condicional"
+  }
+ },
+ {
+  "id": "lycee.espagnol.1ere-pasiva",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Voix passive, pasiva refleja et se impersonnel",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-1ere",
+   "chapter": "pasiva"
+  }
+ },
+ {
+  "id": "lycee.espagnol.1ere-lexico",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Lexique et pratiques : débat, synthèse et résumé oral",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-1ere",
+   "chapter": "lexico"
+  }
+ },
+ {
+  "id": "lycee.espagnol.1ere-cultura",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Culture : guerre civile, dictatures, Mères de la Plaza de Mayo, muralisme",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-1ere",
+   "chapter": "cultura"
+  }
+ },
+ {
+  "id": "lycee.espagnol.tle-ejes",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Les axes de terminale en espagnol et le niveau B2",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-Tle",
+   "chapter": "ejes"
+  }
+ },
+ {
+  "id": "lycee.espagnol.tle-pluscuamperfecto",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Subjonctif plus-que-parfait et hypothèses sur le passé",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-Tle",
+   "chapter": "pluscuamperfecto"
+  }
+ },
+ {
+  "id": "lycee.espagnol.tle-probabilidad",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Expression de la probabilité et de la supposition",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-Tle",
+   "chapter": "probabilidad"
+  }
+ },
+ {
+  "id": "lycee.espagnol.tle-rapportado",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Discours rapporté complexe",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-Tle",
+   "chapter": "rapportado"
+  }
+ },
+ {
+  "id": "lycee.espagnol.tle-lexico",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Lexique : économie, environnement, migrations, droits de l’homme",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-Tle",
+   "chapter": "lexico"
+  }
+ },
+ {
+  "id": "lycee.espagnol.tle-historia",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Culture : Conquista, indépendances, boom latino-américain, mouvements indigènes",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-Tle",
+   "chapter": "historia"
+  }
+ },
+ {
+  "id": "lycee.espagnol.tle-metodos",
+  "level": "lycee",
+  "subject": "espagnol",
+  "title": "Méthodes : commentaire dirigé, synthèse et exposé de 5 minutes",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "espagnol-Tle",
+   "chapter": "metodos"
+  }
+ },
+ {
+  "id": "lycee.histgeo.2nde-citoyennete",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Citoyenneté à Athènes et à Rome",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-2nde",
+   "chapter": "citoyennete"
+  }
+ },
+ {
+  "id": "lycee.histgeo.2nde-mediterranee",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "La Méditerranée médiévale",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-2nde",
+   "chapter": "mediterranee"
+  }
+ },
+ {
+  "id": "lycee.histgeo.2nde-renaissance",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Renaissance et humanisme",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-2nde",
+   "chapter": "renaissance"
+  }
+ },
+ {
+  "id": "lycee.histgeo.2nde-lumieres-revolutions",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Lumières et révolutions (1776-1848)",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-2nde",
+   "chapter": "lumieres-revolutions"
+  }
+ },
+ {
+  "id": "lycee.histgeo.2nde-risques",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Les sociétés face aux risques",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-2nde",
+   "chapter": "risques"
+  }
+ },
+ {
+  "id": "lycee.histgeo.2nde-afrique-australe",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "L’Afrique australe : un espace en recomposition",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-2nde",
+   "chapter": "afrique-australe"
+  }
+ },
+ {
+  "id": "lycee.histgeo.2nde-mobilites",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Mobilités et migrations",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-2nde",
+   "chapter": "mobilites"
+  }
+ },
+ {
+  "id": "lycee.histgeo.2nde-espaces-productifs",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Mutations des espaces productifs et ressources",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-2nde",
+   "chapter": "espaces-productifs"
+  }
+ },
+ {
+  "id": "lycee.histgeo.1ere-indus-colo",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Industrialisation et colonisation (XIXe siècle-1914)",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-1ere",
+   "chapter": "indus-colo"
+  }
+ },
+ {
+  "id": "lycee.histgeo.1ere-pgm",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "La Première Guerre mondiale (1914-1918)",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-1ere",
+   "chapter": "pgm"
+  }
+ },
+ {
+  "id": "lycee.histgeo.1ere-entre-deux-guerres",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "L’entre-deux-guerres : crise et régimes totalitaires",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-1ere",
+   "chapter": "entre-deux-guerres"
+  }
+ },
+ {
+  "id": "lycee.histgeo.1ere-sgm",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Seconde Guerre mondiale, génocides et Résistances",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-1ere",
+   "chapter": "sgm"
+  }
+ },
+ {
+  "id": "lycee.histgeo.1ere-espaces-productifs-fr",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Les espaces productifs en France",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-1ere",
+   "chapter": "espaces-productifs-fr"
+  }
+ },
+ {
+  "id": "lycee.histgeo.1ere-villes-mobilites",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Villes et mobilités en France",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-1ere",
+   "chapter": "villes-mobilites"
+  }
+ },
+ {
+  "id": "lycee.histgeo.1ere-outre-mer",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Les territoires ultramarins français",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-1ere",
+   "chapter": "outre-mer"
+  }
+ },
+ {
+  "id": "lycee.histgeo.1ere-europe-ue",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "L’Europe et l’Union européenne",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-1ere",
+   "chapter": "europe-ue"
+  }
+ },
+ {
+  "id": "lycee.histgeo.tle-guerre-froide",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "La guerre froide (1947-1991)",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-Tle",
+   "chapter": "guerre-froide"
+  }
+ },
+ {
+  "id": "lycee.histgeo.tle-decolonisations",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Les décolonisations",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-Tle",
+   "chapter": "decolonisations"
+  }
+ },
+ {
+  "id": "lycee.histgeo.tle-construction-europeenne",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "La construction européenne depuis 1945",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-Tle",
+   "chapter": "construction-europeenne"
+  }
+ },
+ {
+  "id": "lycee.histgeo.tle-mondialisation-crise-2008",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Mondialisation et crise de 2008",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-Tle",
+   "chapter": "mondialisation-crise-2008"
+  }
+ },
+ {
+  "id": "lycee.histgeo.tle-ve-republique",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "La France de la Ve République",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-Tle",
+   "chapter": "ve-republique"
+  }
+ },
+ {
+  "id": "lycee.histgeo.tle-memoire-justice",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Mémoires, génocides et justice transitionnelle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-Tle",
+   "chapter": "memoire-justice"
+  }
+ },
+ {
+  "id": "lycee.histgeo.tle-territoires-oceans",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "Dynamiques territoriales et enjeux des océans",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-Tle",
+   "chapter": "territoires-oceans"
+  }
+ },
+ {
+  "id": "lycee.histgeo.tle-afrique-integration",
+  "level": "lycee",
+  "subject": "histgeo",
+  "title": "L’Afrique et la mondialisation ; l’intégration régionale",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "histgeo-Tle",
+   "chapter": "afrique-integration"
+  }
+ },
+ {
+  "id": "lycee.emc.2nde-citoyennete",
+  "level": "lycee",
+  "subject": "emc",
+  "title": "Citoyenneté et valeurs de la République",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "emc-2nde",
+   "chapter": "citoyennete"
+  }
+ },
+ {
+  "id": "lycee.emc.2nde-libertes",
+  "level": "lycee",
+  "subject": "emc",
+  "title": "Libertés, droits et limites",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "emc-2nde",
+   "chapter": "libertes"
+  }
+ },
+ {
+  "id": "lycee.emc.2nde-institutions",
+  "level": "lycee",
+  "subject": "emc",
+  "title": "Les institutions de la Ve République",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "emc-2nde",
+   "chapter": "institutions"
+  }
+ },
+ {
+  "id": "lycee.emc.2nde-democratie",
+  "level": "lycee",
+  "subject": "emc",
+  "title": "La démocratie : élire, participer, débattre",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "emc-2nde",
+   "chapter": "democratie"
+  }
+ },
+ {
+  "id": "lycee.emc.2nde-egalite-laicite",
+  "level": "lycee",
+  "subject": "emc",
+  "title": "Égalité, discriminations et laïcité",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "emc-2nde",
+   "chapter": "egalite-laicite"
+  }
+ },
+ {
+  "id": "lycee.emc.2nde-medias-numerique",
+  "level": "lycee",
+  "subject": "emc",
+  "title": "Médias, information et numérique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "emc-2nde",
+   "chapter": "medias-numerique"
+  }
+ },
+ {
+  "id": "lycee.emc.2nde-engagement",
+  "level": "lycee",
+  "subject": "emc",
+  "title": "Engagement, parcours citoyen et débat argumenté",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "emc-2nde",
+   "chapter": "engagement"
+  }
+ },
+ {
+  "id": "lycee.ses.2nde-raisonnement-economiste",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Comment raisonne un économiste ?",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-2nde",
+   "chapter": "raisonnement-economiste"
+  }
+ },
+ {
+  "id": "lycee.ses.2nde-marche-prix",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Marché et prix : offre, demande, équilibre",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-2nde",
+   "chapter": "marche-prix"
+  }
+ },
+ {
+  "id": "lycee.ses.2nde-elasticite",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Élasticité et formes de marché",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-2nde",
+   "chapter": "elasticite"
+  }
+ },
+ {
+  "id": "lycee.ses.2nde-production-pib",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Production, valeur ajoutée et PIB",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-2nde",
+   "chapter": "production-pib"
+  }
+ },
+ {
+  "id": "lycee.ses.2nde-socialisation",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "La socialisation",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-2nde",
+   "chapter": "socialisation"
+  }
+ },
+ {
+  "id": "lycee.ses.2nde-groupes-normes-deviance",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Groupes sociaux, normes et déviance",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-2nde",
+   "chapter": "groupes-normes-deviance"
+  }
+ },
+ {
+  "id": "lycee.ses.2nde-pouvoir-democratie",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Pouvoir politique et démocratie",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-2nde",
+   "chapter": "pouvoir-democratie"
+  }
+ },
+ {
+  "id": "lycee.ses.1ere-marche-concurrence",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Marché, concurrence et prix",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-1ere",
+   "chapter": "marche-concurrence"
+  }
+ },
+ {
+  "id": "lycee.ses.1ere-defaillances-marche",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Les défaillances de marché",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-1ere",
+   "chapter": "defaillances-marche"
+  }
+ },
+ {
+  "id": "lycee.ses.1ere-monnaie-financement-inflation",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Monnaie, financement de l’économie et inflation",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-1ere",
+   "chapter": "monnaie-financement-inflation"
+  }
+ },
+ {
+  "id": "lycee.ses.1ere-chomage",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Le chômage et l’arbitrage inflation-chômage",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-1ere",
+   "chapter": "chomage"
+  }
+ },
+ {
+  "id": "lycee.ses.1ere-socialisation-differences",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Socialisation et différences de comportement",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-1ere",
+   "chapter": "socialisation-differences"
+  }
+ },
+ {
+  "id": "lycee.ses.1ere-deviance-reseaux",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Déviance et réseaux sociaux",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-1ere",
+   "chapter": "deviance-reseaux"
+  }
+ },
+ {
+  "id": "lycee.ses.1ere-opinion-vote",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Opinion publique et comportement électoral",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-1ere",
+   "chapter": "opinion-vote"
+  }
+ },
+ {
+  "id": "lycee.ses.1ere-regards-croises",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Regards croisés : justice sociale, travail et engagement",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-1ere",
+   "chapter": "regards-croises"
+  }
+ },
+ {
+  "id": "lycee.ses.tle-croissance",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Croissance économique et développement durable",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-Tle",
+   "chapter": "croissance"
+  }
+ },
+ {
+  "id": "lycee.ses.tle-fluctuations-crises",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Fluctuations, multiplicateur et crises financières",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-Tle",
+   "chapter": "fluctuations-crises"
+  }
+ },
+ {
+  "id": "lycee.ses.tle-mondialisation-commerce",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Mondialisation et commerce international",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-Tle",
+   "chapter": "mondialisation-commerce"
+  }
+ },
+ {
+  "id": "lycee.ses.tle-politiques-economiques",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Les politiques économiques : budgétaire, monétaire et dette",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-Tle",
+   "chapter": "politiques-economiques"
+  }
+ },
+ {
+  "id": "lycee.ses.tle-union-europeenne",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "L’Union européenne : intégration et gouvernance économique",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-Tle",
+   "chapter": "union-europeenne"
+  }
+ },
+ {
+  "id": "lycee.ses.tle-structure-sociale",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Structure sociale et inégalités",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-Tle",
+   "chapter": "structure-sociale"
+  }
+ },
+ {
+  "id": "lycee.ses.tle-mobilite-sociale",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Mobilité sociale",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-Tle",
+   "chapter": "mobilite-sociale"
+  }
+ },
+ {
+  "id": "lycee.ses.tle-engagement-justice",
+  "level": "lycee",
+  "subject": "ses",
+  "title": "Engagement politique et justice sociale",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "ses-Tle",
+   "chapter": "engagement-justice"
+  }
+ },
+ {
+  "id": "lycee.snt.2nde-python",
+  "level": "lycee",
+  "subject": "snt",
+  "title": "Python pour la SNT : variables, boucles, fonctions",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "snt-2nde",
+   "chapter": "python"
+  }
+ },
+ {
+  "id": "lycee.snt.2nde-internet",
+  "level": "lycee",
+  "subject": "snt",
+  "title": "Internet : réseaux, protocoles et adresses",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "snt-2nde",
+   "chapter": "internet"
+  }
+ },
+ {
+  "id": "lycee.snt.2nde-web",
+  "level": "lycee",
+  "subject": "snt",
+  "title": "Le Web : HTML, CSS, HTTP et cookies",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "snt-2nde",
+   "chapter": "web"
+  }
+ },
+ {
+  "id": "lycee.snt.2nde-reseaux-sociaux",
+  "level": "lycee",
+  "subject": "snt",
+  "title": "Réseaux sociaux : graphes, influence et enjeux",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "snt-2nde",
+   "chapter": "reseaux-sociaux"
+  }
+ },
+ {
+  "id": "lycee.snt.2nde-donnees",
+  "level": "lycee",
+  "subject": "snt",
+  "title": "Données structurées et leur traitement",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "snt-2nde",
+   "chapter": "donnees"
+  }
+ },
+ {
+  "id": "lycee.snt.2nde-localisation",
+  "level": "lycee",
+  "subject": "snt",
+  "title": "Localisation, cartographie et mobilité",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "snt-2nde",
+   "chapter": "localisation"
+  }
+ },
+ {
+  "id": "lycee.snt.2nde-objets",
+  "level": "lycee",
+  "subject": "snt",
+  "title": "Objets connectés et informatique embarquée",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "snt-2nde",
+   "chapter": "objets"
+  }
+ },
+ {
+  "id": "lycee.snt.2nde-photo",
+  "level": "lycee",
+  "subject": "snt",
+  "title": "Photographie numérique : pixels, couleurs, traitement",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "snt-2nde",
+   "chapter": "photo"
+  }
+ },
+ {
+  "id": "lycee.nsi.1ere-binaire",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Représentation binaire des entiers",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-1ere",
+   "chapter": "binaire"
+  }
+ },
+ {
+  "id": "lycee.nsi.1ere-codage",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Booléens, flottants et texte",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-1ere",
+   "chapter": "codage"
+  }
+ },
+ {
+  "id": "lycee.nsi.1ere-structures",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Tableaux, tuples et dictionnaires",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-1ere",
+   "chapter": "structures"
+  }
+ },
+ {
+  "id": "lycee.nsi.1ere-algos",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Parcours, recherche et complexité",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-1ere",
+   "chapter": "algos"
+  }
+ },
+ {
+  "id": "lycee.nsi.1ere-tris",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Tris, algorithmes gloutons et k plus proches voisins",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-1ere",
+   "chapter": "tris"
+  }
+ },
+ {
+  "id": "lycee.nsi.1ere-sql",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Bases de données relationnelles et SQL",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-1ere",
+   "chapter": "sql"
+  }
+ },
+ {
+  "id": "lycee.nsi.1ere-web",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Interactions homme-machine : HTML, CSS, JavaScript",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-1ere",
+   "chapter": "web"
+  }
+ },
+ {
+  "id": "lycee.nsi.1ere-architecture",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Architecture matérielle, système d'exploitation et réseau",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-1ere",
+   "chapter": "architecture"
+  }
+ },
+ {
+  "id": "lycee.nsi.tle-poo",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Programmation orientée objet",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-Tle",
+   "chapter": "poo"
+  }
+ },
+ {
+  "id": "lycee.nsi.tle-recursivite",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Récursivité, calculabilité et preuve",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-Tle",
+   "chapter": "recursivite"
+  }
+ },
+ {
+  "id": "lycee.nsi.tle-lineaires",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Listes, piles et files",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-Tle",
+   "chapter": "lineaires"
+  }
+ },
+ {
+  "id": "lycee.nsi.tle-arbres",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Arbres binaires et arbres binaires de recherche",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-Tle",
+   "chapter": "arbres"
+  }
+ },
+ {
+  "id": "lycee.nsi.tle-graphes",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Graphes : parcours, chemins, cycles",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-Tle",
+   "chapter": "graphes"
+  }
+ },
+ {
+  "id": "lycee.nsi.tle-dyn",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Diviser pour régner, programmation dynamique, recherche textuelle",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-Tle",
+   "chapter": "dyn"
+  }
+ },
+ {
+  "id": "lycee.nsi.tle-sgbd",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Bases de données avancées : SGBD et transactions",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-Tle",
+   "chapter": "sgbd"
+  }
+ },
+ {
+  "id": "lycee.nsi.tle-systemes",
+  "level": "lycee",
+  "subject": "nsi",
+  "title": "Processus, routage et sécurisation des communications",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "nsi-Tle",
+   "chapter": "systemes"
+  }
+ },
+ {
+  "id": "lycee.eps.2nde-cadre",
+  "level": "lycee",
+  "subject": "eps",
+  "title": "Compétences, champs d'apprentissage et évaluation",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "eps-2nde",
+   "chapter": "cadre"
+  }
+ },
+ {
+  "id": "lycee.eps.2nde-demi-fond",
+  "level": "lycee",
+  "subject": "eps",
+  "title": "Course de demi-fond et VMA",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "eps-2nde",
+   "chapter": "demi-fond"
+  }
+ },
+ {
+  "id": "lycee.eps.2nde-natation",
+  "level": "lycee",
+  "subject": "eps",
+  "title": "Natation de vitesse",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "eps-2nde",
+   "chapter": "natation"
+  }
+ },
+ {
+  "id": "lycee.eps.2nde-sports-co",
+  "level": "lycee",
+  "subject": "eps",
+  "title": "Badminton et volley-ball : affrontement",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "eps-2nde",
+   "chapter": "sports-co"
+  }
+ },
+ {
+  "id": "lycee.eps.2nde-artistique",
+  "level": "lycee",
+  "subject": "eps",
+  "title": "Acrosport et danse : s'exprimer et composer",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "eps-2nde",
+   "chapter": "artistique"
+  }
+ },
+ {
+  "id": "lycee.eps.2nde-environnements",
+  "level": "lycee",
+  "subject": "eps",
+  "title": "Escalade et course d'orientation",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "eps-2nde",
+   "chapter": "environnements"
+  }
+ },
+ {
+  "id": "lycee.eps.2nde-physiologie",
+  "level": "lycee",
+  "subject": "eps",
+  "title": "Physiologie de l'effort",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "eps-2nde",
+   "chapter": "physiologie"
+  }
+ },
+ {
+  "id": "lycee.eps.2nde-entrainement",
+  "level": "lycee",
+  "subject": "eps",
+  "title": "S'entraîner, récupérer et préserver sa santé",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "eps-2nde",
+   "chapter": "entrainement"
+  }
+ }
+]

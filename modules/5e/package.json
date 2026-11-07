@@ -1,0 +1,11 @@
+{
+  "name": "cap5e-revisions",
+  "version": "1.0.0",
+  "description": "Application de révision pour la 5e (système français) : 14 jours, 240 exercices, quiz, notes sur 20, espace parent.",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -l 5173",
+    "test": "node tests/data.test.js"
+  },
+  "license": "UNLICENSED"
+}

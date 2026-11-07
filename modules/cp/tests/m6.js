@@ -1,0 +1,17 @@
+const {chromium}=require('playwright');
+(async()=>{const mode=process.argv[2];const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844}});const p=await ctx.newPage();p.setDefaultTimeout(5000);const errs=[];p.on('pageerror',e=>errs.push('PE '+e.message));
+ await p.addInitScript((mode)=>{const K='__fakedb';const load=()=>{try{return JSON.parse(sessionStorage.getItem(K)||'{}')}catch(e){return{}}};const save=o=>sessionStorage.setItem(K,JSON.stringify(o));
+  const hang=()=>new Promise(()=>{});
+  const doc=path=>({get:async()=>{if(mode==='hang')return hang();const o=load();const v=o[path];return {id:path.split('/').pop(),exists:v!==undefined,data:()=>v&&JSON.parse(JSON.stringify(v))};},set:async d=>{if(mode==='hang'&&path.indexOf('kids/')===0)return hang();if(mode==='reject')throw {code:'permission_denied'};const o=load();o[path]=JSON.parse(JSON.stringify(d));save(o);},delete:async()=>{const o=load();delete o[path];save(o);}});
+  window.claude={use:async n=>{if(n==='db')return {doc,collection:c=>({get:async()=>{if(mode==='hang')return hang();const o=load();return {docs:Object.keys(o).filter(k=>k.indexOf(c+'/')===0&&k.slice(c.length+1).indexOf('/')<0).map(k=>({id:k.slice(c.length+1),data:()=>o[k]}))};}})};if(n==='user')return {can:()=>true};return null;}};},mode);
+ const st=async l=>console.log(mode,l,JSON.stringify(await p.evaluate(()=>[APP.view,KID,KIDS.list.map(k=>k.id+':'+k.name),S.cfg.name,S.game.stars,APP.sync])));
+ const t0=Date.now();await p.goto('file://dist/test.html');await p.waitForFunction(()=>APP.view!=='boot',null,{timeout:20000});console.log('boot ms',Date.now()-t0);
+ await p.click('[data-next]');await p.fill('#nm','Amadou');await p.click('[data-next]');await p.click('[data-skip]');await p.waitForTimeout(500);await st('child1');
+ const t1=Date.now();await p.click('[data-who]');await p.click('[data-addtoggle]');await p.fill('#k_new','Léa');await p.click('[data-kadd]');await p.waitForFunction(()=>APP.view==='setup'&&KID==='k2');console.log('add took ms',Date.now()-t1);
+ await p.click('[data-next]');await p.click('[data-sp="elephant"]');await p.click('[data-next]');await p.click('[data-skip]');await p.waitForTimeout(500);await st('Léa home');
+ await p.click('[data-who]');await p.click('[data-k="k1"]');await p.waitForTimeout(1800);await st('back to Amadou');
+ await p.click('[data-par]').catch(()=>{});
+ await p.evaluate(()=>{go('parent');APP.tab.ptab='kids';render();});await p.waitForTimeout(300);
+ const t2=Date.now();await p.click('.kidrow.me [data-kdel]');await p.click('[data-yes]');await p.waitForFunction(()=>!document.querySelector('.askmore'));console.log('delete ms',Date.now()-t2);await p.waitForTimeout(500);
+ await st('deleted current');console.log('db keys',await p.evaluate(()=>Object.keys(JSON.parse(sessionStorage.getItem('__fakedb')||'{}'))));
+ console.log(errs);await b.close();})();

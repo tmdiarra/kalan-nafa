@@ -1,0 +1,110 @@
+/* DRAFT skill map for 6e (cycle 3), proposed from the programme structure. Teacher review needed before publication.
+   Seed lessons and activities show the pipeline; they are examples, not a full course. */
+const S = (id, subject, title, prereq) => ({ id, subject, title, prereq });
+module.exports = {
+  level: { label: '6e', cycle: 3, ages: '11–12 ans', theme: 'junior', scale: 20 },
+  subjects: [
+    { id: 'ma', name: 'Mathématiques', color: '#2C6BD8' }, { id: 'fr', name: 'Français', color: '#D6336C' },
+    { id: 'hg', name: 'Histoire et géographie', color: '#B8860B' }, { id: 'svt', name: 'SVT', color: '#2E9E5B' },
+    { id: 'pc', name: 'Physique-chimie', color: '#7B3FC4' }, { id: 'an', name: 'Anglais', color: '#E8710A' }
+  ],
+  skills: [
+    S('nombres-entiers', 'ma', 'Lire, écrire et comparer les nombres entiers jusqu’au milliard'),
+    S('decimaux', 'ma', 'Nombres décimaux : écriture, comparaison, droite graduée', ['nombres-entiers']),
+    S('fractions', 'ma', 'Fractions : partage, comparaison, fractions et quotients', ['nombres-entiers']),
+    S('fractions-decimales', 'ma', 'Fractions décimales et écriture décimale', ['fractions', 'decimaux']),
+    S('addition-soustraction', 'ma', 'Additionner et soustraire des nombres décimaux', ['decimaux']),
+    S('multiplication', 'ma', 'Multiplier des nombres décimaux', ['decimaux']),
+    S('division-euclidienne', 'ma', 'Division euclidienne, multiples, diviseurs et critères de divisibilité', ['nombres-entiers']),
+    S('division-decimale', 'ma', 'Division décimale et quotients', ['division-euclidienne', 'decimaux']),
+    S('priorites', 'ma', 'Priorités opératoires et parenthèses', ['addition-soustraction', 'multiplication']),
+    S('proportionnalite', 'ma', 'Proportionnalité : tableaux, coefficient, produit en croix', ['multiplication', 'division-decimale']),
+    S('pourcentages', 'ma', 'Pourcentages simples', ['proportionnalite', 'fractions']),
+    S('perimetres', 'ma', 'Longueurs et périmètres', ['decimaux']),
+    S('aires', 'ma', 'Aires : rectangle, triangle, disque', ['perimetres', 'multiplication']),
+    S('angles', 'ma', 'Mesurer, comparer et construire des angles'),
+    S('droites', 'ma', 'Droites parallèles et perpendiculaires'),
+    S('figures-planes', 'ma', 'Triangles, quadrilatères usuels et cercles', ['droites', 'angles']),
+    S('symetrie-axiale', 'ma', 'Symétrie axiale', ['droites']),
+    S('solides', 'ma', 'Solides usuels, patrons et volumes du pavé droit', ['aires']),
+    S('durees', 'ma', 'Durées et unités de mesure', ['decimaux']),
+    S('donnees', 'ma', 'Lire et représenter des données : tableaux, diagrammes, graphiques', ['decimaux']),
+    S('algorithmique', 'ma', 'Algorithmique et programmation : séquences, boucles, conditions'),
+    S('problemes', 'ma', 'Résoudre des problèmes à plusieurs étapes', ['priorites', 'proportionnalite']),
+
+    S('classes-grammaticales', 'fr', 'Reconnaître la nature des mots'),
+    S('fonctions', 'fr', 'Sujet, verbe, compléments : les fonctions dans la phrase', ['classes-grammaticales']),
+    S('types-phrases', 'fr', 'Phrase simple, phrase complexe, types et formes de phrases', ['fonctions']),
+    S('accords-groupe-nominal', 'fr', 'Accords dans le groupe nominal', ['classes-grammaticales']),
+    S('accord-sujet-verbe', 'fr', 'Accord du verbe avec son sujet', ['fonctions']),
+    S('temps-recit', 'fr', 'Temps du récit : passé simple, imparfait, passé composé', ['accord-sujet-verbe']),
+    S('temps-futur-present', 'fr', 'Présent, futur et impératif des verbes courants'),
+    S('homophones', 'fr', 'Homophones grammaticaux (a/à, et/est, on/ont, son/sont…)', ['classes-grammaticales']),
+    S('vocabulaire', 'fr', 'Vocabulaire : familles de mots, préfixes, suffixes, sens propre et figuré'),
+    S('lire-recit', 'fr', 'Lire et comprendre un récit : personnages, narrateur, schéma narratif'),
+    S('lire-poesie', 'fr', 'Lire un poème : vers, strophes, rimes, images'),
+    S('ecrire-recit', 'fr', 'Écrire un récit : planifier, rédiger, relire', ['lire-recit']),
+
+    S('hist-humanite', 'hg', 'Histoire : la longue histoire de l’humanité et des migrations (Néolithique)'),
+    S('hist-recits-fondateurs', 'hg', 'Histoire : récits fondateurs, croyances et citoyenneté dans la Méditerranée antique'),
+    S('hist-empire-romain', 'hg', 'Histoire : l’Empire romain dans le monde antique', ['hist-recits-fondateurs']),
+    S('geo-metropole', 'hg', 'Géographie : habiter une métropole'),
+    S('geo-faible-densite', 'hg', 'Géographie : habiter un espace de faible densité'),
+    S('geo-littoraux', 'hg', 'Géographie : habiter les littoraux'),
+    S('geo-monde-habite', 'hg', 'Géographie : le monde habité, repères et cartes'),
+
+    S('classer-vivant', 'svt', 'Classer les êtres vivants et comprendre la biodiversité'),
+    S('besoins-vivants', 'svt', 'Les besoins des êtres vivants : nutrition, respiration, reproduction'),
+    S('peuplement-milieux', 'svt', 'Répartition des êtres vivants et milieux de vie'),
+    S('terre-environnement', 'svt', 'La planète Terre : environnement proche, relief et paysages'),
+
+    S('etats-matiere', 'pc', 'États de la matière et changements d’état'),
+    S('melanges', 'pc', 'Mélanges, solutions et séparation de constituants', ['etats-matiere']),
+    S('masse-volume', 'pc', 'Masse et volume, conservation de la matière', ['etats-matiere']),
+    S('circuits', 'pc', 'Circuits électriques simples et sécurité'),
+    S('mouvement-vitesse', 'pc', 'Mouvement et vitesse'),
+    S('energie-sources', 'pc', 'Énergies, sources et conversions'),
+
+    S('an-comprendre-oral', 'an', 'Comprendre un message oral simple'),
+    S('an-comprendre-ecrit', 'an', 'Comprendre un texte écrit simple'),
+    S('an-present', 'an', 'Present simple, present continuous, to be et to have'),
+    S('an-vocabulaire', 'an', 'Vocabulaire du quotidien : famille, école, maison, loisirs'),
+    S('an-parler-ecrire', 'an', 'Se présenter, décrire, écrire un court texte', ['an-present', 'an-vocabulaire'])
+  ],
+  lessons: [
+    { skill: 'fractions', title: 'Fractions : partager en parts égales', minutes: 10, summary: 'Une fraction a/b compte a parts d’un tout partagé en b parts égales.',
+      blocks: [{ kind: 'text', text: 'Pour écrire une fraction, on partage le tout en parts **égales**. Le dénominateur dit en combien de parts on partage. Le numérateur dit combien de parts on prend.' },
+        { kind: 'example', title: 'Exemple', text: 'Une tablette de chocolat est coupée en 8 carrés égaux. On en mange 3 : on a mangé 3/8 de la tablette.' },
+        { kind: 'memo', title: 'À retenir', text: 'Deux fractions peuvent s’écrire différemment et valoir la même chose : 1/2 = 2/4 = 4/8.' }] },
+    { skill: 'priorites', title: 'Priorités opératoires', minutes: 8, summary: 'La multiplication et la division passent avant l’addition et la soustraction.',
+      blocks: [{ kind: 'text', text: 'Dans un calcul sans parenthèses, on effectue d’abord les multiplications et les divisions, de gauche à droite. On effectue ensuite les additions et les soustractions.' },
+        { kind: 'example', title: 'Exemple', text: '3 + 4 × 5 = 3 + 20 = 23. Avec des parenthèses : (3 + 4) × 5 = 7 × 5 = 35.' }] },
+    { skill: 'perimetres', title: 'Périmètre d’une figure', minutes: 8, summary: 'Le périmètre est la longueur du tour d’une figure.',
+      blocks: [{ kind: 'text', text: 'Le périmètre d’un polygone est la somme des longueurs de ses côtés. Pour un rectangle de longueur L et de largeur l : P = 2 × (L + l). Pour un carré de côté c : P = 4 × c.' }] },
+    { skill: 'aires', title: 'Aires usuelles', minutes: 10, summary: 'Rectangle : L × l. Triangle : base × hauteur ÷ 2.',
+      blocks: [{ kind: 'text', text: 'L’aire mesure la surface d’une figure. Rectangle : A = L × l. Triangle : A = base × hauteur ÷ 2. L’aire s’exprime en unités carrées (cm², m²).' }] },
+    { skill: 'etats-matiere', title: 'Les changements d’état', minutes: 8, summary: 'Fusion, solidification, vaporisation, condensation.',
+      blocks: [{ kind: 'text', text: 'Un corps peut être solide, liquide ou gazeux. Le passage du solide au liquide est la **fusion**. Le passage du liquide au solide est la **solidification**. Le passage du liquide au gaz est la **vaporisation**. Le passage du gaz au liquide est la **condensation**.' }] }
+  ],
+  activities: [
+    { skill: 'fractions', type: 'choice', difficulty: 1, prompt: 'Un gâteau est partagé en 8 parts égales. Léa en mange 3. Quelle fraction du gâteau a-t-elle mangée ?', options: ['3/8', '8/3', '5/8', '3/5'], answer: 0, solution: 'On prend 3 parts sur 8 : 3/8.' },
+    { skill: 'fractions', type: 'choice', difficulty: 2, prompt: 'Quelle fraction est égale à 1/2 ?', options: ['2/4', '1/4', '2/3', '3/4'], answer: 0, solution: '2/4 : on multiplie le numérateur et le dénominateur par 2.' },
+    { skill: 'fractions', type: 'typed', kind: 'number', difficulty: 2, prompt: 'Écris 3/4 sous forme décimale.', answer: '0.75', hint: 'Pense à 3 quarts d’euro.', solution: '3 ÷ 4 = 0,75.' },
+    { skill: 'priorites', type: 'typed', kind: 'number', difficulty: 1, prompt: 'Calcule 3 + 4 × 5.', answer: '23', solution: 'On calcule 4 × 5 = 20, puis 3 + 20 = 23.' },
+    { skill: 'priorites', type: 'typed', kind: 'number', difficulty: 2, prompt: 'Calcule (3 + 4) × 5.', answer: '35', solution: 'Les parenthèses d’abord : 7 × 5 = 35.' },
+    { skill: 'priorites', type: 'choice', difficulty: 1, prompt: 'Dans 12 − 2 × 3, quelle opération effectue-t-on en premier ?', options: ['La soustraction', 'La multiplication'], answer: 1, solution: 'La multiplication passe avant la soustraction : 12 − 6 = 6.' },
+    { skill: 'decimaux', type: 'typed', kind: 'number', difficulty: 1, prompt: 'Écris sous forme décimale : 7 dixièmes et 5 centièmes.', answer: '0.75', solution: '7 dixièmes = 0,7 et 5 centièmes = 0,05. Au total : 0,75.' },
+    { skill: 'decimaux', type: 'order', difficulty: 2, prompt: 'Range ces nombres du plus petit au plus grand.', items: ['0,09', '0,9', '1,05', '1,5'], solution: '0,09 < 0,9 < 1,05 < 1,5.' },
+    { skill: 'perimetres', type: 'typed', kind: 'number', difficulty: 1, prompt: 'Quel est le périmètre, en cm, d’un rectangle de 8 cm sur 5 cm ?', answer: '26', solution: 'P = 2 × (8 + 5) = 26 cm.' },
+    { skill: 'perimetres', type: 'typed', kind: 'number', difficulty: 1, prompt: 'Quel est le périmètre, en cm, d’un carré de côté 6,5 cm ?', answer: '26', solution: 'P = 4 × 6,5 = 26 cm.' },
+    { skill: 'aires', type: 'typed', kind: 'number', difficulty: 1, prompt: 'Quelle est l’aire, en cm², d’un rectangle de 7 cm sur 4 cm ?', answer: '28', solution: 'A = 7 × 4 = 28 cm².' },
+    { skill: 'aires', type: 'typed', kind: 'number', difficulty: 2, prompt: 'Quelle est l’aire, en cm², d’un triangle de base 10 cm et de hauteur 6 cm ?', answer: '30', solution: 'A = 10 × 6 ÷ 2 = 30 cm².' },
+    { skill: 'classes-grammaticales', type: 'choice', difficulty: 1, prompt: 'Dans « Le chat dort », quelle est la nature du mot « chat » ?', options: ['Nom', 'Verbe', 'Adjectif', 'Adverbe'], answer: 0, solution: '« Chat » désigne un animal : c’est un nom.' },
+    { skill: 'temps-futur-present', type: 'typed', difficulty: 1, prompt: 'Conjugue « chanter » au présent : nous …', answer: 'chantons', solution: 'Au présent, la terminaison de « nous » est -ons : nous chantons.' },
+    { skill: 'hist-humanite', type: 'choice', difficulty: 1, prompt: 'Quelle période voit apparaître l’agriculture et l’élevage ?', options: ['Le Néolithique', 'L’Antiquité romaine', 'Le Moyen Âge', 'L’époque moderne'], answer: 0, solution: 'Au Néolithique, les groupes humains deviennent peu à peu sédentaires.' },
+    { skill: 'etats-matiere', type: 'choice', difficulty: 1, prompt: 'Comment s’appelle le passage de l’état liquide à l’état solide ?', options: ['Solidification', 'Fusion', 'Vaporisation', 'Condensation'], answer: 0, solution: 'Liquide vers solide : la solidification (l’eau qui gèle).' },
+    { skill: 'an-present', type: 'typed', difficulty: 1, prompt: 'Complète : She ___ (to be) happy.', answer: 'is', solution: 'Avec « she », le verbe to be s’écrit « is ».' }
+  ]
+};
+/* Add the generated mathematics content (see maths.js). */
+require('../../../tools/genlib.js').merge(module.exports, require('./maths.js'));

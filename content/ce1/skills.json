@@ -1,0 +1,445 @@
+[
+ {
+  "id": "ce1.fr.lecture-fluente",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Lire à voix haute des textes courts avec fluidité",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.comprendre-texte",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Comprendre un texte lu : qui, quoi, où, quand",
+  "prereq": [
+   "ce1.fr.lecture-fluente"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.sons-complexes",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Lire et écrire les sons complexes (an, on, in, oi, ch, gn, ill…)",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.phrase",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "La phrase : majuscule, point, types de phrases",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.nom-verbe-adjectif",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Reconnaître le nom, le verbe et l’adjectif",
+  "prereq": [
+   "ce1.fr.phrase"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.sujet-verbe",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Repérer le sujet et accorder le verbe",
+  "prereq": [
+   "ce1.fr.nom-verbe-adjectif"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.present",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Conjuguer au présent : être, avoir, verbes en -er",
+  "prereq": [
+   "ce1.fr.sujet-verbe"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.futur-passe",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Futur et passé composé des verbes courants",
+  "prereq": [
+   "ce1.fr.present"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.pluriel-feminin",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Marquer le pluriel et le féminin des noms et des adjectifs",
+  "prereq": [
+   "ce1.fr.nom-verbe-adjectif"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.homophones",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Homophones : a/à, et/est, on/ont, son/sont",
+  "prereq": [
+   "ce1.fr.nom-verbe-adjectif"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.vocabulaire",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Vocabulaire : mots de la même famille, contraires, ordre alphabétique",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.copie-dictee",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Copier et écrire sous la dictée",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.fr.ecrire-court",
+  "level": "ce1",
+  "subject": "fr",
+  "title": "Écrire quelques phrases : légende, message, petit récit",
+  "prereq": [
+   "ce1.fr.phrase"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.nombres-1000",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Lire, écrire et décomposer les nombres jusqu’à 1 000",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.comparer-ranger",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Comparer, ranger et placer les nombres sur une droite",
+  "prereq": [
+   "ce1.ma.nombres-1000"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.addition",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Additionner : calcul mental et addition posée",
+  "prereq": [
+   "ce1.ma.nombres-1000"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.soustraction",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Soustraire : calcul mental et soustraction posée",
+  "prereq": [
+   "ce1.ma.addition"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.double-moitie",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Doubles et moitiés",
+  "prereq": [
+   "ce1.ma.addition"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.multiplication",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Multiplication : sens et tables de 2, 3, 4, 5 et 10",
+  "prereq": [
+   "ce1.ma.addition"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.partage",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Partager et grouper : introduction à la division",
+  "prereq": [
+   "ce1.ma.multiplication"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.problemes",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Résoudre des problèmes à une ou deux étapes",
+  "prereq": [
+   "ce1.ma.addition",
+   "ce1.ma.soustraction"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.fractions-simples",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Moitié, tiers et quart",
+  "prereq": [
+   "ce1.ma.double-moitie"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.monnaie",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Monnaie : euros et centimes",
+  "prereq": [
+   "ce1.ma.addition"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.longueurs-masses",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Mesurer des longueurs (m, cm) et comparer des masses",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.heure-calendrier",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Lire l’heure, se repérer dans le calendrier",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.figures-geometrie",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Reconnaître carré, rectangle, triangle ; angle droit ; alignement",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.symetrie",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Symétrie : reconnaître un axe de symétrie",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.ma.tableaux",
+  "level": "ce1",
+  "subject": "ma",
+  "title": "Lire un tableau et un graphique simple",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.qm.temps-histoire",
+  "level": "ce1",
+  "subject": "qm",
+  "title": "Se repérer dans le temps : frise, générations, siècles",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.qm.espace-plan",
+  "level": "ce1",
+  "subject": "qm",
+  "title": "Se repérer dans l’espace : plan, carte, paysages",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.qm.vivant",
+  "level": "ce1",
+  "subject": "qm",
+  "title": "Le vivant : animaux, végétaux, croissance et besoins",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.qm.matiere-objets",
+  "level": "ce1",
+  "subject": "qm",
+  "title": "La matière et les objets : états de l’eau, objets techniques",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.an.an-presenter",
+  "level": "ce1",
+  "subject": "an",
+  "title": "Se présenter et saluer",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "ce1.an.an-vocabulaire",
+  "level": "ce1",
+  "subject": "an",
+  "title": "Vocabulaire : couleurs, nombres, animaux, famille",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ }
+]

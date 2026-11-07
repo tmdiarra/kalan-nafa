@@ -1,0 +1,9435 @@
+[
+ {
+  "id": "cp.fr.pho-01",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Écouter les sons et taper les syllabes",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-PHO-01",
+   "node": {
+    "goal": "J’écoute les sons dans les mots et je tape les syllabes.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "phono_syllables",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "lecture",
+    "fiche": "C1",
+    "tools": [
+     "B.1"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-PHO-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-PHO-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.pho-02",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Rimes et son du début",
+  "prereq": [
+   "cp.fr.pho-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-PHO-02",
+   "node": {
+    "goal": "Je trouve les mots qui riment et le son du début.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "phono_rhyme_init",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "lecture",
+    "fiche": "C1",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-PHO-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-PHO-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.cod-01",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Voyelles a, i, o",
+  "prereq": [
+   "cp.fr.pho-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COD-01",
+   "node": {
+    "goal": "Je reconnais les voyelles a, i, o.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "vowel",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COD-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COD-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.cod-02",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Voyelles u, é, e",
+  "prereq": [
+   "cp.fr.cod-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COD-02",
+   "node": {
+    "goal": "Je reconnais les voyelles u, é, e.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "vowel",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COD-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COD-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.cod-03",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Les lettres l, r, m, s",
+  "prereq": [
+   "cp.fr.cod-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COD-03",
+   "node": {
+    "goal": "Je lis les lettres l, r, m, s.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "init",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COD-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COD-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.cod-04",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Les lettres p, t, n, f",
+  "prereq": [
+   "cp.fr.cod-03"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COD-04",
+   "node": {
+    "goal": "Je lis les lettres p, t, n, f.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "init",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COD-04-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COD-04-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.cod-05",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Les lettres b, d, v, j",
+  "prereq": [
+   "cp.fr.cod-04"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COD-05",
+   "node": {
+    "goal": "Je lis les lettres b, d, v, j.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "init",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COD-05-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COD-05-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.cod-06",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Les lettres c, g, qu, z, h",
+  "prereq": [
+   "cp.fr.cod-05"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COD-06",
+   "node": {
+    "goal": "Je lis c, g, qu, z et le h muet.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "init_extra",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COD-06-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COD-06-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.syl-01",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Lire des syllabes simples",
+  "prereq": [
+   "cp.fr.cod-03"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-SYL-01",
+   "node": {
+    "goal": "Je lis des syllabes comme ma, li, pou.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "syl",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-SYL-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-SYL-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.syl-02",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Syllabes inverses et avec 3 lettres",
+  "prereq": [
+   "cp.fr.syl-01",
+   "cp.fr.cod-05"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-SYL-02",
+   "node": {
+    "goal": "Je lis des syllabes comme ar, il, bal.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "syl_cvc",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-SYL-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-SYL-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.mot-01",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Lire des mots",
+  "prereq": [
+   "cp.fr.syl-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-MOT-01",
+   "node": {
+    "goal": "Je lis des mots et je trouve l’image.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "read",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C3",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-MOT-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-MOT-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.mot-02",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Les mots-outils",
+  "prereq": [
+   "cp.fr.mot-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-MOT-02",
+   "node": {
+    "goal": "Je reconnais vite : le, la, un, une, et, est, a.",
+    "period": [
+     1,
+     5
+    ],
+    "generator": "tool_words",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "lecture",
+    "fiche": "C3",
+    "tools": [],
+    "targetFacets": 12,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-MOT-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-MOT-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-ou",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son ou",
+  "prereq": [
+   "cp.fr.syl-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-ou",
+   "node": {
+    "goal": "Je lis et j’écris le son ou.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "snd",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-ou-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-ou-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-on",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son on",
+  "prereq": [
+   "cp.fr.gcx-ou"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-on",
+   "node": {
+    "goal": "Je lis et j’écris le son on.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "snd",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-on-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-on-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-an",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son an, en",
+  "prereq": [
+   "cp.fr.gcx-on"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-an",
+   "node": {
+    "goal": "Je lis et j’écris les sons an et en.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "snd",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-an-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-an-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-in",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son in, ain, ein",
+  "prereq": [
+   "cp.fr.gcx-an"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-in",
+   "node": {
+    "goal": "Je lis et j’écris les sons in, ain et ein.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "snd",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-in-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-in-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-oi",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son oi",
+  "prereq": [
+   "cp.fr.gcx-in"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-oi",
+   "node": {
+    "goal": "Je lis et j’écris le son oi.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "snd",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-oi-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-oi-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-ch",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son ch",
+  "prereq": [
+   "cp.fr.gcx-oi"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-ch",
+   "node": {
+    "goal": "Je lis et j’écris le son ch.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "snd",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-ch-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-ch-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-gn",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son gn",
+  "prereq": [
+   "cp.fr.gcx-ch"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-gn",
+   "node": {
+    "goal": "Je lis et j’écris le son gn.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "snd",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-gn-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-gn-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-ill",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son ill, il",
+  "prereq": [
+   "cp.fr.gcx-gn"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-ill",
+   "node": {
+    "goal": "Je lis et j’écris le son ill.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "snd",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-ill-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-ill-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-eau",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son au, eau",
+  "prereq": [
+   "cp.fr.gcx-ill"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-eau",
+   "node": {
+    "goal": "Je lis et j’écris les sons au et eau.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "snd",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-eau-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-eau-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-ai",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son ai, ei",
+  "prereq": [
+   "cp.fr.gcx-eau"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-ai",
+   "node": {
+    "goal": "Je lis et j’écris les sons ai et ei.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "snd",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-ai-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-ai-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-eu",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son eu, œu",
+  "prereq": [
+   "cp.fr.gcx-ai"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-eu",
+   "node": {
+    "goal": "Je lis et j’écris les sons eu et œu.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "snd",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-eu-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-eu-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-ph",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le son ph, qu, gu",
+  "prereq": [
+   "cp.fr.gcx-eu"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-ph",
+   "node": {
+    "goal": "Je lis ph, qu et gu.",
+    "period": [
+     4,
+     4
+    ],
+    "generator": "snd",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-ph-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-ph-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gcx-var",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Lettres qui changent de son (s, c, g)",
+  "prereq": [
+   "cp.fr.gcx-ch"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GCX-var",
+   "node": {
+    "goal": "Je sais quand s, c et g changent de son.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "sound_variants",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C2",
+    "tools": [
+     "B.8"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GCX-var-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GCX-var-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.flu-01",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Lire une phrase déchiffrable",
+  "prereq": [
+   "cp.fr.mot-01",
+   "cp.fr.mot-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-FLU-01",
+   "node": {
+    "goal": "Je lis une phrase en entier.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "sent",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C3",
+    "tools": [
+     "B.9"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-FLU-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-FLU-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.flu-02",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Gammes de lecture : lire plus vite",
+  "prereq": [
+   "cp.fr.flu-01",
+   "cp.fr.gcx-on"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-FLU-02",
+   "node": {
+    "goal": "Je lis de plus en plus vite et sans me tromper.",
+    "period": [
+     3,
+     5
+    ],
+    "generator": "fluency",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match"
+    ],
+    "track": "lecture",
+    "fiche": "C12",
+    "tools": [
+     "B.9"
+    ],
+    "targetFacets": 8,
+    "selfCheck": true,
+    "note": "Timed reading with an adult counting words; January and June fluency checks per the programme.",
+    "microLessons": [
+     {
+      "id": "FR-FLU-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-FLU-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-SONS"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.com-01",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Comprendre une phrase et une image",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COM-01",
+   "node": {
+    "goal": "Je comprends ce qu’on me dit et ce que je vois.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "comp_sentence",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match"
+    ],
+    "track": "lecture",
+    "fiche": "C4",
+    "tools": [
+     "B.11"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COM-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COM-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-HIST"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.com-02",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Écouter une histoire : personnages et lieux",
+  "prereq": [
+   "cp.fr.com-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COM-02",
+   "node": {
+    "goal": "Je dis qui est dans l’histoire et où elle se passe.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "story_who_where",
+    "generatorStatus": "new",
+    "templates": [
+     "story_seq",
+     "audio_match"
+    ],
+    "track": "lecture",
+    "fiche": "C4",
+    "tools": [
+     "B.11"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COM-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COM-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-HIST"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.com-03",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Remettre les événements dans l’ordre",
+  "prereq": [
+   "cp.fr.com-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COM-03",
+   "node": {
+    "goal": "Je remets l’histoire dans l’ordre.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "story_order",
+    "generatorStatus": "new",
+    "templates": [
+     "story_seq"
+    ],
+    "track": "lecture",
+    "fiche": "C4",
+    "tools": [
+     "B.11"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COM-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "story_seq",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COM-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-HIST"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.com-04",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Qui, où, quand, quoi ?",
+  "prereq": [
+   "cp.fr.com-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COM-04",
+   "node": {
+    "goal": "Je réponds aux questions sur l’histoire.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "story_q",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "story_seq"
+    ],
+    "track": "lecture",
+    "fiche": "C4",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COM-04-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "story_seq",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COM-04-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-HIST"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.com-05",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Raconter l’histoire avec mes mots",
+  "prereq": [
+   "cp.fr.com-03",
+   "cp.fr.com-04"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COM-05",
+   "node": {
+    "goal": "Je raconte l’histoire que j’ai entendue.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "say_story",
+    "generatorStatus": "new",
+    "templates": [
+     "say_it"
+    ],
+    "track": "discovery",
+    "fiche": "C4",
+    "tools": [
+     "B.11"
+    ],
+    "targetFacets": 8,
+    "selfCheck": true,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COM-05-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "say_it",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COM-05-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-HIST"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.com-06",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Lire seul un petit texte",
+  "prereq": [
+   "cp.fr.flu-01",
+   "cp.fr.com-04"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COM-06",
+   "node": {
+    "goal": "Je lis un petit texte et je réponds.",
+    "period": [
+     4,
+     5
+    ],
+    "generator": "read_text",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "story_seq"
+    ],
+    "track": "lecture",
+    "fiche": "C4",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COM-06-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "story_seq",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COM-06-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-HIST"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.com-07",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Premières inférences",
+  "prereq": [
+   "cp.fr.com-04"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COM-07",
+   "node": {
+    "goal": "Je devine ce qui n’est pas dit.",
+    "period": [
+     4,
+     5
+    ],
+    "generator": "story_infer",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "story_seq"
+    ],
+    "track": "lecture",
+    "fiche": "C4",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-COM-07-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "story_seq",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COM-07-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-HIST"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.com-08",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Ma bibliothèque : 5 à 10 livres",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-COM-08",
+   "node": {
+    "goal": "Je lis des albums et je les range dans ma bibliothèque.",
+    "period": [
+     1,
+     5
+    ],
+    "generator": "book_log",
+    "generatorStatus": "new",
+    "templates": [
+     "say_it"
+    ],
+    "track": "discovery",
+    "fiche": "C4",
+    "tools": [
+     "B.11"
+    ],
+    "targetFacets": 8,
+    "selfCheck": true,
+    "note": "Adult-confirmed reading log; matches the programme target of 5 to 10 works and the weekly library loan.",
+    "microLessons": [
+     {
+      "id": "FR-COM-08-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "say_it",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-COM-08-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-HIST"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-01",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Gestes d’écriture : lignes, ponts, boucles",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-01",
+   "node": {
+    "goal": "Je trace des lignes, des ponts et des boucles.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "trace_strokes",
+    "generatorStatus": "new",
+    "templates": [
+     "trace_canvas"
+    ],
+    "track": "lecture",
+    "fiche": "C5",
+    "tools": [
+     "B.1"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ECR-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-02",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Lettres rondes : c, a, o, d, g, q",
+  "prereq": [
+   "cp.fr.ecr-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-02",
+   "node": {
+    "goal": "J’écris les lettres rondes.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "trace_letters_round",
+    "generatorStatus": "new",
+    "templates": [
+     "trace_canvas"
+    ],
+    "track": "lecture",
+    "fiche": "C5",
+    "tools": [
+     "B.1"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ECR-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-03",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Lettres à ponts : i, u, t, p, j",
+  "prereq": [
+   "cp.fr.ecr-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-03",
+   "node": {
+    "goal": "J’écris les lettres à ponts.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "trace_letters_bridge",
+    "generatorStatus": "new",
+    "templates": [
+     "trace_canvas"
+    ],
+    "track": "lecture",
+    "fiche": "C5",
+    "tools": [
+     "B.1"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ECR-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-04",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Lettres à boucles : l, e, b, h, k, f",
+  "prereq": [
+   "cp.fr.ecr-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-04",
+   "node": {
+    "goal": "J’écris les lettres à boucles.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "trace_letters_loop",
+    "generatorStatus": "new",
+    "templates": [
+     "trace_canvas"
+    ],
+    "track": "lecture",
+    "fiche": "C5",
+    "tools": [
+     "B.1"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ECR-04-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-04-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-05",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Lettres à épaule : n, m, r, s, v, x, z, y",
+  "prereq": [
+   "cp.fr.ecr-03"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-05",
+   "node": {
+    "goal": "J’écris les dernières lettres.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "trace_letters_shoulder",
+    "generatorStatus": "new",
+    "templates": [
+     "trace_canvas"
+    ],
+    "track": "lecture",
+    "fiche": "C5",
+    "tools": [
+     "B.1"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ECR-05-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-05-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-06",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Les majuscules",
+  "prereq": [
+   "cp.fr.ecr-05",
+   "cp.fr.gra-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-06",
+   "node": {
+    "goal": "J’écris les majuscules au début des phrases et des prénoms.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "trace_caps",
+    "generatorStatus": "new",
+    "templates": [
+     "trace_canvas",
+     "audio_match"
+    ],
+    "track": "lecture",
+    "fiche": "C5",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ECR-06-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-06-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-07",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Encoder des syllabes et des mots",
+  "prereq": [
+   "cp.fr.syl-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-07",
+   "node": {
+    "goal": "J’écris ce que j’entends avec les lettres.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "syllb",
+    "generatorStatus": "existing",
+    "templates": [
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C7",
+    "tools": [
+     "B.1",
+     "B.8"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ECR-07-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-07-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-08",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Copier un mot",
+  "prereq": [
+   "cp.fr.ecr-01",
+   "cp.fr.mot-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-08",
+   "node": {
+    "goal": "Je copie un mot sans me tromper.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "copy_word",
+    "generatorStatus": "new",
+    "templates": [
+     "trace_canvas",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C6",
+    "tools": [
+     "B.1"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ECR-08-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-08-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-09",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Copier une phrase sans erreur",
+  "prereq": [
+   "cp.fr.ecr-08",
+   "cp.fr.gra-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-09",
+   "node": {
+    "goal": "Je copie une phrase en 4 temps sans me tromper.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "copy_sentence",
+    "generatorStatus": "new",
+    "templates": [
+     "word_builder",
+     "trace_canvas"
+    ],
+    "track": "lecture",
+    "fiche": "C6",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ECR-09-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-09-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-10",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Dictée de mots",
+  "prereq": [
+   "cp.fr.ecr-07",
+   "cp.fr.mot-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-10",
+   "node": {
+    "goal": "J’écris des mots sous la dictée.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "build",
+    "generatorStatus": "existing",
+    "templates": [
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C7",
+    "tools": [
+     "B.1",
+     "B.8"
+    ],
+    "targetFacets": 10,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ECR-10-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-10-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-11",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Dictée de phrases courtes",
+  "prereq": [
+   "cp.fr.ecr-10",
+   "cp.fr.gra-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-11",
+   "node": {
+    "goal": "J’écris une phrase sous la dictée.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "sort",
+    "generatorStatus": "existing",
+    "templates": [
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C7",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ECR-11-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-11-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ecr-12",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Écrire 1 à 5 lignes",
+  "prereq": [
+   "cp.fr.ecr-11"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ECR-12",
+   "node": {
+    "goal": "J’écris une légende, une liste ou un petit récit.",
+    "period": [
+     4,
+     5
+    ],
+    "generator": "free_write",
+    "generatorStatus": "new",
+    "templates": [
+     "say_it",
+     "word_builder"
+    ],
+    "track": "discovery",
+    "fiche": "C7",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": true,
+    "note": "Short guided writing; adult reads and confirms.",
+    "microLessons": [
+     {
+      "id": "FR-ECR-12-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ECR-12-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-PLUME"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.voc-01",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Les mots de l’école et de la maison",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-VOC-01",
+   "node": {
+    "goal": "J’apprends des mots nouveaux.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "vocab_school",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "discovery",
+    "fiche": "C9",
+    "tools": [
+     "B.12"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-VOC-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-VOC-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VILLAGE"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.voc-02",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Ranger les mots par famille",
+  "prereq": [
+   "cp.fr.voc-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-VOC-02",
+   "node": {
+    "goal": "Je range les mots : animaux, fruits, objets.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "vocab_sort",
+    "generatorStatus": "new",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "discovery",
+    "fiche": "C9",
+    "tools": [
+     "B.12"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-VOC-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-VOC-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VILLAGE"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.voc-03",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Familles de mots simples",
+  "prereq": [
+   "cp.fr.voc-02",
+   "cp.fr.ecr-10"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-VOC-03",
+   "node": {
+    "goal": "Je trouve des mots de la même famille.",
+    "period": [
+     4,
+     5
+    ],
+    "generator": "word_family",
+    "generatorStatus": "new",
+    "templates": [
+     "drag_sort"
+    ],
+    "track": "discovery",
+    "fiche": "C9",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-VOC-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-VOC-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VILLAGE"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gra-01",
+  "level": "cp",
+  "subject": "fr",
+  "title": "La phrase : majuscule et point",
+  "prereq": [
+   "cp.fr.mot-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GRA-01",
+   "node": {
+    "goal": "Je reconnais une phrase : majuscule au début, point à la fin.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "maj",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C10",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GRA-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GRA-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VILLAGE"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gra-02",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le nom et le petit mot devant",
+  "prereq": [
+   "cp.fr.gra-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GRA-02",
+   "node": {
+    "goal": "Je trouve le nom et son petit mot : un, une, le, la.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "gender",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "lecture",
+    "fiche": "C10",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GRA-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GRA-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VILLAGE"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gra-03",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Le verbe : ce que l’on fait",
+  "prereq": [
+   "cp.fr.gra-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GRA-03",
+   "node": {
+    "goal": "Je trouve le mot qui dit ce que l’on fait.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "verb_find",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "lecture",
+    "fiche": "C10",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GRA-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GRA-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VILLAGE"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gra-04",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Masculin et féminin",
+  "prereq": [
+   "cp.fr.gra-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GRA-04",
+   "node": {
+    "goal": "Je sais dire le, la, un, une.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "gender",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "lecture",
+    "fiche": "C10",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GRA-04-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GRA-04-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VILLAGE"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.gra-05",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Un ou plusieurs : singulier et pluriel",
+  "prereq": [
+   "cp.fr.gra-04"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-GRA-05",
+   "node": {
+    "goal": "Je sais quand il y a un ou plusieurs.",
+    "period": [
+     4,
+     4
+    ],
+    "generator": "plural",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "lecture",
+    "fiche": "C10",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-GRA-05-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-GRA-05-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VILLAGE"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ort-01",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Premières régularités d’écriture",
+  "prereq": [
+   "cp.fr.gra-05",
+   "cp.fr.ecr-10"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ORT-01",
+   "node": {
+    "goal": "Je repère des règles : m devant b ou p, accents, s du pluriel.",
+    "period": [
+     4,
+     5
+    ],
+    "generator": "orth_rules",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "word_builder"
+    ],
+    "track": "lecture",
+    "fiche": "C7",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ORT-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "word_builder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ORT-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "word_builder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VILLAGE"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ora-01",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Parler en phrases complètes",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ORA-01",
+   "node": {
+    "goal": "Je parle avec des phrases complètes.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "oral_sentences",
+    "generatorStatus": "new",
+    "templates": [
+     "say_it"
+    ],
+    "track": "discovery",
+    "fiche": "C8",
+    "tools": [
+     "B.11"
+    ],
+    "targetFacets": 8,
+    "selfCheck": true,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ORA-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "say_it",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ORA-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VOIX"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ora-02",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Décrire et raconter",
+  "prereq": [
+   "cp.fr.ora-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ORA-02",
+   "node": {
+    "goal": "Je décris une image et je raconte ma journée.",
+    "period": [
+     2,
+     4
+    ],
+    "generator": "oral_describe",
+    "generatorStatus": "new",
+    "templates": [
+     "say_it"
+    ],
+    "track": "discovery",
+    "fiche": "C8",
+    "tools": [
+     "B.11"
+    ],
+    "targetFacets": 8,
+    "selfCheck": true,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ORA-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "say_it",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ORA-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VOIX"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ora-03",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Reformuler et écouter",
+  "prereq": [
+   "cp.fr.ora-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ORA-03",
+   "node": {
+    "goal": "Je redis avec mes mots et j’écoute les autres.",
+    "period": [
+     3,
+     5
+    ],
+    "generator": "oral_rephrase",
+    "generatorStatus": "new",
+    "templates": [
+     "say_it"
+    ],
+    "track": "discovery",
+    "fiche": "C8",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": true,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "FR-ORA-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "say_it",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ORA-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VOIX"
+   }
+  }
+ },
+ {
+  "id": "cp.fr.ora-04",
+  "level": "cp",
+  "subject": "fr",
+  "title": "Comptines et poèmes",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "FR-ORA-04",
+   "node": {
+    "goal": "Je dis un poème en entier avec ma voix et mon corps.",
+    "period": [
+     1,
+     5
+    ],
+    "generator": "poem",
+    "generatorStatus": "existing",
+    "templates": [
+     "say_it"
+    ],
+    "track": "discovery",
+    "fiche": "C11",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": true,
+    "note": "Existing app already has one original rhyme per day; becomes one poem every 3 weeks as in the guide.",
+    "microLessons": [
+     {
+      "id": "FR-ORA-04-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "say_it",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "FR-ORA-04-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "FR",
+    "world": "W-VOIX"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-01",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Compter jusqu’à 10",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-01",
+   "node": {
+    "goal": "Je compte des objets jusqu’à 10.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "count",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D2",
+    "tools": [
+     "B.2"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-02",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Compter jusqu’à 20",
+  "prereq": [
+   "cp.ma.num-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-02",
+   "node": {
+    "goal": "Je compte des objets jusqu’à 20.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "count",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D2",
+    "tools": [
+     "B.2",
+     "B.5"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-03",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Plus, moins ou autant ?",
+  "prereq": [
+   "cp.ma.num-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-03",
+   "node": {
+    "goal": "Je dis qui en a le plus.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "compare_sets",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D2",
+    "tools": [
+     "B.2"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-04",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Écrire les chiffres 0 à 9",
+  "prereq": [
+   "cp.ma.num-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-04",
+   "node": {
+    "goal": "J’écris les chiffres.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "trace_digits",
+    "generatorStatus": "new",
+    "templates": [
+     "trace_canvas"
+    ],
+    "track": "maths",
+    "fiche": "D2",
+    "tools": [
+     "B.1"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-04-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-04-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-05",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Avant, après, entre : la suite des nombres",
+  "prereq": [
+   "cp.ma.num-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-05",
+   "node": {
+    "goal": "Je dis le nombre d’avant et d’après.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "seq",
+    "generatorStatus": "existing",
+    "templates": [
+     "number_line",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": null,
+    "tools": [
+     "B.4"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-05-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-05-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-06",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Comparer et ranger jusqu’à 20",
+  "prereq": [
+   "cp.ma.num-05"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-06",
+   "node": {
+    "goal": "Je range les nombres du plus petit au plus grand.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "compare",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D2",
+    "tools": [
+     "B.4"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-06-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-06-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-07",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Décomposer les nombres jusqu’à 10",
+  "prereq": [
+   "cp.ma.num-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-07",
+   "node": {
+    "goal": "Je casse un nombre en deux morceaux.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "decomp",
+    "generatorStatus": "existing",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D3",
+    "tools": [
+     "B.2",
+     "B.5"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-07-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-07-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-08",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Les amis du 10",
+  "prereq": [
+   "cp.ma.num-07"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-08",
+   "node": {
+    "goal": "Je sais de combien j’ai besoin pour faire 10.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "comp10",
+    "generatorStatus": "existing",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D3",
+    "tools": [
+     "B.5"
+    ],
+    "targetFacets": 5,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-08-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-08-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-09",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Les nombres jusqu’à 59",
+  "prereq": [
+   "cp.ma.num-06"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-09",
+   "node": {
+    "goal": "Je lis, j’écris et je compte jusqu’à 59.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "seq",
+    "generatorStatus": "existing",
+    "templates": [
+     "number_line",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D4",
+    "tools": [
+     "B.3",
+     "B.4"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-09-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-09-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-10",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Dizaines et unités",
+  "prereq": [
+   "cp.ma.num-08",
+   "cp.ma.num-09"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-10",
+   "node": {
+    "goal": "Je sais que 10 unités font 1 dizaine.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "tens",
+    "generatorStatus": "existing",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D4",
+    "tools": [
+     "B.3"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-10-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-10-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-11",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Les nombres jusqu’à 100",
+  "prereq": [
+   "cp.ma.num-10"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-11",
+   "node": {
+    "goal": "Je lis, j’écris et je compte jusqu’à 100.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "tens",
+    "generatorStatus": "existing",
+    "templates": [
+     "number_line",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D4",
+    "tools": [
+     "B.3",
+     "B.4"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-11-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-11-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-12",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Comparer et ranger jusqu’à 100",
+  "prereq": [
+   "cp.ma.num-11"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-12",
+   "node": {
+    "goal": "Je compare des nombres jusqu’à 100.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "compare",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D4",
+    "tools": [
+     "B.4"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-12-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-12-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-13",
+  "level": "cp",
+  "subject": "ma",
+  "title": "La droite graduée",
+  "prereq": [
+   "cp.ma.num-09"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-13",
+   "node": {
+    "goal": "Je place un nombre sur la droite.",
+    "period": [
+     2,
+     4
+    ],
+    "generator": "number_line_place",
+    "generatorStatus": "new",
+    "templates": [
+     "number_line"
+    ],
+    "track": "maths",
+    "fiche": null,
+    "tools": [
+     "B.4"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-13-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "number_line",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-13-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.num-14",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Compter de 2 en 2, de 5 en 5, de 10 en 10",
+  "prereq": [
+   "cp.ma.num-10"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-NUM-14",
+   "node": {
+    "goal": "Je compte en sautant.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "skip_count",
+    "generatorStatus": "new",
+    "templates": [
+     "number_line",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D4",
+    "tools": [
+     "B.4"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-NUM-14-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-NUM-14-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-NOMBRES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-01",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Ajouter : réunir deux groupes",
+  "prereq": [
+   "cp.ma.num-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-01",
+   "node": {
+    "goal": "Je réunis deux groupes.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "add",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [
+     "B.2"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-CAL-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-02",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Additions jusqu’à 10",
+  "prereq": [
+   "cp.ma.cal-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-02",
+   "node": {
+    "goal": "Je connais les additions jusqu’à 10.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "add",
+    "generatorStatus": "existing",
+    "templates": [
+     "number_line",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [
+     "B.2",
+     "B.5"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-CAL-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-03",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Doubles et moitiés",
+  "prereq": [
+   "cp.ma.cal-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-03",
+   "node": {
+    "goal": "Je connais les doubles et les moitiés.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "dbl",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [
+     "B.2"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-CAL-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-04",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Additions jusqu’à 20",
+  "prereq": [
+   "cp.ma.cal-02",
+   "cp.ma.num-08"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-04",
+   "node": {
+    "goal": "J’additionne jusqu’à 20, même en passant la dizaine.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "add",
+    "generatorStatus": "existing",
+    "templates": [
+     "number_line",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [
+     "B.5"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-CAL-04-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-04-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-05",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Soustraire : enlever, trouver l’écart",
+  "prereq": [
+   "cp.ma.cal-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-05",
+   "node": {
+    "goal": "J’enlève et je cherche ce qui reste.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "sub",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [
+     "B.2"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-CAL-05-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-05-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-06",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Soustractions jusqu’à 10",
+  "prereq": [
+   "cp.ma.cal-05"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-06",
+   "node": {
+    "goal": "Je connais les soustractions jusqu’à 10.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "sub",
+    "generatorStatus": "existing",
+    "templates": [
+     "number_line",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [
+     "B.2"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-CAL-06-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-06-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-07",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Soustractions jusqu’à 20",
+  "prereq": [
+   "cp.ma.cal-06",
+   "cp.ma.cal-04"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-07",
+   "node": {
+    "goal": "Je soustrais jusqu’à 20.",
+    "period": [
+     4,
+     4
+    ],
+    "generator": "sub",
+    "generatorStatus": "existing",
+    "templates": [
+     "number_line",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [
+     "B.5"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-CAL-07-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-07-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-08",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Calcul en ligne",
+  "prereq": [
+   "cp.ma.cal-04",
+   "cp.ma.cal-06"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-08",
+   "node": {
+    "goal": "Je calcule 3 nombres à la suite.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "chain_calc",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-CAL-08-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-08-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-09",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Additionner et soustraire des dizaines",
+  "prereq": [
+   "cp.ma.num-10",
+   "cp.ma.cal-04"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-09",
+   "node": {
+    "goal": "Je calcule 30 + 20 ou 50 − 10.",
+    "period": [
+     4,
+     4
+    ],
+    "generator": "tens_calc",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "number_line"
+    ],
+    "track": "maths",
+    "fiche": "D4",
+    "tools": [
+     "B.3"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-CAL-09-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "number_line",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-09-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-10",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Calcul posé en ligne : dizaines et unités",
+  "prereq": [
+   "cp.ma.num-10",
+   "cp.ma.cal-04"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-10",
+   "node": {
+    "goal": "Je calcule 23 + 4 avec des dizaines et des unités.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "tu_calc",
+    "generatorStatus": "new",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D4",
+    "tools": [
+     "B.3"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-CAL-10-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-10-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-11",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Compter par paquets : répéter une addition",
+  "prereq": [
+   "cp.ma.num-14",
+   "cp.ma.cal-04"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-11",
+   "node": {
+    "goal": "Je compte 3 paquets de 2.",
+    "period": [
+     4,
+     5
+    ],
+    "generator": "repeat_add",
+    "generatorStatus": "new",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [
+     "B.2"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-CAL-11-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-11-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.cal-12",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Calcul mental éclair",
+  "prereq": [
+   "cp.ma.cal-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-CAL-12",
+   "node": {
+    "goal": "Je calcule vite dans ma tête.",
+    "period": [
+     2,
+     5
+    ],
+    "generator": "mental",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D1",
+    "tools": [
+     "B.1"
+    ],
+    "targetFacets": 16,
+    "selfCheck": false,
+    "note": "Maintenance node fed by facts from the other calculation nodes. Feeds the daily Warm-up.",
+    "microLessons": [
+     {
+      "id": "MA-CAL-12-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-CAL-12-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-CALCULS"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.prb-01",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Problèmes : ajouter ou réunir",
+  "prereq": [
+   "cp.ma.cal-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-PRB-01",
+   "node": {
+    "goal": "Je résous un petit problème avec un dessin.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "prob",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [
+     "B.2"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-PRB-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-PRB-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-PROB"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.prb-02",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Problèmes : enlever",
+  "prereq": [
+   "cp.ma.cal-05",
+   "cp.ma.prb-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-PRB-02",
+   "node": {
+    "goal": "Je résous un problème où l’on enlève.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "prob",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [
+     "B.2"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-PRB-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-PRB-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-PROB"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.prb-03",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Problèmes : comparer",
+  "prereq": [
+   "cp.ma.prb-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-PRB-03",
+   "node": {
+    "goal": "Je cherche combien de plus.",
+    "period": [
+     4,
+     4
+    ],
+    "generator": "prob",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [
+     "B.2"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-PRB-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-PRB-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-PROB"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.prb-04",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Problèmes variés avec un schéma",
+  "prereq": [
+   "cp.ma.prb-03"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-PRB-04",
+   "node": {
+    "goal": "Je choisis la bonne opération et je fais un schéma.",
+    "period": [
+     5,
+     5
+    ],
+    "generator": "prob_mixed",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D5",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-PRB-04-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-PRB-04-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-PROB"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.prb-05",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Expliquer comment j’ai trouvé",
+  "prereq": [
+   "cp.ma.prb-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-PRB-05",
+   "node": {
+    "goal": "J’explique ma méthode avec des mots.",
+    "period": [
+     4,
+     5
+    ],
+    "generator": "explain",
+    "generatorStatus": "new",
+    "templates": [
+     "say_it"
+    ],
+    "track": "discovery",
+    "fiche": "D5",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": true,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-PRB-05-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "say_it",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-PRB-05-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-PROB"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.mes-01",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Comparer longueurs, masses et contenances",
+  "prereq": [
+   "cp.ma.num-03"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-MES-01",
+   "node": {
+    "goal": "Je dis qui est plus long, plus lourd, plus plein.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "compare_measures",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D6",
+    "tools": [
+     "B.7"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-MES-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-MES-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-MESURES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.mes-02",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Mesurer avec la règle",
+  "prereq": [
+   "cp.ma.mes-01",
+   "cp.ma.num-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-MES-02",
+   "node": {
+    "goal": "Je mesure avec une règle et je dis le résultat en cm.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "length",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "number_line"
+    ],
+    "track": "maths",
+    "fiche": "D6",
+    "tools": [
+     "B.7"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-MES-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "number_line",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-MES-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "number_line",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-MESURES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.mes-03",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Masses et contenances",
+  "prereq": [
+   "cp.ma.mes-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-MES-03",
+   "node": {
+    "goal": "Je compare des masses et des contenances.",
+    "period": [
+     4,
+     4
+    ],
+    "generator": "mass_capacity",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D6",
+    "tools": [
+     "B.7"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-MES-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-MES-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-MESURES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.mes-04",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Lire l’heure : les heures entières",
+  "prereq": [
+   "cp.ma.num-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-MES-04",
+   "node": {
+    "goal": "Je dis l’heure quand la grande aiguille est sur le 12.",
+    "period": [
+     4,
+     4
+    ],
+    "generator": "clock",
+    "generatorStatus": "new",
+    "templates": [
+     "clock_dial",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D7",
+    "tools": [
+     "B.7"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-MES-04-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "clock_dial",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-MES-04-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "clock_dial",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-MESURES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.mes-05",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Les jours, la semaine, les mois",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-MES-05",
+   "node": {
+    "goal": "Je connais les jours de la semaine et les mois.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "calendar",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D7",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-MES-05-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-MES-05-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-MESURES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.mes-06",
+  "level": "cp",
+  "subject": "ma",
+  "title": "La monnaie : pièces et billets",
+  "prereq": [
+   "cp.ma.num-10",
+   "cp.ma.cal-04"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-MES-06",
+   "node": {
+    "goal": "J’achète et je rends la monnaie, en rands ou en euros.",
+    "period": [
+     3,
+     5
+    ],
+    "generator": "money",
+    "generatorStatus": "new",
+    "templates": [
+     "coin_market",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D9",
+    "tools": [
+     "B.6"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-MES-06-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "coin_market",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-MES-06-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "coin_market",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-MESURES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.geo-01",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Se repérer : gauche, droite, devant, derrière",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-GEO-01",
+   "node": {
+    "goal": "Je dis où se trouve un objet.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "space",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "E3",
+    "tools": [
+     "B.10"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-GEO-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-GEO-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-FORMES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.geo-02",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Se déplacer et coder",
+  "prereq": [
+   "cp.ma.geo-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-GEO-02",
+   "node": {
+    "goal": "Je donne des ordres pour me déplacer.",
+    "period": [
+     2,
+     4
+    ],
+    "generator": "arrow_code",
+    "generatorStatus": "new",
+    "templates": [
+     "arrow_coder"
+    ],
+    "track": "maths",
+    "fiche": "D8",
+    "tools": [
+     "B.10"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-GEO-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "arrow_coder",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "arrow_coder",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-GEO-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "arrow_coder",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "arrow_coder",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-FORMES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.geo-03",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Carré, rectangle, triangle, cercle",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-GEO-03",
+   "node": {
+    "goal": "Je reconnais les figures.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "shape",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D8",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-GEO-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-GEO-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-FORMES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.geo-04",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Les solides",
+  "prereq": [
+   "cp.ma.geo-03"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-GEO-04",
+   "node": {
+    "goal": "Je reconnais le cube, le pavé, la boule et le cylindre.",
+    "period": [
+     4,
+     4
+    ],
+    "generator": "solids",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "maths",
+    "fiche": "D8",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-GEO-04-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-GEO-04-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-FORMES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.geo-05",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Tracer à la règle",
+  "prereq": [
+   "cp.ma.geo-03",
+   "cp.ma.mes-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-GEO-05",
+   "node": {
+    "goal": "Je trace des traits droits avec la règle.",
+    "period": [
+     4,
+     4
+    ],
+    "generator": "trace_ruler",
+    "generatorStatus": "new",
+    "templates": [
+     "trace_canvas"
+    ],
+    "track": "maths",
+    "fiche": "D8",
+    "tools": [
+     "B.7"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-GEO-05-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-GEO-05-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-FORMES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.geo-06",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Reproduire sur quadrillage",
+  "prereq": [
+   "cp.ma.geo-05"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-GEO-06",
+   "node": {
+    "goal": "Je reproduis une figure sur un quadrillage.",
+    "period": [
+     4,
+     5
+    ],
+    "generator": "grid_copy",
+    "generatorStatus": "new",
+    "templates": [
+     "trace_canvas"
+    ],
+    "track": "maths",
+    "fiche": "D8",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-GEO-06-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-GEO-06-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "trace_canvas",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-FORMES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.dat-01",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Lire un tableau",
+  "prereq": [
+   "cp.ma.num-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-DAT-01",
+   "node": {
+    "goal": "Je lis un tableau simple.",
+    "period": [
+     4,
+     4
+    ],
+    "generator": "data",
+    "generatorStatus": "existing",
+    "templates": [
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D8",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-DAT-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-DAT-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-FORMES"
+   }
+  }
+ },
+ {
+  "id": "cp.ma.dat-02",
+  "level": "cp",
+  "subject": "ma",
+  "title": "Lire et compléter un graphique",
+  "prereq": [
+   "cp.ma.dat-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "MA-DAT-02",
+   "node": {
+    "goal": "Je complète un graphique simple.",
+    "period": [
+     5,
+     5
+    ],
+    "generator": "bar_chart",
+    "generatorStatus": "new",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "maths",
+    "fiche": "D8",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "MA-DAT-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "MA-DAT-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "MA",
+    "world": "W-FORMES"
+   }
+  }
+ },
+ {
+  "id": "cp.qm.viv-01",
+  "level": "cp",
+  "subject": "qm",
+  "title": "Vivant, non vivant, fabriqué",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "QM-VIV-01",
+   "node": {
+    "goal": "Je dis ce qui est vivant et pourquoi.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "sort_living",
+    "generatorStatus": "new",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "discovery",
+    "fiche": "E1",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "QM-VIV-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "QM-VIV-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "QM",
+    "world": "W-MONDE"
+   }
+  }
+ },
+ {
+  "id": "cp.qm.viv-02",
+  "level": "cp",
+  "subject": "qm",
+  "title": "Les animaux de la savane",
+  "prereq": [
+   "cp.qm.viv-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "QM-VIV-02",
+   "node": {
+    "goal": "Je connais les animaux de la savane et ce qu’ils mangent.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "savanna_animals",
+    "generatorStatus": "new",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "discovery",
+    "fiche": "C9",
+    "tools": [
+     "B.12"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "QM-VIV-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "QM-VIV-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "QM",
+    "world": "W-MONDE"
+   }
+  }
+ },
+ {
+  "id": "cp.qm.viv-03",
+  "level": "cp",
+  "subject": "qm",
+  "title": "De quoi une graine a-t-elle besoin ?",
+  "prereq": [
+   "cp.qm.viv-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "QM-VIV-03",
+   "node": {
+    "goal": "Je sais ce qu’il faut pour qu’une graine pousse.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "seed",
+    "generatorStatus": "new",
+    "templates": [
+     "story_seq",
+     "audio_match"
+    ],
+    "track": "discovery",
+    "fiche": "E2",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "QM-VIV-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "QM-VIV-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "QM",
+    "world": "W-MONDE"
+   }
+  }
+ },
+ {
+  "id": "cp.qm.esp-01",
+  "level": "cp",
+  "subject": "qm",
+  "title": "Le plan de la classe",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "QM-ESP-01",
+   "node": {
+    "goal": "Je lis un plan et je place les objets.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "plan",
+    "generatorStatus": "new",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "discovery",
+    "fiche": "E3",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "QM-ESP-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "QM-ESP-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "QM",
+    "world": "W-MONDE"
+   }
+  }
+ },
+ {
+  "id": "cp.qm.mat-01",
+  "level": "cp",
+  "subject": "qm",
+  "title": "Solide ou liquide ?",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "QM-MAT-01",
+   "node": {
+    "goal": "Je reconnais un solide et un liquide.",
+    "period": [
+     2,
+     2
+    ],
+    "generator": "solid_liquid",
+    "generatorStatus": "new",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "discovery",
+    "fiche": "E4",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "QM-MAT-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "QM-MAT-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "QM",
+    "world": "W-MONDE"
+   }
+  }
+ },
+ {
+  "id": "cp.qm.mat-02",
+  "level": "cp",
+  "subject": "qm",
+  "title": "L’eau change d’état",
+  "prereq": [
+   "cp.qm.mat-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "QM-MAT-02",
+   "node": {
+    "goal": "Je sais comment l’eau devient glace ou vapeur.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "water_states",
+    "generatorStatus": "new",
+    "templates": [
+     "story_seq",
+     "audio_match"
+    ],
+    "track": "discovery",
+    "fiche": "E4",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "QM-MAT-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "QM-MAT-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "story_seq",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "QM",
+    "world": "W-MONDE"
+   }
+  }
+ },
+ {
+  "id": "cp.em.emo-01",
+  "level": "cp",
+  "subject": "em",
+  "title": "Dire ce que je ressens",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "EM-EMO-01",
+   "node": {
+    "goal": "Je dis comment je me sens avec des mots.",
+    "period": [
+     1,
+     5
+    ],
+    "generator": "emotions",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "say_it"
+    ],
+    "track": "discovery",
+    "fiche": "F2",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "Doubles as the daily mood check-in on the Companion screen.",
+    "microLessons": [
+     {
+      "id": "EM-EMO-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "say_it",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "EM-EMO-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "EM",
+    "world": "W-EMO"
+   }
+  }
+ },
+ {
+  "id": "cp.em.reg-01",
+  "level": "cp",
+  "subject": "em",
+  "title": "Les règles pour bien vivre ensemble",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "EM-REG-01",
+   "node": {
+    "goal": "Je connais les règles de la classe et de la maison.",
+    "period": [
+     1,
+     1
+    ],
+    "generator": "rules_sort",
+    "generatorStatus": "new",
+    "templates": [
+     "drag_sort",
+     "audio_match"
+    ],
+    "track": "discovery",
+    "fiche": "F1",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "EM-REG-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "EM-REG-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "EM",
+    "world": "W-EMO"
+   }
+  }
+ },
+ {
+  "id": "cp.em.reg-02",
+  "level": "cp",
+  "subject": "em",
+  "title": "Dire « Je me sens… parce que… »",
+  "prereq": [
+   "cp.em.emo-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "EM-REG-02",
+   "node": {
+    "goal": "Je dis ce que je ressens quand il y a un conflit.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "feelings_phrase",
+    "generatorStatus": "new",
+    "templates": [
+     "say_it",
+     "audio_match"
+    ],
+    "track": "discovery",
+    "fiche": "F2",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": true,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "EM-REG-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "EM-REG-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "EM",
+    "world": "W-EMO"
+   }
+  }
+ },
+ {
+  "id": "cp.em.deb-01",
+  "level": "cp",
+  "subject": "em",
+  "title": "Discuter pour décider ensemble",
+  "prereq": [
+   "cp.em.reg-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "EM-DEB-01",
+   "node": {
+    "goal": "Je donne mon idée et j’écoute les autres.",
+    "period": [
+     3,
+     5
+    ],
+    "generator": "family_council",
+    "generatorStatus": "new",
+    "templates": [
+     "say_it"
+    ],
+    "track": "discovery",
+    "fiche": "F3",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": true,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "EM-DEB-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "say_it",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "EM-DEB-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "EM",
+    "world": "W-EMO"
+   }
+  }
+ },
+ {
+  "id": "cp.en.eng-01",
+  "level": "cp",
+  "subject": "en",
+  "title": "Colours",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "EN-ENG-01",
+   "node": {
+    "goal": "I know my colours in English.",
+    "period": [
+     1,
+     2
+    ],
+    "generator": "en_colours",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match"
+    ],
+    "track": "discovery",
+    "fiche": "G4",
+    "tools": [
+     "B.12"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "EN-ENG-01-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "audio_match",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "EN-ENG-01-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "EN",
+    "world": "W-TALENTS"
+   }
+  }
+ },
+ {
+  "id": "cp.en.eng-02",
+  "level": "cp",
+  "subject": "en",
+  "title": "Numbers 1 to 10",
+  "prereq": [
+   "cp.en.eng-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "EN-ENG-02",
+   "node": {
+    "goal": "I count to 10 in English.",
+    "period": [
+     2,
+     3
+    ],
+    "generator": "en_numbers",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "discovery",
+    "fiche": "G4",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "EN-ENG-02-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "EN-ENG-02-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "EN",
+    "world": "W-TALENTS"
+   }
+  }
+ },
+ {
+  "id": "cp.en.eng-03",
+  "level": "cp",
+  "subject": "en",
+  "title": "Animals of the savanna",
+  "prereq": [
+   "cp.en.eng-01"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "EN-ENG-03",
+   "node": {
+    "goal": "I name savanna animals in English.",
+    "period": [
+     3,
+     4
+    ],
+    "generator": "en_animals",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "drag_sort"
+    ],
+    "track": "discovery",
+    "fiche": "G4",
+    "tools": [
+     "B.12"
+    ],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "EN-ENG-03-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "drag_sort",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "EN-ENG-03-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "drag_sort",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "EN",
+    "world": "W-TALENTS"
+   }
+  }
+ },
+ {
+  "id": "cp.en.eng-04",
+  "level": "cp",
+  "subject": "en",
+  "title": "Hello and How are you?",
+  "prereq": [
+   "cp.en.eng-02"
+  ],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "EN-ENG-04",
+   "node": {
+    "goal": "I greet people in English.",
+    "period": [
+     4,
+     5
+    ],
+    "generator": "en_greetings",
+    "generatorStatus": "new",
+    "templates": [
+     "audio_match",
+     "say_it"
+    ],
+    "track": "discovery",
+    "fiche": "G4",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "",
+    "microLessons": [
+     {
+      "id": "EN-ENG-04-L1",
+      "title": "Découvre",
+      "kind": "discover",
+      "hints": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "guided"
+       },
+       {
+        "template": "say_it",
+        "count": 2,
+        "tier": "guided"
+       }
+      ]
+     },
+     {
+      "id": "EN-ENG-04-L2",
+      "title": "Défi",
+      "kind": "challenge",
+      "hints": false,
+      "masterySeed": true,
+      "activities": [
+       {
+        "template": "audio_match",
+        "count": 3,
+        "tier": "independent"
+       },
+       {
+        "template": "say_it",
+        "count": 3,
+        "tier": "independent"
+       }
+      ]
+     }
+    ],
+    "subject": "EN",
+    "world": "W-TALENTS"
+   }
+  }
+ },
+ {
+  "id": "cp.ar.art-01",
+  "level": "cp",
+  "subject": "ar",
+  "title": "Peindre un paysage de savane",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "AR-ART-01",
+   "node": {
+    "goal": "Je peins un paysage avec des couleurs et des formes.",
+    "period": [
+     3,
+     3
+    ],
+    "generator": "family_quest",
+    "generatorStatus": "new",
+    "templates": [],
+    "track": "offline",
+    "fiche": "G1",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "Offline family quest; adult taps to confirm.",
+    "microLessons": [
+     {
+      "id": "AR-ART-01-Q",
+      "title": "Défi famille",
+      "kind": "offline",
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 1,
+        "guidance": "adult_confirms"
+       }
+      ]
+     }
+    ],
+    "subject": "AR",
+    "world": "W-TALENTS"
+   }
+  }
+ },
+ {
+  "id": "cp.ar.mus-01",
+  "level": "cp",
+  "subject": "ar",
+  "title": "Chanson à gestes",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "AR-MUS-01",
+   "node": {
+    "goal": "J’apprends une chanson avec des gestes.",
+    "period": [
+     1,
+     5
+    ],
+    "generator": "family_quest",
+    "generatorStatus": "new",
+    "templates": [],
+    "track": "offline",
+    "fiche": "G2",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "Offline family quest, one song per period.",
+    "microLessons": [
+     {
+      "id": "AR-MUS-01-Q",
+      "title": "Défi famille",
+      "kind": "offline",
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 1,
+        "guidance": "adult_confirms"
+       }
+      ]
+     }
+    ],
+    "subject": "AR",
+    "world": "W-TALENTS"
+   }
+  }
+ },
+ {
+  "id": "cp.ar.eps-01",
+  "level": "cp",
+  "subject": "ar",
+  "title": "Parcours et relais",
+  "prereq": [],
+  "official": {
+   "cycle": 2,
+   "status": "unmapped",
+   "note": "Step title from the legacy Safari CP map (draft, sources: programmes détaillés CP). A teacher must map it to the programme expectation."
+  },
+  "legacy": {
+   "id": "AR-EPS-01",
+   "node": {
+    "goal": "Je cours, je saute et je lance en respectant les règles.",
+    "period": [
+     1,
+     5
+    ],
+    "generator": "family_quest",
+    "generatorStatus": "new",
+    "templates": [],
+    "track": "offline",
+    "fiche": "G3",
+    "tools": [],
+    "targetFacets": 8,
+    "selfCheck": false,
+    "note": "Offline movement quest, 3 per week; also the 2-minute movement break between quests.",
+    "microLessons": [
+     {
+      "id": "AR-EPS-01-Q",
+      "title": "Défi famille",
+      "kind": "offline",
+      "activities": [
+       {
+        "template": "say_it",
+        "count": 1,
+        "guidance": "adult_confirms"
+       }
+      ]
+     }
+    ],
+    "subject": "AR",
+    "world": "W-TALENTS"
+   }
+  }
+ }
+]

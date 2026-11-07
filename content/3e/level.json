@@ -1,0 +1,58 @@
+{
+ "id": "3e",
+ "label": "3e",
+ "cycle": 4,
+ "ages": "14–15 ans",
+ "mode": "programme",
+ "theme": "ado",
+ "locale": "fr",
+ "audio": false,
+ "subjects": [
+  {
+   "id": "ma",
+   "name": "Mathématiques",
+   "color": "#2C6BD8"
+  },
+  {
+   "id": "fr",
+   "name": "Français",
+   "color": "#D6336C"
+  },
+  {
+   "id": "hg",
+   "name": "Histoire et géographie",
+   "color": "#B8860B"
+  },
+  {
+   "id": "svt",
+   "name": "SVT",
+   "color": "#2E9E5B"
+  },
+  {
+   "id": "pc",
+   "name": "Physique-chimie",
+   "color": "#7B3FC4"
+  },
+  {
+   "id": "an",
+   "name": "Anglais",
+   "color": "#E8710A"
+  }
+ ],
+ "activities": [
+  "choice",
+  "typed",
+  "fill",
+  "order",
+  "match",
+  "open"
+ ],
+ "scoring": {
+  "scale": 20
+ },
+ "parent": {
+  "view": "dashboard",
+  "pin": false
+ },
+ "status": "draft"
+}

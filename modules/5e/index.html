@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cap 5e Révisions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <div class="brand"><div class="logo">5e</div><div><b>Cap 5e Révisions</b><small>Trimestre 1 · 14 jours · Johannesburg</small></div></div>
+  <nav class="nav" aria-label="Sections"><button data-tab="seance">Séance</button><button data-tab="cours">Cours & Leçons</button><button data-tab="progres">Progrès</button><button data-tab="parent">Parent</button></nav>
+  <div class="header-tools">
+    <span id="gamification-bar" class="badge badge-star2" title="Score et badges">⭐ <strong id="hdr-pts">0</strong> pts | 🏅 <span id="hdr-badges">0 badge</span></span>
+    <button id="btn-bank" class="ghost" data-act="open-bank" title="Accéder aux 240 exercices et répétition espacée">📚 Banque (240)</button>
+    <button id="btn-skills" class="ghost" data-act="open-skills" title="Voir les compétences et notes sur 20">📊 Compétences & Notes</button>
+    <button id="btn-font-plus" class="ghost" data-act="font-plus" title="Agrandir la police">A+</button>
+    <button id="btn-font-minus" class="ghost" data-act="font-minus" title="Réduire la police">A-</button>
+    <button id="theme" class="ghost" aria-label="Changer le thème">🌓 Thème</button>
+    <span id="sync" class="sync local">Cet appareil seulement</span>
+  </div>
+</div></header>
+<main class="wrap" id="app"></main>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<!-- MODALE : BANQUE DES 240 EXERCICES & RÉPÉTITION ESPACÉE -->
+<div class="modal-overlay" id="modal-bank" role="dialog" aria-modal="true" aria-labelledby="modal-bank-title">
+  <div class="modal-card">
+    <div class="modal-header">
+      <h2 id="modal-bank-title">📚 Banque intégrale (240 exercices T1) & Répétition espacée</h2>
+      <button class="ghost close-modal" data-act="close-bank" aria-label="Fermer">✕</button>
+    </div>
+    <div id="spaced-repetition-box" style="margin-bottom:1.25rem;"></div>
+    <div class="row" style="margin-bottom:1rem;gap:8px">
+      <select id="bank-filter-subj" data-act="filter-bank" style="max-width:200px;">
+        <option value="ALL">Toutes les matières (240)</option>
+        <option value="FR">Français (60)</option>
+        <option value="MA">Mathématiques (60)</option>
+        <option value="PH">Physique (60)</option>
+        <option value="CH">Chimie (60)</option>
+      </select>
+      <select id="bank-filter-diff" data-act="filter-bank" style="max-width:200px;">
+        <option value="ALL">Tous les niveaux</option>
+        <option value="1">★ Découverte</option>
+        <option value="2">★★ Entraînement</option>
+        <option value="3">★★★ Défi</option>
+      </select>
+      <input type="text" id="bank-search" data-act="search-bank" placeholder="Rechercher une notion, un mot-clé..." style="flex:1;">
+    </div>
+    <div id="bank-list-container" class="bank-list-scroll"></div>
+  </div>
+</div>
+
+<!-- MODALE : COMPÉTENCES & NOTES SUR 20 -->
+<div class="modal-overlay" id="modal-skills" role="dialog" aria-modal="true" aria-labelledby="modal-skills-title">
+  <div class="modal-card">
+    <div class="modal-header">
+      <h2 id="modal-skills-title">📊 Tableau des Compétences T1 & Notes d'Évaluation (/20)</h2>
+      <button class="ghost close-modal" data-act="close-skills" aria-label="Fermer">✕</button>
+    </div>
+    <div id="grades-summary-box" style="margin-bottom:1.5rem;"></div>
+    <div id="skills-tables-container"></div>
+  </div>
+</div>
+
+<!-- MODALE : ESPACE PARENT -->
+<div class="modal-overlay" id="modal-parent" role="dialog" aria-modal="true" aria-labelledby="modal-parent-title">
+  <div class="modal-card">
+    <div class="modal-header no-print">
+      <h2 id="modal-parent-title">🔒 Espace Parent – Suivi Quotidien & Bilan du Soir</h2>
+      <button class="ghost close-modal" data-act="close-parent" aria-label="Fermer">✕</button>
+    </div>
+    <div id="parent-auth-view">
+      <p style="margin-bottom:0.75rem;">Entrez le code parent pour accéder au suivi, aux validations et au bilan du soir (Code par défaut : <strong>2026</strong>).</p>
+      <div style="display:flex; gap:0.5rem; max-width:320px;">
+        <input type="password" id="parent-pin-input" placeholder="Code PIN (2026)" maxlength="4" autocomplete="off">
+        <button class="btn sc" data-act="parent-pin-submit">Déverrouiller</button>
+      </div>
+    </div>
+    <div id="parent-dashboard-view" style="display:none;"></div>
+  </div>
+</div>
+<!-- Shared platform and content. Paths are relative to this file inside the repository; build.py rewrites them for dist/. -->
+<script src="../../platform/engine/srs.js"></script>
+<script src="../../platform/engine/marking.js"></script>
+<script src="../../platform/engine/learner.js"></script>
+<script src="../../platform/services/storage.js"></script>
+<script src="../../platform/services/sync.js"></script>
+<script src="../../platform/services/accounts.js"></script>
+<script src="../../platform/services/record.js"></script>
+<script src="../../content/5e/bundle.js"></script>
+<script src="js/legacy-from-content.js"></script>
+<script src="js/legacy-globals.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/kn-glue.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

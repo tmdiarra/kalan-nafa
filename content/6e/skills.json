@@ -1,0 +1,741 @@
+[
+ {
+  "id": "6e.ma.nombres-entiers",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Lire, écrire et comparer les nombres entiers jusqu’au milliard",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.decimaux",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Nombres décimaux : écriture, comparaison, droite graduée",
+  "prereq": [
+   "6e.ma.nombres-entiers"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.fractions",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Fractions : partage, comparaison, fractions et quotients",
+  "prereq": [
+   "6e.ma.nombres-entiers"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.fractions-decimales",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Fractions décimales et écriture décimale",
+  "prereq": [
+   "6e.ma.fractions",
+   "6e.ma.decimaux"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.addition-soustraction",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Additionner et soustraire des nombres décimaux",
+  "prereq": [
+   "6e.ma.decimaux"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.multiplication",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Multiplier des nombres décimaux",
+  "prereq": [
+   "6e.ma.decimaux"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.division-euclidienne",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Division euclidienne, multiples, diviseurs et critères de divisibilité",
+  "prereq": [
+   "6e.ma.nombres-entiers"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.division-decimale",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Division décimale et quotients",
+  "prereq": [
+   "6e.ma.division-euclidienne",
+   "6e.ma.decimaux"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.priorites",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Priorités opératoires et parenthèses",
+  "prereq": [
+   "6e.ma.addition-soustraction",
+   "6e.ma.multiplication"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.proportionnalite",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Proportionnalité : tableaux, coefficient, produit en croix",
+  "prereq": [
+   "6e.ma.multiplication",
+   "6e.ma.division-decimale"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.pourcentages",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Pourcentages simples",
+  "prereq": [
+   "6e.ma.proportionnalite",
+   "6e.ma.fractions"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.perimetres",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Longueurs et périmètres",
+  "prereq": [
+   "6e.ma.decimaux"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.aires",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Aires : rectangle, triangle, disque",
+  "prereq": [
+   "6e.ma.perimetres",
+   "6e.ma.multiplication"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.angles",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Mesurer, comparer et construire des angles",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.droites",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Droites parallèles et perpendiculaires",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.figures-planes",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Triangles, quadrilatères usuels et cercles",
+  "prereq": [
+   "6e.ma.droites",
+   "6e.ma.angles"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.symetrie-axiale",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Symétrie axiale",
+  "prereq": [
+   "6e.ma.droites"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.solides",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Solides usuels, patrons et volumes du pavé droit",
+  "prereq": [
+   "6e.ma.aires"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.durees",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Durées et unités de mesure",
+  "prereq": [
+   "6e.ma.decimaux"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.donnees",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Lire et représenter des données : tableaux, diagrammes, graphiques",
+  "prereq": [
+   "6e.ma.decimaux"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.algorithmique",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Algorithmique et programmation : séquences, boucles, conditions",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.ma.problemes",
+  "level": "6e",
+  "subject": "ma",
+  "title": "Résoudre des problèmes à plusieurs étapes",
+  "prereq": [
+   "6e.ma.priorites",
+   "6e.ma.proportionnalite"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.classes-grammaticales",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Reconnaître la nature des mots",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.fonctions",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Sujet, verbe, compléments : les fonctions dans la phrase",
+  "prereq": [
+   "6e.fr.classes-grammaticales"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.types-phrases",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Phrase simple, phrase complexe, types et formes de phrases",
+  "prereq": [
+   "6e.fr.fonctions"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.accords-groupe-nominal",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Accords dans le groupe nominal",
+  "prereq": [
+   "6e.fr.classes-grammaticales"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.accord-sujet-verbe",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Accord du verbe avec son sujet",
+  "prereq": [
+   "6e.fr.fonctions"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.temps-recit",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Temps du récit : passé simple, imparfait, passé composé",
+  "prereq": [
+   "6e.fr.accord-sujet-verbe"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.temps-futur-present",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Présent, futur et impératif des verbes courants",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.homophones",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Homophones grammaticaux (a/à, et/est, on/ont, son/sont…)",
+  "prereq": [
+   "6e.fr.classes-grammaticales"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.vocabulaire",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Vocabulaire : familles de mots, préfixes, suffixes, sens propre et figuré",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.lire-recit",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Lire et comprendre un récit : personnages, narrateur, schéma narratif",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.lire-poesie",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Lire un poème : vers, strophes, rimes, images",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.fr.ecrire-recit",
+  "level": "6e",
+  "subject": "fr",
+  "title": "Écrire un récit : planifier, rédiger, relire",
+  "prereq": [
+   "6e.fr.lire-recit"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.hg.hist-humanite",
+  "level": "6e",
+  "subject": "hg",
+  "title": "Histoire : la longue histoire de l’humanité et des migrations (Néolithique)",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.hg.hist-recits-fondateurs",
+  "level": "6e",
+  "subject": "hg",
+  "title": "Histoire : récits fondateurs, croyances et citoyenneté dans la Méditerranée antique",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.hg.hist-empire-romain",
+  "level": "6e",
+  "subject": "hg",
+  "title": "Histoire : l’Empire romain dans le monde antique",
+  "prereq": [
+   "6e.hg.hist-recits-fondateurs"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.hg.geo-metropole",
+  "level": "6e",
+  "subject": "hg",
+  "title": "Géographie : habiter une métropole",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.hg.geo-faible-densite",
+  "level": "6e",
+  "subject": "hg",
+  "title": "Géographie : habiter un espace de faible densité",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.hg.geo-littoraux",
+  "level": "6e",
+  "subject": "hg",
+  "title": "Géographie : habiter les littoraux",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.hg.geo-monde-habite",
+  "level": "6e",
+  "subject": "hg",
+  "title": "Géographie : le monde habité, repères et cartes",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.svt.classer-vivant",
+  "level": "6e",
+  "subject": "svt",
+  "title": "Classer les êtres vivants et comprendre la biodiversité",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.svt.besoins-vivants",
+  "level": "6e",
+  "subject": "svt",
+  "title": "Les besoins des êtres vivants : nutrition, respiration, reproduction",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.svt.peuplement-milieux",
+  "level": "6e",
+  "subject": "svt",
+  "title": "Répartition des êtres vivants et milieux de vie",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.svt.terre-environnement",
+  "level": "6e",
+  "subject": "svt",
+  "title": "La planète Terre : environnement proche, relief et paysages",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.pc.etats-matiere",
+  "level": "6e",
+  "subject": "pc",
+  "title": "États de la matière et changements d’état",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.pc.melanges",
+  "level": "6e",
+  "subject": "pc",
+  "title": "Mélanges, solutions et séparation de constituants",
+  "prereq": [
+   "6e.pc.etats-matiere"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.pc.masse-volume",
+  "level": "6e",
+  "subject": "pc",
+  "title": "Masse et volume, conservation de la matière",
+  "prereq": [
+   "6e.pc.etats-matiere"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.pc.circuits",
+  "level": "6e",
+  "subject": "pc",
+  "title": "Circuits électriques simples et sécurité",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.pc.mouvement-vitesse",
+  "level": "6e",
+  "subject": "pc",
+  "title": "Mouvement et vitesse",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.pc.energie-sources",
+  "level": "6e",
+  "subject": "pc",
+  "title": "Énergies, sources et conversions",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.an.an-comprendre-oral",
+  "level": "6e",
+  "subject": "an",
+  "title": "Comprendre un message oral simple",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.an.an-comprendre-ecrit",
+  "level": "6e",
+  "subject": "an",
+  "title": "Comprendre un texte écrit simple",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.an.an-present",
+  "level": "6e",
+  "subject": "an",
+  "title": "Present simple, present continuous, to be et to have",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.an.an-vocabulaire",
+  "level": "6e",
+  "subject": "an",
+  "title": "Vocabulaire du quotidien : famille, école, maison, loisirs",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "6e.an.an-parler-ecrire",
+  "level": "6e",
+  "subject": "an",
+  "title": "Se présenter, décrire, écrire un court texte",
+  "prereq": [
+   "6e.an.an-present",
+   "6e.an.an-vocabulaire"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ }
+]

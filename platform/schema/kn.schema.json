@@ -1,0 +1,1174 @@
+{
+  "$id": "https://kalan-nafa.local/schema/v1",
+  "title": "Kalan Nafa content, level and learner schema, v1",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)*$",
+      "minLength": 2
+    },
+    "skillId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+\\.[a-z0-9-]+\\.[a-z0-9-]+$"
+    },
+    "isoDate": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "LevelConfig": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "cycle",
+        "mode",
+        "theme",
+        "locale",
+        "subjects",
+        "activities",
+        "scoring",
+        "parent"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cycle": {
+          "enum": [
+            2,
+            3,
+            4,
+            "lycee"
+          ]
+        },
+        "ages": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "quests",
+            "plan",
+            "programme"
+          ]
+        },
+        "theme": {
+          "enum": [
+            "explorer",
+            "junior",
+            "ado",
+            "lycee"
+          ]
+        },
+        "locale": {
+          "enum": [
+            "fr"
+          ]
+        },
+        "audio": {
+          "type": "boolean"
+        },
+        "subjects": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "name"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+$"
+              },
+              "name": {
+                "type": "string"
+              },
+              "color": {
+                "type": "string"
+              },
+              "light": {
+                "type": "string"
+              },
+              "icon": {
+                "type": "string"
+              },
+              "coeff": {
+                "type": "number",
+                "minimum": 0
+              },
+              "targetMin": {
+                "type": "number",
+                "minimum": 0
+              },
+              "weekendMin": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "transversal": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "name"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+$"
+            },
+            "name": {
+              "type": "string"
+            },
+            "color": {
+              "type": "string"
+            },
+            "light": {
+              "type": "string"
+            },
+            "icon": {
+              "type": "string"
+            },
+            "coeff": {
+              "type": "number"
+            },
+            "targetMin": {
+              "type": "number",
+              "minimum": 0
+            },
+            "weekendMin": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "activities": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/activityTypeName"
+          }
+        },
+        "scoring": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "scale"
+          ],
+          "properties": {
+            "scale": {
+              "enum": [
+                10,
+                20,
+                100,
+                "stars"
+              ]
+            },
+            "exerciseWeight": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "quizWeight": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "levelWeights": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "parent": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "view"
+          ],
+          "properties": {
+            "view": {
+              "enum": [
+                "pin-report",
+                "dashboard",
+                "code"
+              ]
+            },
+            "pin": {
+              "type": "boolean"
+            }
+          }
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "calculator",
+              "timer",
+              "notebook",
+              "bibliography",
+              "flashcards",
+              "grand-oral",
+              "dictation",
+              "journal"
+            ]
+          }
+        },
+        "engine": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "alpha": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 1
+            },
+            "lapseDays": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "unlockScore": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "masteredScore": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "review",
+            "published"
+          ]
+        }
+      }
+    },
+    "Official": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cycle",
+        "status"
+      ],
+      "properties": {
+        "cycle": {
+          "enum": [
+            2,
+            3,
+            4,
+            "lycee"
+          ]
+        },
+        "status": {
+          "enum": [
+            "unmapped",
+            "mapped",
+            "reviewed"
+          ]
+        },
+        "domain": {
+          "type": "string"
+        },
+        "expectation": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "Skill": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "level",
+        "subject",
+        "title",
+        "official"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/skillId"
+        },
+        "level": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "subject": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 3
+        },
+        "prereq": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/skillId"
+          }
+        },
+        "official": {
+          "$ref": "#/$defs/Official"
+        },
+        "legacy": {
+          "type": "object"
+        }
+      }
+    },
+    "LessonBlock": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "text",
+            "html",
+            "definition",
+            "example",
+            "schema",
+            "memo",
+            "experiment",
+            "figure",
+            "h",
+            "p",
+            "list",
+            "steps",
+            "def",
+            "key",
+            "warn",
+            "tip",
+            "form",
+            "ex",
+            "table",
+            "quote",
+            "fig"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object"
+        }
+      }
+    },
+    "Lesson": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "skill",
+        "title",
+        "blocks"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "skill": {
+          "$ref": "#/$defs/skillId"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 3
+        },
+        "minutes": {
+          "type": "number",
+          "minimum": 0
+        },
+        "summary": {
+          "type": "string"
+        },
+        "blocks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/LessonBlock"
+          }
+        },
+        "legacy": {
+          "type": "object"
+        }
+      }
+    },
+    "activityTypeName": {
+      "enum": [
+        "choice",
+        "typed",
+        "fill",
+        "order",
+        "match",
+        "dictation",
+        "open",
+        "trace",
+        "say",
+        "numline",
+        "clock",
+        "pay",
+        "arrows"
+      ]
+    },
+    "ActivityBase": {
+      "type": "object",
+      "required": [
+        "id",
+        "skill",
+        "type",
+        "prompt"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "skill": {
+          "$ref": "#/$defs/skillId"
+        },
+        "type": {
+          "$ref": "#/$defs/activityTypeName"
+        },
+        "difficulty": {
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        },
+        "minutes": {
+          "type": "number",
+          "minimum": 0
+        },
+        "title": {
+          "type": "string"
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "solution": {
+          "type": "string"
+        },
+        "trap": {
+          "type": "string"
+        },
+        "hint": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "legacy": {
+          "type": "object"
+        }
+      }
+    },
+    "Activity": {
+      "discriminator": "type",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/Choice"
+        },
+        {
+          "$ref": "#/$defs/Typed"
+        },
+        {
+          "$ref": "#/$defs/Fill"
+        },
+        {
+          "$ref": "#/$defs/Order"
+        },
+        {
+          "$ref": "#/$defs/Match"
+        },
+        {
+          "$ref": "#/$defs/Dictation"
+        },
+        {
+          "$ref": "#/$defs/Open"
+        },
+        {
+          "$ref": "#/$defs/Extension"
+        }
+      ]
+    },
+    "Choice": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/ActivityBase"
+        },
+        {
+          "type": "object",
+          "required": [
+            "options",
+            "answer"
+          ],
+          "properties": {
+            "type": {
+              "const": "choice"
+            },
+            "options": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "string"
+              }
+            },
+            "answer": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      ]
+    },
+    "Typed": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/ActivityBase"
+        },
+        {
+          "type": "object",
+          "required": [
+            "answer"
+          ],
+          "properties": {
+            "type": {
+              "const": "typed"
+            },
+            "answer": {
+              "type": "string",
+              "minLength": 1
+            },
+            "accept": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "kind": {
+              "enum": [
+                "text",
+                "number"
+              ]
+            },
+            "tolerance": {
+              "type": "number",
+              "minimum": 0
+            },
+            "accents": {
+              "enum": [
+                "strict",
+                "loose"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "Fill": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/ActivityBase"
+        },
+        {
+          "type": "object",
+          "required": [
+            "blanks"
+          ],
+          "properties": {
+            "type": {
+              "const": "fill"
+            },
+            "blanks": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "accept"
+                ],
+                "properties": {
+                  "accept": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Order": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/ActivityBase"
+        },
+        {
+          "type": "object",
+          "required": [
+            "items"
+          ],
+          "properties": {
+            "type": {
+              "const": "order"
+            },
+            "items": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Match": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/ActivityBase"
+        },
+        {
+          "type": "object",
+          "required": [
+            "pairs"
+          ],
+          "properties": {
+            "type": {
+              "const": "match"
+            },
+            "pairs": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "left",
+                  "right"
+                ],
+                "properties": {
+                  "left": {
+                    "type": "string"
+                  },
+                  "right": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Dictation": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/ActivityBase"
+        },
+        {
+          "type": "object",
+          "required": [
+            "text"
+          ],
+          "properties": {
+            "type": {
+              "const": "dictation"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 5
+            },
+            "segments": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            },
+            "rates": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Open": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/ActivityBase"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "open"
+            },
+            "criteria": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Extension": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/ActivityBase"
+        },
+        {
+          "type": "object",
+          "required": [
+            "params"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "trace",
+                "say",
+                "numline",
+                "clock",
+                "pay",
+                "arrows"
+              ]
+            },
+            "params": {
+              "type": "object"
+            }
+          }
+        }
+      ]
+    },
+    "ProgrammeBlock": {
+      "type": "object",
+      "required": [
+        "id",
+        "subject",
+        "level",
+        "title"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 3
+        },
+        "subject": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        },
+        "subjectName": {
+          "type": "string"
+        },
+        "level": {
+          "type": "string"
+        },
+        "levelName": {
+          "type": "string"
+        },
+        "part": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 3
+        },
+        "exigences": {
+          "type": "string"
+        },
+        "illustration": {
+          "type": "string"
+        },
+        "approfondir": {
+          "type": "string"
+        },
+        "competences": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "contenus": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "exercices": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "q",
+              "a"
+            ],
+            "properties": {
+              "q": {
+                "type": "string"
+              },
+              "a": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "examen": {
+          "type": "object"
+        },
+        "evaluation": {
+          "type": "object"
+        }
+      }
+    },
+    "Programme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "blocks",
+        "parts"
+      ],
+      "properties": {
+        "blocks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/ProgrammeBlock"
+          }
+        },
+        "parts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "title"
+            ]
+          }
+        }
+      }
+    },
+    "Course": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "block",
+        "note",
+        "sources"
+      ],
+      "properties": {
+        "block": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "Resources": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "general",
+        "intro"
+      ],
+      "properties": {
+        "general": {
+          "type": "object"
+        },
+        "intro": {
+          "type": "string"
+        }
+      }
+    },
+    "PlanTask": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "subject",
+        "skill",
+        "activities"
+      ],
+      "properties": {
+        "subject": {
+          "type": "string"
+        },
+        "skill": {
+          "$ref": "#/$defs/skillId"
+        },
+        "topic": {
+          "type": "string"
+        },
+        "lesson": {
+          "$ref": "#/$defs/id"
+        },
+        "activities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "quiz": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "dictation": {
+          "$ref": "#/$defs/id"
+        }
+      }
+    },
+    "Plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "level",
+        "title",
+        "days"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "level": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "days": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "day",
+              "kind",
+              "tasks"
+            ],
+            "properties": {
+              "day": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "code": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "lesson",
+                  "diagnostic",
+                  "revision",
+                  "weekend",
+                  "evaluation"
+                ]
+              },
+              "theme": {
+                "type": "string"
+              },
+              "weekend": {
+                "type": "boolean"
+              },
+              "tasks": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/PlanTask"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "SkillState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score",
+        "attempts",
+        "correct",
+        "box",
+        "due"
+      ],
+      "properties": {
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "attempts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "correct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "box": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "due": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "last": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "reviewDays": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/isoDate"
+          }
+        },
+        "items": {
+          "type": "object"
+        }
+      }
+    },
+    "LearnerRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "v",
+        "id",
+        "name",
+        "level",
+        "skills",
+        "points",
+        "time",
+        "updatedAt",
+        "rev"
+      ],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "id": {
+          "type": "string",
+          "minLength": 3
+        },
+        "name": {
+          "type": "string"
+        },
+        "level": {
+          "type": "string"
+        },
+        "skills": {
+          "type": "object"
+        },
+        "points": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "badges": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "time": {
+          "type": "object"
+        },
+        "journal": {
+          "type": "object"
+        },
+        "updatedAt": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rev": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "Curriculum": {
+      "type": "object",
+      "required": [
+        "meta",
+        "offlineFiches",
+        "regions",
+        "subjects",
+        "activityTemplates",
+        "worlds"
+      ],
+      "properties": {
+        "meta": {
+          "type": "object"
+        },
+        "offlineFiches": {
+          "type": "object"
+        },
+        "regions": {
+          "type": "array",
+          "minItems": 1
+        },
+        "subjects": {
+          "type": "object"
+        },
+        "rubric": {
+          "type": "object"
+        },
+        "activityTemplates": {
+          "type": "object"
+        },
+        "worlds": {
+          "type": "array",
+          "minItems": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3516 @@
+[
+ {
+  "id": "cm2.dict-d01",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "Un petit pêcheur",
+  "prompt": "Dictée du jour 1",
+  "text": "Il était une fois un petit pêcheur qui vivait près de la mer. Chaque matin, il partait dans son bateau bleu. Un jour, il découvrit une bouteille mystérieuse au fond de son filet. Elle contenait un message écrit par une sirène.",
+  "segments": [
+   "Il était une fois un petit pêcheur qui vivait près de la mer.",
+   "Chaque matin, il partait dans son bateau bleu.",
+   "Un jour, il découvrit une bouteille mystérieuse au fond de son filet.",
+   "Elle contenait un message écrit par une sirène."
+  ],
+  "legacy": {
+   "day": 1
+  }
+ },
+ {
+  "id": "cm2.dict-d02",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "Demain, l'aventure",
+  "prompt": "Dictée du jour 2",
+  "text": "Demain, nous partirons à l'aventure. Tu prendras ta lampe et tu seras prêt. Ils iront jusqu'à la forêt et ils verront des animaux étranges. Ne perds pas ta carte et finis ton sac avant ce soir !",
+  "segments": [
+   "Demain, nous partirons à l'aventure.",
+   "Tu prendras ta lampe et tu seras prêt.",
+   "Ils iront jusqu'à la forêt et ils verront des animaux étranges.",
+   "Ne perds pas ta carte et finis ton sac avant ce soir !"
+  ],
+  "legacy": {
+   "day": 2
+  }
+ },
+ {
+  "id": "cm2.dict-d03",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "Une nuit sombre",
+  "prompt": "Dictée du jour 3",
+  "text": "Il faisait nuit et le vent soufflait fort. Soudain, une ombre apparut devant la maison. Les enfants prirent leurs lampes et ils avancèrent doucement. Le chien aboya, puis tout redevint calme.",
+  "segments": [
+   "Il faisait nuit et le vent soufflait fort.",
+   "Soudain, une ombre apparut devant la maison.",
+   "Les enfants prirent leurs lampes et ils avancèrent doucement.",
+   "Le chien aboya, puis tout redevint calme."
+  ],
+  "legacy": {
+   "day": 3
+  }
+ },
+ {
+  "id": "cm2.dict-d04",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "Le voyage en train",
+  "prompt": "Dictée du jour 4",
+  "text": "Hier, les filles sont arrivées à la gare. Elles avaient préparé leurs valises la veille. Mon frère est monté dans le train, puis il s'est assis. Nous avons attendu longtemps avant de partir.",
+  "segments": [
+   "Hier, les filles sont arrivées à la gare.",
+   "Elles avaient préparé leurs valises la veille.",
+   "Mon frère est monté dans le train, puis il s'est assis.",
+   "Nous avons attendu longtemps avant de partir."
+  ],
+  "legacy": {
+   "day": 4
+  }
+ },
+ {
+  "id": "cm2.dict-d05",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "La nuit tombe",
+  "prompt": "Dictée du jour 5",
+  "text": "Quand la nuit tombe, les animaux sortent de leur terrier. Le renard court, mais le lapin se cache sous un buisson. Où vas-tu si tard ? demanda la petite chouette.",
+  "segments": [
+   "Quand la nuit tombe, les animaux sortent de leur terrier.",
+   "Le renard court, mais le lapin se cache sous un buisson.",
+   "Où vas-tu si tard ? demanda la petite chouette."
+  ],
+  "legacy": {
+   "day": 5
+  }
+ },
+ {
+  "id": "cm2.dict-d06",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "Chez Lerato",
+  "prompt": "Dictée du jour 6",
+  "text": "Chaque matin, Lerato mène ses chèvres dans la vallée. Le hibou offre une lanterne à la fillette. Le géant est triste, car il n'a pas d'amis.",
+  "segments": [
+   "Chaque matin, Lerato mène ses chèvres dans la vallée.",
+   "Le hibou offre une lanterne à la fillette.",
+   "Le géant est triste, car il n'a pas d'amis."
+  ],
+  "legacy": {
+   "day": 6
+  }
+ },
+ {
+  "id": "cm2.dict-d07",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "Dictée d'évaluation 1",
+  "prompt": "Dictée du jour 7",
+  "text": "Il était une fois une petite fille courageuse qui vivait dans un village de montagne. Chaque matin, elle gardait ses chèvres blanches. Un jour, un nuage noir couvrit la vallée et les animaux disparurent. Elle prit sa lanterne et partit à leur recherche.",
+  "segments": [
+   "Il était une fois une petite fille courageuse qui vivait dans un village de montagne.",
+   "Chaque matin, elle gardait ses chèvres blanches.",
+   "Un jour, un nuage noir couvrit la vallée et les animaux disparurent.",
+   "Elle prit sa lanterne et partit à leur recherche."
+  ],
+  "legacy": {
+   "day": 7
+  }
+ },
+ {
+  "id": "cm2.dict-d08",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "Les animaux du pré",
+  "prompt": "Dictée du jour 8",
+  "text": "Les petites chèvres blanches courent dans le pré. Mes deux chevaux gris boivent à la rivière. Les enfants de la voisine jouent près des animaux curieux.",
+  "segments": [
+   "Les petites chèvres blanches courent dans le pré.",
+   "Mes deux chevaux gris boivent à la rivière.",
+   "Les enfants de la voisine jouent près des animaux curieux."
+  ],
+  "legacy": {
+   "day": 8
+  }
+ },
+ {
+  "id": "cm2.dict-d09",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "Au jardin",
+  "prompt": "Dictée du jour 9",
+  "text": "Léa a un chien qui joue à la balle. Ses amis sont là et ils ont apporté des gâteaux. Où sont-ils ? Ils sont dans la cour ou dans le jardin. C'est la chèvre de Lerato, elle s'est levée tôt.",
+  "segments": [
+   "Léa a un chien qui joue à la balle.",
+   "Ses amis sont là et ils ont apporté des gâteaux.",
+   "Où sont-ils ? Ils sont dans la cour ou dans le jardin.",
+   "C'est la chèvre de Lerato, elle s'est levée tôt."
+  ],
+  "legacy": {
+   "day": 9
+  }
+ },
+ {
+  "id": "cm2.dict-d10",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "Le trésor",
+  "prompt": "Dictée du jour 10",
+  "text": "Le courageux explorateur découvrit un trésor immense sous un grand arbre. Il eut très peur, mais il ne recula pas. Il redescendit ensuite vers la plage avec sa boussole.",
+  "segments": [
+   "Le courageux explorateur découvrit un trésor immense sous un grand arbre.",
+   "Il eut très peur, mais il ne recula pas.",
+   "Il redescendit ensuite vers la plage avec sa boussole."
+  ],
+  "legacy": {
+   "day": 10
+  }
+ },
+ {
+  "id": "cm2.dict-d11",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "La clé rouillée",
+  "prompt": "Dictée du jour 11",
+  "text": "Tom trouva une clé rouillée au fond du jardin. Il la nettoya, puis il courut vers le vieux hangar. La porte grinça, mais elle s'ouvrit. Tom retint son souffle : un vélo rouge brillait sous la poussière.",
+  "segments": [
+   "Tom trouva une clé rouillée au fond du jardin.",
+   "Il la nettoya, puis il courut vers le vieux hangar.",
+   "La porte grinça, mais elle s'ouvrit.",
+   "Tom retint son souffle : un vélo rouge brillait sous la poussière."
+  ],
+  "legacy": {
+   "day": 11
+  }
+ },
+ {
+  "id": "cm2.dict-d12",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "L'île",
+  "prompt": "Dictée du jour 12",
+  "text": "Il faisait nuit quand les explorateurs arrivèrent sur l'île. — Regardez, cria Nina, une lumière brille là-bas ! Ils avancèrent lentement entre les arbres, car la forêt était sombre.",
+  "segments": [
+   "Il faisait nuit quand les explorateurs arrivèrent sur l'île.",
+   "— Regardez, cria Nina, une lumière brille là-bas !",
+   "Ils avancèrent lentement entre les arbres, car la forêt était sombre."
+  ],
+  "legacy": {
+   "day": 12
+  }
+ },
+ {
+  "id": "cm2.dict-d13",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "Si j'avais une carte",
+  "prompt": "Dictée du jour 13",
+  "text": "Si j'avais une carte au trésor, je partirais en voyage. Nous voudrions explorer une île lointaine. Mes amis viendraient avec moi et nous serions heureux.",
+  "segments": [
+   "Si j'avais une carte au trésor, je partirais en voyage.",
+   "Nous voudrions explorer une île lointaine.",
+   "Mes amis viendraient avec moi et nous serions heureux."
+  ],
+  "legacy": {
+   "day": 13
+  }
+ },
+ {
+  "id": "cm2.dict-d14",
+  "skill": "cm2.fr.dictee",
+  "type": "dictation",
+  "title": "Dictée d'évaluation finale",
+  "prompt": "Dictée du jour 14",
+  "text": "Hier, les explorateurs sont arrivés au sommet de la montagne. Ils avaient marché pendant des heures, mais ils n'avaient pas peur. Soudain, un grand oiseau passa au-dessus d'eux et poussa un cri. Les enfants regardèrent la vallée : elle était magnifique !",
+  "segments": [
+   "Hier, les explorateurs sont arrivés au sommet de la montagne.",
+   "Ils avaient marché pendant des heures, mais ils n'avaient pas peur.",
+   "Soudain, un grand oiseau passa au-dessus d'eux et poussa un cri.",
+   "Les enfants regardèrent la vallée : elle était magnifique !"
+  ],
+  "legacy": {
+   "day": 14
+  }
+ },
+ {
+  "id": "cm2.d01-ma-x1",
+  "skill": "cm2.ma.grands-nombres",
+  "type": "open",
+  "title": "Écrire en chiffres",
+  "prompt": "Écris en chiffres : a) trois cent quarante-deux millions cinq cent six mille quatre-vingt-un ; b) deux milliards quarante mille ; c) sept cent mille trois.",
+  "solution": "a) 342 506 081. b) 2 000 040 000. c) 700 003.",
+  "hint": "Place chaque classe : milliards, millions, milliers, unités. Mets des zéros là où il n'y a rien.",
+  "legacy": {
+   "day": 1,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d01-ma-x2",
+  "skill": "cm2.ma.grands-nombres",
+  "type": "open",
+  "title": "Écrire en lettres",
+  "prompt": "Écris en lettres : a) 5 070 200 ; b) 80 000 000 ; c) 1 000 000 000.",
+  "solution": "a) cinq millions soixante-dix mille deux cents. b) quatre-vingts millions. c) un milliard.",
+  "legacy": {
+   "day": 1,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d01-ma-x3",
+  "skill": "cm2.ma.grands-nombres",
+  "type": "open",
+  "title": "Chiffres et valeurs",
+  "prompt": "Dans 74 861 235, donne : a) le chiffre des centaines de mille ; b) le nombre de milliers ; c) la valeur du chiffre 6.",
+  "solution": "a) 8. b) 74 861 milliers. c) 6 est le chiffre des dizaines de mille : sa valeur est 60 000.",
+  "legacy": {
+   "day": 1,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d01-ma-q1",
+  "skill": "cm2.ma.grands-nombres",
+  "legacy": {
+   "day": 1,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Combien y a-t-il de zéros dans un milliard ?",
+  "options": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": 3,
+  "solution": "1 milliard = 1 000 000 000 : neuf zéros."
+ },
+ {
+  "id": "cm2.d01-ma-q2",
+  "skill": "cm2.ma.grands-nombres",
+  "legacy": {
+   "day": 1,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Dans 3 482 915 706, quel est le chiffre des millions ?",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "solution": "Les millions sont 482 : le chiffre des millions est le dernier de la classe, 2."
+ },
+ {
+  "id": "cm2.d01-ma-q3",
+  "skill": "cm2.ma.grands-nombres",
+  "legacy": {
+   "day": 1,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Écris en chiffres : 6 × 1 000 000 + 3 × 10 000 + 5 × 100.",
+  "answer": "6030500",
+  "accept": [
+   "6030500"
+  ],
+  "solution": "6 000 000 + 30 000 + 500 = 6 030 500."
+ },
+ {
+  "id": "cm2.d01-fr-x1",
+  "skill": "cm2.fr.conte-et-recit",
+  "type": "open",
+  "title": "Lire un conte",
+  "prompt": "<i>Il était une fois, dans un village près du Drakensberg, une petite fille nommée Lerato qui gardait un troupeau de chèvres. Un matin, un énorme nuage noir engloutit la vallée et les chèvres disparurent. Lerato partit à leur recherche. Elle traversa une forêt où un vieux hibou lui offrit une lanterne magique, puis franchit une rivière grâce à un crocodile qu'elle avait soigné la veille. Au sommet de la montagne, elle trouva le géant qui avait volé les chèvres et le fit rire avec une chanson. Il les lui rendit. Depuis ce jour, Lerato et ses chèvres vécurent heureux et le géant devint leur ami.</i><br>Réponds : a) Quelle est la situation initiale ? b) Quel est l'élément perturbateur ? c) Qui sont les adjuvants ? d) Qui est l'opposant ? e) Comment le problème est-il résolu ?",
+  "solution": "a) Lerato garde ses chèvres près du Drakensberg. b) Le nuage noir qui engloutit la vallée : les chèvres disparaissent. c) Le hibou (lanterne magique) et le crocodile. d) Le géant. e) Lerato fait rire le géant avec une chanson et il rend les chèvres.",
+  "legacy": {
+   "day": 1,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d01-fr-x2",
+  "skill": "cm2.fr.conte-et-recit",
+  "type": "open",
+  "title": "Remettre dans l'ordre",
+  "prompt": "Remets dans l'ordre du schéma narratif : A) Le héros retrouve son village et tout est calme. B) Un matin, le village est plongé dans l'obscurité. C) Il était une fois un village paisible. D) Le héros affronte un monstre et le vainc. E) Le héros traverse une forêt dangereuse.",
+  "solution": "C (situation initiale) → B (élément perturbateur) → E puis D (péripéties) → A (situation finale). Le dénouement est la victoire sur le monstre (D).",
+  "legacy": {
+   "day": 1,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d01-fr-x3",
+  "skill": "cm2.fr.conte-et-recit",
+  "type": "open",
+  "title": "Écrire une situation initiale",
+  "prompt": "Écris une situation initiale de conte en 4 phrases. Commence par « Il était une fois » et présente le héros, le lieu et le moment.",
+  "solution": "Critères : la formule d'ouverture ; un personnage décrit en une phrase ; un lieu précis ; des verbes à l'imparfait. Exemple : « Il était une fois un jeune pêcheur nommé Sipho qui vivait près de l'océan Indien. Chaque matin, il partait en mer dans son petit bateau bleu. Il aimait chanter pendant que les vagues le berçaient. Tout le village le connaissait pour sa bonne humeur. »",
+  "legacy": {
+   "day": 1,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d01-fr-q1",
+  "skill": "cm2.fr.conte-et-recit",
+  "legacy": {
+   "day": 1,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "L'élément perturbateur est…",
+  "options": [
+   "la fin de l'histoire",
+   "un événement qui change la situation de départ",
+   "la présentation du héros",
+   "la morale"
+  ],
+  "answer": 1,
+  "solution": "C'est le moment où l'histoire démarre vraiment."
+ },
+ {
+  "id": "cm2.d01-fr-q2",
+  "skill": "cm2.fr.conte-et-recit",
+  "legacy": {
+   "day": 1,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Quelle formule commence souvent un conte ?",
+  "options": [
+   "Il était une fois",
+   "Une semaine plus tard",
+   "À mon avis",
+   "En conclusion"
+  ],
+  "answer": 0,
+  "solution": "C'est la formule d'ouverture traditionnelle."
+ },
+ {
+  "id": "cm2.d01-fr-q3",
+  "skill": "cm2.fr.conte-et-recit",
+  "legacy": {
+   "day": 1,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Un personnage qui aide le héros est…",
+  "options": [
+   "un opposant",
+   "un adjuvant",
+   "un narrateur",
+   "un auteur"
+  ],
+  "answer": 1,
+  "solution": "Un adjuvant aide ; un opposant gêne le héros."
+ },
+ {
+  "id": "cm2.d02-ma-x1",
+  "skill": "cm2.ma.comparer-et-arrondir",
+  "type": "open",
+  "title": "Comparer",
+  "prompt": "Compare avec &lt;, &gt; ou = : a) 45 908 ○ 45 980 ; b) 1 000 000 ○ 999 999 ; c) 3 millions ○ 3 000 000.",
+  "solution": "a) 45 908 &lt; 45 980. b) 1 000 000 &gt; 999 999. c) 3 millions = 3 000 000.",
+  "legacy": {
+   "day": 2,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d02-ma-x2",
+  "skill": "cm2.ma.comparer-et-arrondir",
+  "type": "open",
+  "title": "Ranger",
+  "prompt": "Range dans l'ordre décroissant : 120 450 ; 102 540 ; 124 050 ; 120 054.",
+  "solution": "124 050 &gt; 120 450 &gt; 120 054 &gt; 102 540.",
+  "legacy": {
+   "day": 2,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d02-ma-x3",
+  "skill": "cm2.ma.comparer-et-arrondir",
+  "type": "open",
+  "title": "Encadrer et arrondir",
+  "prompt": "Pour 38 746 : encadre-le à la centaine, puis au millier ; arrondis-le à la dizaine de mille.",
+  "solution": "38 700 &lt; 38 746 &lt; 38 800. 38 000 &lt; 38 746 &lt; 39 000. À la dizaine de mille : 40 000 (chiffre suivant 8).",
+  "legacy": {
+   "day": 2,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d02-ma-q1",
+  "skill": "cm2.ma.comparer-et-arrondir",
+  "legacy": {
+   "day": 2,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Quel est le plus grand nombre ?",
+  "options": [
+   "99 999",
+   "100 000",
+   "98 765",
+   "99 099"
+  ],
+  "answer": 1,
+  "solution": "100 000 a 6 chiffres, les autres en ont 5."
+ },
+ {
+  "id": "cm2.d02-ma-q2",
+  "skill": "cm2.ma.comparer-et-arrondir",
+  "legacy": {
+   "day": 2,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Arrondis 6 849 au millier le plus proche.",
+  "answer": "7000",
+  "accept": [
+   "7000"
+  ],
+  "solution": "Chiffre suivant : 8, donc 7 000."
+ },
+ {
+  "id": "cm2.d02-ma-q3",
+  "skill": "cm2.ma.comparer-et-arrondir",
+  "legacy": {
+   "day": 2,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Arrondi de 45 250 à la centaine :",
+  "options": [
+   "45 200",
+   "45 300",
+   "45 250",
+   "46 000"
+  ],
+  "answer": 1,
+  "solution": "Le chiffre suivant est 5 : on prend la valeur supérieure."
+ },
+ {
+  "id": "cm2.d02-fr-x1",
+  "skill": "cm2.fr.present-futur-imperatif",
+  "type": "open",
+  "title": "Présent",
+  "prompt": "Conjugue au présent : a) nous (jouer) ; b) ils (finir) ; c) vous (prendre) ; d) tu (aller) ; e) vous (faire).",
+  "solution": "a) nous jouons. b) ils finissent. c) vous prenez. d) tu vas. e) vous faites.",
+  "legacy": {
+   "day": 2,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d02-fr-x2",
+  "skill": "cm2.fr.present-futur-imperatif",
+  "type": "open",
+  "title": "Futur",
+  "prompt": "Conjugue au futur : a) je (être) ; b) nous (avoir) ; c) ils (aller) ; d) tu (voir) ; e) elle (manger).",
+  "solution": "a) je serai. b) nous aurons. c) ils iront. d) tu verras. e) elle mangera.",
+  "legacy": {
+   "day": 2,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d02-fr-x3",
+  "skill": "cm2.fr.present-futur-imperatif",
+  "type": "open",
+  "title": "Impératif",
+  "prompt": "Transforme en ordre : a) Tu ouvres la porte. b) Nous partons. c) Vous finissez vos devoirs. d) Tu es sage.",
+  "solution": "a) Ouvre la porte. b) Partons. c) Finissez vos devoirs. d) Sois sage.",
+  "legacy": {
+   "day": 2,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d02-fr-q1",
+  "skill": "cm2.fr.present-futur-imperatif",
+  "legacy": {
+   "day": 2,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "À quel groupe appartient le verbe « finir » ?",
+  "options": [
+   "1er",
+   "2e",
+   "3e",
+   "Aucun"
+  ],
+  "answer": 1,
+  "solution": "Il se termine par -ir et fait « nous finissons »."
+ },
+ {
+  "id": "cm2.d02-fr-q2",
+  "skill": "cm2.fr.present-futur-imperatif",
+  "legacy": {
+   "day": 2,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Futur de « avoir » à la première personne du singulier :",
+  "options": [
+   "j'avais",
+   "j'aurai",
+   "j'ai",
+   "j'aurais"
+  ],
+  "answer": 1,
+  "solution": "avoir → j'aurai."
+ },
+ {
+  "id": "cm2.d02-fr-q3",
+  "skill": "cm2.fr.present-futur-imperatif",
+  "legacy": {
+   "day": 2,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Impératif présent de « chanter » à la deuxième personne du singulier :",
+  "options": [
+   "chantes",
+   "chante",
+   "chantez",
+   "chanté"
+  ],
+  "answer": 1,
+  "solution": "Les verbes en -er perdent le s à l'impératif : Chante !"
+ },
+ {
+  "id": "cm2.d03-ma-x1",
+  "skill": "cm2.ma.addition-soustraction",
+  "type": "open",
+  "title": "Poser et calculer",
+  "prompt": "Pose et calcule : a) 245 678 + 98 765 ; b) 508 090 − 245 678 ; c) 1 000 000 − 354 287.",
+  "solution": "a) 344 443. b) 262 412. c) 645 713.",
+  "legacy": {
+   "day": 3,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d03-ma-x2",
+  "skill": "cm2.ma.addition-soustraction",
+  "type": "open",
+  "title": "Estimer puis calculer",
+  "prompt": "Estime le résultat de 4 987 + 3 012 avec des nombres ronds, puis calcule-le.",
+  "solution": "4 987 ≈ 5 000 et 3 012 ≈ 3 000, donc environ 8 000. Résultat exact : 7 999.",
+  "legacy": {
+   "day": 3,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d03-ma-x3",
+  "skill": "cm2.ma.addition-soustraction",
+  "type": "open",
+  "title": "Problème du stade",
+  "prompt": "Un stade a 62 450 places. Samedi, 48 785 personnes assistent au match. Combien de places restent libres ? Écris une phrase de réponse.",
+  "solution": "62 450 − 48 785 = 13 665. Il reste 13 665 places libres.",
+  "legacy": {
+   "day": 3,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d03-ma-q1",
+  "skill": "cm2.ma.addition-soustraction",
+  "legacy": {
+   "day": 3,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 3 456 + 2 789.",
+  "answer": "6245",
+  "accept": [
+   "6245"
+  ],
+  "solution": "3 456 + 2 789 = 6 245."
+ },
+ {
+  "id": "cm2.d03-ma-q2",
+  "skill": "cm2.ma.addition-soustraction",
+  "legacy": {
+   "day": 3,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 10 000 − 4 321.",
+  "answer": "5679",
+  "accept": [
+   "5679"
+  ],
+  "solution": "10 000 − 4 321 = 5 679."
+ },
+ {
+  "id": "cm2.d03-ma-q3",
+  "skill": "cm2.ma.addition-soustraction",
+  "legacy": {
+   "day": 3,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Pour vérifier a − b = c, on peut calculer…",
+  "options": [
+   "c + b et retrouver a",
+   "a + b",
+   "c − a",
+   "b − c"
+  ],
+  "answer": 0,
+  "solution": "L'addition est l'opération inverse de la soustraction."
+ },
+ {
+  "id": "cm2.d03-fr-x1",
+  "skill": "cm2.fr.imparfait-passe-simple",
+  "type": "open",
+  "title": "Imparfait",
+  "prompt": "Conjugue à l'imparfait : a) nous (manger) ; b) ils (avoir) ; c) je (finir) ; d) vous (voir) ; e) il (être).",
+  "solution": "a) nous mangions. b) ils avaient. c) je finissais. d) vous voyiez. e) il était.",
+  "legacy": {
+   "day": 3,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d03-fr-x2",
+  "skill": "cm2.fr.imparfait-passe-simple",
+  "type": "open",
+  "title": "Passé simple",
+  "prompt": "Conjugue au passé simple : a) il (ouvrir) ; b) ils (prendre) ; c) elle (aller) ; d) ils (être) ; e) il (venir) ; f) elles (dire).",
+  "solution": "a) il ouvrit. b) ils prirent. c) elle alla. d) ils furent. e) il vint. f) elles dirent.",
+  "legacy": {
+   "day": 3,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d03-fr-x3",
+  "skill": "cm2.fr.imparfait-passe-simple",
+  "type": "open",
+  "title": "Un récit complet",
+  "prompt": "Complète avec l'imparfait ou le passé simple : « Il (faire) nuit et le vent (souffler). Soudain, une ombre (apparaître) et le chien (aboyer). »",
+  "solution": "Il faisait nuit et le vent soufflait. Soudain, une ombre apparut et le chien aboya.",
+  "legacy": {
+   "day": 3,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d03-fr-q1",
+  "skill": "cm2.fr.imparfait-passe-simple",
+  "legacy": {
+   "day": 3,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Le passé simple sert surtout à raconter…",
+  "options": [
+   "le décor",
+   "les actions principales",
+   "les habitudes",
+   "le futur"
+  ],
+  "answer": 1,
+  "solution": "Il fait avancer l'histoire."
+ },
+ {
+  "id": "cm2.d03-fr-q2",
+  "skill": "cm2.fr.imparfait-passe-simple",
+  "legacy": {
+   "day": 3,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "« Il (prendre) la clé et (ouvrir) la porte. » Au passé simple :",
+  "options": [
+   "prenait / ouvrait",
+   "prit / ouvrit",
+   "a pris / a ouvert",
+   "prendra / ouvrira"
+  ],
+  "answer": 1,
+  "solution": "prit / ouvrit."
+ },
+ {
+  "id": "cm2.d03-fr-q3",
+  "skill": "cm2.fr.imparfait-passe-simple",
+  "legacy": {
+   "day": 3,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Imparfait de « être » à la première personne du pluriel :",
+  "options": [
+   "nous sommes",
+   "nous étions",
+   "nous serons",
+   "nous fûmes"
+  ],
+  "answer": 1,
+  "solution": "nous étions."
+ },
+ {
+  "id": "cm2.d04-ma-x1",
+  "skill": "cm2.ma.multiplication",
+  "type": "open",
+  "title": "Calcul en ligne",
+  "prompt": "Calcule : a) 45 × 100 ; b) 72 × 1 000 ; c) 340 × 20 ; d) 25 × 36.",
+  "solution": "a) 4 500. b) 72 000. c) 6 800. d) 25 × 36 = 25 × 4 × 9 = 100 × 9 = 900.",
+  "legacy": {
+   "day": 4,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d04-ma-x2",
+  "skill": "cm2.ma.multiplication",
+  "type": "open",
+  "title": "Multiplications posées",
+  "prompt": "Pose et calcule : a) 347 × 8 ; b) 523 × 47 ; c) 1 204 × 305.",
+  "solution": "a) 2 776. b) 523 × 7 = 3 661 ; 523 × 40 = 20 920 ; total 24 581. c) 1 204 × 5 = 6 020 ; 1 204 × 300 = 361 200 ; total 367 220.",
+  "legacy": {
+   "day": 4,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d04-ma-x3",
+  "skill": "cm2.ma.multiplication",
+  "type": "open",
+  "title": "Le cinéma",
+  "prompt": "Un cinéma a 28 rangées de 36 fauteuils. Combien de fauteuils y a-t-il ? Écris une phrase de réponse.",
+  "solution": "28 × 36 = 1 008. Le cinéma a 1 008 fauteuils.",
+  "legacy": {
+   "day": 4,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d04-ma-q1",
+  "skill": "cm2.ma.multiplication",
+  "legacy": {
+   "day": 4,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 23 × 40.",
+  "answer": "920",
+  "accept": [
+   "920"
+  ],
+  "solution": "23 × 4 = 92, puis × 10 : 920."
+ },
+ {
+  "id": "cm2.d04-ma-q2",
+  "skill": "cm2.ma.multiplication",
+  "legacy": {
+   "day": 4,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 6 × 7 × 5.",
+  "answer": "210",
+  "accept": [
+   "210"
+  ],
+  "solution": "6 × 7 = 42 ; 42 × 5 = 210."
+ },
+ {
+  "id": "cm2.d04-ma-q3",
+  "skill": "cm2.ma.multiplication",
+  "legacy": {
+   "day": 4,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Un ordre de grandeur de 497 × 52 est…",
+  "options": [
+   "250",
+   "2 500",
+   "25 000",
+   "250 000"
+  ],
+  "answer": 2,
+  "solution": "497 ≈ 500 et 52 ≈ 50 : 500 × 50 = 25 000."
+ },
+ {
+  "id": "cm2.d04-fr-x1",
+  "skill": "cm2.fr.passe-compose-et-accord",
+  "type": "open",
+  "title": "Passé composé",
+  "prompt": "Mets au passé composé : a) nous (finir) ; b) elle (partir) ; c) ils (tomber) ; d) tu (prendre).",
+  "solution": "a) nous avons fini. b) elle est partie. c) ils sont tombés. d) tu as pris.",
+  "legacy": {
+   "day": 4,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d04-fr-x2",
+  "skill": "cm2.fr.passe-compose-et-accord",
+  "type": "open",
+  "title": "Accorder le participe",
+  "prompt": "Écris le participe passé correctement : a) Les filles sont (arriver). b) Mon frère est (monter). c) Elles sont (sortir). d) Nous (des filles) sommes (rentrer).",
+  "solution": "a) arrivées. b) monté. c) sorties. d) rentrées.",
+  "legacy": {
+   "day": 4,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d04-fr-x3",
+  "skill": "cm2.fr.passe-compose-et-accord",
+  "type": "open",
+  "title": "Plus-que-parfait",
+  "prompt": "Complète au plus-que-parfait : a) Quand j'arrivai, le train (partir) déjà. b) Il (finir) ses devoirs avant le dîner. c) Elles (voir) le film.",
+  "solution": "a) était parti. b) avait fini. c) avaient vu.",
+  "legacy": {
+   "day": 4,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d04-fr-q1",
+  "skill": "cm2.fr.passe-compose-et-accord",
+  "legacy": {
+   "day": 4,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Quelle phrase est correcte ?",
+  "options": [
+   "Elles sont arrivé.",
+   "Elles sont arrivées.",
+   "Elles sont arrivés.",
+   "Elles sont arrivée."
+  ],
+  "answer": 1,
+  "solution": "Avec être, le participe s'accorde avec le sujet féminin pluriel."
+ },
+ {
+  "id": "cm2.d04-fr-q2",
+  "skill": "cm2.fr.passe-compose-et-accord",
+  "legacy": {
+   "day": 4,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Le plus-que-parfait se forme avec…",
+  "options": [
+   "l'auxiliaire au présent",
+   "l'auxiliaire à l'imparfait + participe passé",
+   "l'infinitif",
+   "l'auxiliaire au futur"
+  ],
+  "answer": 1,
+  "solution": "Exemple : il avait fini."
+ },
+ {
+  "id": "cm2.d04-fr-q3",
+  "skill": "cm2.fr.passe-compose-et-accord",
+  "legacy": {
+   "day": 4,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Passé composé de « je vais » (garçon) :",
+  "options": [
+   "j'ai allé",
+   "je suis allé",
+   "je suis allée",
+   "j'allai"
+  ],
+  "answer": 1,
+  "solution": "Aller se conjugue avec être."
+ },
+ {
+  "id": "cm2.d05-ma-x1",
+  "skill": "cm2.ma.division-euclidienne",
+  "type": "open",
+  "title": "Divisions euclidiennes",
+  "prompt": "Effectue et écris l'égalité : a) 487 ÷ 6 ; b) 2 345 ÷ 7 ; c) 1 253 ÷ 24.",
+  "solution": "a) 487 = 6 × 81 + 1. b) 2 345 = 7 × 335 + 0. c) 1 253 = 24 × 52 + 5.",
+  "legacy": {
+   "day": 5,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d05-ma-x2",
+  "skill": "cm2.ma.division-euclidienne",
+  "type": "open",
+  "title": "Trouve le nombre",
+  "prompt": "Complète : a) 9 × … + 4 = 85 ; b) 15 × … + 7 = 262.",
+  "solution": "a) 85 − 4 = 81 ; 81 ÷ 9 = 9. b) 262 − 7 = 255 ; 255 ÷ 15 = 17.",
+  "legacy": {
+   "day": 5,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d05-ma-x3",
+  "skill": "cm2.ma.division-euclidienne",
+  "type": "open",
+  "title": "Les bus",
+  "prompt": "Une école organise une sortie pour 350 élèves. Chaque bus a 48 places. Combien de bus faut-il ?",
+  "solution": "350 = 48 × 7 + 14. Sept bus ne suffisent pas : il reste 14 élèves. Il faut 8 bus.",
+  "legacy": {
+   "day": 5,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d05-ma-q1",
+  "skill": "cm2.ma.division-euclidienne",
+  "legacy": {
+   "day": 5,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quel est le quotient de 365 ÷ 7 ?",
+  "answer": "52",
+  "accept": [
+   "52"
+  ],
+  "solution": "7 × 52 = 364."
+ },
+ {
+  "id": "cm2.d05-ma-q2",
+  "skill": "cm2.ma.division-euclidienne",
+  "legacy": {
+   "day": 5,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quel est le reste de 365 ÷ 7 ?",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "solution": "365 − 364 = 1."
+ },
+ {
+  "id": "cm2.d05-ma-q3",
+  "skill": "cm2.ma.division-euclidienne",
+  "legacy": {
+   "day": 5,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Quelle égalité correspond à la division euclidienne de 100 par 8 ?",
+  "options": [
+   "100 = 8 × 12 + 4",
+   "100 = 8 × 13 + 1",
+   "100 = 8 × 10 + 20",
+   "100 = 8 × 11 + 12"
+  ],
+  "answer": 0,
+  "solution": "8 × 12 = 96 et 100 − 96 = 4, reste inférieur à 8."
+ },
+ {
+  "id": "cm2.d05-fr-x1",
+  "skill": "cm2.fr.phrase-et-ponctuation",
+  "type": "open",
+  "title": "Simple ou complexe ?",
+  "prompt": "Indique si la phrase est simple ou complexe : a) Le renard court. b) Le renard court et le lapin se cache. c) Quand la nuit tombe, les animaux sortent. d) Le vent souffle sur la plaine.",
+  "solution": "a) simple. b) complexe (2 verbes, coordonnées par et). c) complexe (tombe, sortent). d) simple.",
+  "legacy": {
+   "day": 5,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d05-fr-x2",
+  "skill": "cm2.fr.phrase-et-ponctuation",
+  "type": "open",
+  "title": "Compter les propositions",
+  "prompt": "Souligne les verbes conjugués et compte les propositions : a) Lerato regarde la montagne qui brille. b) Il pleut, mais nous sortons quand même. c) Elle dit que le géant dort.",
+  "solution": "a) regarde, brille : 2 propositions. b) pleut, sortons : 2. c) dit, dort : 2.",
+  "legacy": {
+   "day": 5,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d05-fr-x3",
+  "skill": "cm2.fr.phrase-et-ponctuation",
+  "type": "open",
+  "title": "Ponctuer",
+  "prompt": "Recopie en ajoutant majuscules et ponctuation : a) où vas tu demain b) quelle belle journée c) il ouvre la porte puis il entre",
+  "solution": "a) Où vas-tu demain ? b) Quelle belle journée ! c) Il ouvre la porte, puis il entre.",
+  "legacy": {
+   "day": 5,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d05-fr-q1",
+  "skill": "cm2.fr.phrase-et-ponctuation",
+  "legacy": {
+   "day": 5,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Combien de propositions dans : « Le chat dort pendant que la souris danse. » ?",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "solution": "Deux verbes conjugués : dort, danse."
+ },
+ {
+  "id": "cm2.d05-fr-q2",
+  "skill": "cm2.fr.phrase-et-ponctuation",
+  "legacy": {
+   "day": 5,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Quelle phrase est interrogative ?",
+  "options": [
+   "Tu viens avec nous.",
+   "Viens avec nous !",
+   "Viens-tu avec nous ?",
+   "Il vient avec nous."
+  ],
+  "answer": 2,
+  "solution": "Elle pose une question et finit par un point d'interrogation."
+ },
+ {
+  "id": "cm2.d05-fr-q3",
+  "skill": "cm2.fr.phrase-et-ponctuation",
+  "legacy": {
+   "day": 5,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Dans « Il court mais il tombe », « mais » relie deux propositions…",
+  "options": [
+   "juxtaposées",
+   "coordonnées",
+   "subordonnées",
+   "simples"
+  ],
+  "answer": 1,
+  "solution": "Mais est une conjonction de coordination."
+ },
+ {
+  "id": "cm2.d06-ma-x1",
+  "skill": "cm2.ma.multiples-et-diviseurs",
+  "type": "open",
+  "title": "Divisibilité",
+  "prompt": "Pour chaque nombre, dis s'il est divisible par 2, 3, 5, 9, 10 : 1 230 ; 4 572 ; 7 905.",
+  "solution": "1 230 : par 2, 3, 5, 10 (somme 6, pas par 9). 4 572 : par 2, 3, 9 (somme 18) ; pas par 5 ni 10. 7 905 : par 3 (somme 21) et par 5 ; pas par 2, 9, 10.",
+  "legacy": {
+   "day": 6,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d06-ma-x2",
+  "skill": "cm2.ma.multiples-et-diviseurs",
+  "type": "open",
+  "title": "Diviseurs",
+  "prompt": "Trouve tous les diviseurs de 36.",
+  "solution": "1 ; 2 ; 3 ; 4 ; 6 ; 9 ; 12 ; 18 ; 36 (par paires : 1×36, 2×18, 3×12, 4×9, 6×6).",
+  "legacy": {
+   "day": 6,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d06-ma-x3",
+  "skill": "cm2.ma.multiples-et-diviseurs",
+  "type": "open",
+  "title": "Les billes",
+  "prompt": "Tom a 60 billes. Il veut faire des paquets égaux sans reste. Combien de façons différentes a-t-il ?",
+  "solution": "Il faut compter les diviseurs de 60 : 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60. Il y a 12 façons.",
+  "legacy": {
+   "day": 6,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d06-ma-q1",
+  "skill": "cm2.ma.multiples-et-diviseurs",
+  "legacy": {
+   "day": 6,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Quel nombre est divisible par 9 ?",
+  "options": [
+   "1 234",
+   "2 187",
+   "4 502",
+   "7 003"
+  ],
+  "answer": 1,
+  "solution": "2 + 1 + 8 + 7 = 18, qui est dans la table de 9."
+ },
+ {
+  "id": "cm2.d06-ma-q2",
+  "skill": "cm2.ma.multiples-et-diviseurs",
+  "legacy": {
+   "day": 6,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quel est le plus petit multiple de 8 supérieur à 50 ?",
+  "answer": "56",
+  "accept": [
+   "56"
+  ],
+  "solution": "8 × 7 = 56."
+ },
+ {
+  "id": "cm2.d06-ma-q3",
+  "skill": "cm2.ma.multiples-et-diviseurs",
+  "legacy": {
+   "day": 6,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Combien de diviseurs a le nombre 12 ?",
+  "answer": "6",
+  "accept": [
+   "6"
+  ],
+  "solution": "1, 2, 3, 4, 6 et 12."
+ },
+ {
+  "id": "cm2.d06-fr-x1",
+  "skill": "cm2.fr.fonctions",
+  "type": "open",
+  "title": "Les fonctions",
+  "prompt": "Dans « Hier, le hibou offre une lanterne à la fillette. », donne la fonction de chaque groupe : Hier ; le hibou ; une lanterne ; à la fillette.",
+  "solution": "Hier : CC de temps. Le hibou : sujet. Une lanterne : COD (il offre quoi ?). À la fillette : COI (il offre à qui ?).",
+  "legacy": {
+   "day": 6,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d06-fr-x2",
+  "skill": "cm2.fr.fonctions",
+  "type": "open",
+  "title": "COI ou CC ?",
+  "prompt": "Dans chaque phrase, dis si le groupe souligné est un COI ou un CC : a) Le géant parle <u>à Lerato</u>. b) Le géant dort <u>dans la grotte</u>. c) Elle se souvient <u>de son voyage</u>.",
+  "solution": "a) COI. b) CC de lieu. c) COI (se souvenir de quelque chose).",
+  "legacy": {
+   "day": 6,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d06-fr-x3",
+  "skill": "cm2.fr.fonctions",
+  "type": "open",
+  "title": "Attribut",
+  "prompt": "Trouve l'attribut du sujet : a) Le ciel semble gris. b) Lerato devient courageuse. c) Le crocodile reste calme.",
+  "solution": "a) gris. b) courageuse. c) calme.",
+  "legacy": {
+   "day": 6,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d06-fr-q1",
+  "skill": "cm2.fr.fonctions",
+  "legacy": {
+   "day": 6,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Un COD répond à la question…",
+  "options": [
+   "où ?",
+   "quand ?",
+   "qui ? ou quoi ? après le verbe",
+   "comment ?"
+  ],
+  "answer": 2,
+  "solution": "Par exemple : Il mange quoi ? Une pomme."
+ },
+ {
+  "id": "cm2.d06-fr-q2",
+  "skill": "cm2.fr.fonctions",
+  "legacy": {
+   "day": 6,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Dans « Le ciel est bleu », « bleu » est…",
+  "options": [
+   "un COD",
+   "un attribut du sujet",
+   "un CC de lieu",
+   "le sujet"
+  ],
+  "answer": 1,
+  "solution": "Est est un verbe d'état."
+ },
+ {
+  "id": "cm2.d06-fr-q3",
+  "skill": "cm2.fr.fonctions",
+  "legacy": {
+   "day": 6,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Dans « Hier, Paul a joué », « Hier » est…",
+  "options": [
+   "un sujet",
+   "un COD",
+   "un CC de temps",
+   "un attribut"
+  ],
+  "answer": 2,
+  "solution": "Il répond à la question « quand ? »."
+ },
+ {
+  "id": "cm2.e07-ma-q01",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 0
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Écris en chiffres : quatre cent six millions trois mille.",
+  "answer": "406003000",
+  "accept": [
+   "406003000"
+  ],
+  "solution": "406 003 000 : 406 millions, 003 milliers, 000 unités."
+ },
+ {
+  "id": "cm2.e07-ma-q02",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Dans 7 358 214, quel est le chiffre des dizaines de mille ?",
+  "answer": "5",
+  "accept": [
+   "5"
+  ],
+  "solution": "7 (millions), 3 (centaines de mille), 5 (dizaines de mille)."
+ },
+ {
+  "id": "cm2.e07-ma-q03",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 2
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Arrondis 48 567 au millier le plus proche.",
+  "answer": "49000",
+  "accept": [
+   "49000"
+  ],
+  "solution": "Le chiffre suivant est 5 : on prend la valeur supérieure, 49 000."
+ },
+ {
+  "id": "cm2.e07-ma-q04",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 3
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 7 428 + 5 987.",
+  "answer": "13415",
+  "accept": [
+   "13415"
+  ],
+  "solution": "7 428 + 5 987 = 13 415."
+ },
+ {
+  "id": "cm2.e07-ma-q05",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 4
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 36 × 25.",
+  "answer": "900",
+  "accept": [
+   "900"
+  ],
+  "solution": "36 × 25 = 9 × 4 × 25 = 9 × 100 = 900."
+ },
+ {
+  "id": "cm2.e07-ma-q06",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 5
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quel est le quotient de la division euclidienne de 725 par 8 ?",
+  "answer": "90",
+  "accept": [
+   "90"
+  ],
+  "solution": "8 × 90 = 720 et il reste 5."
+ },
+ {
+  "id": "cm2.e07-ma-q07",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 6
+  },
+  "type": "choice",
+  "prompt": "Quel nombre est divisible par 3 et par 5 ?",
+  "options": [
+   "1 205",
+   "2 340",
+   "5 003",
+   "7 104"
+  ],
+  "answer": 1,
+  "solution": "2 340 finit par 0 (divisible par 5) et 2 + 3 + 4 = 9 (divisible par 3)."
+ },
+ {
+  "id": "cm2.e07-ma-q08",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 7
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 3/5 de 40.",
+  "answer": "24",
+  "accept": [
+   "24"
+  ],
+  "solution": "40 ÷ 5 = 8 ; 8 × 3 = 24."
+ },
+ {
+  "id": "cm2.e07-ma-q09",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 8
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quel est le périmètre d'un rectangle de 18 cm sur 9 cm (en cm) ?",
+  "answer": "54",
+  "accept": [
+   "54"
+  ],
+  "solution": "2 × (18 + 9) = 54."
+ },
+ {
+  "id": "cm2.e07-ma-q10",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 9
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quelle est l'aire d'un triangle de base 12 cm et de hauteur 7 cm (en cm²) ?",
+  "answer": "42",
+  "accept": [
+   "42"
+  ],
+  "solution": "(12 × 7) ÷ 2 = 42."
+ },
+ {
+  "id": "cm2.e07-fr-q01",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "L'élément perturbateur d'un récit est…",
+  "options": [
+   "la situation de départ",
+   "un événement qui change tout",
+   "la fin de l'histoire",
+   "la morale"
+  ],
+  "answer": 1,
+  "solution": "C'est le moment où le problème apparaît."
+ },
+ {
+  "id": "cm2.e07-fr-q02",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Futur de « finir » à la 3e personne du singulier :",
+  "options": [
+   "il finit",
+   "il finira",
+   "il finissait",
+   "il finirait"
+  ],
+  "answer": 1,
+  "solution": "Infinitif + -a : il finira."
+ },
+ {
+  "id": "cm2.e07-fr-q03",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Passé simple de « prendre » à la 3e personne du singulier :",
+  "options": [
+   "il prenait",
+   "il prit",
+   "il prend",
+   "il a pris"
+  ],
+  "answer": 1,
+  "solution": "il prit."
+ },
+ {
+  "id": "cm2.e07-fr-q04",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 3
+  },
+  "type": "choice",
+  "prompt": "Imparfait de « avoir » à la 3e personne du pluriel :",
+  "options": [
+   "ils ont",
+   "ils avaient",
+   "ils auront",
+   "ils eurent"
+  ],
+  "answer": 1,
+  "solution": "ils avaient."
+ },
+ {
+  "id": "cm2.e07-fr-q05",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 4
+  },
+  "type": "choice",
+  "prompt": "Complète : « Elles sont ___ à la gare. »",
+  "options": [
+   "partis",
+   "partie",
+   "parties",
+   "parti"
+  ],
+  "answer": 2,
+  "solution": "Avec être, le participe s'accorde avec le sujet féminin pluriel : parties."
+ },
+ {
+  "id": "cm2.e07-fr-q06",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 5
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Combien de propositions dans : « Le garçon rit parce que le clown tombe. » ?",
+  "answer": "2",
+  "accept": [
+   "2"
+  ],
+  "solution": "Deux verbes conjugués : rit, tombe."
+ },
+ {
+  "id": "cm2.e07-fr-q07",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 6
+  },
+  "type": "choice",
+  "prompt": "Dans « Le roi mange une pomme », « une pomme » est…",
+  "options": [
+   "le sujet",
+   "un COD",
+   "un attribut",
+   "un CC de lieu"
+  ],
+  "answer": 1,
+  "solution": "Le roi mange quoi ? Une pomme."
+ },
+ {
+  "id": "cm2.e07-fr-q08",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 7
+  },
+  "type": "choice",
+  "prompt": "Dans « Le géant est gentil », « gentil » est…",
+  "options": [
+   "un COD",
+   "un COI",
+   "un attribut du sujet",
+   "un CC de manière"
+  ],
+  "answer": 2,
+  "solution": "Après le verbe d'état « est »."
+ },
+ {
+  "id": "cm2.e07-fr-q09",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 8
+  },
+  "type": "choice",
+  "prompt": "Quelle formule ouvre un conte ?",
+  "options": [
+   "Il était une fois",
+   "Aujourd'hui en France",
+   "Selon les experts",
+   "Je vous présente"
+  ],
+  "answer": 0,
+  "solution": "C'est la formule traditionnelle."
+ },
+ {
+  "id": "cm2.e07-fr-q10",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 7,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 9
+  },
+  "type": "choice",
+  "prompt": "Quelle forme est un plus-que-parfait ?",
+  "options": [
+   "il finissait",
+   "il avait fini",
+   "il a fini",
+   "il finit"
+  ],
+  "answer": 1,
+  "solution": "Auxiliaire à l'imparfait + participe passé."
+ },
+ {
+  "id": "cm2.e07-redac",
+  "skill": "cm2.fr.production-ecrit",
+  "type": "open",
+  "title": "Production d'écrit",
+  "prompt": "Écris le début d'un conte en 8 à 10 lignes : la situation initiale et l'élément perturbateur. Commence par « Il était une fois ». Utilise l'imparfait pour décrire et le passé simple pour l'événement qui change tout.",
+  "criteria": [
+   "La formule d'ouverture, le héros, le lieu et le moment sont présents",
+   "L'élément perturbateur est clair",
+   "L'imparfait et le passé simple sont bien employés",
+   "Les accords (groupe nominal, sujet-verbe) sont respectés",
+   "Majuscules, ponctuation et orthographe sont soignées"
+  ],
+  "minutes": 35,
+  "legacy": {
+   "day": 7,
+   "kind": "redac"
+  }
+ },
+ {
+  "id": "cm2.d08-ma-x1",
+  "skill": "cm2.ma.fractions-sens",
+  "type": "open",
+  "title": "La pizza",
+  "prompt": "Une pizza est coupée en 8 parts égales. Marie mange 3 parts, Paul en mange 2. Quelle fraction ont-ils mangée ensemble ? Quelle fraction reste-t-il ?",
+  "solution": "Ensemble : 3/8 + 2/8 = 5/8. Il reste 3/8.",
+  "legacy": {
+   "day": 8,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d08-ma-x2",
+  "skill": "cm2.ma.fractions-sens",
+  "type": "open",
+  "title": "Fraction d'une quantité",
+  "prompt": "Calcule : a) 1/4 de 60 ; b) 3/5 de 40 ; c) 2/3 de 90.",
+  "solution": "a) 60 ÷ 4 = 15. b) 40 ÷ 5 = 8 ; 8 × 3 = 24. c) 90 ÷ 3 = 30 ; 30 × 2 = 60.",
+  "legacy": {
+   "day": 8,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d08-ma-x3",
+  "skill": "cm2.ma.fractions-sens",
+  "type": "open",
+  "title": "La classe",
+  "prompt": "Dans une classe de 24 élèves, 3/8 sont des garçons. Combien y a-t-il de garçons ? de filles ? Quelle fraction de la classe représentent les filles ?",
+  "solution": "24 ÷ 8 = 3 ; 3 × 3 = 9 garçons. Filles : 24 − 9 = 15. Fraction : 5/8.",
+  "legacy": {
+   "day": 8,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d08-ma-q1",
+  "skill": "cm2.ma.fractions-sens",
+  "legacy": {
+   "day": 8,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 1/5 de 35.",
+  "answer": "7",
+  "accept": [
+   "7"
+  ],
+  "solution": "35 ÷ 5 = 7."
+ },
+ {
+  "id": "cm2.d08-ma-q2",
+  "skill": "cm2.ma.fractions-sens",
+  "legacy": {
+   "day": 8,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 3/4 de 36.",
+  "answer": "27",
+  "accept": [
+   "27"
+  ],
+  "solution": "36 ÷ 4 = 9 ; 9 × 3 = 27."
+ },
+ {
+  "id": "cm2.d08-ma-q3",
+  "skill": "cm2.ma.fractions-sens",
+  "legacy": {
+   "day": 8,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Dans la fraction 7/9, le dénominateur 9 indique…",
+  "options": [
+   "le nombre de parts prises",
+   "le nombre de parts égales de l'unité",
+   "le nombre d'unités",
+   "le résultat"
+  ],
+  "answer": 1,
+  "solution": "Le dénominateur dit en combien de parts égales on partage l'unité."
+ },
+ {
+  "id": "cm2.d08-fr-x1",
+  "skill": "cm2.fr.accords",
+  "type": "open",
+  "title": "Accorder dans le GN",
+  "prompt": "Accorde : a) les (petit) chèvres (blanc) ; b) des (beau) chevaux (sauvage) ; c) une (grand) maison (ancien).",
+  "solution": "a) les petites chèvres blanches. b) des beaux chevaux sauvages. c) une grande maison ancienne.",
+  "legacy": {
+   "day": 8,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d08-fr-x2",
+  "skill": "cm2.fr.accords",
+  "type": "open",
+  "title": "Pluriels",
+  "prompt": "Écris au pluriel : un animal ; un bijou ; un chapeau ; un journal ; un jeu.",
+  "solution": "des animaux ; des bijoux ; des chapeaux ; des journaux ; des jeux.",
+  "legacy": {
+   "day": 8,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d08-fr-x3",
+  "skill": "cm2.fr.accords",
+  "type": "open",
+  "title": "Sujet-verbe",
+  "prompt": "Conjugue au présent : a) Les enfants de la voisine (jouer). b) Le chien et le chat (dormir). c) Les chèvres qui (courir) dans le pré (être) blanches.",
+  "solution": "a) jouent. b) dorment. c) courent / sont.",
+  "legacy": {
+   "day": 8,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d08-fr-q1",
+  "skill": "cm2.fr.accords",
+  "legacy": {
+   "day": 8,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Pluriel de « cheval » :",
+  "options": [
+   "chevals",
+   "chevaux",
+   "chevales",
+   "cheval"
+  ],
+  "answer": 1,
+  "solution": "Les noms en -al font -aux."
+ },
+ {
+  "id": "cm2.d08-fr-q2",
+  "skill": "cm2.fr.accords",
+  "legacy": {
+   "day": 8,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Quelle phrase est correcte ?",
+  "options": [
+   "Les petits chèvres courent.",
+   "Les petites chèvres courent.",
+   "Les petites chèvre courent.",
+   "Les petite chèvres court."
+  ],
+  "answer": 1,
+  "solution": "Déterminant, adjectif et nom s'accordent ; le verbe aussi."
+ },
+ {
+  "id": "cm2.d08-fr-q3",
+  "skill": "cm2.fr.accords",
+  "legacy": {
+   "day": 8,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Le verbe s'accorde avec…",
+  "options": [
+   "le COD",
+   "l'attribut",
+   "le sujet",
+   "le dernier mot de la phrase"
+  ],
+  "answer": 2,
+  "solution": "Cherche : « Qui est-ce qui + verbe ? »."
+ },
+ {
+  "id": "cm2.d09-ma-x1",
+  "skill": "cm2.ma.fractions-droite-graduee",
+  "type": "open",
+  "title": "Droite graduée",
+  "prompt": "On a une droite graduée de 0 à 2, avec des quarts. À combien de graduations de 0 se trouvent 1/4, 5/4, 7/4 et 3/2 ?",
+  "solution": "1/4 : 1 graduation. 5/4 : 5 graduations. 7/4 : 7 graduations. 3/2 = 6/4 : 6 graduations.",
+  "legacy": {
+   "day": 9,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d09-ma-x2",
+  "skill": "cm2.ma.fractions-droite-graduee",
+  "type": "open",
+  "title": "Comparer",
+  "prompt": "Compare : a) 3/7 ○ 5/7 ; b) 4/5 ○ 4/9 ; c) 7/4 ○ 1 ; d) 5/10 ○ 1/2.",
+  "solution": "a) 3/7 &lt; 5/7. b) 4/5 &gt; 4/9. c) 7/4 &gt; 1. d) 5/10 = 1/2.",
+  "legacy": {
+   "day": 9,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d09-ma-x3",
+  "skill": "cm2.ma.fractions-droite-graduee",
+  "type": "open",
+  "title": "Décomposer",
+  "prompt": "a) Écris 9/4 sous la forme entier + fraction. b) Écris 17/5 de la même façon. c) Écris 2 + 3/8 avec une seule fraction.",
+  "solution": "a) 9/4 = 2 + 1/4. b) 17/5 = 3 + 2/5. c) 2 + 3/8 = 16/8 + 3/8 = 19/8.",
+  "legacy": {
+   "day": 9,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d09-ma-q1",
+  "skill": "cm2.ma.fractions-droite-graduee",
+  "legacy": {
+   "day": 9,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Quelle fraction est égale à 1/2 ?",
+  "options": [
+   "2/5",
+   "3/6",
+   "1/3",
+   "2/3"
+  ],
+  "answer": 1,
+  "solution": "3/6 : on a multiplié par 3 en haut et en bas."
+ },
+ {
+  "id": "cm2.d09-ma-q2",
+  "skill": "cm2.ma.fractions-droite-graduee",
+  "legacy": {
+   "day": 9,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "7/3 = 2 + a/3. Donne a.",
+  "answer": "1",
+  "accept": [
+   "1"
+  ],
+  "solution": "7/3 = 6/3 + 1/3."
+ },
+ {
+  "id": "cm2.d09-ma-q3",
+  "skill": "cm2.ma.fractions-droite-graduee",
+  "legacy": {
+   "day": 9,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Quelle est la plus grande fraction ?",
+  "options": [
+   "3/5",
+   "3/8",
+   "3/4",
+   "3/10"
+  ],
+  "answer": 2,
+  "solution": "Même numérateur : le plus petit dénominateur donne la plus grande fraction."
+ },
+ {
+  "id": "cm2.d09-fr-x1",
+  "skill": "cm2.fr.homophones",
+  "type": "open",
+  "title": "a ou à ? ont ou on ?",
+  "prompt": "Complète : a) Léa (a/à) un chien qui joue (a/à) la balle. b) Les enfants (on/ont) chanté. Puis (on/ont) a applaudi.",
+  "solution": "a) Léa a un chien qui joue à la balle. b) Les enfants ont chanté. Puis on a applaudi.",
+  "legacy": {
+   "day": 9,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d09-fr-x2",
+  "skill": "cm2.fr.homophones",
+  "type": "open",
+  "title": "son / sont, et / est, ou / où",
+  "prompt": "Complète : a) Ses amis (son/sont) là et (et/est) heureux. b) (Ou/Où) vas-tu ? Au parc (ou/où) à la plage ? c) Il (et/est) fort (et/est) courageux.",
+  "solution": "a) Ses amis sont là et sont heureux. b) Où vas-tu ? Au parc ou à la plage ? c) Il est fort et courageux.",
+  "legacy": {
+   "day": 9,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d09-fr-x3",
+  "skill": "cm2.fr.homophones",
+  "type": "open",
+  "title": "ces, ses, c'est, s'est",
+  "prompt": "Complète : a) (C'est/S'est) la chèvre de Lerato. b) Lerato (c'est/s'est) levée tôt. c) (Ces/Ses) chèvres sont (ces/ses) amies.",
+  "solution": "a) C'est. b) s'est. c) Ces chèvres sont ses amies.",
+  "legacy": {
+   "day": 9,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d09-fr-q1",
+  "skill": "cm2.fr.homophones",
+  "legacy": {
+   "day": 9,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Quelle phrase est correcte ?",
+  "options": [
+   "Il a mal à la tête.",
+   "Il à mal a la tête.",
+   "Il a mal a la tête.",
+   "Il à mal à la tête."
+  ],
+  "answer": 0,
+  "solution": "« Il avait mal » (a) ; « à la tête » (préposition)."
+ },
+ {
+  "id": "cm2.d09-fr-q2",
+  "skill": "cm2.fr.homophones",
+  "legacy": {
+   "day": 9,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Complète : « Les élèves ___ terminé leurs devoirs. »",
+  "options": [
+   "on",
+   "ont",
+   "ons",
+   "onts"
+  ],
+  "answer": 1,
+  "solution": "On peut dire « avaient terminé » : ont."
+ },
+ {
+  "id": "cm2.d09-fr-q3",
+  "skill": "cm2.fr.homophones",
+  "legacy": {
+   "day": 9,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Complète : « Paul range ___ affaires. »",
+  "options": [
+   "ces",
+   "ses",
+   "c'est",
+   "s'est"
+  ],
+  "answer": 1,
+  "solution": "On peut dire « mes affaires » : ses."
+ },
+ {
+  "id": "cm2.d10-ma-x1",
+  "skill": "cm2.ma.fractions-decimales",
+  "type": "open",
+  "title": "Fraction décimale ou décimal",
+  "prompt": "Écris en fraction décimale puis en nombre à virgule : a) sept dixièmes ; b) quarante-cinq centièmes ; c) 3 + 6/10.",
+  "solution": "a) 7/10 = 0,7. b) 45/100 = 0,45. c) 36/10 = 3,6.",
+  "legacy": {
+   "day": 10,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d10-ma-x2",
+  "skill": "cm2.ma.fractions-decimales",
+  "type": "open",
+  "title": "De la fraction au décimal",
+  "prompt": "Écris en nombres à virgule : 1/2 ; 1/4 ; 3/4 ; 1/5 ; 3/5.",
+  "solution": "1/2 = 0,5 ; 1/4 = 0,25 ; 3/4 = 0,75 ; 1/5 = 0,2 ; 3/5 = 6/10 = 0,6.",
+  "legacy": {
+   "day": 10,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d10-ma-x3",
+  "skill": "cm2.ma.fractions-decimales",
+  "type": "open",
+  "title": "Ranger",
+  "prompt": "Range par ordre croissant : 0,5 ; 0,45 ; 0,05 ; 0,55.",
+  "solution": "0,05 &lt; 0,45 &lt; 0,5 &lt; 0,55.",
+  "legacy": {
+   "day": 10,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d10-ma-q1",
+  "skill": "cm2.ma.fractions-decimales",
+  "legacy": {
+   "day": 10,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Écris 3/4 en nombre à virgule.",
+  "answer": "0.75",
+  "accept": [
+   "0.75"
+  ],
+  "solution": "3/4 = 75/100 = 0,75."
+ },
+ {
+  "id": "cm2.d10-ma-q2",
+  "skill": "cm2.ma.fractions-decimales",
+  "legacy": {
+   "day": 10,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Écris 8/10 + 5/100 en nombre à virgule.",
+  "answer": "0.85",
+  "accept": [
+   "0.85"
+  ],
+  "solution": "8 dixièmes et 5 centièmes : 0,85."
+ },
+ {
+  "id": "cm2.d10-ma-q3",
+  "skill": "cm2.ma.fractions-decimales",
+  "legacy": {
+   "day": 10,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Quel est le plus grand nombre ?",
+  "options": [
+   "0,6",
+   "0,59",
+   "0,06",
+   "0,609"
+  ],
+  "answer": 3,
+  "solution": "0,609 &gt; 0,6 car 0,609 = 0,609 et 0,6 = 0,600."
+ },
+ {
+  "id": "cm2.d10-fr-x1",
+  "skill": "cm2.fr.lexique",
+  "type": "open",
+  "title": "L'intrus",
+  "prompt": "Dans chaque liste, trouve l'intrus du champ lexical de l'aventure : a) danger, boussole, carte, fromage, trésor ; b) explorer, voyage, sieste, expédition, mystère.",
+  "solution": "a) fromage. b) sieste.",
+  "legacy": {
+   "day": 10,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d10-fr-x2",
+  "skill": "cm2.fr.lexique",
+  "type": "open",
+  "title": "Synonymes et contraires",
+  "prompt": "a) Trouve un synonyme de : grand, peur, courir. b) Trouve un contraire de : courageux, apparaître, ouvrir.",
+  "solution": "a) Exemples : immense / vaste ; frayeur / terreur ; se précipiter / filer. b) lâche (peureux) ; disparaître ; fermer.",
+  "legacy": {
+   "day": 10,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d10-fr-x3",
+  "skill": "cm2.fr.lexique",
+  "type": "open",
+  "title": "Préfixes et famille",
+  "prompt": "a) Donne 3 mots de la famille de « terre ». b) Donne le sens du préfixe dans : refaire, défaire, impossible.",
+  "solution": "a) terrain, atterrir, souterrain, terrestre, terrasse. b) refaire : de nouveau ; défaire : le contraire de faire ; impossible : le contraire de possible.",
+  "legacy": {
+   "day": 10,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d10-fr-q1",
+  "skill": "cm2.fr.lexique",
+  "legacy": {
+   "day": 10,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Quel mot est du niveau de langue familier ?",
+  "options": [
+   "voiture",
+   "bagnole",
+   "automobile",
+   "véhicule"
+  ],
+  "answer": 1,
+  "solution": "« Bagnole » est familier."
+ },
+ {
+  "id": "cm2.d10-fr-q2",
+  "skill": "cm2.fr.lexique",
+  "legacy": {
+   "day": 10,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Le préfixe « re- » signifie souvent…",
+  "options": [
+   "le contraire",
+   "de nouveau",
+   "sans",
+   "avant"
+  ],
+  "answer": 1,
+  "solution": "Refaire = faire de nouveau."
+ },
+ {
+  "id": "cm2.d10-fr-q3",
+  "skill": "cm2.fr.lexique",
+  "legacy": {
+   "day": 10,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Un mot qui a plusieurs sens est…",
+  "options": [
+   "un synonyme",
+   "un contraire",
+   "polysémique",
+   "un préfixe"
+  ],
+  "answer": 2,
+  "solution": "Exemple : « carte »."
+ },
+ {
+  "id": "cm2.d11-ma-x1",
+  "skill": "cm2.ma.perimetres-et-longueurs",
+  "type": "open",
+  "title": "Calcule les périmètres",
+  "prompt": "a) un carré de côté 12 cm ; b) un rectangle de 25 m sur 14 m ; c) un triangle de côtés 7 cm, 9 cm et 11 cm.",
+  "solution": "a) 4 × 12 = 48 cm. b) 2 × (25 + 14) = 78 m. c) 7 + 9 + 11 = 27 cm.",
+  "legacy": {
+   "day": 11,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d11-ma-x2",
+  "skill": "cm2.ma.perimetres-et-longueurs",
+  "type": "open",
+  "title": "Conversions",
+  "prompt": "Convertis : a) 3 km en m ; b) 450 cm en m ; c) 7 m 8 cm en cm ; d) 2 500 mm en cm.",
+  "solution": "a) 3 000 m. b) 4,5 m. c) 708 cm. d) 250 cm.",
+  "legacy": {
+   "day": 11,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d11-ma-x3",
+  "skill": "cm2.ma.perimetres-et-longueurs",
+  "type": "open",
+  "title": "La clôture",
+  "prompt": "Un terrain rectangulaire mesure 45 m sur 30 m. On le clôture entièrement. a) Quelle longueur de clôture ? b) Un poteau tous les 5 m : combien de poteaux ? c) Le grillage coûte 12 rands le mètre : quel prix ?",
+  "solution": "a) 2 × (45 + 30) = 150 m. b) 150 ÷ 5 = 30 poteaux. c) 150 × 12 = 1 800 rands.",
+  "legacy": {
+   "day": 11,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d11-ma-q1",
+  "skill": "cm2.ma.perimetres-et-longueurs",
+  "legacy": {
+   "day": 11,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quel est le périmètre d'un rectangle de 15 cm sur 8 cm ?",
+  "answer": "46",
+  "accept": [
+   "46"
+  ],
+  "solution": "2 × (15 + 8) = 46 cm."
+ },
+ {
+  "id": "cm2.d11-ma-q2",
+  "skill": "cm2.ma.perimetres-et-longueurs",
+  "legacy": {
+   "day": 11,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Un carré a un périmètre de 36 cm. Quelle est la longueur de son côté en cm ?",
+  "answer": "9",
+  "accept": [
+   "9"
+  ],
+  "solution": "36 ÷ 4 = 9."
+ },
+ {
+  "id": "cm2.d11-ma-q3",
+  "skill": "cm2.ma.perimetres-et-longueurs",
+  "legacy": {
+   "day": 11,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Convertis 6 km 40 m en mètres.",
+  "answer": "6040",
+  "accept": [
+   "6040"
+  ],
+  "solution": "6 000 m + 40 m = 6 040 m."
+ },
+ {
+  "id": "cm2.d11-fr-x1",
+  "skill": "cm2.fr.lire-pour-comprendre",
+  "type": "open",
+  "title": "Questions explicites",
+  "prompt": "À partir du texte « La clé rouillée » : a) Qu'a trouvé Tom ? b) Où a-t-il trouvé la clé ? c) Qu'y a-t-il dans le hangar ?",
+  "solution": "a) Une clé rouillée. b) Au fond du jardin. c) Un vélo rouge.",
+  "legacy": {
+   "day": 11,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d11-fr-x2",
+  "skill": "cm2.fr.lire-pour-comprendre",
+  "type": "open",
+  "title": "Questions implicites",
+  "prompt": "a) Pourquoi les mains de Tom tremblent-elles ? b) Le hangar est-il souvent ouvert ? Justifie avec le texte. c) Que ressent Tom à la fin ?",
+  "solution": "a) Il est ému, impatient, peut-être inquiet : il va découvrir quelque chose d'important. b) Non : « la porte grinça » et « une toile d'araignée » montrent que personne n'y entre. c) De la surprise et de l'émotion (« retint son souffle »).",
+  "legacy": {
+   "day": 11,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d11-fr-x3",
+  "skill": "cm2.fr.lire-pour-comprendre",
+  "type": "open",
+  "title": "Reprises",
+  "prompt": "Dans le texte, que remplacent : a) « la » dans « Il la nettoya » ; b) « elle » dans « elle s'ouvrit » ; c) « dont » dans « le vélo dont son grand-père lui parlait » ?",
+  "solution": "a) la clé. b) la porte. c) le vélo.",
+  "legacy": {
+   "day": 11,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d11-fr-q1",
+  "skill": "cm2.fr.lire-pour-comprendre",
+  "legacy": {
+   "day": 11,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Une information implicite est…",
+  "options": [
+   "écrite mot pour mot",
+   "non dite directement : il faut la deviner avec des indices",
+   "toujours fausse",
+   "dans le titre"
+  ],
+  "answer": 1,
+  "solution": "On la trouve par inférence."
+ },
+ {
+  "id": "cm2.d11-fr-q2",
+  "skill": "cm2.fr.lire-pour-comprendre",
+  "legacy": {
+   "day": 11,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Quel connecteur indique l'opposition ?",
+  "options": [
+   "puis",
+   "car",
+   "mais",
+   "alors"
+  ],
+  "answer": 2,
+  "solution": "« Mais » oppose deux idées."
+ },
+ {
+  "id": "cm2.d11-fr-q3",
+  "skill": "cm2.fr.lire-pour-comprendre",
+  "legacy": {
+   "day": 11,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Dans « Tom trouva une clé. Il la nettoya. », « la » remplace…",
+  "options": [
+   "Tom",
+   "la clé",
+   "le jardin",
+   "le hangar"
+  ],
+  "answer": 1,
+  "solution": "Le pronom « la » reprend « une clé »."
+ },
+ {
+  "id": "cm2.d12-ma-x1",
+  "skill": "cm2.ma.aires",
+  "type": "open",
+  "title": "Calcule les aires",
+  "prompt": "a) rectangle 12 cm sur 7 cm ; b) carré de 9 m de côté ; c) triangle de base 10 cm et de hauteur 6 cm.",
+  "solution": "a) 12 × 7 = 84 cm². b) 9 × 9 = 81 m². c) (10 × 6) ÷ 2 = 30 cm².",
+  "legacy": {
+   "day": 12,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d12-ma-x2",
+  "skill": "cm2.ma.aires",
+  "type": "open",
+  "title": "Largeur inconnue",
+  "prompt": "Un rectangle a une aire de 72 cm² et une longueur de 9 cm. Quelle est sa largeur ? Quel est son périmètre ?",
+  "solution": "Largeur : 72 ÷ 9 = 8 cm. Périmètre : 2 × (9 + 8) = 34 cm.",
+  "legacy": {
+   "day": 12,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d12-ma-x3",
+  "skill": "cm2.ma.aires",
+  "type": "open",
+  "title": "Le carrelage",
+  "prompt": "Une salle rectangulaire mesure 8 m sur 6 m. On la recouvre de carreaux carrés de 50 cm de côté. Combien de carreaux faut-il ?",
+  "solution": "8 m = 16 carreaux de 50 cm ; 6 m = 12 carreaux. 16 × 12 = 192 carreaux.",
+  "legacy": {
+   "day": 12,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d12-ma-q1",
+  "skill": "cm2.ma.aires",
+  "legacy": {
+   "day": 12,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quelle est l'aire d'un carré de 11 m de côté (en m²) ?",
+  "answer": "121",
+  "accept": [
+   "121"
+  ],
+  "solution": "11 × 11 = 121."
+ },
+ {
+  "id": "cm2.d12-ma-q2",
+  "skill": "cm2.ma.aires",
+  "legacy": {
+   "day": 12,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quelle est l'aire d'un triangle de base 8 cm et de hauteur 5 cm (en cm²) ?",
+  "answer": "20",
+  "accept": [
+   "20"
+  ],
+  "solution": "(8 × 5) ÷ 2 = 20."
+ },
+ {
+  "id": "cm2.d12-ma-q3",
+  "skill": "cm2.ma.aires",
+  "legacy": {
+   "day": 12,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Deux rectangles ont le même périmètre. Ont-ils forcément la même aire ?",
+  "options": [
+   "Oui, toujours",
+   "Non, pas forcément",
+   "Oui, si ce sont des carrés",
+   "On ne peut pas savoir"
+  ],
+  "answer": 1,
+  "solution": "Périmètre 16 : 6 × 2 a une aire de 12, 4 × 4 a une aire de 16."
+ },
+ {
+  "id": "cm2.d12-fr-x1",
+  "skill": "cm2.fr.ecrire-un-recit",
+  "type": "open",
+  "title": "Le plan",
+  "prompt": "Imagine un récit avec : un explorateur, une carte, une île. Remplis ton plan en 5 lignes : situation initiale, élément perturbateur, péripéties, dénouement, situation finale.",
+  "solution": "Exemple : 1) Zodwa, jeune exploratrice, vit sur un port avec sa carte ancienne. 2) Un matin, la carte se déchire : il en manque la moitié. 3) Elle rencontre une marchande qui détient l'autre moitié ; une tempête l'envoie sur une île ; elle traverse la jungle. 4) Elle trouve le trésor : un livre de légendes. 5) Elle rentre et ouvre une bibliothèque.",
+  "legacy": {
+   "day": 12,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d12-fr-x2",
+  "skill": "cm2.fr.ecrire-un-recit",
+  "type": "open",
+  "title": "Le premier jet",
+  "prompt": "Écris 8 à 10 lignes : la situation initiale et l'élément perturbateur de ton histoire. Utilise l'imparfait et le passé simple, et au moins deux connecteurs de temps.",
+  "solution": "Critères : situation claire (qui, où, quand) ; imparfait pour le décor ; passé simple pour l'élément perturbateur (« soudain… ») ; deux connecteurs ; majuscules et points ; au moins un adjectif et un complément circonstanciel.",
+  "legacy": {
+   "day": 12,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d12-fr-x3",
+  "skill": "cm2.fr.ecrire-un-recit",
+  "type": "open",
+  "title": "Réviser",
+  "prompt": "Corrige les erreurs : « Il fesait nuit. Les enfants sont partit dans la forêt et il aperçois une lumière. »",
+  "solution": "Il faisait nuit. Les enfants sont partis dans la forêt et ils aperçurent une lumière. (faisait ; partis avec accord ; ils + aperçurent au passé simple, 3e personne du pluriel).",
+  "legacy": {
+   "day": 12,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d12-fr-q1",
+  "skill": "cm2.fr.ecrire-un-recit",
+  "legacy": {
+   "day": 12,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Avant d'écrire un récit, je dois…",
+  "options": [
+   "écrire tout de suite",
+   "faire un plan",
+   "recopier un texte",
+   "lire le dictionnaire"
+  ],
+  "answer": 1,
+  "solution": "Un plan aide à construire l'histoire."
+ },
+ {
+  "id": "cm2.d12-fr-q2",
+  "skill": "cm2.fr.ecrire-un-recit",
+  "legacy": {
+   "day": 12,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Pour écrire un dialogue, j'utilise…",
+  "options": [
+   "des parenthèses",
+   "des tirets ou des guillemets",
+   "un tableau",
+   "des majuscules partout"
+  ],
+  "answer": 1,
+  "solution": "On ajoute des verbes de parole."
+ },
+ {
+  "id": "cm2.d12-fr-q3",
+  "skill": "cm2.fr.ecrire-un-recit",
+  "legacy": {
+   "day": 12,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Le premier jet est…",
+  "options": [
+   "la dernière version",
+   "une première version à corriger",
+   "un titre",
+   "un dessin"
+  ],
+  "answer": 1,
+  "solution": "On le relit et on le réécrit."
+ },
+ {
+  "id": "cm2.d13-ma-x1",
+  "skill": "cm2.ma.resolution-de-problemes",
+  "type": "open",
+  "title": "Chez le papetier",
+  "prompt": "Thabo achète 3 cahiers à 18 rands et 2 stylos à 7 rands. Il paie avec un billet de 100 rands. Combien lui rend-on ?",
+  "solution": "Cahiers : 3 × 18 = 54. Stylos : 2 × 7 = 14. Total : 68 rands. Monnaie : 100 − 68 = 32 rands.",
+  "legacy": {
+   "day": 13,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d13-ma-x2",
+  "skill": "cm2.ma.resolution-de-problemes",
+  "type": "open",
+  "title": "Les élèves de l'école",
+  "prompt": "Une école compte 540 élèves. Les 2/5 sont en maternelle, les autres en primaire. Combien d'élèves en primaire ?",
+  "solution": "540 ÷ 5 = 108 ; 108 × 2 = 216 en maternelle. Primaire : 540 − 216 = 324 élèves.",
+  "legacy": {
+   "day": 13,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d13-ma-x3",
+  "skill": "cm2.ma.resolution-de-problemes",
+  "type": "open",
+  "title": "Défi",
+  "prompt": "Un rectangle a un périmètre de 36 m. Sa longueur est le double de sa largeur. Quelles sont ses dimensions ?",
+  "solution": "L + l = 36 ÷ 2 = 18. Comme L = 2 × l, on a 3 × l = 18, donc l = 6 m et L = 12 m. Vérification : 2 × (12 + 6) = 36.",
+  "hint": "Commence par trouver la somme L + l.",
+  "legacy": {
+   "day": 13,
+   "subject": "m",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d13-ma-q1",
+  "skill": "cm2.ma.resolution-de-problemes",
+  "legacy": {
+   "day": 13,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Combien de grammes en tout : 4 paquets de 125 g et 2 paquets de 250 g ?",
+  "answer": "1000",
+  "accept": [
+   "1000"
+  ],
+  "solution": "500 + 500 = 1 000 g."
+ },
+ {
+  "id": "cm2.d13-ma-q2",
+  "skill": "cm2.ma.resolution-de-problemes",
+  "legacy": {
+   "day": 13,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Un train part à 8 h 45 et arrive à 11 h 20. Combien de minutes dure le voyage ?",
+  "answer": "155",
+  "accept": [
+   "155"
+  ],
+  "solution": "8 h 45 → 11 h 45 = 3 h, moins 25 min : 2 h 35 = 155 min."
+ },
+ {
+  "id": "cm2.d13-ma-q3",
+  "skill": "cm2.ma.resolution-de-problemes",
+  "legacy": {
+   "day": 13,
+   "subject": "m",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "La dernière étape de la résolution d'un problème est…",
+  "options": [
+   "recopier l'énoncé",
+   "écrire une phrase réponse",
+   "faire un dessin",
+   "effacer les calculs"
+  ],
+  "answer": 1,
+  "solution": "On vérifie, puis on répond par une phrase."
+ },
+ {
+  "id": "cm2.d13-fr-x1",
+  "skill": "cm2.fr.conditionnel-et-oral",
+  "type": "open",
+  "title": "Conditionnel",
+  "prompt": "Conjugue au conditionnel : a) je (vouloir) ; b) tu (avoir) ; c) nous (aller) ; d) ils (être) ; e) elle (pouvoir).",
+  "solution": "a) je voudrais. b) tu aurais. c) nous irions. d) ils seraient. e) elle pourrait.",
+  "legacy": {
+   "day": 13,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 0
+  }
+ },
+ {
+  "id": "cm2.d13-fr-x2",
+  "skill": "cm2.fr.conditionnel-et-oral",
+  "type": "open",
+  "title": "Si… alors",
+  "prompt": "Complète : a) Si j'avais un bateau, je (partir) autour du monde. b) Si nous (gagner) le prix, nous (être) heureux.",
+  "solution": "a) partirais. b) gagnions / serions.",
+  "legacy": {
+   "day": 13,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 1
+  }
+ },
+ {
+  "id": "cm2.d13-fr-x3",
+  "skill": "cm2.fr.conditionnel-et-oral",
+  "type": "open",
+  "title": "Lecture à voix haute",
+  "prompt": "Lis trois fois à voix haute le conte de Lerato (jour 1, exercice 1). Enregistre-toi avec un téléphone. Évalue-toi : ponctuation respectée ; voix claire ; rythme ; intonation. Note chaque critère sur 2.",
+  "solution": "Grille : 1) pauses aux virgules et aux points ; 2) articulation nette ; 3) rythme ni trop lent ni trop rapide ; 4) intonation qui donne vie au conte. Total sur 8. Recommence la lecture pour progresser.",
+  "legacy": {
+   "day": 13,
+   "subject": "f",
+   "kind": "exo",
+   "idx": 2
+  }
+ },
+ {
+  "id": "cm2.d13-fr-q1",
+  "skill": "cm2.fr.conditionnel-et-oral",
+  "legacy": {
+   "day": 13,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "Conditionnel de « je chante » :",
+  "options": [
+   "je chanterai",
+   "je chanterais",
+   "je chantais",
+   "je chantai"
+  ],
+  "answer": 1,
+  "solution": "Radical du futur + terminaison de l'imparfait."
+ },
+ {
+  "id": "cm2.d13-fr-q2",
+  "skill": "cm2.fr.conditionnel-et-oral",
+  "legacy": {
+   "day": 13,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Complète : « Si j'avais une carte, je ___ (aller) au trésor. »",
+  "options": [
+   "irai",
+   "irais",
+   "allais",
+   "allerai"
+  ],
+  "answer": 1,
+  "solution": "Si + imparfait → conditionnel : irais."
+ },
+ {
+  "id": "cm2.d13-fr-q3",
+  "skill": "cm2.fr.conditionnel-et-oral",
+  "legacy": {
+   "day": 13,
+   "subject": "f",
+   "kind": "quiz",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Pour lire à voix haute, il faut…",
+  "options": [
+   "lire très vite",
+   "respecter la ponctuation",
+   "chuchoter",
+   "ne pas regarder le texte"
+  ],
+  "answer": 1,
+  "solution": "La ponctuation guide les pauses et l'intonation."
+ },
+ {
+  "id": "cm2.e14-ma-q01",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 0
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Écris en chiffres : cinq milliards vingt millions.",
+  "answer": "5020000000",
+  "accept": [
+   "5020000000"
+  ],
+  "solution": "5 020 000 000."
+ },
+ {
+  "id": "cm2.e14-ma-q02",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Quel est le plus petit nombre ?",
+  "options": [
+   "98 765",
+   "89 765",
+   "98 576",
+   "89 657"
+  ],
+  "answer": 3,
+  "solution": "Parmi ceux qui commencent par 89, 89 657 est le plus petit."
+ },
+ {
+  "id": "cm2.e14-ma-q03",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 2
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 9 000 − 3 758.",
+  "answer": "5242",
+  "accept": [
+   "5242"
+  ],
+  "solution": "9 000 − 3 758 = 5 242."
+ },
+ {
+  "id": "cm2.e14-ma-q04",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 3
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 347 × 26.",
+  "answer": "9022",
+  "accept": [
+   "9022"
+  ],
+  "solution": "347 × 20 = 6 940 ; 347 × 6 = 2 082 ; total 9 022."
+ },
+ {
+  "id": "cm2.e14-ma-q05",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 4
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quel est le reste de la division de 1 000 par 7 ?",
+  "answer": "6",
+  "accept": [
+   "6"
+  ],
+  "solution": "7 × 142 = 994 ; 1 000 − 994 = 6."
+ },
+ {
+  "id": "cm2.e14-ma-q06",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 5
+  },
+  "type": "choice",
+  "prompt": "Quel nombre est divisible par 9 ?",
+  "options": [
+   "2 466",
+   "2 467",
+   "2 464",
+   "2 460"
+  ],
+  "answer": 0,
+  "solution": "2 + 4 + 6 + 6 = 18."
+ },
+ {
+  "id": "cm2.e14-ma-q07",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 6
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Calcule 3/4 de 48.",
+  "answer": "36",
+  "accept": [
+   "36"
+  ],
+  "solution": "48 ÷ 4 = 12 ; 12 × 3 = 36."
+ },
+ {
+  "id": "cm2.e14-ma-q08",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 7
+  },
+  "type": "choice",
+  "prompt": "Quelle fraction est égale à 0,75 ?",
+  "options": [
+   "3/4",
+   "3/5",
+   "7/5",
+   "1/4"
+  ],
+  "answer": 0,
+  "solution": "3/4 = 75/100 = 0,75."
+ },
+ {
+  "id": "cm2.e14-ma-q09",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 8
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Écris 5/2 en nombre à virgule.",
+  "answer": "2.5",
+  "accept": [
+   "2.5"
+  ],
+  "solution": "5/2 = 25/10 = 2,5."
+ },
+ {
+  "id": "cm2.e14-ma-q10",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 9
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quel est le périmètre d'un carré de 14 cm de côté (en cm) ?",
+  "answer": "56",
+  "accept": [
+   "56"
+  ],
+  "solution": "4 × 14 = 56."
+ },
+ {
+  "id": "cm2.e14-ma-q11",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 10
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Quelle est l'aire d'un rectangle de 15 cm sur 8 cm (en cm²) ?",
+  "answer": "120",
+  "accept": [
+   "120"
+  ],
+  "solution": "15 × 8 = 120."
+ },
+ {
+  "id": "cm2.e14-ma-q12",
+  "skill": "cm2.ma.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "m",
+   "kind": "eval",
+   "idx": 11
+  },
+  "type": "typed",
+  "kind": "number",
+  "prompt": "Sofia achète 3 livres à 85 rands et paie avec 300 rands. Combien lui rend-on de rands ?",
+  "answer": "45",
+  "accept": [
+   "45"
+  ],
+  "solution": "3 × 85 = 255 ; 300 − 255 = 45."
+ },
+ {
+  "id": "cm2.e14-fr-q01",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 0
+  },
+  "type": "choice",
+  "prompt": "La situation finale d'un récit est…",
+  "options": [
+   "le problème qui arrive",
+   "ce qui a changé à la fin de l'histoire",
+   "la présentation du héros",
+   "une description du décor"
+  ],
+  "answer": 1,
+  "solution": "Elle montre le résultat des péripéties."
+ },
+ {
+  "id": "cm2.e14-fr-q02",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 1
+  },
+  "type": "choice",
+  "prompt": "Futur de « aller » à la 1re personne du pluriel :",
+  "options": [
+   "nous allons",
+   "nous irons",
+   "nous allions",
+   "nous irions"
+  ],
+  "answer": 1,
+  "solution": "aller → nous irons."
+ },
+ {
+  "id": "cm2.e14-fr-q03",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 2
+  },
+  "type": "choice",
+  "prompt": "Imparfait de « manger » à la 1re personne du pluriel :",
+  "options": [
+   "nous mangons",
+   "nous mangions",
+   "nous mangerons",
+   "nous mangeâmes"
+  ],
+  "answer": 1,
+  "solution": "nous mangions."
+ },
+ {
+  "id": "cm2.e14-fr-q04",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 3
+  },
+  "type": "choice",
+  "prompt": "Passé simple de « être » à la 3e personne du pluriel :",
+  "options": [
+   "ils étaient",
+   "ils furent",
+   "ils sont",
+   "ils seront"
+  ],
+  "answer": 1,
+  "solution": "ils furent."
+ },
+ {
+  "id": "cm2.e14-fr-q05",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 4
+  },
+  "type": "choice",
+  "prompt": "Complète : « Les filles sont ___ . »",
+  "options": [
+   "tombé",
+   "tombés",
+   "tombées",
+   "tombée"
+  ],
+  "answer": 2,
+  "solution": "Féminin pluriel avec être : tombées."
+ },
+ {
+  "id": "cm2.e14-fr-q06",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 5
+  },
+  "type": "choice",
+  "prompt": "Complète : « Léa ___ un chat. »",
+  "options": [
+   "a",
+   "à",
+   "as",
+   "ah"
+  ],
+  "answer": 0,
+  "solution": "On peut dire « Léa avait un chat »."
+ },
+ {
+  "id": "cm2.e14-fr-q07",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 6
+  },
+  "type": "choice",
+  "prompt": "Complète : « Ils ___ partis. »",
+  "options": [
+   "son",
+   "sont",
+   "sons",
+   "s'ont"
+  ],
+  "answer": 1,
+  "solution": "On peut dire « ils étaient partis »."
+ },
+ {
+  "id": "cm2.e14-fr-q08",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 7
+  },
+  "type": "choice",
+  "prompt": "Conditionnel de « je viens » :",
+  "options": [
+   "je viendrai",
+   "je viendrais",
+   "je venais",
+   "je vins"
+  ],
+  "answer": 1,
+  "solution": "Radical du futur + terminaison de l'imparfait."
+ },
+ {
+  "id": "cm2.e14-fr-q09",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 8
+  },
+  "type": "choice",
+  "prompt": "Dans « Lerato garde ses chèvres », « ses chèvres » est…",
+  "options": [
+   "sujet",
+   "COD",
+   "COI",
+   "attribut"
+  ],
+  "answer": 1,
+  "solution": "Lerato garde quoi ? Ses chèvres."
+ },
+ {
+  "id": "cm2.e14-fr-q10",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 9
+  },
+  "type": "choice",
+  "prompt": "Quel est le contraire de « courageux » ?",
+  "options": [
+   "brave",
+   "lâche",
+   "fort",
+   "grand"
+  ],
+  "answer": 1,
+  "solution": "Lâche est un antonyme de courageux."
+ },
+ {
+  "id": "cm2.e14-fr-q11",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 10
+  },
+  "type": "choice",
+  "prompt": "Quelle phrase est du registre courant ?",
+  "options": [
+   "Il m'a filé une bagnole.",
+   "Il m'a prêté une voiture.",
+   "Il m'a gratifié d'une automobile.",
+   "Il m'a refilé sa caisse."
+  ],
+  "answer": 1,
+  "solution": "« Prêté une voiture » est courant."
+ },
+ {
+  "id": "cm2.e14-fr-q12",
+  "skill": "cm2.fr.evaluation",
+  "legacy": {
+   "day": 14,
+   "subject": "f",
+   "kind": "eval",
+   "idx": 11
+  },
+  "type": "choice",
+  "prompt": "Quel connecteur marque l'opposition ?",
+  "options": [
+   "donc",
+   "pourtant",
+   "puis",
+   "car"
+  ],
+  "answer": 1,
+  "solution": "« Pourtant » oppose deux idées."
+ },
+ {
+  "id": "cm2.e14-redac",
+  "skill": "cm2.fr.production-ecrit",
+  "type": "open",
+  "title": "Production d'écrit",
+  "prompt": "Écris un récit d'aventure complet de 15 à 20 lignes. Le héros trouve une carte au trésor dans le grenier. Suis les cinq étapes du schéma narratif. Utilise l'imparfait, le passé simple, au moins un dialogue et trois connecteurs de temps. Relis-toi avec la grille.",
+  "criteria": [
+   "Le schéma narratif est complet (5 étapes)",
+   "Imparfait et passé simple bien employés, avec un dialogue correct",
+   "Connecteurs de temps variés",
+   "Accords et orthographe grammaticale soignés",
+   "Écriture lisible, majuscules et ponctuation"
+  ],
+  "minutes": 50,
+  "legacy": {
+   "day": 14,
+   "kind": "redac"
+  }
+ }
+]

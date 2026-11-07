@@ -1,0 +1,6644 @@
+{
+ "maths-2nde": {
+  "note": "Chapitres rédigés d’après le programme officiel de mathématiques de seconde générale et technologique (nouveau programme de 2026, quatre thèmes et trois parties transversales) et recoupés avec les pages Éduscol et BO citées ; vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Bulletin officiel n° 14 du 2 avril 2026 (programmes du lycée)",
+    "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A"
+   ],
+   [
+    "Éduscol — Programmes et ressources en mathématiques, voie GT",
+    "https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ]
+  ],
+  "chapters": [
+   {
+    "id": "nombres",
+    "title": "Nombres, intervalles, puissances et racines",
+    "time": 14,
+    "sum": "Maîtriser les ensembles de nombres, les intervalles, la valeur absolue, les puissances, les racines carrées, les identités remarquables et les pourcentages.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Ensembles de nombres",
+      "x": "**N** = entiers naturels (0, 1, 2…). **Z** = entiers relatifs (…, −1, 0, 1…). **D** = nombres décimaux (fins, comme 0,25). **Q** = rationnels (fractions a/b avec b ≠ 0, comme 1/3). **R** = tous les réels (aussi √2, π…). On a N ⊂ Z ⊂ D ⊂ Q ⊂ R."
+     },
+     {
+      "t": "p",
+      "x": "Exemples : −3 ∈ Z mais −3 ∉ N ; 1/3 ∈ Q mais 1/3 ∉ D (son écriture décimale 0,333… ne s’arrête jamais) ; √2 et π sont réels mais **irrationnels** (ils ne s’écrivent pas comme une fraction)."
+     },
+     {
+      "t": "h",
+      "x": "Intervalles"
+     },
+     {
+      "t": "p",
+      "x": "Un **intervalle** est un « paquet » de réels sans trou. Un crochet tourné vers le nombre l’**inclut**, tourné vers l’extérieur l’**exclut**. Le symbole ∞ est toujours exclu."
+     },
+     {
+      "t": "fig",
+      "type": "numline",
+      "x": [
+       -6,
+       7
+      ],
+      "ints": [
+       {
+        "a": -2,
+        "b": 3,
+        "la": "[",
+        "lb": "[",
+        "c": 0
+       },
+       {
+        "b": -3,
+        "lb": "]",
+        "c": 1
+       },
+       {
+        "a": 4,
+        "la": "]",
+        "c": 3
+       }
+      ],
+      "cap": "Trois intervalles : [−2 ; 3[ (−2 inclus, 3 exclu), ]−∞ ; −3] et ]4 ; +∞[."
+     },
+     {
+      "t": "def",
+      "title": "Valeur absolue",
+      "x": "|x| est la **distance** entre x et 0 : |3| = 3 et |−3| = 3. Plus généralement |x − a| est la distance entre x et a. Ainsi |x − a| ≤ r équivaut à a − r ≤ x ≤ a + r."
+     },
+     {
+      "t": "ex",
+      "title": "Valeur absolue et intervalle",
+      "q": "Résoudre |x − 2| ≤ 3 et écrire l’ensemble des solutions sous forme d’intervalle.",
+      "s": [
+       "|x − 2| ≤ 3 signifie : la distance entre x et 2 est au plus 3.",
+       "Donc 2 − 3 ≤ x ≤ 2 + 3, soit −1 ≤ x ≤ 5.",
+       "Ensemble des solutions : **[−1 ; 5]**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Puissances et racines"
+     },
+     {
+      "t": "form",
+      "title": "Règles sur les puissances (a ≠ 0)",
+      "x": [
+       "aⁿ × aᵐ = aⁿ⁺ᵐ",
+       "aⁿ / aᵐ = aⁿ⁻ᵐ",
+       "(aⁿ)ᵐ = aⁿᵐ",
+       "a⁻ⁿ = 1 / aⁿ",
+       "a⁰ = 1",
+       "(ab)ⁿ = aⁿ bⁿ"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Simplifier une puissance",
+      "q": "Simplifier A = (2³ × 2⁻⁵) / 2⁻¹.",
+      "s": [
+       "Numérateur : 2³ × 2⁻⁵ = 2³⁻⁵ = 2⁻².",
+       "Quotient : 2⁻² / 2⁻¹ = 2⁻²⁻⁽⁻¹⁾ = 2⁻¹.",
+       "A = 2⁻¹ = **1/2**."
+      ]
+     },
+     {
+      "t": "form",
+      "title": "Racines carrées (a ≥ 0, b ≥ 0)",
+      "x": [
+       "√a × √b = √(ab)",
+       "√(a/b) = √a / √b (b > 0)",
+       "(√a)² = a",
+       "√(x²) = |x|"
+      ],
+      "n": "Attention : √(a + b) n’est pas égal à √a + √b."
+     },
+     {
+      "t": "ex",
+      "title": "Simplifier des racines",
+      "q": "Écrire √50 sous la forme a√2, calculer (3√2)² et rendre rationnel le dénominateur de 1/(√3 − 1).",
+      "s": [
+       "√50 = √(25 × 2) = √25 × √2 = **5√2**.",
+       "(3√2)² = 3² × (√2)² = 9 × 2 = **18**.",
+       "1/(√3 − 1) = (√3 + 1)/((√3 − 1)(√3 + 1)) = (√3 + 1)/(3 − 1) = **(√3 + 1)/2**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Identités remarquables"
+     },
+     {
+      "t": "form",
+      "title": "Les trois identités",
+      "x": [
+       "(a + b)² = a² + 2ab + b²",
+       "(a − b)² = a² − 2ab + b²",
+       "(a + b)(a − b) = a² − b²"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Développer et factoriser",
+      "q": "Développer (2x − 3)². Factoriser 9x² − 16 et x² + 6x + 9.",
+      "s": [
+       "(2x − 3)² = (2x)² − 2 × 2x × 3 + 3² = **4x² − 12x + 9**.",
+       "9x² − 16 = (3x)² − 4² = **(3x − 4)(3x + 4)**.",
+       "x² + 6x + 9 = x² + 2 × x × 3 + 3² = **(x + 3)²**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Pourcentages"
+     },
+     {
+      "t": "p",
+      "x": "Augmenter de t % revient à multiplier par **1 + t/100** ; diminuer de t % revient à multiplier par **1 − t/100**. Ce nombre est le **coefficient multiplicateur**. Pour enchaîner deux évolutions, on **multiplie** les coefficients."
+     },
+     {
+      "t": "ex",
+      "title": "Évolutions successives",
+      "q": "Un article à 80 € augmente de 15 %. Puis un prix augmente de 20 % et rebaisse de 20 % : quelle variation globale ? Quelle baisse compense une hausse de 25 % ?",
+      "s": [
+       "80 × 1,15 = **92 €**.",
+       "Hausse puis baisse de 20 % : 1,2 × 0,8 = 0,96 donc une baisse globale de **4 %** (et non 0 %).",
+       "Hausse de 25 % : coefficient 1,25. Il faut multiplier par 1/1,25 = 0,8 : baisse de **20 %**."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Les pourcentages ne s’additionnent pas : +20 % puis −20 % ne ramène pas au prix de départ, car la deuxième variation porte sur un prix différent."
+     },
+     {
+      "t": "key",
+      "x": [
+       "N ⊂ Z ⊂ D ⊂ Q ⊂ R ; √2 et π sont irrationnels.",
+       "|x − a| ≤ r ⇔ x ∈ [a − r ; a + r].",
+       "Les identités remarquables servent à développer **et** à factoriser.",
+       "Évolutions successives : on multiplie les coefficients multiplicateurs."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Le plus petit ensemble parmi N, Z, D, Q, R qui contient 1/3 est…",
+      "o": [
+       "Q",
+       "D",
+       "Z",
+       "R"
+      ],
+      "a": 0,
+      "e": "1/3 est une fraction donc rationnel ; son écriture décimale est infinie, donc il n’est pas décimal."
+     },
+     {
+      "q": "L’ensemble des solutions de |x − 1| < 2 est…",
+      "o": [
+       "]−1 ; 3[",
+       "[−1 ; 3]",
+       "]−∞ ; −1[ ∪ ]3 ; +∞[",
+       "]1 ; 2["
+      ],
+      "a": 0,
+      "e": "La distance de x à 1 est strictement inférieure à 2 : 1 − 2 < x < 1 + 2."
+     },
+     {
+      "q": "Que vaut (x − 4)(x + 4) ?",
+      "o": [
+       "x² − 16",
+       "x² − 8x + 16",
+       "x² + 16",
+       "x² − 8"
+      ],
+      "a": 0,
+      "e": "C’est (a − b)(a + b) = a² − b² avec a = x et b = 4."
+     },
+     {
+      "q": "Un prix baisse de 10 % puis augmente de 10 %. Le prix final est…",
+      "o": [
+       "inférieur au prix initial",
+       "égal au prix initial",
+       "supérieur au prix initial",
+       "double"
+      ],
+      "a": 0,
+      "e": "0,9 × 1,1 = 0,99 : une baisse globale de 1 %."
+     },
+     {
+      "q": "√18 est égal à…",
+      "o": [
+       "3√2",
+       "9√2",
+       "2√3",
+       "6"
+      ],
+      "a": 0,
+      "e": "√18 = √(9 × 2) = 3√2."
+     }
+    ],
+    "gloss": [
+     [
+      "Irrationnel",
+      "Réel qui ne peut pas s’écrire comme une fraction d’entiers (√2, π)."
+     ],
+     [
+      "Intervalle",
+      "Ensemble de tous les réels compris entre deux bornes."
+     ],
+     [
+      "Valeur absolue",
+      "Distance d’un réel à 0 : |x|."
+     ],
+     [
+      "Coefficient multiplicateur",
+      "Nombre par lequel on multiplie pour appliquer une évolution : 1 + t/100."
+     ],
+     [
+      "Identité remarquable",
+      "Égalité toujours vraie utile pour développer ou factoriser."
+     ]
+    ]
+   },
+   {
+    "id": "equations",
+    "title": "Équations, inéquations et systèmes",
+    "time": 13,
+    "sum": "Résoudre des équations et inéquations du premier degré, des équations produit, utiliser un tableau de signes et résoudre un système de deux équations.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Résoudre une équation, c’est trouver **tous** les nombres qui la rendent vraie. On transforme l’équation en une équation équivalente : on ajoute ou retire le même nombre aux deux membres, on les multiplie ou divise par le même nombre **non nul**."
+     },
+     {
+      "t": "ex",
+      "title": "Équation du premier degré",
+      "q": "Résoudre 3x − 7 = 2x + 5.",
+      "s": [
+       "On retire 2x : x − 7 = 5.",
+       "On ajoute 7 : x = 12.",
+       "Vérification : 3 × 12 − 7 = 29 et 2 × 12 + 5 = 29 ✔. S = {12}."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Équation produit et quotient"
+     },
+     {
+      "t": "def",
+      "title": "Équation produit nul",
+      "x": "Un produit est nul si et seulement si **l’un de ses facteurs est nul** : A × B = 0 ⇔ A = 0 ou B = 0."
+     },
+     {
+      "t": "ex",
+      "title": "Produit nul",
+      "q": "Résoudre (2x − 1)(x + 3) = 0 puis (x − 1)/(x + 2) = 0.",
+      "s": [
+       "Produit nul : 2x − 1 = 0 donne x = 1/2 ; x + 3 = 0 donne x = −3. S = {−3 ; 1/2}.",
+       "Quotient : il faut x + 2 ≠ 0, donc x ≠ −2 (valeur interdite). Un quotient est nul si son numérateur l’est : x − 1 = 0, x = 1, et 1 ≠ −2.",
+       "S = {1}."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Inéquations"
+     },
+     {
+      "t": "warn",
+      "x": "Quand on multiplie ou divise une inégalité par un nombre **négatif**, on change le sens de l’inégalité : −2x ≥ 4 donne x ≤ −2."
+     },
+     {
+      "t": "ex",
+      "title": "Inéquation du premier degré",
+      "q": "Résoudre −2x + 3 ≥ 7 et représenter les solutions.",
+      "s": [
+       "−2x ≥ 7 − 3 = 4.",
+       "On divise par −2 (négatif) : x ≤ −2.",
+       "S = **]−∞ ; −2]**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "numline",
+      "x": [
+       -6,
+       4
+      ],
+      "ints": [
+       {
+        "b": -2,
+        "lb": "]",
+        "c": 0
+       }
+      ],
+      "cap": "Solutions de −2x + 3 ≥ 7 : tous les réels inférieurs ou égaux à −2."
+     },
+     {
+      "t": "h",
+      "x": "Tableau de signes"
+     },
+     {
+      "t": "tip",
+      "title": "Résoudre (ax + b)(cx + d) > 0 ou < 0",
+      "x": [
+       "Trouvez les valeurs qui annulent chaque facteur.",
+       "Dressez un tableau de signes : une ligne par facteur, une ligne pour le produit (règle des signes).",
+       "Lisez les intervalles demandés et écrivez S."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Inéquation produit",
+      "q": "Résoudre (2x − 4)(x + 1) < 0.",
+      "s": [
+       "2x − 4 s’annule en 2 ; x + 1 s’annule en −1.",
+       "Tableau : sur ]−∞ ; −1[ les deux facteurs sont négatifs, produit positif ; sur ]−1 ; 2[ le premier est négatif, le second positif, produit négatif ; sur ]2 ; +∞[ produit positif.",
+       "S = **]−1 ; 2[**."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "x",
+       "]−∞ ; −1[",
+       "−1",
+       "]−1 ; 2[",
+       "2",
+       "]2 ; +∞["
+      ],
+      "rows": [
+       [
+        "2x − 4",
+        "−",
+        "−",
+        "−",
+        "0",
+        "+"
+       ],
+       [
+        "x + 1",
+        "−",
+        "0",
+        "+",
+        "+",
+        "+"
+       ],
+       [
+        "(2x − 4)(x + 1)",
+        "+",
+        "0",
+        "−",
+        "0",
+        "+"
+       ]
+      ],
+      "cap": "Tableau de signes : le produit est strictement négatif sur ]−1 ; 2[."
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -3,
+       4
+      ],
+      "y": [
+       -6,
+       8
+      ],
+      "fns": [
+       {
+        "e": "(2x-4)(x+1)",
+        "l": "g",
+        "c": 0
+       }
+      ],
+      "pts": [
+       {
+        "x": -1,
+        "y": 0,
+        "l": "−1"
+       },
+       {
+        "x": 2,
+        "y": 0,
+        "l": "2"
+       }
+      ],
+      "cap": "La courbe de x ↦ (2x − 4)(x + 1) est sous l’axe des abscisses exactement sur ]−1 ; 2[."
+     },
+     {
+      "t": "h",
+      "x": "Systèmes et problèmes"
+     },
+     {
+      "t": "ex",
+      "title": "Système de deux équations",
+      "q": "Au cinéma, 1 place adulte + 1 place enfant coûtent 10 € et 2 adultes + 1 enfant 16 €. Trouver le prix de chaque place.",
+      "s": [
+       "Soit x le prix adulte et y le prix enfant : x + y = 10 et 2x + y = 16.",
+       "On soustrait : (2x + y) − (x + y) = 16 − 10, donc x = 6.",
+       "Alors y = 10 − 6 = 4.",
+       "Un adulte : **6 €**, un enfant : **4 €**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Comparer deux tarifs",
+      "q": "Tarif A : 4 € + 1,20 €/km. Tarif B : 1 € + 1,50 €/km. À partir de quelle distance B est-il plus cher ?",
+      "s": [
+       "A : 1,2x + 4 ; B : 1,5x + 1. Égalité : 1,2x + 4 = 1,5x + 1 donc 3 = 0,3x et x = 10 km.",
+       "Les deux coûtent 16 € à 10 km. Au-delà, B croît plus vite : B est plus cher pour x > 10."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       0,
+       20
+      ],
+      "y": [
+       0,
+       36
+      ],
+      "fns": [
+       {
+        "e": "1.2x+4",
+        "l": "A",
+        "c": 0
+       },
+       {
+        "e": "1.5x+1",
+        "l": "B",
+        "c": 1
+       }
+      ],
+      "pts": [
+       {
+        "x": 10,
+        "y": 16,
+        "l": "(10 ; 16)",
+        "dx": -50,
+        "dy": -14
+       }
+      ],
+      "xl": "km",
+      "yl": "€",
+      "cap": "Les droites y = 1,2x + 4 (tarif A) et y = 1,5x + 1 (tarif B) se coupent au point (10 ; 16)."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Produit nul : A × B = 0 ⇔ A = 0 ou B = 0.",
+       "On change le sens d’une inégalité quand on multiplie par un nombre négatif.",
+       "Pour un produit ou un quotient : tableau de signes.",
+       "Un quotient n’existe pas quand le dénominateur est nul."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La solution de 5x − 2 = 3x + 8 est…",
+      "o": [
+       "5",
+       "3",
+       "−5",
+       "1"
+      ],
+      "a": 0,
+      "e": "2x = 10 donc x = 5."
+     },
+     {
+      "q": "Les solutions de (x − 3)(2x + 1) = 0 sont…",
+      "o": [
+       "3 et −1/2",
+       "3 et 1/2",
+       "−3 et 1/2",
+       "seulement 3"
+      ],
+      "a": 0,
+      "e": "x − 3 = 0 donne 3 ; 2x + 1 = 0 donne −1/2."
+     },
+     {
+      "q": "−3x < 12 équivaut à…",
+      "o": [
+       "x > −4",
+       "x < −4",
+       "x > 4",
+       "x < 4"
+      ],
+      "a": 0,
+      "e": "On divise par −3 : le sens change, x > −4."
+     },
+     {
+      "q": "Que vaut S pour (x + 2)(x − 5) ≤ 0 ?",
+      "o": [
+       "[−2 ; 5]",
+       "]−2 ; 5[",
+       "]−∞ ; −2] ∪ [5 ; +∞[",
+       "[5 ; +∞["
+      ],
+      "a": 0,
+      "e": "Le produit est négatif entre les racines, nul aux racines : on inclut −2 et 5."
+     },
+     {
+      "q": "Pour résoudre (x + 1)/(x − 4) = 0, la valeur interdite est…",
+      "o": [
+       "4",
+       "−1",
+       "0",
+       "1"
+      ],
+      "a": 0,
+      "e": "Le dénominateur x − 4 ne doit pas être nul, donc x ≠ 4."
+     }
+    ],
+    "gloss": [
+     [
+      "Équation équivalente",
+      "Équation qui a exactement les mêmes solutions."
+     ],
+     [
+      "Valeur interdite",
+      "Valeur qui annule un dénominateur."
+     ],
+     [
+      "Tableau de signes",
+      "Tableau donnant le signe de chaque facteur et du produit."
+     ],
+     [
+      "Système",
+      "Plusieurs équations à vérifier en même temps."
+     ]
+    ]
+   },
+   {
+    "id": "fonctions",
+    "title": "Fonctions, courbes et fonctions affines",
+    "time": 14,
+    "sum": "Lire un graphique, déterminer images et antécédents, étudier les variations, et maîtriser les fonctions affines et leurs droites.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Fonction",
+      "x": "Une **fonction** f associe à chaque nombre x d’un ensemble D (le *domaine de définition*) un unique nombre noté f(x), appelé **image** de x. Si f(a) = b, on dit que a est un **antécédent** de b."
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -4,
+       5
+      ],
+      "y": [
+       -3,
+       6
+      ],
+      "fns": [
+       {
+        "e": "x^2-2x-1",
+        "l": "f",
+        "c": 0
+       }
+      ],
+      "pts": [
+       {
+        "x": 3,
+        "y": 2,
+        "l": "A(3 ; 2)"
+       },
+       {
+        "x": 1,
+        "y": -2,
+        "l": "sommet",
+        "dy": 14
+       }
+      ],
+      "hl": [
+       2
+      ],
+      "cap": "La courbe de f(x) = x² − 2x − 1. Le point A montre que f(3) = 2 : 2 est l’image de 3 et 3 est un antécédent de 2."
+     },
+     {
+      "t": "p",
+      "x": "Un nombre peut avoir **plusieurs antécédents** (ici 2 en a deux, car la droite y = 2 coupe la courbe deux fois) mais **une seule image**."
+     },
+     {
+      "t": "tip",
+      "title": "Lire graphiquement",
+      "x": [
+       "Pour une **image** : partez de x sur l’axe horizontal, allez jusqu’à la courbe, lisez y.",
+       "Pour des **antécédents** : tracez la droite y = k et lisez les abscisses des intersections.",
+       "Pour **f(x) < k** : repérez les x où la courbe est sous la droite y = k."
+      ]
+     },
+     {
+      "t": "def",
+      "title": "Variations",
+      "x": "f est **croissante** sur un intervalle I si, pour tous a < b de I, f(a) ≤ f(b) ; **décroissante** si f(a) ≥ f(b). Un **extremum** est la plus grande ou la plus petite valeur prise par f."
+     },
+     {
+      "t": "table",
+      "head": [
+       "x",
+       "−∞",
+       "1",
+       "+∞"
+      ],
+      "rows": [
+       [
+        "f(x) = x² − 2x − 1",
+        "décroît ↘",
+        "minimum −2",
+        "croît ↗"
+       ]
+      ],
+      "cap": "Tableau de variations de f : le minimum −2 est atteint pour x = 1."
+     },
+     {
+      "t": "ex",
+      "title": "Image et antécédent",
+      "q": "Soit f(x) = 2x − 3. Calculer l’image de 4 et l’antécédent de 7.",
+      "s": [
+       "Image de 4 : f(4) = 2 × 4 − 3 = **5**.",
+       "Antécédent de 7 : 2x − 3 = 7 donc 2x = 10 et x = **5**. Vérification : f(5) = 7."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Fonctions affines"
+     },
+     {
+      "t": "def",
+      "title": "Fonction affine",
+      "x": "Une fonction **affine** s’écrit f(x) = mx + p. Sa courbe est une **droite** de coefficient directeur m (pente) et d’ordonnée à l’origine p. Si p = 0, f est **linéaire**."
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -3,
+       6
+      ],
+      "y": [
+       -3,
+       7
+      ],
+      "fns": [
+       {
+        "e": "1.5x+1",
+        "l": "d",
+        "c": 0
+       }
+      ],
+      "segs": [
+       {
+        "a": [
+         1,
+         2.5
+        ],
+        "b": [
+         3,
+         2.5
+        ],
+        "c": 3,
+        "dash": 1
+       },
+       {
+        "a": [
+         3,
+         2.5
+        ],
+        "b": [
+         3,
+         5.5
+        ],
+        "c": 1,
+        "dash": 1
+       }
+      ],
+      "labels": [
+       {
+        "x": 1.6,
+        "y": 2.0,
+        "t": "+2",
+        "c": 3
+       },
+       {
+        "x": 3.15,
+        "y": 4,
+        "t": "+3",
+        "c": 1
+       }
+      ],
+      "pts": [
+       {
+        "x": 0,
+        "y": 1,
+        "l": "p = 1"
+       }
+      ],
+      "cap": "Droite d’équation y = 1,5x + 1 : quand x augmente de 2, y augmente de 3, donc m = 3/2 = 1,5."
+     },
+     {
+      "t": "form",
+      "title": "Coefficient directeur",
+      "x": [
+       "m = (y_B − y_A) / (x_B − x_A)"
+      ],
+      "n": "valable pour deux points A et B d’abscisses différentes."
+     },
+     {
+      "t": "key",
+      "x": [
+       "m > 0 : la fonction est **croissante**.",
+       "m < 0 : elle est **décroissante**.",
+       "m = 0 : elle est **constante**.",
+       "Le signe de mx + p change en x = −p/m."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Équation d’une droite",
+      "q": "Trouver la fonction affine f telle que f(1) = 3 et f(4) = 9.",
+      "s": [
+       "m = (9 − 3)/(4 − 1) = 6/3 = **2**.",
+       "f(x) = 2x + p. Avec f(1) = 3 : 2 + p = 3, donc p = **1**.",
+       "Conclusion : f(x) = 2x + 1. Vérification : f(4) = 9 ✔."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Signe d’une fonction affine",
+      "q": "Étudier le signe de f(x) = −3x + 6.",
+      "s": [
+       "−3x + 6 = 0 pour x = 2.",
+       "m = −3 < 0 : f est décroissante, donc positive avant 2 et négative après.",
+       "f(x) > 0 sur ]−∞ ; 2[ ; f(x) < 0 sur ]2 ; +∞[."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne confondez pas f(x) (un nombre) et f (la fonction). Écrire « f = 5 » n’a pas de sens."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Si f(2) = 7, alors…",
+      "o": [
+       "7 est l’image de 2",
+       "2 est l’image de 7",
+       "7 est un antécédent de 2",
+       "f = 9"
+      ],
+      "a": 0,
+      "e": "f(2) = 7 signifie que l’image de 2 est 7 et que 2 est un antécédent de 7."
+     },
+     {
+      "q": "Combien d’images peut avoir un nombre x du domaine ?",
+      "o": [
+       "Une seule",
+       "Deux au plus",
+       "Autant qu’on veut",
+       "Aucune"
+      ],
+      "a": 0,
+      "e": "Par définition d’une fonction, chaque x a une unique image."
+     },
+     {
+      "q": "La droite y = −2x + 5 est…",
+      "o": [
+       "décroissante",
+       "croissante",
+       "horizontale",
+       "verticale"
+      ],
+      "a": 0,
+      "e": "Le coefficient directeur −2 est négatif."
+     },
+     {
+      "q": "Le coefficient directeur de la droite passant par A(0 ; 1) et B(2 ; 7) est…",
+      "o": [
+       "3",
+       "6",
+       "2",
+       "1/3"
+      ],
+      "a": 0,
+      "e": "m = (7 − 1)/(2 − 0) = 3."
+     },
+     {
+      "q": "Pour f(x) = 2x − 3, l’antécédent de 7 est…",
+      "o": [
+       "5",
+       "11",
+       "4",
+       "−5"
+      ],
+      "a": 0,
+      "e": "2x − 3 = 7 donne x = 5."
+     }
+    ],
+    "gloss": [
+     [
+      "Image",
+      "Le nombre f(x) associé à x par la fonction f."
+     ],
+     [
+      "Antécédent",
+      "Un nombre x dont l’image est un nombre donné b : f(x) = b."
+     ],
+     [
+      "Extremum",
+      "Maximum ou minimum d’une fonction sur un intervalle."
+     ],
+     [
+      "Coefficient directeur",
+      "Le nombre m de y = mx + p."
+     ],
+     [
+      "Ordonnée à l’origine",
+      "Le nombre p : ordonnée du point d’intersection avec l’axe vertical."
+     ]
+    ]
+   },
+   {
+    "id": "references",
+    "title": "Fonctions de référence et second degré",
+    "time": 14,
+    "sum": "Connaître les fonctions carré, cube, inverse et racine carrée, résoudre des équations simples avec elles, et écrire un trinôme sous forme canonique.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Quatre fonctions servent de « briques » à toutes les autres. Il faut connaître leur courbe, leur domaine et leurs variations."
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -5,
+       9
+      ],
+      "fns": [
+       {
+        "e": "x^2",
+        "l": "carré",
+        "c": 0
+       },
+       {
+        "e": "x^3",
+        "l": "cube",
+        "c": 1
+       }
+      ],
+      "cap": "Fonction carré x ↦ x² (parabole, symétrique par rapport à l’axe vertical) et fonction cube x ↦ x³ (symétrique par rapport à l’origine)."
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -4,
+       6
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "fns": [
+       {
+        "e": "1/x",
+        "l": "inverse",
+        "c": 0,
+        "dom": [
+         0.25,
+         6
+        ]
+       },
+       {
+        "e": "1/x",
+        "c": 0,
+        "dom": [
+         -4,
+         -0.25
+        ]
+       },
+       {
+        "e": "sqrt(x)",
+        "l": "racine",
+        "c": 3
+       }
+      ],
+      "cap": "Fonction inverse x ↦ 1/x (hyperbole, définie pour x ≠ 0) et fonction racine carrée x ↦ √x (définie pour x ≥ 0)."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Fonction",
+       "Domaine",
+       "Variations",
+       "Remarque"
+      ],
+      "rows": [
+       [
+        "x²",
+        "R",
+        "décroît sur ]−∞ ; 0], croît sur [0 ; +∞[",
+        "minimum 0 en x = 0 ; paire"
+       ],
+       [
+        "x³",
+        "R",
+        "croissante sur R",
+        "impaire"
+       ],
+       [
+        "1/x",
+        "R \\ {0}",
+        "décroît sur ]−∞ ; 0[ et sur ]0 ; +∞[",
+        "pas de valeur en 0"
+       ],
+       [
+        "√x",
+        "[0 ; +∞[",
+        "croissante",
+        "√x ≥ 0 toujours"
+       ]
+      ],
+      "cap": "Résumé des fonctions de référence."
+     },
+     {
+      "t": "ex",
+      "title": "Équations de référence",
+      "q": "Résoudre x² = 9, 1/x = 4, √x = 3 et x² ≤ 4.",
+      "s": [
+       "x² = 9 : x = 3 ou x = −3. S = {−3 ; 3}.",
+       "1/x = 4 : x = 1/4.",
+       "√x = 3 : on élève au carré, x = 9 (et 9 convient).",
+       "x² ≤ 4 équivaut à |x| ≤ 2, donc S = **[−2 ; 2]**."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "x² = a a deux solutions si a > 0, une si a = 0 et aucune si a < 0 (un carré n’est jamais négatif)."
+     },
+     {
+      "t": "ex",
+      "title": "Comparer des puissances",
+      "q": "Ranger x, x² et x³ pour x = 0,5 puis pour x = 2.",
+      "s": [
+       "x = 0,5 : x = 0,5, x² = 0,25, x³ = 0,125 donc x³ < x² < x.",
+       "x = 2 : x = 2, x² = 4, x³ = 8 donc x < x² < x³.",
+       "Sur ]0 ; 1[ les puissances diminuent ; sur ]1 ; +∞[ elles augmentent."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Second degré : forme canonique"
+     },
+     {
+      "t": "def",
+      "title": "Forme canonique",
+      "x": "Tout trinôme ax² + bx + c peut s’écrire **a(x − α)² + β** avec α = −b/(2a) et β = f(α). Le point S(α ; β) est le **sommet** de la parabole."
+     },
+     {
+      "t": "ex",
+      "title": "Mettre sous forme canonique",
+      "q": "Écrire f(x) = x² − 4x + 1 sous forme canonique et en déduire son minimum.",
+      "s": [
+       "x² − 4x = (x − 2)² − 4 (car (x − 2)² = x² − 4x + 4).",
+       "Donc f(x) = (x − 2)² − 4 + 1 = **(x − 2)² − 3**.",
+       "Un carré est ≥ 0, donc f(x) ≥ −3, avec égalité pour x = 2. Minimum : **−3**, atteint en x = 2."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -2,
+       6
+      ],
+      "y": [
+       -5,
+       8
+      ],
+      "fns": [
+       {
+        "e": "(x-2)^2-3",
+        "l": "f",
+        "c": 0
+       }
+      ],
+      "pts": [
+       {
+        "x": 2,
+        "y": -3,
+        "l": "S(2 ; −3)",
+        "dy": 16
+       }
+      ],
+      "vl": [
+       2
+      ],
+      "cap": "La parabole de f(x) = (x − 2)² − 3 a pour sommet S(2 ; −3) : c’est son minimum."
+     },
+     {
+      "t": "key",
+      "x": [
+       "a > 0 : parabole « en U », minimum β en x = α ; a < 0 : « en ∩ », maximum.",
+       "L’axe de symétrie est la droite x = α.",
+       "Forme canonique ⇒ variations et extremum immédiats."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Passer à la forme canonique",
+      "x": [
+       "Mettez a en facteur : a(x² + (b/a)x) + c.",
+       "Complétez le carré : x² + (b/a)x = (x + b/(2a))² − (b/(2a))².",
+       "Regroupez les constantes pour obtenir β."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Quelles sont les solutions de x² = 16 ?",
+      "o": [
+       "−4 et 4",
+       "4 seulement",
+       "16",
+       "−16 et 16"
+      ],
+      "a": 0,
+      "e": "Deux nombres ont pour carré 16 : 4 et −4."
+     },
+     {
+      "q": "La fonction inverse est définie sur…",
+      "o": [
+       "R privé de 0",
+       "R",
+       "[0 ; +∞[",
+       "]0 ; +∞[ seulement"
+      ],
+      "a": 0,
+      "e": "On ne peut pas diviser par 0."
+     },
+     {
+      "q": "Le minimum de (x − 3)² + 5 est…",
+      "o": [
+       "5",
+       "3",
+       "−3",
+       "8"
+      ],
+      "a": 0,
+      "e": "Un carré est ≥ 0 donc la valeur minimale est 5, pour x = 3."
+     },
+     {
+      "q": "Pour 0 < x < 1, on a…",
+      "o": [
+       "x³ < x² < x",
+       "x < x² < x³",
+       "x² < x < x³",
+       "x² = x³"
+      ],
+      "a": 0,
+      "e": "Multiplier par un nombre inférieur à 1 diminue : x² < x et x³ < x²."
+     },
+     {
+      "q": "La fonction racine carrée est…",
+      "o": [
+       "croissante sur [0 ; +∞[",
+       "décroissante sur [0 ; +∞[",
+       "définie sur R",
+       "paire"
+      ],
+      "a": 0,
+      "e": "Plus x est grand, plus √x est grand ; elle n’existe que pour x ≥ 0."
+     }
+    ],
+    "gloss": [
+     [
+      "Parabole",
+      "Courbe de la fonction carré et de tout trinôme ax² + bx + c."
+     ],
+     [
+      "Hyperbole",
+      "Courbe de la fonction inverse."
+     ],
+     [
+      "Sommet",
+      "Point de la parabole où se trouve l’extremum."
+     ],
+     [
+      "Forme canonique",
+      "Écriture a(x − α)² + β d’un trinôme."
+     ],
+     [
+      "Fonction paire",
+      "Fonction dont la courbe est symétrique par rapport à l’axe des ordonnées."
+     ]
+    ]
+   },
+   {
+    "id": "reperee",
+    "title": "Géométrie repérée et géométrie plane",
+    "time": 14,
+    "sum": "Utiliser les coordonnées pour calculer milieu et distance, déterminer l’équation d’une droite, trouver une intersection et rappeler les formules de géométrie plane.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Dans un repère **orthonormé** (axes perpendiculaires, même unité), un point est repéré par ses coordonnées (x ; y). Les formules ci-dessous transforment un problème de géométrie en calcul."
+     },
+     {
+      "t": "form",
+      "title": "Milieu et distance",
+      "x": [
+       "Milieu de [AB] : I((x_A + x_B)/2 ; (y_A + y_B)/2)",
+       "Distance : AB = √((x_B − x_A)² + (y_B − y_A)²)"
+      ],
+      "n": "la distance est l’hypoténuse d’un triangle rectangle : théorème de Pythagore."
+     },
+     {
+      "t": "fig",
+      "type": "vec",
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "labels": [
+       {
+        "x": 1.5,
+        "y": 4.6,
+        "t": "AB = 5"
+       }
+      ],
+      "lines": [
+       {
+        "a": [
+         1,
+         2
+        ],
+        "b": [
+         4,
+         6
+        ]
+       },
+       {
+        "a": [
+         1,
+         2
+        ],
+        "b": [
+         4,
+         2
+        ],
+        "dash": 1
+       },
+       {
+        "a": [
+         4,
+         2
+        ],
+        "b": [
+         4,
+         6
+        ],
+        "dash": 1
+       }
+      ],
+      "pts": [
+       {
+        "x": 1,
+        "y": 2,
+        "l": "A"
+       },
+       {
+        "x": 4,
+        "y": 6,
+        "l": "B"
+       },
+       {
+        "x": 2.5,
+        "y": 4,
+        "l": "I"
+       }
+      ],
+      "cap": "A(1 ; 2) et B(4 ; 6) : le triangle rectangle de côtés 3 et 4 donne AB = 5. Le milieu est I(2,5 ; 4)."
+     },
+     {
+      "t": "ex",
+      "title": "Distance et milieu",
+      "q": "Avec A(1 ; 2) et B(4 ; 6), calculer AB et le milieu de [AB].",
+      "s": [
+       "AB = √((4 − 1)² + (6 − 2)²) = √(9 + 16) = √25 = **5**.",
+       "Milieu : ((1 + 4)/2 ; (2 + 6)/2) = **(2,5 ; 4)**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Nature d’un triangle",
+      "q": "A(−1 ; 1), B(3 ; 2), C(2 ; −2). Quelle est la nature de ABC ?",
+      "s": [
+       "AB² = 4² + 1² = 17 ; BC² = (−1)² + (−4)² = 17 ; AC² = 3² + (−3)² = 18.",
+       "AB = BC donc ABC est **isocèle en B**.",
+       "Comme AB² + BC² = 34 ≠ 18 = AC², il n’est pas rectangle."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Montrer qu’un triangle est rectangle",
+      "x": [
+       "Calculez les trois carrés de longueurs.",
+       "Vérifiez si le plus grand est la somme des deux autres (réciproque de Pythagore).",
+       "Concluez en nommant le sommet de l’angle droit."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Équations de droites"
+     },
+     {
+      "t": "def",
+      "title": "Équation de droite",
+      "x": "Toute droite non verticale a une équation **y = mx + p**. Une droite verticale a une équation **x = c**. Deux droites non verticales sont **parallèles** si elles ont le même coefficient directeur."
+     },
+     {
+      "t": "ex",
+      "title": "Droite passant par deux points",
+      "q": "Déterminer l’équation de (AB) avec A(1 ; 2) et B(4 ; 6).",
+      "s": [
+       "m = (6 − 2)/(4 − 1) = 4/3.",
+       "y = (4/3)x + p et A est sur la droite : 2 = 4/3 + p donc p = 2/3.",
+       "(AB) : **y = (4/3)x + 2/3**. Vérification avec B : 16/3 + 2/3 = 6 ✔."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Intersection de deux droites",
+      "q": "Trouver l’intersection de (AB) : y = (4/3)x + 2/3 et d : y = −x + 5.",
+      "s": [
+       "On égale : (4/3)x + 2/3 = −x + 5 donc (7/3)x = 13/3, soit x = 13/7.",
+       "Puis y = −13/7 + 5 = 22/7.",
+       "Les droites se coupent en **(13/7 ; 22/7)**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -1,
+       7
+      ],
+      "y": [
+       -1,
+       8
+      ],
+      "fns": [
+       {
+        "e": "4/3*x+2/3",
+        "l": "(AB)",
+        "c": 0
+       },
+       {
+        "e": "-x+5",
+        "l": "d",
+        "c": 1
+       }
+      ],
+      "pts": [
+       {
+        "x": 1.857,
+        "y": 3.143,
+        "l": "K",
+        "dy": -12
+       }
+      ],
+      "cap": "Les droites (AB) et d se coupent au point K(13/7 ; 22/7) ≈ (1,86 ; 3,14)."
+     },
+     {
+      "t": "h",
+      "x": "Géométrie plane : rappels"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Figure",
+       "Aire / volume"
+      ],
+      "rows": [
+       [
+        "Triangle",
+        "(base × hauteur)/2"
+       ],
+       [
+        "Disque de rayon r",
+        "πr² ; périmètre 2πr"
+       ],
+       [
+        "Parallélépipède",
+        "L × l × h"
+       ],
+       [
+        "Cylindre",
+        "πr²h"
+       ],
+       [
+        "Boule",
+        "(4/3)πr³"
+       ],
+       [
+        "Pyramide, cône",
+        "(aire de base × hauteur)/3"
+       ]
+      ],
+      "cap": "Formules à connaître."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Thalès : si (BC) // (MN), les rapports AM/AB, AN/AC et MN/BC sont égaux.",
+       "Pythagore et sa réciproque servent à prouver un angle droit.",
+       "Dans un repère orthonormé, les distances se calculent avec la formule du carré des écarts."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "La formule de distance n’est valable que dans un repère **orthonormé**."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Le milieu de [AB] pour A(2 ; −1) et B(6 ; 5) est…",
+      "o": [
+       "(4 ; 2)",
+       "(8 ; 4)",
+       "(2 ; 3)",
+       "(4 ; 3)"
+      ],
+      "a": 0,
+      "e": "((2 + 6)/2 ; (−1 + 5)/2) = (4 ; 2)."
+     },
+     {
+      "q": "La distance entre A(0 ; 0) et B(5 ; 12) est…",
+      "o": [
+       "13",
+       "17",
+       "7",
+       "√17"
+      ],
+      "a": 0,
+      "e": "√(25 + 144) = √169 = 13."
+     },
+     {
+      "q": "Les droites y = 3x + 1 et y = 3x − 4 sont…",
+      "o": [
+       "parallèles",
+       "sécantes en un point",
+       "confondues",
+       "perpendiculaires"
+      ],
+      "a": 0,
+      "e": "Même coefficient directeur 3 et ordonnées à l’origine différentes."
+     },
+     {
+      "q": "Une droite verticale passant par (2 ; 5) a pour équation…",
+      "o": [
+       "x = 2",
+       "y = 5",
+       "y = 2x",
+       "x = 5"
+      ],
+      "a": 0,
+      "e": "Tous ses points ont pour abscisse 2."
+     },
+     {
+      "q": "Un triangle de côtés 6, 8 et 10 est…",
+      "o": [
+       "rectangle",
+       "équilatéral",
+       "isocèle non rectangle",
+       "quelconque non rectangle"
+      ],
+      "a": 0,
+      "e": "6² + 8² = 100 = 10² : réciproque de Pythagore."
+     }
+    ],
+    "gloss": [
+     [
+      "Repère orthonormé",
+      "Repère aux axes perpendiculaires et de même unité."
+     ],
+     [
+      "Abscisse, ordonnée",
+      "Les deux coordonnées d’un point : horizontale puis verticale."
+     ],
+     [
+      "Réciproque de Pythagore",
+      "Si a² + b² = c², le triangle est rectangle."
+     ],
+     [
+      "Droites sécantes",
+      "Droites qui se coupent en un seul point."
+     ]
+    ]
+   },
+   {
+    "id": "vecteurs",
+    "title": "Vecteurs et colinéarité",
+    "time": 14,
+    "sum": "Manipuler les vecteurs (coordonnées, somme, produit par un réel, Chasles) et démontrer un parallélisme ou un alignement par la colinéarité.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Vecteur",
+      "x": "Le vecteur AB est défini par une **direction**, un **sens** et une **norme** (longueur AB). Il représente la translation qui amène A en B. Deux vecteurs sont **égaux** s’ils ont mêmes direction, sens et norme."
+     },
+     {
+      "t": "form",
+      "title": "Coordonnées",
+      "x": [
+       "AB a pour coordonnées (x_B − x_A ; y_B − y_A)",
+       "u(x ; y) + v(x′ ; y′) = (x + x′ ; y + y′)",
+       "k·u = (kx ; ky)",
+       "‖u‖ = √(x² + y²)"
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "vec",
+      "x": [
+       -1,
+       6
+      ],
+      "y": [
+       -1,
+       5
+      ],
+      "vecs": [
+       {
+        "a": [
+         1,
+         1
+        ],
+        "b": [
+         4,
+         3
+        ],
+        "l": "AB"
+       },
+       {
+        "a": [
+         0,
+         0
+        ],
+        "b": [
+         3,
+         2
+        ],
+        "l": "u",
+        "c": 1
+       }
+      ],
+      "pts": [
+       {
+        "x": 1,
+        "y": 1,
+        "l": "A",
+        "dx": -12,
+        "dy": -8
+       },
+       {
+        "x": 4,
+        "y": 3,
+        "l": "B"
+       }
+      ],
+      "cap": "Le vecteur AB de A(1 ; 1) à B(4 ; 3) a pour coordonnées (3 ; 2). Le vecteur u = (3 ; 2) tracé depuis l’origine lui est égal."
+     },
+     {
+      "t": "form",
+      "title": "Relation de Chasles",
+      "x": [
+       "AB + BC = AC"
+      ],
+      "n": "on « enchaîne » les vecteurs : l’extrémité du premier est l’origine du second."
+     },
+     {
+      "t": "ex",
+      "title": "Calculs de vecteurs",
+      "q": "u(2 ; −1), v(−3 ; 4). Calculer u + v, 3u − 2v et ‖v‖.",
+      "s": [
+       "u + v = (2 − 3 ; −1 + 4) = **(−1 ; 3)**.",
+       "3u = (6 ; −3) ; 2v = (−6 ; 8) ; 3u − 2v = (6 + 6 ; −3 − 8) = **(12 ; −11)**.",
+       "‖v‖ = √(9 + 16) = **5**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Parallélogramme",
+      "q": "A(1 ; 2), B(5 ; 3), C(6 ; 6). Trouver D tel que ABCD soit un parallélogramme.",
+      "s": [
+       "ABCD est un parallélogramme ⇔ AB = DC.",
+       "AB = (4 ; 1). Soit D(x ; y) : DC = (6 − x ; 6 − y) = (4 ; 1).",
+       "x = 2 et y = 5 : **D(2 ; 5)**. Vérification : AD = (1 ; 3) = BC ✔."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "vec",
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          1,
+          2
+         ],
+         [
+          5,
+          3
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          2,
+          5
+         ]
+        ],
+        "fill": true
+       }
+      ],
+      "pts": [
+       {
+        "x": 1,
+        "y": 2,
+        "l": "A"
+       },
+       {
+        "x": 5,
+        "y": 3,
+        "l": "B"
+       },
+       {
+        "x": 6,
+        "y": 6,
+        "l": "C"
+       },
+       {
+        "x": 2,
+        "y": 5,
+        "l": "D"
+       }
+      ],
+      "cap": "Le parallélogramme ABCD : les côtés opposés AB et DC sont égaux, AD et BC aussi."
+     },
+     {
+      "t": "h",
+      "x": "Colinéarité"
+     },
+     {
+      "t": "def",
+      "title": "Vecteurs colinéaires",
+      "x": "Deux vecteurs non nuls u et v sont **colinéaires** s’il existe un réel k tel que v = k·u : ils ont la même direction. Avec u(x ; y) et v(x′ ; y′), c’est équivalent à **xy′ − x′y = 0** (le déterminant est nul)."
+     },
+     {
+      "t": "ex",
+      "title": "Tester la colinéarité",
+      "q": "u(2 ; 3) et v(−4 ; −6) sont-ils colinéaires ? Même question pour w(1 ; 2) et z(3 ; 5).",
+      "s": [
+       "Déterminant de u et v : 2 × (−6) − (−4) × 3 = −12 + 12 = 0 : **colinéaires** (v = −2u).",
+       "Déterminant de w et z : 1 × 5 − 3 × 2 = −1 ≠ 0 : **non colinéaires**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Points alignés",
+      "q": "A(1 ; 1), B(3 ; 2), C(7 ; 4) sont-ils alignés ?",
+      "s": [
+       "AB = (2 ; 1) et AC = (6 ; 3).",
+       "Déterminant : 2 × 3 − 6 × 1 = 0 : AB et AC sont colinéaires.",
+       "Ils ont le point A en commun, donc A, B, C sont **alignés**."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "(AB) // (CD) ⇔ AB et CD colinéaires.",
+       "A, B, C alignés ⇔ AB et AC colinéaires.",
+       "Un déterminant nul signifie que les vecteurs ont la même direction."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Colinéaires ne veut pas dire égaux : v = −2u est colinéaire à u mais de sens opposé et deux fois plus long."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Pour A(1 ; 4) et B(5 ; 2), le vecteur AB est…",
+      "o": [
+       "(4 ; −2)",
+       "(6 ; 6)",
+       "(−4 ; 2)",
+       "(4 ; 2)"
+      ],
+      "a": 0,
+      "e": "(5 − 1 ; 2 − 4) = (4 ; −2)."
+     },
+     {
+      "q": "u(2 ; 5) et v(4 ; 10) sont…",
+      "o": [
+       "colinéaires",
+       "orthogonaux",
+       "égaux",
+       "de normes égales"
+      ],
+      "a": 0,
+      "e": "v = 2u ; déterminant 2 × 10 − 4 × 5 = 0."
+     },
+     {
+      "q": "Si ABCD est un parallélogramme, alors…",
+      "o": [
+       "AB = DC",
+       "AB = CD",
+       "AC = BD",
+       "AB = AD"
+      ],
+      "a": 0,
+      "e": "Les côtés opposés AB et DC sont égaux (mêmes sens)."
+     },
+     {
+      "q": "AB + BC est égal à…",
+      "o": [
+       "AC",
+       "CA",
+       "AB − BC",
+       "BA"
+      ],
+      "a": 0,
+      "e": "C’est la relation de Chasles."
+     },
+     {
+      "q": "‖(−6 ; 8)‖ vaut…",
+      "o": [
+       "10",
+       "2",
+       "14",
+       "√2"
+      ],
+      "a": 0,
+      "e": "√(36 + 64) = 10."
+     }
+    ],
+    "gloss": [
+     [
+      "Vecteur",
+      "Objet défini par direction, sens et norme."
+     ],
+     [
+      "Norme",
+      "Longueur d’un vecteur."
+     ],
+     [
+      "Colinéaires",
+      "Vecteurs de même direction : l’un est un multiple de l’autre."
+     ],
+     [
+      "Déterminant",
+      "xy′ − x′y, nul si et seulement si les vecteurs sont colinéaires."
+     ],
+     [
+      "Chasles",
+      "Relation AB + BC = AC."
+     ]
+    ]
+   },
+   {
+    "id": "stats-proba",
+    "title": "Statistiques, probabilités et échantillonnage",
+    "time": 16,
+    "sum": "Résumer une série (moyenne, médiane, quartiles, écart-type), calculer des probabilités sur un univers fini et comprendre la fluctuation d’échantillonnage.",
+    "blocks": [
+     {
+      "t": "h",
+      "x": "Résumer une série statistique"
+     },
+     {
+      "t": "p",
+      "x": "Notes de 10 élèves : 10, 11, 12, 14, 15, 15, 15, 16, 18, 20. On cherche à les résumer par quelques nombres."
+     },
+     {
+      "t": "form",
+      "title": "Indicateurs",
+      "x": [
+       "Moyenne : x̄ = (x₁ + x₂ + … + xₙ)/n",
+       "Médiane : valeur qui partage la série ordonnée en deux moitiés de même effectif",
+       "Q₁ : plus petite valeur telle qu’au moins 25 % des données lui soient inférieures ou égales",
+       "Q₃ : idem avec 75 %",
+       "Écart-type : σ = √(variance), variance = moyenne des (xᵢ − x̄)²"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Calculer les indicateurs",
+      "q": "Calculer moyenne, médiane, quartiles, étendue et écart-type de la série [10, 11, 12, 14, 15, 15, 15, 16, 18, 20].",
+      "s": [
+       "Somme = 146 donc moyenne = 146/10 = **14,6**.",
+       "n = 10 est pair : la médiane est la moyenne des 5ᵉ et 6ᵉ valeurs, (15 + 15)/2 = **15**.",
+       "25 % de 10 = 2,5 : on prend la 3ᵉ valeur, **Q₁ = 12** ; 75 % de 10 = 7,5 : la 8ᵉ valeur, **Q₃ = 16**.",
+       "Étendue = 20 − 10 = **10** ; écart interquartile = Q₃ − Q₁ = **4**.",
+       "Variance = 8,44, écart-type σ ≈ **2,91**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "chart",
+      "kind": "box",
+      "boxes": [
+       {
+        "l": "Notes",
+        "min": 10,
+        "q1": 12,
+        "med": 15,
+        "q3": 16,
+        "max": 20
+       }
+      ],
+      "annot": true,
+      "cap": "Diagramme en boîte de la série : minimum 10, Q₁ = 12, médiane 15, Q₃ = 16, maximum 20."
+     },
+     {
+      "t": "tip",
+      "title": "Choisir un indicateur",
+      "x": [
+       "La **moyenne** et l’**écart-type** vont ensemble : sensibles aux valeurs extrêmes.",
+       "La **médiane** et les **quartiles** vont ensemble : résistants aux valeurs extrêmes.",
+       "Un écart-type petit signifie des valeurs regroupées autour de la moyenne."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "La moyenne n’est pas toujours une valeur de la série et ne dit rien sur la dispersion : deux séries de même moyenne peuvent être très différentes."
+     },
+     {
+      "t": "h",
+      "x": "Probabilités sur un univers fini"
+     },
+     {
+      "t": "def",
+      "title": "Probabilité",
+      "x": "Une expérience aléatoire a un **univers** Ω (ensemble des issues possibles). Une **probabilité** attribue à chaque issue un nombre entre 0 et 1, la somme valant 1. Si les issues sont équiprobables : P(A) = nombre d’issues favorables / nombre d’issues possibles."
+     },
+     {
+      "t": "form",
+      "title": "Règles",
+      "x": [
+       "P(Ā) = 1 − P(A)",
+       "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+       "0 ≤ P(A) ≤ 1, P(∅) = 0, P(Ω) = 1"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Somme de deux dés",
+      "q": "On lance deux dés équilibrés. Calculer P(somme = 7) et P(somme ≥ 10).",
+      "s": [
+       "Il y a 6 × 6 = 36 issues équiprobables.",
+       "Somme 7 : (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) soit 6 issues : P = 6/36 = **1/6**.",
+       "Somme ≥ 10 : 10 (3 issues), 11 (2), 12 (1) soit 6 issues : P = **1/6**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "chart",
+      "kind": "bars",
+      "labels": [
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10",
+       "11",
+       "12"
+      ],
+      "vals": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       5,
+       4,
+       3,
+       2,
+       1
+      ],
+      "xl": "somme",
+      "yl": "issues",
+      "cap": "Nombre d’issues (sur 36) pour chaque somme de deux dés : la somme 7 est la plus probable."
+     },
+     {
+      "t": "ex",
+      "title": "Union et complémentaire",
+      "q": "Dans une classe de 30 élèves, 18 font de l’anglais, 12 de l’espagnol, 5 les deux. Quelle est la probabilité qu’un élève tiré au hasard n’en fasse aucune ?",
+      "s": [
+       "P(A ∪ E) = 18/30 + 12/30 − 5/30 = 25/30.",
+       "P(aucune) = 1 − 25/30 = 5/30 = **1/6**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Deux tirages avec remise",
+      "q": "Une urne contient 3 boules rouges et 2 bleues. On tire deux boules avec remise. Calculer P(deux rouges) et P(une de chaque couleur).",
+      "s": [
+       "À chaque tirage P(R) = 3/5 et P(B) = 2/5.",
+       "P(RR) = 3/5 × 3/5 = **9/25**.",
+       "P(RB) = 3/5 × 2/5 = 6/25 ; P(BR) = 6/25. Une de chaque couleur : 12/25."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "tree",
+      "root": "",
+      "kids": [
+       {
+        "l": "R",
+        "p": "3/5",
+        "kids": [
+         {
+          "l": "R",
+          "p": "3/5"
+         },
+         {
+          "l": "B",
+          "p": "2/5"
+         }
+        ]
+       },
+       {
+        "l": "B",
+        "p": "2/5",
+        "kids": [
+         {
+          "l": "R",
+          "p": "3/5"
+         },
+         {
+          "l": "B",
+          "p": "2/5"
+         }
+        ]
+       }
+      ],
+      "cap": "Arbre des deux tirages : on multiplie les probabilités le long d’une branche."
+     },
+     {
+      "t": "h",
+      "x": "Échantillonnage et fluctuation"
+     },
+     {
+      "t": "p",
+      "x": "Si on répète une expérience de probabilité p un grand nombre de fois (n), la fréquence observée **fluctue** autour de p. Pour n ≥ 25 et 0,2 ≤ p ≤ 0,8, elle se trouve dans l’intervalle **[p − 1/√n ; p + 1/√n]** avec une probabilité d’au moins 95 %."
+     },
+     {
+      "t": "ex",
+      "title": "Pièce équilibrée ?",
+      "q": "Une pièce est lancée 100 fois et donne 64 « pile ». Est-elle équilibrée ?",
+      "s": [
+       "Si p = 0,5 et n = 100, l’intervalle de fluctuation est [0,5 − 0,1 ; 0,5 + 0,1] = **[0,4 ; 0,6]**.",
+       "La fréquence observée est 0,64, hors de l’intervalle.",
+       "On peut donc **rejeter** l’hypothèse « pièce équilibrée » avec un risque d’erreur d’environ 5 %."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "Moyenne/écart-type et médiane/quartiles décrivent centre et dispersion.",
+       "Équiprobabilité : P(A) = cas favorables / cas possibles.",
+       "P(Ā) = 1 − P(A) ; P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+       "Une fréquence observée hors de [p − 1/√n ; p + 1/√n] remet en cause p."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La médiane de 2, 4, 7, 9, 10 est…",
+      "o": [
+       "7",
+       "6,4",
+       "9",
+       "4"
+      ],
+      "a": 0,
+      "e": "La valeur centrale d’une série de 5 données ordonnées est la 3ᵉ : 7."
+     },
+     {
+      "q": "On lance un dé équilibré. P(nombre pair) vaut…",
+      "o": [
+       "1/2",
+       "1/3",
+       "1/6",
+       "2/3"
+      ],
+      "a": 0,
+      "e": "3 faces paires sur 6."
+     },
+     {
+      "q": "Si P(A) = 0,35, alors P(Ā) =…",
+      "o": [
+       "0,65",
+       "0,35",
+       "1,35",
+       "−0,35"
+      ],
+      "a": 0,
+      "e": "P(Ā) = 1 − P(A) = 0,65."
+     },
+     {
+      "q": "Un écart-type plus petit signifie…",
+      "o": [
+       "des données plus regroupées autour de la moyenne",
+       "une moyenne plus petite",
+       "une médiane plus grande",
+       "plus de données"
+      ],
+      "a": 0,
+      "e": "L’écart-type mesure la dispersion autour de la moyenne."
+     },
+     {
+      "q": "Pour p = 0,5 et n = 400, l’intervalle de fluctuation est…",
+      "o": [
+       "[0,45 ; 0,55]",
+       "[0,4 ; 0,6]",
+       "[0,49 ; 0,51]",
+       "[0,3 ; 0,7]"
+      ],
+      "a": 0,
+      "e": "1/√400 = 0,05, donc [0,45 ; 0,55]."
+     },
+     {
+      "q": "Une urne a 4 rouges et 6 blanches. P(blanche) =…",
+      "o": [
+       "3/5",
+       "2/5",
+       "1/6",
+       "4/6"
+      ],
+      "a": 0,
+      "e": "6 boules blanches sur 10 : 6/10 = 3/5."
+     }
+    ],
+    "gloss": [
+     [
+      "Univers",
+      "Ensemble des issues possibles d’une expérience aléatoire."
+     ],
+     [
+      "Quartile",
+      "Valeur partageant la série en quarts."
+     ],
+     [
+      "Écart-type",
+      "Mesure de la dispersion autour de la moyenne."
+     ],
+     [
+      "Équiprobabilité",
+      "Situation où toutes les issues ont la même probabilité."
+     ],
+     [
+      "Intervalle de fluctuation",
+      "Intervalle où se trouve la fréquence avec forte probabilité."
+     ],
+     [
+      "Événement contraire",
+      "Ā : l’événement A n’est pas réalisé."
+     ]
+    ]
+   },
+   {
+    "id": "algo",
+    "title": "Algorithmique et programmation Python",
+    "time": 12,
+    "sum": "Écrire et lire de petits programmes Python : variables, conditions, boucles, listes et fonctions.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Un **algorithme** est une suite d’instructions précises qui résout un problème. On l’écrit ici en **Python**, le langage utilisé au lycée. Python repère les blocs par l’**indentation** (le retrait des lignes)."
+     },
+     {
+      "t": "def",
+      "title": "Variable",
+      "x": "Une **variable** est un nom associé à une valeur. L’affectation `a = 5` range 5 dans a. Ensuite `a = a + 1` donne a = 6 : la partie droite est calculée avant d’être rangée."
+     },
+     {
+      "t": "form",
+      "title": "Instructions de base",
+      "x": [
+       "a = 7              # affectation",
+       "if a % 2 == 0:       # test (% = reste de la division)",
+       "    print('pair')",
+       "else:",
+       "    print('impair')",
+       "for i in range(5):   # i prend 0, 1, 2, 3, 4",
+       "    print(i)",
+       "while a < 20:        # tant que la condition est vraie",
+       "    a = a + 5"
+      ],
+      "n": "Les lignes en retrait forment le bloc exécuté. `==` compare, `=` affecte."
+     },
+     {
+      "t": "ex",
+      "title": "Boucle for : une somme",
+      "q": "Que fait ce programme ? s = 0 ; for i in range(1, 101): s = s + i ; print(s)",
+      "s": [
+       "range(1, 101) parcourt 1, 2, …, 100.",
+       "À chaque tour, on ajoute i à s : s vaut la somme 1 + 2 + … + 100.",
+       "Résultat : **5050** (formule : 100 × 101/2)."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Boucle while : un seuil",
+      "q": "Un capital de 1000 € placé à 2 % par an est multiplié par 1,02 chaque année. Au bout de combien d’années dépasse-t-il 1500 € ?",
+      "s": [
+       "Programme : u = 1000 ; n = 0 ; while u < 1500: u = u × 1,02 ; n = n + 1.",
+       "On ne sait pas à l’avance combien de tours : on utilise while.",
+       "À la sortie, n = **21** (1000 × 1,02²⁰ ≈ 1485,9 < 1500 et 1000 × 1,02²¹ ≈ 1515,7 ≥ 1500)."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "rows": [
+       [
+        {
+         "t": "Initialiser u, n",
+         "c": 0,
+         "id": "a"
+        },
+        {
+         "t": "u < 1500 ?",
+         "c": 2,
+         "id": "b",
+         "b": true
+        }
+       ],
+       [
+        {
+         "t": "Mettre à jour u et n",
+         "c": 1,
+         "id": "c"
+        },
+        {
+         "t": "Afficher n",
+         "c": 3,
+         "id": "d"
+        }
+       ]
+      ],
+      "edges": [
+       [
+        "a",
+        "b",
+        ""
+       ],
+       [
+        "b",
+        "c",
+        "oui"
+       ],
+       [
+        "c",
+        "b",
+        ""
+       ],
+       [
+        "b",
+        "d",
+        "non"
+       ]
+      ],
+      "cap": "Structure d’une boucle while : on teste la condition avant chaque tour."
+     },
+     {
+      "t": "h",
+      "x": "Fonctions et listes"
+     },
+     {
+      "t": "form",
+      "title": "Une fonction qui calcule une moyenne",
+      "x": [
+       "def moyenne(L):",
+       "    s = 0",
+       "    for x in L:",
+       "        s = s + x",
+       "    return s / len(L)",
+       "",
+       "moyenne([12, 15, 9])   # renvoie 12.0"
+      ],
+      "n": "`def` définit la fonction, `return` renvoie le résultat. `len(L)` est le nombre d’éléments de la liste L."
+     },
+     {
+      "t": "ex",
+      "title": "Lire un programme",
+      "q": "Que renvoie f(4) puis f(7) ? def f(n): if n % 2 == 0: return n // 2 ; else: return 3 * n + 1",
+      "s": [
+       "f(4) : 4 % 2 = 0, test vrai, renvoie 4 // 2 = **2** (division entière).",
+       "f(7) : 7 % 2 = 1, test faux, renvoie 3 × 7 + 1 = **22**.",
+       "En répétant f on obtient la suite de Syracuse."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Simuler des lancers",
+      "q": "On lance un dé 1000 fois et on compte les 6. Que s’attend-on à obtenir ?",
+      "s": [
+       "Programme : from random import randint ; c = 0 ; for i in range(1000): if randint(1, 6) == 6: c = c + 1 ; print(c / 1000).",
+       "La fréquence fluctue autour de 1/6 ≈ 0,167 : plus on lance, plus elle se stabilise (loi des grands nombres).",
+       "Pour 1000 lancers, on attend une fréquence dans [0,167 − 0,032 ; 0,167 + 0,032] environ."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Écrire un programme",
+      "x": [
+       "Identifiez les données d’entrée et le résultat attendu.",
+       "Choisissez la structure : for si le nombre de tours est connu, while sinon, if pour un choix.",
+       "Testez à la main sur une petite valeur (tableau de suivi des variables), puis sur l’ordinateur."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Oubli classique : l’indentation. Un `return` mal placé dans la boucle arrête tout dès le premier tour."
+     },
+     {
+      "t": "key",
+      "x": [
+       "= affecte, == compare ; % donne le reste, // le quotient entier.",
+       "for : nombre de tours connu ; while : on s’arrête quand une condition change.",
+       "Une fonction prend des paramètres et renvoie un résultat avec return."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Après `a = 3` puis `a = a + 2`, a vaut…",
+      "o": [
+       "5",
+       "3",
+       "2",
+       "32"
+      ],
+      "a": 0,
+      "e": "On calcule 3 + 2 = 5 et on le range dans a."
+     },
+     {
+      "q": "`range(4)` parcourt…",
+      "o": [
+       "0, 1, 2, 3",
+       "1, 2, 3, 4",
+       "0, 1, 2, 3, 4",
+       "4"
+      ],
+      "a": 0,
+      "e": "range(n) donne n valeurs, de 0 à n − 1."
+     },
+     {
+      "q": "Quelle structure choisir pour trouver le premier n tel que 2ⁿ > 1000 ?",
+      "o": [
+       "while",
+       "for avec 10 tours",
+       "if",
+       "print"
+      ],
+      "a": 0,
+      "e": "On ne connaît pas à l’avance le nombre de tours."
+     },
+     {
+      "q": "`17 % 5` vaut…",
+      "o": [
+       "2",
+       "3",
+       "3,4",
+       "12"
+      ],
+      "a": 0,
+      "e": "17 = 3 × 5 + 2, le reste est 2."
+     },
+     {
+      "q": "Que renvoie `len([4, 8, 15])` ?",
+      "o": [
+       "3",
+       "15",
+       "27",
+       "2"
+      ],
+      "a": 0,
+      "e": "len donne le nombre d’éléments : 3."
+     }
+    ],
+    "gloss": [
+     [
+      "Algorithme",
+      "Suite finie d’instructions résolvant un problème."
+     ],
+     [
+      "Variable",
+      "Nom désignant une valeur qui peut changer."
+     ],
+     [
+      "Boucle",
+      "Bloc d’instructions répété."
+     ],
+     [
+      "Fonction",
+      "Bloc nommé qui prend des paramètres et renvoie un résultat."
+     ],
+     [
+      "Indentation",
+      "Retrait des lignes qui délimite les blocs en Python."
+     ]
+    ]
+   }
+  ]
+ },
+ "maths-1ere": {
+  "note": "Chapitres rédigés d’après le programme officiel de mathématiques de première générale (tronc commun et spécialité, dont le programme 2026 pour la classe de première) et recoupés avec les pages Éduscol et BO citées ; vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Bulletin officiel n° 14 du 2 avril 2026 (programmes du lycée)",
+    "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A"
+   ],
+   [
+    "Éduscol — Programmes et ressources en mathématiques, voie GT",
+    "https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ]
+  ],
+  "chapters": [
+   {
+    "id": "second-degre",
+    "title": "Fonctions polynômes du second degré",
+    "time": 16,
+    "sum": "Résoudre ax² + bx + c = 0 avec le discriminant, factoriser, étudier le signe d’un trinôme et résoudre des inéquations et des problèmes.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Trinôme du second degré",
+      "x": "Une fonction f(x) = ax² + bx + c avec a ≠ 0 est un **trinôme du second degré**. Sa courbe est une **parabole** d’axe vertical x = −b/(2a) : tournée vers le haut si a > 0, vers le bas si a < 0."
+     },
+     {
+      "t": "form",
+      "title": "Forme canonique",
+      "x": [
+       "f(x) = a(x − α)² + β",
+       "α = −b/(2a)   et   β = f(α) = −Δ/(4a)",
+       "Δ = b² − 4ac (discriminant)"
+      ],
+      "n": "le sommet de la parabole est S(α ; β)."
+     },
+     {
+      "t": "def",
+      "title": "Discriminant et racines",
+      "x": "Résoudre ax² + bx + c = 0 dépend du signe de Δ = b² − 4ac : si **Δ > 0**, deux racines x₁,₂ = (−b ± √Δ)/(2a) ; si **Δ = 0**, une racine double x₀ = −b/(2a) ; si **Δ < 0**, aucune racine réelle."
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -3,
+       6
+      ],
+      "y": [
+       -5,
+       8
+      ],
+      "fns": [
+       {
+        "e": "x^2-2x-3",
+        "l": "Δ>0",
+        "c": 0
+       },
+       {
+        "e": "(x-2)^2",
+        "l": "Δ=0",
+        "c": 1
+       },
+       {
+        "e": "x^2-4x+7",
+        "l": "Δ<0",
+        "c": 3
+       }
+      ],
+      "cap": "Les trois cas pour a > 0 : Δ > 0 (courbe bleue, deux points d’intersection avec l’axe), Δ = 0 (courbe rouge, tangente à l’axe) et Δ < 0 (courbe orange, au-dessus de l’axe)."
+     },
+     {
+      "t": "ex",
+      "title": "Résoudre une équation",
+      "q": "Résoudre 2x² − x − 6 = 0.",
+      "s": [
+       "a = 2, b = −1, c = −6 : Δ = (−1)² − 4 × 2 × (−6) = 1 + 48 = **49** > 0.",
+       "√Δ = 7 : x₁ = (1 + 7)/4 = **2** et x₂ = (1 − 7)/4 = **−3/2**.",
+       "Vérification : 2 × 4 − 2 − 6 = 0 ✔."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Cas Δ = 0 et Δ < 0",
+      "q": "Résoudre 4x² − 12x + 9 = 0 puis x² + 2x + 5 = 0.",
+      "s": [
+       "4x² − 12x + 9 : Δ = 144 − 144 = 0, racine double x₀ = 12/8 = **3/2** (c’est (2x − 3)²).",
+       "x² + 2x + 5 : Δ = 4 − 20 = −16 < 0 : **aucune solution réelle**."
+      ]
+     },
+     {
+      "t": "form",
+      "title": "Factorisation et somme-produit",
+      "x": [
+       "Si Δ ≥ 0 : ax² + bx + c = a(x − x₁)(x − x₂)",
+       "x₁ + x₂ = −b/a   et   x₁ × x₂ = c/a"
+      ],
+      "n": "avec une racine double, ax² + bx + c = a(x − x₀)²."
+     },
+     {
+      "t": "h",
+      "x": "Signe d’un trinôme"
+     },
+     {
+      "t": "key",
+      "x": [
+       "Si Δ > 0 : f(x) est du signe de **a** à l’extérieur des racines et du signe de **−a** entre les racines.",
+       "Si Δ = 0 : f(x) est du signe de a sauf en x₀ où il s’annule.",
+       "Si Δ < 0 : f(x) est toujours du signe de a."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Inéquation du second degré",
+      "q": "Résoudre −x² + 2x + 3 ≥ 0.",
+      "s": [
+       "a = −1, b = 2, c = 3 : Δ = 4 + 12 = 16 > 0, √Δ = 4.",
+       "Racines : (−2 + 4)/(−2) = −1 et (−2 − 4)/(−2) = 3.",
+       "a < 0 : le trinôme est positif **entre** les racines. S = **[−1 ; 3]**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -3,
+       5
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "fns": [
+       {
+        "e": "-x^2+2x+3",
+        "l": "f",
+        "c": 0
+       }
+      ],
+      "pts": [
+       {
+        "x": -1,
+        "y": 0,
+        "l": "−1",
+        "dy": 14
+       },
+       {
+        "x": 3,
+        "y": 0,
+        "l": "3",
+        "dy": 14
+       },
+       {
+        "x": 1,
+        "y": 4,
+        "l": "S(1 ; 4)",
+        "dx": 28
+       }
+      ],
+      "shade": {
+       "e": "-x^2+2x+3",
+       "a": -1,
+       "b": 3
+      },
+      "cap": "La parabole de −x² + 2x + 3 est au-dessus de l’axe sur [−1 ; 3] : c’est l’ensemble des solutions de l’inéquation."
+     },
+     {
+      "t": "ex",
+      "title": "Un problème de géométrie",
+      "q": "Un rectangle a un périmètre de 20 cm et une aire de 21 cm². Quelles sont ses dimensions ?",
+      "s": [
+       "Longueur x : la largeur vaut 10 − x (demi-périmètre 10). Aire : x(10 − x) = 21.",
+       "x² − 10x + 21 = 0 : Δ = 100 − 84 = 16, x = (10 ± 4)/2 donc x = 7 ou x = 3.",
+       "Les dimensions sont **7 cm et 3 cm** (les deux racines donnent le même rectangle)."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Méthode complète",
+      "x": [
+       "Calculez Δ = b² − 4ac.",
+       "Concluez sur le nombre de racines, calculez-les si elles existent.",
+       "Pour une inéquation, regardez le signe de a et placez-vous à l’extérieur ou à l’intérieur des racines."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Erreur fréquente : oublier que a peut être négatif (−x² + …). Le sens de la parabole et le signe changent alors."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Le discriminant de x² − 6x + 5 est…",
+      "o": [
+       "16",
+       "−16",
+       "56",
+       "4"
+      ],
+      "a": 0,
+      "e": "Δ = 36 − 20 = 16."
+     },
+     {
+      "q": "Si Δ < 0 et a > 0, alors ax² + bx + c est…",
+      "o": [
+       "toujours strictement positif",
+       "toujours strictement négatif",
+       "nul une fois",
+       "positif puis négatif"
+      ],
+      "a": 0,
+      "e": "Pas de racine : le trinôme garde le signe de a."
+     },
+     {
+      "q": "Les racines de x² − 5x + 6 sont…",
+      "o": [
+       "2 et 3",
+       "−2 et −3",
+       "1 et 6",
+       "5 et 6"
+      ],
+      "a": 0,
+      "e": "Somme 5 et produit 6 : 2 et 3."
+     },
+     {
+      "q": "Résoudre x² − 4 < 0 donne…",
+      "o": [
+       "]−2 ; 2[",
+       "]−∞ ; −2[ ∪ ]2 ; +∞[",
+       "[−2 ; 2]",
+       "]0 ; 4["
+      ],
+      "a": 0,
+      "e": "a > 0 : négatif entre les racines −2 et 2, strictement."
+     },
+     {
+      "q": "Le sommet de y = x² − 4x + 1 a pour abscisse…",
+      "o": [
+       "2",
+       "−2",
+       "4",
+       "1"
+      ],
+      "a": 0,
+      "e": "α = −b/(2a) = 4/2 = 2."
+     }
+    ],
+    "gloss": [
+     [
+      "Discriminant",
+      "Nombre Δ = b² − 4ac qui indique le nombre de racines."
+     ],
+     [
+      "Racine",
+      "Valeur de x pour laquelle f(x) = 0."
+     ],
+     [
+      "Racine double",
+      "Racine unique quand Δ = 0."
+     ],
+     [
+      "Trinôme",
+      "Expression ax² + bx + c."
+     ],
+     [
+      "Sommet",
+      "Point (α ; β) extremum de la parabole."
+     ]
+    ]
+   },
+   {
+    "id": "derivation",
+    "title": "Dérivation : nombre dérivé et tangente",
+    "time": 16,
+    "sum": "Comprendre le nombre dérivé comme limite d’un taux de variation, tracer une tangente et calculer des dérivées avec les formules usuelles.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Taux de variation",
+      "x": "Le **taux de variation** de f entre a et a + h (h ≠ 0) est (f(a + h) − f(a))/h : c’est le coefficient directeur de la sécante passant par les points d’abscisses a et a + h."
+     },
+     {
+      "t": "def",
+      "title": "Nombre dérivé",
+      "x": "Si ce taux de variation se rapproche d’un nombre quand h tend vers 0, ce nombre est le **nombre dérivé** f′(a). La **tangente** à la courbe au point d’abscisse a est la droite de coefficient directeur f′(a) passant par A(a ; f(a)). Son équation est **y = f′(a)(x − a) + f(a)**."
+     },
+     {
+      "t": "ex",
+      "title": "Nombre dérivé par le taux",
+      "q": "f(x) = x². Calculer f′(3) à partir du taux de variation.",
+      "s": [
+       "(f(3 + h) − f(3))/h = ((3 + h)² − 9)/h = (6h + h²)/h = 6 + h (pour h ≠ 0).",
+       "Quand h tend vers 0, 6 + h tend vers 6 : **f′(3) = 6**.",
+       "Tangente en 3 : y = 6(x − 3) + 9 = 6x − 9."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -1,
+       5
+      ],
+      "y": [
+       -3,
+       16
+      ],
+      "fns": [
+       {
+        "e": "x^2",
+        "l": "f",
+        "c": 0
+       }
+      ],
+      "tan": {
+       "e": "x^2",
+       "x0": 3,
+       "len": 2.5
+      },
+      "pts": [
+       {
+        "x": 3,
+        "y": 9,
+        "l": "A(3 ; 9)",
+        "dx": -40
+       }
+      ],
+      "cap": "La tangente à la parabole y = x² au point d’abscisse 3 est la droite y = 6x − 9, de coefficient directeur f′(3) = 6."
+     },
+     {
+      "t": "h",
+      "x": "Dérivées usuelles et opérations"
+     },
+     {
+      "t": "table",
+      "head": [
+       "f(x)",
+       "f′(x)",
+       "Définie sur"
+      ],
+      "rows": [
+       [
+        "k (constante)",
+        "0",
+        "R"
+       ],
+       [
+        "x",
+        "1",
+        "R"
+       ],
+       [
+        "xⁿ (n entier ≥ 1)",
+        "n xⁿ⁻¹",
+        "R"
+       ],
+       [
+        "1/x",
+        "−1/x²",
+        "R*"
+       ],
+       [
+        "√x",
+        "1/(2√x)",
+        "]0 ; +∞["
+       ]
+      ],
+      "cap": "Dérivées de référence."
+     },
+     {
+      "t": "form",
+      "title": "Opérations",
+      "x": [
+       "(u + v)′ = u′ + v′ ;   (k u)′ = k u′",
+       "(u v)′ = u′v + u v′",
+       "(u/v)′ = (u′v − u v′)/v²   (v ≠ 0)",
+       "x ↦ f(ax + b) a pour dérivée a f′(ax + b)"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Produit",
+      "q": "Dériver f(x) = (x² + 1)(2x − 3).",
+      "s": [
+       "u = x² + 1, u′ = 2x ; v = 2x − 3, v′ = 2.",
+       "f′(x) = 2x(2x − 3) + (x² + 1) × 2 = 4x² − 6x + 2x² + 2 = **6x² − 6x + 2**.",
+       "Contrôle : f(x) = 2x³ − 3x² + 2x − 3, dont la dérivée est bien 6x² − 6x + 2."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Quotient",
+      "q": "Dériver g(x) = (x + 1)/(x − 2) sur R \\ {2}.",
+      "s": [
+       "u = x + 1, u′ = 1 ; v = x − 2, v′ = 1.",
+       "g′(x) = (1 × (x − 2) − (x + 1) × 1)/(x − 2)² = **−3/(x − 2)²**.",
+       "Donc g′(x) < 0 : g est décroissante sur chaque intervalle de son domaine."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Composée avec ax + b",
+      "q": "Dériver h(x) = (3x + 2)⁴ et k(x) = √(2x + 1).",
+      "s": [
+       "(3x + 2)⁴ : on pose u = 3x + 2, h′ = 4u³ × u′ = **12(3x + 2)³**.",
+       "√(2x + 1) : k′(x) = 2 × 1/(2√(2x + 1)) = **1/√(2x + 1)**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Équation de tangente",
+      "q": "Trouver la tangente à f(x) = x³ − 3x² + 2 au point d’abscisse 1.",
+      "s": [
+       "f′(x) = 3x² − 6x donc f′(1) = −3.",
+       "f(1) = 1 − 3 + 2 = 0.",
+       "y = −3(x − 1) + 0 = **−3x + 3**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -1.5,
+       3.5
+      ],
+      "y": [
+       -4,
+       5
+      ],
+      "fns": [
+       {
+        "e": "x^3-3x^2+2",
+        "l": "f",
+        "c": 0
+       }
+      ],
+      "tan": {
+       "e": "x^3-3x^2+2",
+       "x0": 1,
+       "len": 1.6
+      },
+      "pts": [
+       {
+        "x": 1,
+        "y": 0,
+        "l": "(1 ; 0)",
+        "dx": 34,
+        "dy": -12
+       }
+      ],
+      "cap": "La courbe de f(x) = x³ − 3x² + 2 et sa tangente au point d’abscisse 1 : y = −3x + 3."
+     },
+     {
+      "t": "key",
+      "x": [
+       "f′(a) = coefficient directeur de la tangente en a.",
+       "Tangente : y = f′(a)(x − a) + f(a).",
+       "Produit et quotient : ne dérivez jamais « terme à terme ».",
+       "f(ax + b) donne a f′(ax + b)."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "(uv)′ n’est pas u′v′ : il faut la formule u′v + uv′. De même (u/v)′ ≠ u′/v′."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La dérivée de f(x) = 5x³ est…",
+      "o": [
+       "15x²",
+       "5x²",
+       "15x³",
+       "3x²"
+      ],
+      "a": 0,
+      "e": "(xⁿ)′ = nxⁿ⁻¹ donc 5 × 3x² = 15x²."
+     },
+     {
+      "q": "Si f′(2) = 4 et f(2) = 1, la tangente en 2 est…",
+      "o": [
+       "y = 4(x − 2) + 1",
+       "y = 2(x − 4) + 1",
+       "y = 4x + 1",
+       "y = 4(x − 1) + 2"
+      ],
+      "a": 0,
+      "e": "y = f′(a)(x − a) + f(a) avec a = 2."
+     },
+     {
+      "q": "La dérivée de 1/x est…",
+      "o": [
+       "−1/x²",
+       "1/x²",
+       "ln x",
+       "−x"
+      ],
+      "a": 0,
+      "e": "C’est la formule usuelle de la fonction inverse."
+     },
+     {
+      "q": "La dérivée de (2x + 5)³ est…",
+      "o": [
+       "6(2x + 5)²",
+       "3(2x + 5)²",
+       "(2x + 5)²",
+       "2(2x + 5)³"
+      ],
+      "a": 0,
+      "e": "3 × (2x + 5)² × 2 = 6(2x + 5)²."
+     },
+     {
+      "q": "Le nombre dérivé f′(a) est la limite de…",
+      "o": [
+       "(f(a + h) − f(a))/h quand h tend vers 0",
+       "f(a + h) − f(a)",
+       "f(a)/a",
+       "(f(h) − f(a))·h"
+      ],
+      "a": 0,
+      "e": "C’est la définition du nombre dérivé."
+     }
+    ],
+    "gloss": [
+     [
+      "Taux de variation",
+      "(f(a + h) − f(a))/h, pente d’une sécante."
+     ],
+     [
+      "Nombre dérivé",
+      "Limite du taux de variation quand h tend vers 0."
+     ],
+     [
+      "Tangente",
+      "Droite qui « épouse » la courbe en un point."
+     ],
+     [
+      "Fonction dérivée",
+      "Fonction f′ qui à x associe f′(x)."
+     ],
+     [
+      "Sécante",
+      "Droite passant par deux points de la courbe."
+     ]
+    ]
+   },
+   {
+    "id": "variations",
+    "title": "Variations, extremums et optimisation",
+    "time": 15,
+    "sum": "Relier le signe de la dérivée aux variations, dresser un tableau de variations, trouver des extremums et résoudre un problème d’optimisation.",
+    "blocks": [
+     {
+      "t": "key",
+      "x": [
+       "Si f′(x) > 0 sur un intervalle I, f est **strictement croissante** sur I.",
+       "Si f′(x) < 0 sur I, f est **strictement décroissante** sur I.",
+       "Si f′ = 0 sur I, f est constante.",
+       "Si f′ s’annule **en changeant de signe** en a, f admet un **extremum local** en a."
+      ]
+     },
+     {
+      "t": "p",
+      "x": "Le signe de la dérivée se lit avec les outils déjà connus : tableau de signes, trinôme du second degré… On en déduit les variations."
+     },
+     {
+      "t": "ex",
+      "title": "Étude complète d’une fonction",
+      "q": "Étudier f(x) = x³ − 3x² + 2 sur R.",
+      "s": [
+       "f′(x) = 3x² − 6x = 3x(x − 2). Racines : 0 et 2 ; a = 3 > 0.",
+       "f′(x) > 0 sur ]−∞ ; 0[ et sur ]2 ; +∞[ ; f′(x) < 0 sur ]0 ; 2[.",
+       "f(0) = 2 (maximum local) ; f(2) = 8 − 12 + 2 = −2 (minimum local)."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "x",
+       "−∞",
+       "0",
+       "2",
+       "+∞"
+      ],
+      "rows": [
+       [
+        "f′(x)",
+        "+",
+        "0",
+        "−  0",
+        "+"
+       ],
+       [
+        "f(x)",
+        "↗",
+        "2",
+        "↘ −2",
+        "↗"
+       ]
+      ],
+      "cap": "Tableau de variations de f : maximum local 2 en x = 0, minimum local −2 en x = 2."
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -1.5,
+       3.5
+      ],
+      "y": [
+       -4,
+       5
+      ],
+      "fns": [
+       {
+        "e": "x^3-3x^2+2",
+        "l": "f",
+        "c": 0
+       }
+      ],
+      "pts": [
+       {
+        "x": 0,
+        "y": 2,
+        "l": "max local",
+        "dx": 40
+       },
+       {
+        "x": 2,
+        "y": -2,
+        "l": "min local",
+        "dx": 42
+       }
+      ],
+      "segs": [
+       {
+        "a": [
+         -0.8,
+         2
+        ],
+        "b": [
+         0.8,
+         2
+        ],
+        "c": 3,
+        "dash": 1
+       },
+       {
+        "a": [
+         1.2,
+         -2
+        ],
+        "b": [
+         2.8,
+         -2
+        ],
+        "c": 3,
+        "dash": 1
+       }
+      ],
+      "cap": "La courbe de f(x) = x³ − 3x² + 2 : les tangentes sont horizontales aux extremums locaux (0 ; 2) et (2 ; −2)."
+     },
+     {
+      "t": "warn",
+      "x": "f′(a) = 0 ne suffit pas pour avoir un extremum : il faut que f′ **change de signe**. Exemple : f(x) = x³ en 0 (f′(0) = 0 mais f est croissante)."
+     },
+     {
+      "t": "tip",
+      "title": "Étudier les variations",
+      "x": [
+       "Précisez l’ensemble de définition et calculez f′.",
+       "Étudiez le signe de f′ (tableau de signes).",
+       "Dressez le tableau de variations avec les valeurs aux points clés.",
+       "Concluez : extremums, nombre de solutions de f(x) = k."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Une fonction avec un quotient",
+      "q": "Étudier g(x) = x + 1/x sur ]0 ; +∞[.",
+      "s": [
+       "g′(x) = 1 − 1/x² = (x² − 1)/x² = (x − 1)(x + 1)/x².",
+       "Sur ]0 ; +∞[, x + 1 > 0 et x² > 0 : g′ a le signe de x − 1.",
+       "g décroît sur ]0 ; 1], croît sur [1 ; +∞[ : **minimum g(1) = 2**. Donc x + 1/x ≥ 2 pour tout x > 0."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Optimisation"
+     },
+     {
+      "t": "ex",
+      "title": "Boîte de volume maximal",
+      "q": "On découpe quatre carrés de côté x aux coins d’une feuille carrée de 30 cm de côté, puis on plie pour former une boîte sans couvercle. Quel x maximise le volume ?",
+      "s": [
+       "Base : carré de côté 30 − 2x, hauteur x, avec 0 < x < 15. V(x) = x(30 − 2x)².",
+       "V′(x) = (30 − 2x)² + x × 2(30 − 2x)(−2) = (30 − 2x)(30 − 2x − 4x) = (30 − 2x)(30 − 6x).",
+       "Sur ]0 ; 15[, 30 − 2x > 0 donc V′ a le signe de 30 − 6x : positive avant x = 5, négative après.",
+       "V est maximal pour **x = 5 cm**, avec V(5) = 5 × 20² = **2000 cm³**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       0,
+       15
+      ],
+      "y": [
+       0,
+       2400
+      ],
+      "fns": [
+       {
+        "e": "x*(30-2x)^2",
+        "l": "V",
+        "c": 0
+       }
+      ],
+      "pts": [
+       {
+        "x": 5,
+        "y": 2000,
+        "l": "(5 ; 2000)",
+        "dx": 50,
+        "dy": -6
+       }
+      ],
+      "xl": "",
+      "yl": "",
+      "cap": "Volume V(x) de la boîte (en cm³) en fonction de x (en cm) : maximum de 2000 cm³ pour x = 5."
+     },
+     {
+      "t": "ex",
+      "title": "Nombre de solutions",
+      "q": "Combien de solutions l’équation x³ − 3x² + 2 = 0,5 a-t-elle ?",
+      "s": [
+       "f est croissante de −∞ à 2 sur ]−∞ ; 0], décroissante de 2 à −2 sur [0 ; 2], croissante de −2 à +∞ ensuite.",
+       "0,5 est compris entre −2 et 2 : une solution dans chacun des trois intervalles.",
+       "L’équation a **3 solutions**."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "Variations : signe de f′ ⇒ sens de variation.",
+       "Extremum local : f′ s’annule et change de signe.",
+       "Optimisation : modéliser, dériver, étudier, interpréter dans le contexte."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Si f′(x) < 0 sur [1 ; 4], alors f est…",
+      "o": [
+       "décroissante sur [1 ; 4]",
+       "croissante sur [1 ; 4]",
+       "constante",
+       "positive"
+      ],
+      "a": 0,
+      "e": "Dérivée négative signifie fonction décroissante."
+     },
+     {
+      "q": "f′(a) = 0 et f′ ne change pas de signe en a. Alors…",
+      "o": [
+       "il n’y a pas d’extremum en a",
+       "il y a un maximum en a",
+       "il y a un minimum en a",
+       "f n’est pas dérivable"
+      ],
+      "a": 0,
+      "e": "Sans changement de signe de f′, f reste monotone (cas de x³ en 0)."
+     },
+     {
+      "q": "Le minimum de x + 1/x sur ]0 ; +∞[ est…",
+      "o": [
+       "2",
+       "1",
+       "0",
+       "0,5"
+      ],
+      "a": 0,
+      "e": "g décroît puis croît, le minimum est g(1) = 2."
+     },
+     {
+      "q": "Pour f(x) = −x² + 4x, le maximum est atteint en…",
+      "o": [
+       "2",
+       "4",
+       "−2",
+       "0"
+      ],
+      "a": 0,
+      "e": "f′(x) = −2x + 4 = 0 pour x = 2 ; f′ passe de + à −."
+     },
+     {
+      "q": "Étudier les variations de f consiste d’abord à…",
+      "o": [
+       "calculer f′ et étudier son signe",
+       "calculer f(0)",
+       "tracer à la calculatrice seulement",
+       "résoudre f(x) = 0"
+      ],
+      "a": 0,
+      "e": "Le signe de f′ donne le sens de variation."
+     }
+    ],
+    "gloss": [
+     [
+      "Extremum local",
+      "Maximum ou minimum de f au voisinage d’un point."
+     ],
+     [
+      "Tableau de variations",
+      "Tableau résumant le signe de f′ et les variations de f."
+     ],
+     [
+      "Optimisation",
+      "Recherche d’un maximum ou d’un minimum dans un problème concret."
+     ],
+     [
+      "Monotone",
+      "Qui ne fait que croître ou que décroître."
+     ]
+    ]
+   },
+   {
+    "id": "exponentielle",
+    "title": "La fonction exponentielle",
+    "time": 14,
+    "sum": "Connaître la fonction exponentielle définie par f′ = f et f(0) = 1, ses propriétés algébriques, ses variations et savoir la dériver et résoudre des équations.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Fonction exponentielle",
+      "x": "Il existe une unique fonction f dérivable sur R telle que **f′ = f** et **f(0) = 1**. On la note **exp** et on écrit exp(x) = eˣ, où e ≈ 2,718. Cette fonction décrit les phénomènes dont la vitesse de variation est proportionnelle à la quantité elle-même."
+     },
+     {
+      "t": "form",
+      "title": "Propriétés algébriques",
+      "x": [
+       "e⁰ = 1 ;  eˣ > 0 pour tout x",
+       "eᵃ⁺ᵇ = eᵃ × eᵇ ;  eᵃ⁻ᵇ = eᵃ / eᵇ",
+       "e⁻ᵃ = 1/eᵃ ;  (eᵃ)ⁿ = eⁿᵃ"
+      ],
+      "n": "ce sont les règles des puissances, avec le « nombre » e."
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -1,
+       10
+      ],
+      "fns": [
+       {
+        "e": "exp(x)",
+        "l": "exp",
+        "c": 0
+       }
+      ],
+      "tan": {
+       "e": "exp(x)",
+       "x0": 0,
+       "len": 2
+      },
+      "pts": [
+       {
+        "x": 0,
+        "y": 1,
+        "l": "(0 ; 1)",
+        "dx": -30,
+        "dy": -8
+       }
+      ],
+      "cap": "La courbe de exp passe par (0 ; 1), reste au-dessus de l’axe des abscisses et sa tangente en 0 est y = x + 1 (car exp′(0) = exp(0) = 1)."
+     },
+     {
+      "t": "key",
+      "x": [
+       "exp est **strictement croissante** sur R (car exp′ = exp > 0).",
+       "eᵃ = eᵇ ⇔ a = b ;  eᵃ < eᵇ ⇔ a < b.",
+       "Dérivée : (e^(ax + b))′ = a e^(ax + b) ;  (e^u)′ = u′ e^u."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Simplifier",
+      "q": "Simplifier A = (e^(x+1) × e^(2x)) / eˣ et B = (eˣ + e⁻ˣ)² − (eˣ − e⁻ˣ)².",
+      "s": [
+       "A = e^(x + 1 + 2x − x) = **e^(2x + 1)**.",
+       "B : (a + b)² − (a − b)² = 4ab avec a = eˣ, b = e⁻ˣ, donc B = 4 × eˣ × e⁻ˣ = 4 × e⁰ = **4**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Équations et inéquations",
+      "q": "Résoudre e^(2x) = e^(x+3), eˣ > 1 et e^(2x−1) ≤ e³.",
+      "s": [
+       "e^(2x) = e^(x+3) ⇔ 2x = x + 3 ⇔ **x = 3**.",
+       "eˣ > 1 = e⁰ ⇔ x > 0 : S = ]0 ; +∞[.",
+       "e^(2x−1) ≤ e³ ⇔ 2x − 1 ≤ 3 ⇔ x ≤ 2 : S = ]−∞ ; 2] (exp est croissante, elle conserve l’ordre)."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Dériver et étudier",
+      "q": "Étudier f(x) = (x + 1)eˣ sur R.",
+      "s": [
+       "f′(x) = 1 × eˣ + (x + 1)eˣ = **(x + 2)eˣ**.",
+       "eˣ > 0, donc f′ a le signe de x + 2 : f décroît sur ]−∞ ; −2], croît sur [−2 ; +∞[.",
+       "Minimum : f(−2) = −e⁻² ≈ **−0,135**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -5,
+       2
+      ],
+      "y": [
+       -1,
+       6
+      ],
+      "fns": [
+       {
+        "e": "(x+1)*exp(x)",
+        "l": "f",
+        "c": 1
+       }
+      ],
+      "pts": [
+       {
+        "x": -2,
+        "y": -0.1353,
+        "l": "min ≈ −0,135",
+        "dy": -14
+       }
+      ],
+      "cap": "La courbe de f(x) = (x + 1)eˣ : minimum d’environ −0,135 en x = −2."
+     },
+     {
+      "t": "ex",
+      "title": "Dérivée d’une composée",
+      "q": "Dériver g(x) = e^(−3x+1) et h(x) = e^(x²).",
+      "s": [
+       "(e^(ax+b))′ = a e^(ax+b) avec a = −3 : g′(x) = **−3e^(−3x+1)**.",
+       "(e^u)′ = u′e^u avec u = x², u′ = 2x : h′(x) = **2x e^(x²)**."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "eᵃ⁺ᵇ = eᵃ × eᵇ, et non eᵃ + eᵇ. De même (eˣ)² = e^(2x) et non e^(x²)."
+     },
+     {
+      "t": "key",
+      "x": [
+       "exp′ = exp, exp(0) = 1, exp > 0, exp croissante.",
+       "Transforme les sommes en produits : e^(a+b) = e^a e^b.",
+       "Dérivée de e^u : u′e^u."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "e⁰ vaut…",
+      "o": [
+       "1",
+       "0",
+       "e",
+       "−1"
+      ],
+      "a": 0,
+      "e": "Par définition exp(0) = 1."
+     },
+     {
+      "q": "La dérivée de e^(2x) est…",
+      "o": [
+       "2e^(2x)",
+       "e^(2x)",
+       "2xe^(2x)",
+       "e^2"
+      ],
+      "a": 0,
+      "e": "(e^(ax))′ = a e^(ax) avec a = 2."
+     },
+     {
+      "q": "eˣ × e^(−x) est égal à…",
+      "o": [
+       "1",
+       "0",
+       "e^(x²)",
+       "2"
+      ],
+      "a": 0,
+      "e": "e^(x − x) = e⁰ = 1."
+     },
+     {
+      "q": "Combien de solutions a l’équation eˣ = −3 ?",
+      "o": [
+       "Aucune",
+       "Une",
+       "Deux",
+       "Une infinité"
+      ],
+      "a": 0,
+      "e": "eˣ > 0 pour tout réel x."
+     },
+     {
+      "q": "La fonction exp est…",
+      "o": [
+       "strictement croissante sur R",
+       "décroissante sur R",
+       "croissante puis décroissante",
+       "constante"
+      ],
+      "a": 0,
+      "e": "Sa dérivée exp est strictement positive."
+     }
+    ],
+    "gloss": [
+     [
+      "Exponentielle",
+      "Unique fonction dérivable égale à sa dérivée et valant 1 en 0."
+     ],
+     [
+      "e",
+      "Nombre exp(1) ≈ 2,718."
+     ],
+     [
+      "Croissance exponentielle",
+      "Croissance où la variation est proportionnelle à la quantité."
+     ],
+     [
+      "Fonction composée",
+      "Fonction de la forme e^u(x)."
+     ]
+    ]
+   },
+   {
+    "id": "suites",
+    "title": "Suites numériques",
+    "time": 16,
+    "sum": "Définir une suite (explicite, récurrence), reconnaître et étudier suites arithmétiques et géométriques, calculer des sommes et programmer un algorithme de seuil.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Suite",
+      "x": "Une **suite** (uₙ) associe à chaque entier naturel n un réel uₙ. Elle peut être définie **explicitement** (uₙ = f(n), par exemple uₙ = n² − 4n) ou **par récurrence** (u₀ donné et uₙ₊₁ = f(uₙ))."
+     },
+     {
+      "t": "form",
+      "title": "Suites arithmétiques et géométriques",
+      "x": [
+       "Arithmétique de raison r : uₙ₊₁ = uₙ + r ;  uₙ = u₀ + nr",
+       "Somme : u₀ + … + uₙ = (n + 1)(u₀ + uₙ)/2",
+       "Géométrique de raison q : uₙ₊₁ = q uₙ ;  uₙ = u₀ qⁿ",
+       "Somme (q ≠ 1) : 1 + q + … + qⁿ = (1 − qⁿ⁺¹)/(1 − q)"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Suite arithmétique",
+      "q": "(uₙ) est arithmétique, u₀ = 3 et r = 2. Calculer u₁₀ et S = u₀ + … + u₁₀.",
+      "s": [
+       "u₁₀ = 3 + 10 × 2 = **23**.",
+       "S = 11 × (3 + 23)/2 = 11 × 13 = **143**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Somme géométrique",
+      "q": "Calculer 1 + 2 + 4 + … + 2⁹.",
+      "s": [
+       "Suite géométrique de premier terme 1 et raison 2, 10 termes (de 0 à 9).",
+       "S = (1 − 2¹⁰)/(1 − 2) = (1 − 1024)/(−1) = **1023**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       60
+      ],
+      "seq": {
+       "e": "3+2*n",
+       "x": [
+        0,
+        10
+       ]
+      },
+      "fns": [
+       {
+        "e": "1.5^x",
+        "l": "géométrique",
+        "c": 1,
+        "dash": true
+       }
+      ],
+      "labels": [
+       {
+        "x": 8,
+        "y": 14,
+        "t": "arithmétique",
+        "c": 0
+       }
+      ],
+      "xl": "n",
+      "cap": "Une suite arithmétique (r = 2, points alignés) et une suite géométrique (q = 1,5, croissance de plus en plus rapide)."
+     },
+     {
+      "t": "h",
+      "x": "Sens de variation"
+     },
+     {
+      "t": "tip",
+      "title": "Étudier le sens de variation",
+      "x": [
+       "Calculez uₙ₊₁ − uₙ et étudiez son signe (positif : croissante ; négatif : décroissante).",
+       "Pour une suite à termes strictement positifs, comparez uₙ₊₁/uₙ à 1.",
+       "Pour uₙ = f(n), on peut aussi étudier f."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "Arithmétique : croissante si r > 0, décroissante si r < 0.",
+       "Géométrique de premier terme u₀ > 0 : croissante si q > 1, décroissante si 0 < q < 1.",
+       "Si q < 0, elle n’est pas monotone (signes alternés)."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Variations de uₙ = n² − 4n",
+      "q": "Étudier le sens de variation de uₙ = n² − 4n.",
+      "s": [
+       "uₙ₊₁ − uₙ = (n + 1)² − 4(n + 1) − n² + 4n = 2n + 1 − 4 = **2n − 3**.",
+       "Pour n ≥ 2, 2n − 3 > 0 : la suite est croissante à partir de n = 2.",
+       "Les premiers termes : 0, −3, −4, −3, 0, 5 : elle décroît jusqu’à u₂ = −4 puis croît."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Modélisation et algorithme de seuil"
+     },
+     {
+      "t": "ex",
+      "title": "Capital placé",
+      "q": "1000 € placés à 2 % par an : uₙ = 1000 × 1,02ⁿ. À partir de quelle année dépasse-t-on 1500 € ?",
+      "s": [
+       "(uₙ) est géométrique de raison 1,02 et de premier terme 1000.",
+       "u₂₀ = 1000 × 1,02²⁰ ≈ 1485,95 < 1500 et u₂₁ ≈ 1515,67 ≥ 1500.",
+       "Il faut **21 ans**."
+      ]
+     },
+     {
+      "t": "form",
+      "title": "Algorithme de seuil en Python",
+      "x": [
+       "def seuil():",
+       "    n = 0",
+       "    u = 1000",
+       "    while u < 1500:",
+       "        u = u * 1.02",
+       "        n = n + 1",
+       "    return n",
+       "",
+       "seuil()   # renvoie 21"
+      ],
+      "n": "la boucle s’arrête dès que u ≥ 1500."
+     },
+     {
+      "t": "ex",
+      "title": "Suite par récurrence",
+      "q": "u₀ = 5 et uₙ₊₁ = 0,5uₙ + 2. Calculer u₁, u₂, u₃.",
+      "s": [
+       "u₁ = 0,5 × 5 + 2 = **4,5**.",
+       "u₂ = 0,5 × 4,5 + 2 = **4,25**.",
+       "u₃ = 0,5 × 4,25 + 2 = **4,125**. La suite semble se rapprocher de 4."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "uₙ₊₁ n’est pas uₙ + 1 : l’indice est en bas. Ne confondez pas uₙ₊₁ (terme suivant) et uₙ + 1 (le terme plus 1)."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Une suite arithmétique a u₀ = 4 et r = −3. Alors u₅ =…",
+      "o": [
+       "−11",
+       "19",
+       "−15",
+       "1"
+      ],
+      "a": 0,
+      "e": "4 + 5 × (−3) = −11."
+     },
+     {
+      "q": "Une suite géométrique a u₀ = 2 et q = 3. Alors u₃ =…",
+      "o": [
+       "54",
+       "18",
+       "27",
+       "162"
+      ],
+      "a": 0,
+      "e": "2 × 3³ = 54."
+     },
+     {
+      "q": "Une suite géométrique de premier terme 5 et de raison 0,8 est…",
+      "o": [
+       "décroissante",
+       "croissante",
+       "constante",
+       "alternée"
+      ],
+      "a": 0,
+      "e": "0 < q < 1 et u₀ > 0."
+     },
+     {
+      "q": "La somme 1 + 3 + 5 + … + 99 (50 termes) vaut…",
+      "o": [
+       "2500",
+       "2450",
+       "5000",
+       "100"
+      ],
+      "a": 0,
+      "e": "Arithmétique : 50 × (1 + 99)/2 = 2500."
+     },
+     {
+      "q": "Un algorithme de seuil utilise en général…",
+      "o": [
+       "une boucle while",
+       "une boucle for avec n fixé",
+       "aucune boucle",
+       "un if seulement"
+      ],
+      "a": 0,
+      "e": "On ne connaît pas à l’avance le nombre de tours."
+     }
+    ],
+    "gloss": [
+     [
+      "Suite",
+      "Liste infinie de réels indexée par les entiers naturels."
+     ],
+     [
+      "Raison",
+      "Nombre r (arithmétique) ou q (géométrique) qui fait passer d’un terme au suivant."
+     ],
+     [
+      "Récurrence",
+      "Mode de définition où chaque terme dépend du précédent."
+     ],
+     [
+      "Seuil",
+      "Valeur que l’on veut dépasser ; on cherche le premier rang qui la dépasse."
+     ]
+    ]
+   },
+   {
+    "id": "trigonometrie",
+    "title": "Trigonométrie et fonctions cosinus et sinus",
+    "time": 15,
+    "sum": "Utiliser le radian et le cercle trigonométrique, connaître les valeurs remarquables, les symétries et résoudre des équations trigonométriques simples.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Radian",
+      "x": "Le **radian** est l’unité d’angle telle que 180° = π rad. Un angle de x radians correspond à un arc de longueur x sur le cercle de rayon 1. Conversion : angle en rad = angle en degrés × π/180."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Degrés",
+       "0°",
+       "30°",
+       "45°",
+       "60°",
+       "90°",
+       "180°",
+       "360°"
+      ],
+      "rows": [
+       [
+        "Radians",
+        "0",
+        "π/6",
+        "π/4",
+        "π/3",
+        "π/2",
+        "π",
+        "2π"
+       ]
+      ],
+      "cap": "Conversions à connaître."
+     },
+     {
+      "t": "def",
+      "title": "Cosinus et sinus",
+      "x": "Sur le **cercle trigonométrique** (rayon 1, centre O), le point M associé au réel x est obtenu en parcourant un arc de longueur x depuis I(1 ; 0) (sens direct si x > 0). Ses coordonnées sont **M(cos x ; sin x)**."
+     },
+     {
+      "t": "fig",
+      "type": "circle",
+      "deg": 50,
+      "cap": "Le point M associé à un angle de 50° (≈ 0,87 rad) a pour coordonnées (cos 50° ; sin 50°) ≈ (0,64 ; 0,77) : l’abscisse est le cosinus, l’ordonnée le sinus."
+     },
+     {
+      "t": "table",
+      "head": [
+       "x",
+       "0",
+       "π/6",
+       "π/4",
+       "π/3",
+       "π/2"
+      ],
+      "rows": [
+       [
+        "cos x",
+        "1",
+        "√3/2",
+        "√2/2",
+        "1/2",
+        "0"
+       ],
+       [
+        "sin x",
+        "0",
+        "1/2",
+        "√2/2",
+        "√3/2",
+        "1"
+       ]
+      ],
+      "cap": "Valeurs remarquables (à connaître par cœur ou à retrouver sur le cercle)."
+     },
+     {
+      "t": "form",
+      "title": "Propriétés",
+      "x": [
+       "−1 ≤ cos x ≤ 1 ;  −1 ≤ sin x ≤ 1",
+       "cos²x + sin²x = 1",
+       "cos(−x) = cos x ;  sin(−x) = −sin x",
+       "cos(π − x) = −cos x ;  sin(π − x) = sin x",
+       "cos(x + 2π) = cos x ;  sin(x + 2π) = sin x"
+      ],
+      "n": "cos est paire, sin est impaire ; les deux sont périodiques de période 2π."
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -3.2,
+       6.5
+      ],
+      "y": [
+       -1.5,
+       1.5
+      ],
+      "fns": [
+       {
+        "e": "cos(x)",
+        "c": 0
+       },
+       {
+        "e": "sin(x)",
+        "c": 1
+       }
+      ],
+      "vl": [
+       -3.14159,
+       3.14159,
+       6.28318
+      ],
+      "cap": "Courbes de cos (bleu) et sin (rouge) sur [−π ; 2π] : même forme décalée de π/2, période 2π, valeurs entre −1 et 1."
+     },
+     {
+      "t": "ex",
+      "title": "Convertir",
+      "q": "Convertir 135° en radians et 5π/6 en degrés.",
+      "s": [
+       "135° × π/180 = 3π/4 (135/180 = 3/4) : **3π/4**.",
+       "5π/6 × 180/π = 5 × 30 = **150°**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Déduire sinus connaissant cosinus",
+      "q": "x est dans [0 ; π/2] et cos x = 3/5. Calculer sin x.",
+      "s": [
+       "cos²x + sin²x = 1 donc sin²x = 1 − 9/25 = 16/25.",
+       "sin x = ± 4/5. Sur [0 ; π/2], sin x ≥ 0 : **sin x = 4/5**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Équation trigonométrique",
+      "q": "Résoudre cos x = 1/2 puis cos x = −√2/2 sur ]−π ; π].",
+      "s": [
+       "cos x = 1/2 : x = π/3 ou x = −π/3 (symétrie par rapport à l’axe des abscisses).",
+       "cos x = −√2/2 : l’angle de référence est π/4 ; cos(π − π/4) = −√2/2 donc x = 3π/4 ou x = −3π/4.",
+       "S = {−π/3 ; π/3} puis S = {−3π/4 ; 3π/4}."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Réglez la calculatrice en **radians** ou **degrés** selon l’énoncé : une erreur de mode donne des résultats absurdes."
+     },
+     {
+      "t": "key",
+      "x": [
+       "π rad = 180°.",
+       "M(cos x ; sin x) sur le cercle unité ; cos² + sin² = 1.",
+       "Parité : cos(−x) = cos x ; sin(−x) = −sin x ; période 2π.",
+       "Les équations se résolvent avec le cercle et les symétries."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "π/3 radians valent…",
+      "o": [
+       "60°",
+       "30°",
+       "90°",
+       "45°"
+      ],
+      "a": 0,
+      "e": "π/3 = 180°/3 = 60°."
+     },
+     {
+      "q": "cos(π) vaut…",
+      "o": [
+       "−1",
+       "1",
+       "0",
+       "π"
+      ],
+      "a": 0,
+      "e": "Le point associé à π est (−1 ; 0)."
+     },
+     {
+      "q": "Si sin x = 1/2 et x ∈ [0 ; π/2], alors x =…",
+      "o": [
+       "π/6",
+       "π/3",
+       "π/4",
+       "π/2"
+      ],
+      "a": 0,
+      "e": "sin(π/6) = 1/2."
+     },
+     {
+      "q": "cos²x + sin²x vaut…",
+      "o": [
+       "1",
+       "0",
+       "2",
+       "cos 2x"
+      ],
+      "a": 0,
+      "e": "C’est le théorème de Pythagore sur le cercle unité."
+     },
+     {
+      "q": "sin(−π/4) est égal à…",
+      "o": [
+       "−√2/2",
+       "√2/2",
+       "−1/2",
+       "1/2"
+      ],
+      "a": 0,
+      "e": "sin est impaire : sin(−π/4) = −sin(π/4)."
+     }
+    ],
+    "gloss": [
+     [
+      "Radian",
+      "Unité d’angle : 180° = π rad."
+     ],
+     [
+      "Cercle trigonométrique",
+      "Cercle de centre O et de rayon 1 muni d’un sens direct."
+     ],
+     [
+      "Fonction périodique",
+      "Fonction qui se répète à intervalles réguliers (période)."
+     ],
+     [
+      "Fonction paire / impaire",
+      "cos est paire (symétrie axiale), sin est impaire (symétrie centrale)."
+     ]
+    ]
+   },
+   {
+    "id": "produit-scalaire",
+    "title": "Produit scalaire, orthogonalité et cercles",
+    "time": 16,
+    "sum": "Calculer un produit scalaire de plusieurs manières, déterminer des angles et des orthogonalités, écrire une équation de droite par vecteur normal et de cercle.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Produit scalaire",
+      "x": "Pour deux vecteurs u(x ; y) et v(x′ ; y′) dans un repère orthonormé : **u · v = xx′ + yy′ = ‖u‖ × ‖v‖ × cos θ**, où θ est l’angle entre u et v. Le résultat est un **nombre** (pas un vecteur)."
+     },
+     {
+      "t": "form",
+      "title": "Propriétés",
+      "x": [
+       "u · v = v · u",
+       "u · (v + w) = u · v + u · w ;  (k u) · v = k (u · v)",
+       "u · u = ‖u‖²",
+       "u · v = ½(‖u + v‖² − ‖u‖² − ‖v‖²)",
+       "u ⊥ v ⇔ u · v = 0 (vecteurs non nuls)"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Calcul et angle",
+      "q": "A(1 ; 2), B(4 ; 6), C(5 ; 1). Calculer AB · AC et l’angle BAC.",
+      "s": [
+       "AB = (3 ; 4), AC = (4 ; −1) : AB · AC = 3 × 4 + 4 × (−1) = **8**.",
+       "‖AB‖ = 5 et ‖AC‖ = √17.",
+       "cos(BAC) = 8/(5√17) ≈ 0,388 donc BAC ≈ **67,2°**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "vec",
+      "x": [
+       0,
+       7
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "vecs": [
+       {
+        "a": [
+         1,
+         2
+        ],
+        "b": [
+         4,
+         6
+        ],
+        "l": "AB"
+       },
+       {
+        "a": [
+         1,
+         2
+        ],
+        "b": [
+         5,
+         1
+        ],
+        "l": "AC",
+        "c": 1
+       }
+      ],
+      "pts": [
+       {
+        "x": 1,
+        "y": 2,
+        "l": "A"
+       },
+       {
+        "x": 4,
+        "y": 6,
+        "l": "B"
+       },
+       {
+        "x": 5,
+        "y": 1,
+        "l": "C"
+       }
+      ],
+      "cap": "Les vecteurs AB (3 ; 4) et AC (4 ; −1) issus de A(1 ; 2) forment un angle d’environ 67°."
+     },
+     {
+      "t": "ex",
+      "title": "Orthogonalité",
+      "q": "Les vecteurs u(2 ; −3) et v(6 ; 4) sont-ils orthogonaux ? Trouver k pour que w(k ; 5) soit orthogonal à u.",
+      "s": [
+       "u · v = 12 − 12 = 0 : **orthogonaux**.",
+       "u · w = 2k − 15 = 0 donc **k = 7,5**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Droites et vecteur normal"
+     },
+     {
+      "t": "def",
+      "title": "Vecteur normal",
+      "x": "Un **vecteur normal** à une droite d est un vecteur non nul orthogonal à d. Si n(a ; b) est normal à d, alors d a une équation **ax + by + c = 0**. Réciproquement, ax + by + c = 0 admet n(a ; b) pour vecteur normal."
+     },
+     {
+      "t": "ex",
+      "title": "Équation par vecteur normal",
+      "q": "Trouver l’équation de la droite d passant par A(2 ; 1) de vecteur normal n(3 ; −2).",
+      "s": [
+       "d : 3x − 2y + c = 0.",
+       "A ∈ d : 3 × 2 − 2 × 1 + c = 0 donc c = −4.",
+       "**d : 3x − 2y − 4 = 0**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Équation d’un cercle"
+     },
+     {
+      "t": "form",
+      "title": "Cercle de centre Ω(a ; b) et de rayon r",
+      "x": [
+       "(x − a)² + (y − b)² = r²"
+      ],
+      "n": "un point M(x ; y) est sur le cercle si ΩM = r."
+     },
+     {
+      "t": "ex",
+      "title": "Lire une équation de cercle",
+      "q": "Écrire le cercle de centre Ω(1 ; −2) et de rayon 3. Reconnaître x² + y² − 4x + 6y − 3 = 0.",
+      "s": [
+       "Premier cercle : (x − 1)² + (y + 2)² = 9.",
+       "x² − 4x = (x − 2)² − 4 et y² + 6y = (y + 3)² − 9.",
+       "L’équation devient (x − 2)² + (y + 3)² − 4 − 9 − 3 = 0, soit (x − 2)² + (y + 3)² = 16 : cercle de centre **(2 ; −3)** et de rayon **4**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Cercle de diamètre [AB]",
+      "q": "Donner l’équation du cercle de diamètre [AB] avec A(−1 ; 0) et B(3 ; 2).",
+      "s": [
+       "M(x ; y) est sur le cercle de diamètre [AB] ⇔ MA · MB = 0 (angle droit en M).",
+       "MA = (−1 − x ; −y), MB = (3 − x ; 2 − y) : MA · MB = (−1 − x)(3 − x) + (−y)(2 − y) = x² − 2x − 3 + y² − 2y.",
+       "Équation : **x² + y² − 2x − 2y − 3 = 0**, soit (x − 1)² + (y − 1)² = 5 (centre (1 ; 1), rayon √5)."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "geo",
+      "pts": {
+       "A": [
+        20,
+        50
+       ],
+       "B": [
+        80,
+        50
+       ],
+       "M": [
+        50,
+        20
+       ],
+       "O": [
+        50,
+        50
+       ]
+      },
+      "polys": [
+       [
+        "A",
+        "M",
+        "B"
+       ]
+      ],
+      "rights": [
+       [
+        "A",
+        "M",
+        "B"
+       ]
+      ],
+      "circles": [
+       [
+        "O",
+        30
+       ]
+      ],
+      "segs": [
+       [
+        "A",
+        "B",
+        "",
+        null,
+        false
+       ]
+      ],
+      "cap": "Un point M du cercle de diamètre [AB] voit [AB] sous un angle droit : MA · MB = 0."
+     },
+     {
+      "t": "key",
+      "x": [
+       "u · v = xx′ + yy′ = ‖u‖‖v‖ cos θ ; orthogonaux ⇔ u · v = 0.",
+       "Droite : ax + by + c = 0 de vecteur normal (a ; b).",
+       "Cercle : (x − a)² + (y − b)² = r² ; centre et rayon se lisent après complétion du carré."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "u · v est un nombre, pas un vecteur ; et u · v = 0 ne veut pas dire u = 0 ou v = 0 : les vecteurs peuvent être orthogonaux."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Pour u(2 ; 3) et v(4 ; −1), u · v =…",
+      "o": [
+       "5",
+       "11",
+       "−5",
+       "8"
+      ],
+      "a": 0,
+      "e": "2 × 4 + 3 × (−1) = 5."
+     },
+     {
+      "q": "u(1 ; 2) et v(−4 ; 2) sont…",
+      "o": [
+       "orthogonaux",
+       "colinéaires",
+       "égaux",
+       "de même norme"
+      ],
+      "a": 0,
+      "e": "u · v = −4 + 4 = 0."
+     },
+     {
+      "q": "Un cercle d’équation (x − 3)² + (y + 1)² = 25 a pour centre…",
+      "o": [
+       "(3 ; −1)",
+       "(−3 ; 1)",
+       "(3 ; 1)",
+       "(25 ; 0)"
+      ],
+      "a": 0,
+      "e": "Les signes sont ceux de la forme (x − a)² + (y − b)² : a = 3, b = −1."
+     },
+     {
+      "q": "Un vecteur normal à la droite 2x − 5y + 1 = 0 est…",
+      "o": [
+       "(2 ; −5)",
+       "(5 ; 2)",
+       "(−5 ; 2)",
+       "(1 ; 0)"
+      ],
+      "a": 0,
+      "e": "Pour ax + by + c = 0, (a ; b) est normal."
+     },
+     {
+      "q": "Si ‖u‖ = 2, ‖v‖ = 3 et θ = 60°, alors u · v =…",
+      "o": [
+       "3",
+       "6",
+       "3√3",
+       "1"
+      ],
+      "a": 0,
+      "e": "2 × 3 × cos 60° = 6 × 0,5 = 3."
+     }
+    ],
+    "gloss": [
+     [
+      "Produit scalaire",
+      "Nombre u · v = xx′ + yy′ = ‖u‖‖v‖cos θ."
+     ],
+     [
+      "Orthogonaux",
+      "Vecteurs dont le produit scalaire est nul."
+     ],
+     [
+      "Vecteur normal",
+      "Vecteur orthogonal à la direction d’une droite."
+     ],
+     [
+      "Équation de cercle",
+      "(x − a)² + (y − b)² = r²."
+     ]
+    ]
+   },
+   {
+    "id": "probabilites",
+    "title": "Probabilités conditionnelles, variables aléatoires et loi binomiale",
+    "time": 18,
+    "sum": "Calculer des probabilités conditionnelles avec un arbre, la formule des probabilités totales, l’indépendance, une espérance et une variance, et appliquer la loi binomiale.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Probabilité conditionnelle",
+      "x": "Si P(A) ≠ 0, la probabilité de B sachant A est **P_A(B) = P(A ∩ B)/P(A)**. On en déduit P(A ∩ B) = P(A) × P_A(B) : sur un arbre pondéré, on multiplie le long d’un chemin."
+     },
+     {
+      "t": "def",
+      "title": "Probabilités totales",
+      "x": "Si A₁, …, Aₖ forment une **partition** de l’univers (disjoints, de réunion Ω), alors **P(B) = P(A₁ ∩ B) + … + P(Aₖ ∩ B)** = P(A₁)P_A₁(B) + … + P(Aₖ)P_Aₖ(B). On additionne les chemins qui mènent à B."
+     },
+     {
+      "t": "ex",
+      "title": "Test de dépistage",
+      "q": "Une maladie touche 2 % de la population. Le test est positif pour 95 % des malades et 3 % des non-malades. Quelle est la probabilité d’être malade sachant que le test est positif ?",
+      "s": [
+       "M : « malade », T : « test positif ». P(M) = 0,02, P_M(T) = 0,95, P_M̄(T) = 0,03.",
+       "P(M ∩ T) = 0,02 × 0,95 = 0,019.",
+       "P(T) = 0,019 + 0,98 × 0,03 = 0,019 + 0,0294 = 0,0484.",
+       "P_T(M) = 0,019/0,0484 ≈ **0,39**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "tree",
+      "root": "",
+      "kids": [
+       {
+        "l": "M",
+        "p": "0,02",
+        "kids": [
+         {
+          "l": "T",
+          "p": "0,95"
+         },
+         {
+          "l": "T̄",
+          "p": "0,05"
+         }
+        ]
+       },
+       {
+        "l": "M̄",
+        "p": "0,98",
+        "kids": [
+         {
+          "l": "T",
+          "p": "0,03"
+         },
+         {
+          "l": "T̄",
+          "p": "0,97"
+         }
+        ]
+       }
+      ],
+      "cap": "Arbre pondéré du test : P(M ∩ T) = 0,02 × 0,95 ; P(M̄ ∩ T) = 0,98 × 0,03."
+     },
+     {
+      "t": "warn",
+      "x": "P_A(B) et P_B(A) sont différents : ici 95 % des malades sont positifs, mais seulement 39 % des positifs sont malades, car la maladie est rare."
+     },
+     {
+      "t": "def",
+      "title": "Indépendance",
+      "x": "A et B sont **indépendants** si P(A ∩ B) = P(A) × P(B), c’est-à-dire P_A(B) = P(B). Savoir que A est réalisé ne change pas la probabilité de B."
+     },
+     {
+      "t": "ex",
+      "title": "Indépendance",
+      "q": "On lance un dé équilibré. A : « pair », B : « multiple de 3 ». A et B sont-ils indépendants ?",
+      "s": [
+       "P(A) = 1/2, P(B) = 2/6 = 1/3, A ∩ B = {6} donc P(A ∩ B) = 1/6.",
+       "P(A) × P(B) = 1/2 × 1/3 = 1/6 = P(A ∩ B) : **indépendants**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Variable aléatoire"
+     },
+     {
+      "t": "def",
+      "title": "Espérance, variance",
+      "x": "Une **variable aléatoire** X associe un nombre à chaque issue. Sa loi donne P(X = xᵢ) = pᵢ. **E(X) = Σ pᵢxᵢ** ; **V(X) = Σ pᵢ(xᵢ − E(X))² = E(X²) − E(X)²** ; l’**écart-type** est σ = √V(X)."
+     },
+     {
+      "t": "ex",
+      "title": "Un jeu de dé",
+      "q": "On mise 3 € et on lance un dé : le 6 rapporte 10 €, un 2 ou un 4 rapporte 2 €, les autres faces rien. Calculer l’espérance du gain net.",
+      "s": [
+       "Gain net X : 10 − 3 = 7 (probabilité 1/6) ; 2 − 3 = −1 (probabilité 2/6 = 1/3) ; −3 (probabilité 3/6 = 1/2).",
+       "E(X) = 7/6 − 1/3 − 3/2 = (7 − 2 − 9)/6 = **−2/3 ≈ −0,67 €**.",
+       "En moyenne, le joueur perd environ 0,67 € par partie : le jeu est défavorable."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Loi binomiale"
+     },
+     {
+      "t": "def",
+      "title": "Schéma de Bernoulli et loi binomiale",
+      "x": "Une épreuve de **Bernoulli** a deux issues (succès de probabilité p, échec de probabilité 1 − p). On répète n fois de façon **indépendante** : le nombre de succès X suit la **loi binomiale B(n ; p)**."
+     },
+     {
+      "t": "form",
+      "title": "Formules",
+      "x": [
+       "P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ  avec C(n, k) = n!/(k!(n − k)!)",
+       "E(X) = np ;  V(X) = np(1 − p)"
+      ],
+      "n": "C(n, k) est le nombre de chemins de l’arbre à k succès."
+     },
+     {
+      "t": "ex",
+      "title": "Calculs avec B(10 ; 0,3)",
+      "q": "X suit B(10 ; 0,3). Calculer P(X = 2), P(X ≥ 1), E(X) et V(X).",
+      "s": [
+       "P(X = 2) = C(10, 2) × 0,3² × 0,7⁸ = 45 × 0,09 × 0,0576 ≈ **0,2335**.",
+       "P(X ≥ 1) = 1 − P(X = 0) = 1 − 0,7¹⁰ ≈ **0,9718**.",
+       "E(X) = 10 × 0,3 = **3** ; V(X) = 10 × 0,3 × 0,7 = **2,1**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "chart",
+      "kind": "bars",
+      "labels": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10"
+      ],
+      "vals": [
+       0.0282,
+       0.1211,
+       0.2335,
+       0.2668,
+       0.2001,
+       0.1029,
+       0.0368,
+       0.009,
+       0.0014,
+       0.0001,
+       0.0
+      ],
+      "xl": "k",
+      "yl": "P(X = k)",
+      "cap": "Loi binomiale B(10 ; 0,3) : la valeur la plus probable est k = 3, proche de l’espérance np = 3."
+     },
+     {
+      "t": "key",
+      "x": [
+       "P_A(B) = P(A ∩ B)/P(A) ; probabilités totales : on additionne les chemins.",
+       "Indépendance : P(A ∩ B) = P(A)P(B).",
+       "E(X) = Σ pᵢxᵢ ; V(X) = E(X²) − E(X)².",
+       "Binomiale B(n ; p) : P(X = k) = C(n, k)pᵏ(1 − p)ⁿ⁻ᵏ, E = np, V = np(1 − p)."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Avec P(A ∩ B) = 0,12 et P(A) = 0,4, P_A(B) =…",
+      "o": [
+       "0,3",
+       "0,48",
+       "0,28",
+       "0,12"
+      ],
+      "a": 0,
+      "e": "P_A(B) = 0,12/0,4 = 0,3."
+     },
+     {
+      "q": "A et B sont indépendants si…",
+      "o": [
+       "P(A ∩ B) = P(A) × P(B)",
+       "P(A ∩ B) = 0",
+       "P(A ∪ B) = 1",
+       "P(A) = P(B)"
+      ],
+      "a": 0,
+      "e": "C’est la définition de l’indépendance."
+     },
+     {
+      "q": "X suit B(20 ; 0,5). Son espérance est…",
+      "o": [
+       "10",
+       "5",
+       "20",
+       "0,5"
+      ],
+      "a": 0,
+      "e": "E(X) = np = 20 × 0,5 = 10."
+     },
+     {
+      "q": "X suit B(3 ; 0,5). P(X = 3) =…",
+      "o": [
+       "0,125",
+       "0,5",
+       "0,375",
+       "0,25"
+      ],
+      "a": 0,
+      "e": "0,5³ = 0,125."
+     },
+     {
+      "q": "Un arbre pondéré : on multiplie les probabilités…",
+      "o": [
+       "le long d’un chemin",
+       "entre branches de même niveau",
+       "pour tous les chemins",
+       "jamais"
+      ],
+      "a": 0,
+      "e": "Sur un chemin, P(A ∩ B) = P(A) × P_A(B)."
+     },
+     {
+      "q": "Un jeu a une espérance de gain de −0,5 € par partie. Alors…",
+      "o": [
+       "il est défavorable au joueur",
+       "il est équitable",
+       "il est favorable au joueur",
+       "la variance est négative"
+      ],
+      "a": 0,
+      "e": "En moyenne le joueur perd 0,50 € à chaque partie."
+     }
+    ],
+    "gloss": [
+     [
+      "Probabilité conditionnelle",
+      "Probabilité de B sachant que A est réalisé."
+     ],
+     [
+      "Partition",
+      "Ensemble d’événements disjoints dont la réunion est l’univers."
+     ],
+     [
+      "Espérance",
+      "Valeur moyenne d’une variable aléatoire sur un grand nombre d’essais."
+     ],
+     [
+      "Variance",
+      "Moyenne des carrés des écarts à l’espérance."
+     ],
+     [
+      "Épreuve de Bernoulli",
+      "Expérience à deux issues : succès ou échec."
+     ],
+     [
+      "Loi binomiale",
+      "Loi du nombre de succès dans n épreuves de Bernoulli indépendantes."
+     ]
+    ]
+   }
+  ]
+ },
+ "maths-Tle": {
+  "note": "Chapitres rédigés d’après le programme officiel de mathématiques de terminale générale (programme de 2019, maintenu jusqu’à sa refonte annoncée) et recoupés avec les pages Éduscol et BO citées ; vérifiez toujours le texte en vigueur.",
+  "sources": [
+   [
+    "Éduscol — Programmes et ressources en mathématiques, voie GT",
+    "https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt"
+   ],
+   [
+    "Bulletin officiel n° 14 du 2 avril 2026 (programmes du lycée)",
+    "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A"
+   ],
+   [
+    "Ministère de l’Éducation nationale — Programmes du lycée",
+    "https://www.education.gouv.fr/"
+   ]
+  ],
+  "chapters": [
+   {
+    "id": "suites",
+    "title": "Suites : récurrence et limites",
+    "time": 18,
+    "sum": "Démontrer par récurrence, déterminer la limite d’une suite (opérations, gendarmes, suites géométriques) et utiliser le théorème de convergence monotone.",
+    "blocks": [
+     {
+      "t": "h",
+      "x": "Raisonnement par récurrence"
+     },
+     {
+      "t": "def",
+      "title": "Principe de récurrence",
+      "x": "Pour démontrer qu’une propriété P(n) est vraie pour tout entier n ≥ n₀ : **initialisation** (P(n₀) est vraie) ; **hérédité** (pour tout n ≥ n₀, si P(n) est vraie, alors P(n + 1) est vraie). On conclut que P(n) est vraie pour tout n ≥ n₀."
+     },
+     {
+      "t": "ex",
+      "title": "Une suite majorée",
+      "q": "u₀ = 1 et uₙ₊₁ = 0,5uₙ + 3. Montrer que uₙ < 6 pour tout n.",
+      "s": [
+       "**Initialisation** : u₀ = 1 < 6.",
+       "**Hérédité** : supposons uₙ < 6. Alors 0,5uₙ < 3 donc uₙ₊₁ = 0,5uₙ + 3 < 6.",
+       "Par récurrence, uₙ < 6 pour tout entier n."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Inégalité de Bernoulli",
+      "q": "Montrer que (1 + a)ⁿ ≥ 1 + na pour tout n ∈ N, avec a > 0.",
+      "s": [
+       "Initialisation : (1 + a)⁰ = 1 ≥ 1.",
+       "Hérédité : (1 + a)ⁿ⁺¹ = (1 + a)ⁿ(1 + a) ≥ (1 + na)(1 + a) = 1 + (n + 1)a + na² ≥ 1 + (n + 1)a.",
+       "Donc la propriété est vraie pour tout n. Conséquence : si q > 1, qⁿ ≥ 1 + n(q − 1) tend vers +∞."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Limites de suites"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Situation",
+       "Limite"
+      ],
+      "rows": [
+       [
+        "lim n = lim n² = lim √n",
+        "+∞"
+       ],
+       [
+        "lim 1/n = lim 1/n² = lim 1/√n",
+        "0"
+       ],
+       [
+        "qⁿ avec q > 1",
+        "+∞"
+       ],
+       [
+        "qⁿ avec −1 < q < 1",
+        "0"
+       ],
+       [
+        "qⁿ avec q ≤ −1",
+        "pas de limite"
+       ]
+      ],
+      "cap": "Limites de référence."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Les limites se composent par somme, produit et quotient, **sauf** pour les formes indéterminées : « +∞ − ∞ », « 0 × ∞ », « ∞/∞ », « 0/0 ».",
+       "Pour lever une indétermination, **factorisez par le terme dominant**.",
+       "Une suite qui a une limite finie est **convergente** ; sinon elle est **divergente**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Lever une indétermination",
+      "q": "Limites de aₙ = (2n + 1)/(n + 3), bₙ = (3n² + 1)/(n² + n) et cₙ = 3ⁿ − 2ⁿ.",
+      "s": [
+       "aₙ = n(2 + 1/n)/(n(1 + 3/n)) = (2 + 1/n)/(1 + 3/n) tend vers **2**.",
+       "bₙ = n²(3 + 1/n²)/(n²(1 + 1/n)) tend vers **3**.",
+       "cₙ = 3ⁿ(1 − (2/3)ⁿ) : 3ⁿ → +∞ et (2/3)ⁿ → 0 donc cₙ tend vers **+∞**."
+      ]
+     },
+     {
+      "t": "def",
+      "title": "Théorème des gendarmes",
+      "x": "Si uₙ ≤ vₙ ≤ wₙ à partir d’un certain rang et si (uₙ) et (wₙ) convergent vers la même limite ℓ, alors (vₙ) converge vers ℓ. De même, si uₙ ≤ vₙ et uₙ → +∞, alors vₙ → +∞."
+     },
+     {
+      "t": "ex",
+      "title": "Gendarmes",
+      "q": "Limite de vₙ = (−1)ⁿ/n pour n ≥ 1.",
+      "s": [
+       "−1 ≤ (−1)ⁿ ≤ 1, donc −1/n ≤ vₙ ≤ 1/n.",
+       "−1/n → 0 et 1/n → 0 : par le théorème des gendarmes, **vₙ → 0**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Suites monotones et bornées"
+     },
+     {
+      "t": "def",
+      "title": "Théorème de convergence monotone",
+      "x": "Toute suite **croissante et majorée** converge. Toute suite croissante **non majorée** tend vers +∞. (Résultat analogue pour une suite décroissante minorée.) Attention : le théorème donne l’existence de la limite, pas sa valeur."
+     },
+     {
+      "t": "ex",
+      "title": "Limite d’une suite récurrente",
+      "q": "Avec u₀ = 1 et uₙ₊₁ = 0,5uₙ + 3, montrer que vₙ = uₙ − 6 est géométrique et trouver lim uₙ.",
+      "s": [
+       "vₙ₊₁ = 0,5uₙ + 3 − 6 = 0,5uₙ − 3 = 0,5(uₙ − 6) = 0,5vₙ.",
+       "(vₙ) est géométrique de raison 0,5 et v₀ = −5 : vₙ = −5 × 0,5ⁿ.",
+       "uₙ = 6 − 5 × 0,5ⁿ. Comme 0,5ⁿ → 0, **uₙ → 6**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "seq": {
+       "e": "6-5*0.5^n",
+       "x": [
+        0,
+        10
+       ]
+      },
+      "hl": [
+       6
+      ],
+      "xl": "n",
+      "cap": "La suite uₙ = 6 − 5 × 0,5ⁿ est croissante, majorée par 6 et converge vers 6 (droite y = 6)."
+     },
+     {
+      "t": "ex",
+      "title": "Algorithme de seuil",
+      "q": "À partir de quel rang |uₙ − 6| < 0,001 ?",
+      "s": [
+       "|uₙ − 6| = 5 × 0,5ⁿ. Pour n = 12 : 5 × 0,5¹² ≈ 0,00122 > 0,001. Pour n = 13 : ≈ 0,00061 < 0,001.",
+       "Le rang cherché est **n = 13**. En Python : while abs(u − 6) >= 0.001: u = 0.5*u + 3 ; n = n + 1."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Le théorème de convergence monotone ne dit pas que la limite est le majorant : une suite croissante majorée par 10 peut converger vers 6."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Dans une récurrence, l’hérédité consiste à…",
+      "o": [
+       "montrer que P(n) ⇒ P(n + 1)",
+       "vérifier P(0)",
+       "vérifier P(n) pour n = 1, 2, 3",
+       "montrer P(n) pour tout n"
+      ],
+      "a": 0,
+      "e": "L’initialisation traite le premier rang ; l’hérédité transmet la propriété d’un rang au suivant."
+     },
+     {
+      "q": "lim (0,9)ⁿ vaut…",
+      "o": [
+       "0",
+       "+∞",
+       "1",
+       "0,9"
+      ],
+      "a": 0,
+      "e": "Pour −1 < q < 1, qⁿ → 0."
+     },
+     {
+      "q": "lim (5n² − 3n)/(2n² + 1) vaut…",
+      "o": [
+       "5/2",
+       "+∞",
+       "0",
+       "5"
+      ],
+      "a": 0,
+      "e": "On divise par n² : (5 − 3/n)/(2 + 1/n) → 5/2."
+     },
+     {
+      "q": "Une suite croissante et majorée…",
+      "o": [
+       "converge",
+       "tend vers +∞",
+       "est constante",
+       "diverge"
+      ],
+      "a": 0,
+      "e": "C’est le théorème de convergence monotone."
+     },
+     {
+      "q": "lim (n − √n) est de forme indéterminée ; en factorisant n(1 − 1/√n) on trouve…",
+      "o": [
+       "+∞",
+       "0",
+       "1",
+       "−∞"
+      ],
+      "a": 0,
+      "e": "n → +∞ et 1 − 1/√n → 1 : le produit tend vers +∞."
+     }
+    ],
+    "gloss": [
+     [
+      "Récurrence",
+      "Méthode de preuve par initialisation et hérédité."
+     ],
+     [
+      "Suite convergente",
+      "Suite qui admet une limite finie."
+     ],
+     [
+      "Forme indéterminée",
+      "Cas où les règles sur les limites ne permettent pas de conclure directement."
+     ],
+     [
+      "Majorée",
+      "Suite dont tous les termes sont inférieurs à un réel fixé."
+     ],
+     [
+      "Gendarmes",
+      "Théorème d’encadrement pour les limites."
+     ]
+    ]
+   },
+   {
+    "id": "limites-fonctions",
+    "title": "Limites de fonctions et asymptotes",
+    "time": 16,
+    "sum": "Déterminer des limites de fonctions en l’infini et en un réel, en déduire des asymptotes et utiliser les croissances comparées et le théorème des gendarmes.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Limite en l’infini",
+      "x": "f tend vers ℓ en +∞ si f(x) est aussi proche de ℓ qu’on veut dès que x est assez grand. On écrit **lim f(x) = ℓ** quand x → +∞. Elle peut aussi tendre vers +∞ ou −∞."
+     },
+     {
+      "t": "def",
+      "title": "Asymptotes",
+      "x": "Si lim f(x) = ℓ en ±∞, la droite **y = ℓ** est une **asymptote horizontale** à la courbe. Si lim f(x) = ±∞ quand x tend vers a, la droite **x = a** est une **asymptote verticale**."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Fonction",
+       "Limite en +∞",
+       "Limite en −∞",
+       "Autres"
+      ],
+      "rows": [
+       [
+        "xⁿ (n ≥ 1)",
+        "+∞",
+        "+∞ si n pair, −∞ si n impair",
+        ""
+       ],
+       [
+        "1/x",
+        "0",
+        "0",
+        "en 0⁺ : +∞ ; en 0⁻ : −∞"
+       ],
+       [
+        "√x",
+        "+∞",
+        "non définie",
+        ""
+       ],
+       [
+        "eˣ",
+        "+∞",
+        "0",
+        "e^x > 0"
+       ]
+      ],
+      "cap": "Limites de référence."
+     },
+     {
+      "t": "ex",
+      "title": "Asymptotes d’une fonction rationnelle",
+      "q": "Soit f(x) = (2x² + 1)/(x² − 3). Étudier ses limites en ±∞ et en √3.",
+      "s": [
+       "En +∞ : f(x) = x²(2 + 1/x²)/(x²(1 − 3/x²)) = (2 + 1/x²)/(1 − 3/x²) → **2**. Même limite en −∞ : asymptote horizontale **y = 2**.",
+       "En √3⁺ : le numérateur tend vers 7 > 0, le dénominateur x² − 3 tend vers 0 par valeurs positives : f → **+∞**. En √3⁻ : f → −∞. Asymptote verticale **x = √3** (et x = −√3 par symétrie)."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -8,
+       10
+      ],
+      "fns": [
+       {
+        "e": "(2x^2+1)/(x^2-3)",
+        "c": 0,
+        "dom": [
+         -6,
+         -1.9
+        ]
+       },
+       {
+        "e": "(2x^2+1)/(x^2-3)",
+        "c": 0,
+        "dom": [
+         -1.55,
+         1.55
+        ]
+       },
+       {
+        "e": "(2x^2+1)/(x^2-3)",
+        "c": 0,
+        "dom": [
+         1.9,
+         6
+        ]
+       }
+      ],
+      "hl": [
+       2
+      ],
+      "vl": [
+       -1.732,
+       1.732
+      ],
+      "cap": "La courbe de f(x) = (2x² + 1)/(x² − 3) admet l’asymptote horizontale y = 2 (en pointillés) et deux asymptotes verticales en ±√3 ≈ ±1,73."
+     },
+     {
+      "t": "h",
+      "x": "Opérations et formes indéterminées"
+     },
+     {
+      "t": "p",
+      "x": "Les règles sont les mêmes que pour les suites : somme, produit, quotient. Dans les cas indéterminés (« +∞ − ∞ », « ∞/∞ », « 0 × ∞ », « 0/0 »), on transforme l’expression : factorisation par le terme dominant, ou **quantité conjuguée** pour les racines."
+     },
+     {
+      "t": "ex",
+      "title": "Quantité conjuguée",
+      "q": "Limite en +∞ de g(x) = x − √(x² + 1).",
+      "s": [
+       "« +∞ − ∞ » : on multiplie et divise par x + √(x² + 1).",
+       "g(x) = (x² − (x² + 1))/(x + √(x² + 1)) = **−1/(x + √(x² + 1))**.",
+       "Le dénominateur tend vers +∞, donc **g(x) → 0**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Croissances comparées"
+     },
+     {
+      "t": "form",
+      "title": "Croissances comparées",
+      "x": [
+       "lim eˣ/xⁿ = +∞ en +∞  (n entier)",
+       "lim xⁿ e⁻ˣ = 0 en +∞",
+       "lim x eˣ = 0 en −∞",
+       "lim ln x / x = 0 en +∞ ;  lim x ln x = 0 en 0⁺"
+      ],
+      "n": "l’exponentielle l’emporte sur toute puissance, la puissance l’emporte sur le logarithme."
+     },
+     {
+      "t": "ex",
+      "title": "Appliquer les croissances comparées",
+      "q": "Limites en +∞ de f(x) = x e⁻ˣ et de h(x) = (eˣ − x)/x².",
+      "s": [
+       "f(x) = x/eˣ → **0** (croissances comparées) : y = 0 asymptote horizontale.",
+       "h(x) = eˣ/x² − 1/x. Or eˣ/x² → +∞ et 1/x → 0 : **h(x) → +∞**."
+      ]
+     },
+     {
+      "t": "def",
+      "title": "Gendarmes pour les fonctions",
+      "x": "Si f(x) ≤ g(x) ≤ h(x) au voisinage de +∞ et lim f = lim h = ℓ, alors lim g = ℓ. Si f(x) ≤ g(x) et lim f = +∞, alors lim g = +∞."
+     },
+     {
+      "t": "ex",
+      "title": "Gendarmes avec sinus",
+      "q": "Limite en +∞ de sin x / x.",
+      "s": [
+       "Pour x > 0 : −1 ≤ sin x ≤ 1 donc −1/x ≤ sin x / x ≤ 1/x.",
+       "Les deux bornes tendent vers 0 : **sin x / x → 0**."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne simplifiez jamais « ∞ − ∞ » ou « ∞/∞ » par 0 ou 1 : il faut lever l’indétermination."
+     },
+     {
+      "t": "tip",
+      "title": "Calculer une limite en pratique",
+      "x": [
+       "Remplacez x par la valeur visée et repérez une éventuelle forme indéterminée.",
+       "Si indétermination : factorisez par le terme dominant, utilisez la quantité conjuguée ou une limite de référence.",
+       "Concluez avec un encadrement si l’expression contient un sinus ou un cosinus."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Si lim f(x) = 3 quand x → +∞, la courbe admet…",
+      "o": [
+       "une asymptote horizontale y = 3",
+       "une asymptote verticale x = 3",
+       "aucune asymptote",
+       "une tangente"
+      ],
+      "a": 0,
+      "e": "Limite finie en l’infini : asymptote horizontale."
+     },
+     {
+      "q": "lim x² e⁻ˣ en +∞ vaut…",
+      "o": [
+       "0",
+       "+∞",
+       "1",
+       "−∞"
+      ],
+      "a": 0,
+      "e": "Croissances comparées : l’exponentielle l’emporte."
+     },
+     {
+      "q": "lim 1/(x − 2) quand x tend vers 2 par valeurs supérieures vaut…",
+      "o": [
+       "+∞",
+       "−∞",
+       "0",
+       "1"
+      ],
+      "a": 0,
+      "e": "Le dénominateur tend vers 0 par valeurs positives."
+     },
+     {
+      "q": "Que vaut lim (3x² − x)/(x² + 5) en +∞ ?",
+      "o": [
+       "3",
+       "+∞",
+       "0",
+       "−1"
+      ],
+      "a": 0,
+      "e": "On factorise par x² : (3 − 1/x)/(1 + 5/x²) → 3."
+     },
+     {
+      "q": "Parmi ces formes, laquelle est indéterminée ?",
+      "o": [
+       "+∞ − ∞",
+       "+∞ + ∞",
+       "+∞ × 2",
+       "1/(+∞)"
+      ],
+      "a": 0,
+      "e": "+∞ − ∞ peut donner n’importe quel résultat."
+     }
+    ],
+    "gloss": [
+     [
+      "Asymptote horizontale",
+      "Droite y = ℓ dont la courbe se rapproche à l’infini."
+     ],
+     [
+      "Asymptote verticale",
+      "Droite x = a près de laquelle f tend vers ±∞."
+     ],
+     [
+      "Croissances comparées",
+      "Comparaison des vitesses de croissance de eˣ, xⁿ et ln x."
+     ],
+     [
+      "Quantité conjuguée",
+      "Expression a + b multipliée par a − b pour supprimer une racine."
+     ]
+    ]
+   },
+   {
+    "id": "logarithme",
+    "title": "Fonction logarithme népérien et fonctions composées",
+    "time": 17,
+    "sum": "Définir et utiliser ln, résoudre équations et inéquations, étudier des fonctions faisant intervenir ln et exp et dériver des fonctions composées.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Logarithme népérien",
+      "x": "Pour tout réel x > 0, l’équation eʸ = x a une unique solution, notée **ln x**. La fonction ln, définie sur ]0 ; +∞[, est la **réciproque** de l’exponentielle : ln(eˣ) = x pour tout réel x et e^(ln x) = x pour x > 0."
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -3,
+       6
+      ],
+      "y": [
+       -3,
+       6
+      ],
+      "fns": [
+       {
+        "e": "exp(x)",
+        "l": "exp",
+        "c": 0
+       },
+       {
+        "e": "ln(x)",
+        "l": "ln",
+        "c": 1,
+        "dom": [
+         0.05,
+         6
+        ]
+       },
+       {
+        "e": "x",
+        "c": 2,
+        "dash": true
+       }
+      ],
+      "cap": "Les courbes de exp et de ln sont symétriques par rapport à la droite y = x (pointillés)."
+     },
+     {
+      "t": "form",
+      "title": "Propriétés algébriques (a > 0, b > 0, n entier)",
+      "x": [
+       "ln 1 = 0 ;  ln e = 1",
+       "ln(ab) = ln a + ln b",
+       "ln(a/b) = ln a − ln b ;  ln(1/a) = −ln a",
+       "ln(aⁿ) = n ln a ;  ln √a = ½ ln a"
+      ],
+      "n": "le logarithme transforme les produits en sommes."
+     },
+     {
+      "t": "key",
+      "x": [
+       "ln est **strictement croissante** sur ]0 ; +∞[ : ln a < ln b ⇔ a < b.",
+       "ln′(x) = 1/x ;  (ln u)′ = u′/u pour u > 0.",
+       "Limites : ln x → +∞ en +∞ et → −∞ en 0⁺ ; ln x / x → 0 ; x ln x → 0 en 0⁺.",
+       "ln x > 0 ⇔ x > 1 ;  ln x < 0 ⇔ 0 < x < 1."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Simplifier",
+      "q": "Écrire A = ln 8 + ln 2 − ln 4 en fonction de ln 2.",
+      "s": [
+       "ln 8 = 3 ln 2, ln 4 = 2 ln 2.",
+       "A = 3 ln 2 + ln 2 − 2 ln 2 = **2 ln 2** (= ln 4)."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Équations et inéquations",
+      "q": "Résoudre ln(x) = 2, eˣ = 5 et ln(2x − 1) ≤ ln 3.",
+      "s": [
+       "ln x = 2 ⇔ x = e² (x > 0 ✔).",
+       "eˣ = 5 ⇔ x = ln 5 ≈ 1,609.",
+       "ln(2x − 1) ≤ ln 3 : il faut 2x − 1 > 0, donc x > 1/2 ; ln est croissante : 2x − 1 ≤ 3 donc x ≤ 2. **S = ]1/2 ; 2]**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Seuil avec un logarithme",
+      "q": "À partir de quel entier n a-t-on 0,8ⁿ < 0,01 ? Et 1,05ⁿ ≥ 2 ?",
+      "s": [
+       "0,8ⁿ < 0,01 ⇔ n ln 0,8 < ln 0,01. Comme ln 0,8 < 0, on change le sens : n > ln 0,01/ln 0,8 ≈ 20,6 donc **n ≥ 21**.",
+       "1,05ⁿ ≥ 2 ⇔ n ln 1,05 ≥ ln 2 ⇔ n ≥ ln 2/ln 1,05 ≈ 14,2 donc **n ≥ 15**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Dériver des fonctions composées"
+     },
+     {
+      "t": "form",
+      "title": "Dérivées de composées (u dérivable)",
+      "x": [
+       "(eᵘ)′ = u′ eᵘ",
+       "(ln u)′ = u′/u  (u > 0)",
+       "(uⁿ)′ = n u′ uⁿ⁻¹",
+       "(√u)′ = u′/(2√u)  (u > 0)"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Étude d’une fonction avec ln",
+      "q": "Étudier g(x) = x − ln x sur ]0 ; +∞[.",
+      "s": [
+       "g′(x) = 1 − 1/x = (x − 1)/x. Sur ]0 ; +∞[, g′ a le signe de x − 1.",
+       "g décroît sur ]0 ; 1] et croît sur [1 ; +∞[. Minimum g(1) = 1 − 0 = **1**.",
+       "Conséquence : x − ln x ≥ 1 donc ln x ≤ x − 1 pour tout x > 0."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Dérivées composées",
+      "q": "Dériver f(x) = ln(x² + 1), h(x) = e^(x²−2x) et k(x) = √(3x + 1).",
+      "s": [
+       "f′(x) = 2x/(x² + 1).",
+       "h′(x) = (2x − 2)e^(x²−2x).",
+       "k′(x) = 3/(2√(3x + 1))."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       0,
+       5
+      ],
+      "y": [
+       -1,
+       5
+      ],
+      "fns": [
+       {
+        "e": "x-ln(x)",
+        "l": "g",
+        "c": 0,
+        "dom": [
+         0.1,
+         5
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 1,
+        "y": 1,
+        "l": "(1 ; 1)",
+        "dy": 16
+       }
+      ],
+      "cap": "La courbe de g(x) = x − ln x admet un minimum égal à 1 en x = 1."
+     },
+     {
+      "t": "warn",
+      "x": "ln(a + b) n’est pas ln a + ln b ! Seul le produit devient une somme. Et ln(x) n’existe que pour x > 0 : vérifiez le domaine."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "ln(e³) vaut…",
+      "o": [
+       "3",
+       "e",
+       "1",
+       "0"
+      ],
+      "a": 0,
+      "e": "ln(e³) = 3 ln e = 3."
+     },
+     {
+      "q": "ln 6 est égal à…",
+      "o": [
+       "ln 2 + ln 3",
+       "ln 2 × ln 3",
+       "ln 3 − ln 2",
+       "6 ln 1"
+      ],
+      "a": 0,
+      "e": "ln(ab) = ln a + ln b."
+     },
+     {
+      "q": "La dérivée de ln(x² + 4) est…",
+      "o": [
+       "2x/(x² + 4)",
+       "1/(x² + 4)",
+       "2x ln(x² + 4)",
+       "(x² + 4)/2x"
+      ],
+      "a": 0,
+      "e": "(ln u)′ = u′/u avec u = x² + 4."
+     },
+     {
+      "q": "Résoudre ln x ≤ 0 donne…",
+      "o": [
+       "]0 ; 1]",
+       "]−∞ ; 1]",
+       "[1 ; +∞[",
+       "]0 ; e]"
+      ],
+      "a": 0,
+      "e": "ln est croissante, ln 1 = 0 et x > 0."
+     },
+     {
+      "q": "Résoudre eˣ = 7 donne…",
+      "o": [
+       "x = ln 7",
+       "x = 7e",
+       "x = e⁷",
+       "x = 7"
+      ],
+      "a": 0,
+      "e": "ln est la réciproque de exp."
+     },
+     {
+      "q": "lim ln x quand x tend vers 0⁺ vaut…",
+      "o": [
+       "−∞",
+       "0",
+       "+∞",
+       "1"
+      ],
+      "a": 0,
+      "e": "ln x devient aussi négatif qu’on veut près de 0."
+     }
+    ],
+    "gloss": [
+     [
+      "Logarithme népérien",
+      "Réciproque de l’exponentielle, définie sur ]0 ; +∞[."
+     ],
+     [
+      "Fonction réciproque",
+      "Fonction qui « défait » l’autre : ln(eˣ) = x."
+     ],
+     [
+      "Fonction composée",
+      "Fonction obtenue en appliquant une fonction puis une autre."
+     ],
+     [
+      "Domaine de définition",
+      "Ensemble des x pour lesquels l’expression est calculable."
+     ]
+    ]
+   },
+   {
+    "id": "continuite-convexite",
+    "title": "Continuité, théorème des valeurs intermédiaires et convexité",
+    "time": 17,
+    "sum": "Utiliser la continuité et le TVI pour prouver l’existence et l’unicité de solutions, approcher une solution par dichotomie, et étudier la convexité avec la dérivée seconde.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Continuité",
+      "x": "f est **continue en a** si lim f(x) = f(a) quand x → a. Graphiquement : on peut tracer la courbe sans lever le crayon. Toute fonction **dérivable** est continue ; les fonctions usuelles (polynômes, exp, ln, racine) sont continues sur leur domaine."
+     },
+     {
+      "t": "def",
+      "title": "Théorème des valeurs intermédiaires (TVI)",
+      "x": "Si f est **continue** sur [a ; b], alors pour tout réel k compris entre f(a) et f(b), l’équation f(x) = k admet **au moins une solution** dans [a ; b]. Si de plus f est **strictement monotone** sur [a ; b], cette solution est **unique**."
+     },
+     {
+      "t": "ex",
+      "title": "Existence et unicité d’une solution",
+      "q": "Montrer que x³ + x − 1 = 0 a une unique solution α dans [0 ; 1] et en donner une valeur approchée.",
+      "s": [
+       "f(x) = x³ + x − 1 est continue (polynôme). f′(x) = 3x² + 1 > 0 : f est strictement croissante.",
+       "f(0) = −1 < 0 et f(1) = 1 > 0 : 0 est entre f(0) et f(1).",
+       "D’après le TVI (version stricte), il existe un **unique α ∈ [0 ; 1]** tel que f(α) = 0. À la calculatrice, α ≈ **0,682**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -1,
+       2
+      ],
+      "y": [
+       -4,
+       8
+      ],
+      "fns": [
+       {
+        "e": "x^3+x-1",
+        "l": "f",
+        "c": 0
+       }
+      ],
+      "pts": [
+       {
+        "x": 0.6823,
+        "y": 0,
+        "l": "α",
+        "dy": 16
+       }
+      ],
+      "cap": "La courbe de f(x) = x³ + x − 1 est strictement croissante et coupe l’axe des abscisses une seule fois, en α ≈ 0,682."
+     },
+     {
+      "t": "h",
+      "x": "Approcher une solution par dichotomie"
+     },
+     {
+      "t": "p",
+      "x": "On encadre α dans [a ; b] puis on teste le milieu m : si f(a) et f(m) sont de signes contraires, α est dans [a ; m], sinon dans [m ; b]. On divise l’amplitude par 2 à chaque étape."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Étape",
+       "Milieu m",
+       "f(m)",
+       "Nouvel intervalle"
+      ],
+      "rows": [
+       [
+        "1",
+        "0,5",
+        "−0,375",
+        "[0,5 ; 1]"
+       ],
+       [
+        "2",
+        "0,75",
+        "0,172",
+        "[0,5 ; 0,75]"
+       ],
+       [
+        "3",
+        "0,625",
+        "−0,131",
+        "[0,625 ; 0,75]"
+       ]
+      ],
+      "cap": "Trois étapes de dichotomie pour f(x) = x³ + x − 1."
+     },
+     {
+      "t": "form",
+      "title": "Dichotomie en Python",
+      "x": [
+       "def dichotomie(f, a, b, eps):",
+       "    while b - a > eps:",
+       "        m = (a + b) / 2",
+       "        if f(a) * f(m) <= 0:",
+       "            b = m",
+       "        else:",
+       "            a = m",
+       "    return a, b"
+      ],
+      "n": "avec f(a) et f(b) de signes contraires et f continue."
+     },
+     {
+      "t": "h",
+      "x": "Convexité"
+     },
+     {
+      "t": "def",
+      "title": "Fonction convexe, concave",
+      "x": "f dérivable est **convexe** sur I si sa courbe est située **au-dessus de ses tangentes** (de façon équivalente, f′ est croissante). Elle est **concave** si la courbe est **au-dessous** de ses tangentes (f′ décroissante). Un **point d’inflexion** est un point où la courbe traverse sa tangente (la convexité change)."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Si f est deux fois dérivable : f″ ≥ 0 sur I ⇔ f convexe sur I ; f″ ≤ 0 ⇔ f concave.",
+       "Si f″ s’annule en **changeant de signe** en a, le point d’abscisse a est un **point d’inflexion**.",
+       "Exemples : eˣ est convexe, donc eˣ ≥ x + 1 ; ln est concave, donc ln x ≤ x − 1."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Étude de convexité",
+      "q": "Étudier la convexité de f(x) = x e⁻ˣ sur R.",
+      "s": [
+       "f′(x) = e⁻ˣ − x e⁻ˣ = (1 − x)e⁻ˣ.",
+       "f″(x) = −e⁻ˣ − (1 − x)e⁻ˣ = **(x − 2)e⁻ˣ**.",
+       "e⁻ˣ > 0 : f″ a le signe de x − 2. f est concave sur ]−∞ ; 2] et convexe sur [2 ; +∞[.",
+       "Point d’inflexion : x = 2, f(2) = 2e⁻² ≈ 0,271."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -1,
+       7
+      ],
+      "y": [
+       -1,
+       1
+      ],
+      "fns": [
+       {
+        "e": "x*exp(-x)",
+        "l": "f",
+        "c": 0
+       }
+      ],
+      "pts": [
+       {
+        "x": 2,
+        "y": 0.2707,
+        "l": "I",
+        "dy": -14
+       },
+       {
+        "x": 1,
+        "y": 0.3679,
+        "l": "max",
+        "dy": -14
+       }
+      ],
+      "tan": {
+       "e": "x*exp(-x)",
+       "x0": 2,
+       "len": 2
+      },
+      "cap": "La courbe de f(x) = x e⁻ˣ : concave avant x = 2, convexe après ; le point d’inflexion est I(2 ; 0,271)."
+     },
+     {
+      "t": "ex",
+      "title": "Point d’inflexion d’un polynôme",
+      "q": "Étudier la convexité de g(x) = x³ − 3x² + 2.",
+      "s": [
+       "g′(x) = 3x² − 6x et g″(x) = 6x − 6 = 6(x − 1).",
+       "g″ < 0 sur ]−∞ ; 1[ : concave ; g″ > 0 sur ]1 ; +∞[ : convexe.",
+       "Point d’inflexion : **(1 ; g(1)) = (1 ; 0)**."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "g″(a) = 0 ne suffit pas pour un point d’inflexion : il faut que g″ **change de signe**. Pour x⁴, x″ = 12x² s’annule en 0 sans changer de signe."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "f est continue sur [0 ; 2], f(0) = −3 et f(2) = 5. Alors f(x) = 1 a…",
+      "o": [
+       "au moins une solution dans [0 ; 2]",
+       "aucune solution",
+       "exactement deux solutions",
+       "une solution hors de [0 ; 2]"
+      ],
+      "a": 0,
+      "e": "1 est compris entre −3 et 5 : le TVI donne au moins une solution."
+     },
+     {
+      "q": "Pour garantir l’unicité de la solution, on ajoute au TVI que f est…",
+      "o": [
+       "strictement monotone",
+       "positive",
+       "dérivable deux fois",
+       "paire"
+      ],
+      "a": 0,
+      "e": "Une fonction strictement monotone prend chaque valeur au plus une fois."
+     },
+     {
+      "q": "Si f″(x) ≥ 0 sur I, alors f est…",
+      "o": [
+       "convexe sur I",
+       "concave sur I",
+       "décroissante sur I",
+       "constante"
+      ],
+      "a": 0,
+      "e": "Dérivée seconde positive : f′ croissante, courbe au-dessus de ses tangentes."
+     },
+     {
+      "q": "Un point d’inflexion est un point où…",
+      "o": [
+       "la courbe traverse sa tangente",
+       "la dérivée est nulle",
+       "la fonction est maximale",
+       "la courbe est discontinue"
+      ],
+      "a": 0,
+      "e": "La convexité y change."
+     },
+     {
+      "q": "Comme ln est concave, on a pour tout x > 0…",
+      "o": [
+       "ln x ≤ x − 1",
+       "ln x ≥ x − 1",
+       "ln x = x − 1",
+       "ln x ≥ x"
+      ],
+      "a": 0,
+      "e": "La tangente en 1 est y = x − 1 et la courbe est au-dessous."
+     }
+    ],
+    "gloss": [
+     [
+      "Continuité",
+      "Absence de saut : la limite en a est f(a)."
+     ],
+     [
+      "TVI",
+      "Théorème garantissant l’existence d’une solution à f(x) = k sur [a ; b]."
+     ],
+     [
+      "Dichotomie",
+      "Méthode de recherche d’une solution par divisions successives d’un intervalle."
+     ],
+     [
+      "Convexité",
+      "Courbe au-dessus de ses tangentes."
+     ],
+     [
+      "Point d’inflexion",
+      "Point où la convexité change."
+     ]
+    ]
+   },
+   {
+    "id": "primitives-equadiff",
+    "title": "Primitives et équations différentielles",
+    "time": 16,
+    "sum": "Déterminer des primitives avec le tableau usuel et les formes composées, et résoudre les équations différentielles y′ = ay et y′ = ay + b avec une condition initiale.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Primitive",
+      "x": "Une **primitive** de f sur un intervalle I est une fonction F dérivable sur I telle que **F′ = f**. Si F est une primitive de f, les autres primitives sont **F + C**, où C est une constante. Il existe une unique primitive prenant une valeur donnée en un point donné."
+     },
+     {
+      "t": "table",
+      "head": [
+       "f(x)",
+       "Une primitive F(x)",
+       "Intervalle"
+      ],
+      "rows": [
+       [
+        "k",
+        "kx",
+        "R"
+       ],
+       [
+        "xⁿ (n ≠ −1)",
+        "xⁿ⁺¹/(n + 1)",
+        "R (ou ]0 ; +∞[ si n < 0)"
+       ],
+       [
+        "1/x",
+        "ln x",
+        "]0 ; +∞["
+       ],
+       [
+        "1/√x",
+        "2√x",
+        "]0 ; +∞["
+       ],
+       [
+        "eˣ",
+        "eˣ",
+        "R"
+       ],
+       [
+        "cos x",
+        "sin x",
+        "R"
+       ],
+       [
+        "sin x",
+        "−cos x",
+        "R"
+       ]
+      ],
+      "cap": "Primitives usuelles."
+     },
+     {
+      "t": "form",
+      "title": "Formes composées (u dérivable)",
+      "x": [
+       "u′ eᵘ  →  eᵘ",
+       "u′/u  →  ln u  (u > 0)",
+       "u′ uⁿ  →  uⁿ⁺¹/(n + 1)  (n ≠ −1)",
+       "u′/√u  →  2√u  (u > 0)"
+      ],
+      "n": "on reconnaît u′ dans l’expression, éventuellement à une constante près."
+     },
+     {
+      "t": "ex",
+      "title": "Primitive avec condition",
+      "q": "Trouver la primitive F de f(x) = 3x² − 2x + 1/x sur ]0 ; +∞[ telle que F(1) = 3.",
+      "s": [
+       "F(x) = x³ − x² + ln x + C.",
+       "F(1) = 1 − 1 + 0 + C = C = 3.",
+       "**F(x) = x³ − x² + ln x + 3**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Reconnaître une forme",
+      "q": "Primitives de f(x) = 2x e^(x²) et g(x) = (2x + 1)/(x² + x + 1)³ ? Et h(x) = 2x/(x² + 1) sur R.",
+      "s": [
+       "f = u′eᵘ avec u = x² : F(x) = **e^(x²)**.",
+       "g = u′ u⁻³ avec u = x² + x + 1 : G(x) = u⁻²/(−2) = **−1/(2(x² + x + 1)²)**.",
+       "h = u′/u avec u = x² + 1 > 0 : H(x) = **ln(x² + 1)**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Équations différentielles"
+     },
+     {
+      "t": "def",
+      "title": "Équation y′ = ay",
+      "x": "Les solutions de **y′ = ay** (a réel non nul) sur R sont les fonctions **x ↦ C e^(ax)**, C réel. Avec la condition y(x₀) = y₀, il y a une unique solution."
+     },
+     {
+      "t": "def",
+      "title": "Équation y′ = ay + b",
+      "x": "Les solutions de **y′ = ay + b** (a ≠ 0) sont **x ↦ C e^(ax) − b/a**. La constante −b/a est la solution constante (« d’équilibre »)."
+     },
+     {
+      "t": "ex",
+      "title": "Avec condition initiale",
+      "q": "Résoudre y′ = 2y + 4 avec y(0) = 1.",
+      "s": [
+       "a = 2, b = 4 : y(x) = Ce^(2x) − 4/2 = Ce^(2x) − 2.",
+       "y(0) = C − 2 = 1 donc C = 3.",
+       "**y(x) = 3e^(2x) − 2**. Vérification : y′ = 6e^(2x) et 2y + 4 = 6e^(2x) − 4 + 4 ✔."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Refroidissement",
+      "q": "Un café à 90 °C est dans une pièce à 20 °C. On modélise T′(t) = −0,1T(t) + 2 (t en minutes), T(0) = 90. Donner T et le temps pour atteindre 30 °C.",
+      "s": [
+       "a = −0,1 et b = 2 : −b/a = 20. T(t) = Ce^(−0,1t) + 20.",
+       "T(0) = C + 20 = 90 donc C = 70 : **T(t) = 20 + 70e^(−0,1t)**.",
+       "T(t) = 30 ⇔ 70e^(−0,1t) = 10 ⇔ e^(−0,1t) = 1/7 ⇔ −0,1t = −ln 7 ⇔ t = 10 ln 7 ≈ **19,5 min**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       0,
+       40
+      ],
+      "y": [
+       0,
+       100
+      ],
+      "fns": [
+       {
+        "e": "20+70*exp(-0.1x)",
+        "l": "T",
+        "c": 0
+       }
+      ],
+      "hl": [
+       20,
+       30
+      ],
+      "pts": [
+       {
+        "x": 19.46,
+        "y": 30,
+        "l": "(19,5 ; 30)",
+        "dy": -16
+       }
+      ],
+      "xl": "min",
+      "yl": "°C",
+      "cap": "Température T(t) = 20 + 70e^(−0,1t) : elle décroît vers 20 °C (asymptote) et atteint 30 °C à t ≈ 19,5 min."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Primitives : F′ = f, définies à une constante près.",
+       "y′ = ay ⇒ y = Ce^(ax) ; y′ = ay + b ⇒ y = Ce^(ax) − b/a.",
+       "La condition initiale fixe C."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne pas oublier la constante C, ni la solution constante −b/a dans y′ = ay + b."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Une primitive de f(x) = 4x³ est…",
+      "o": [
+       "x⁴",
+       "12x²",
+       "x⁴/4",
+       "4x⁴"
+      ],
+      "a": 0,
+      "e": "(x⁴)′ = 4x³."
+     },
+     {
+      "q": "Une primitive de 1/x sur ]0 ; +∞[ est…",
+      "o": [
+       "ln x",
+       "−1/x²",
+       "x",
+       "e^x"
+      ],
+      "a": 0,
+      "e": "(ln x)′ = 1/x."
+     },
+     {
+      "q": "Les solutions de y′ = 3y sont…",
+      "o": [
+       "Ce^(3x)",
+       "Ce^x + 3",
+       "3e^x",
+       "Cx³"
+      ],
+      "a": 0,
+      "e": "Solutions de y′ = ay : Ce^(ax)."
+     },
+     {
+      "q": "La solution constante de y′ = 2y − 6 est…",
+      "o": [
+       "3",
+       "−3",
+       "6",
+       "−6"
+      ],
+      "a": 0,
+      "e": "−b/a = 6/2 = 3."
+     },
+     {
+      "q": "Deux primitives d’une même fonction diffèrent…",
+      "o": [
+       "d’une constante",
+       "d’un facteur",
+       "d’une exponentielle",
+       "de rien : elles sont égales"
+      ],
+      "a": 0,
+      "e": "Si F′ = G′ alors F − G est constante."
+     }
+    ],
+    "gloss": [
+     [
+      "Primitive",
+      "Fonction F dont la dérivée est f."
+     ],
+     [
+      "Équation différentielle",
+      "Équation dont l’inconnue est une fonction et qui contient sa dérivée."
+     ],
+     [
+      "Condition initiale",
+      "Valeur imposée y(x₀) = y₀ qui fixe la constante."
+     ],
+     [
+      "Solution d’équilibre",
+      "Solution constante d’une équation différentielle."
+     ]
+    ]
+   },
+   {
+    "id": "integrale",
+    "title": "Intégrale, aire et valeur moyenne",
+    "time": 17,
+    "sum": "Calculer une intégrale à l’aide d’une primitive, interpréter une intégrale comme une aire, utiliser ses propriétés, la valeur moyenne et l’intégration par parties.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Intégrale",
+      "x": "Si f est continue sur [a ; b] et F est une primitive de f, l’**intégrale** de a à b est **∫ₐᵇ f(x) dx = F(b) − F(a)** = [F(x)]ₐᵇ. Si f ≥ 0 sur [a ; b], c’est l’**aire** (en unités d’aire) du domaine entre la courbe, l’axe des abscisses et les droites x = a, x = b."
+     },
+     {
+      "t": "ex",
+      "title": "Aire sous une parabole",
+      "q": "Calculer ∫₀² (x² + 1) dx.",
+      "s": [
+       "Une primitive de x² + 1 est F(x) = x³/3 + x.",
+       "F(2) − F(0) = (8/3 + 2) − 0 = **14/3** ≈ 4,67."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -0.5,
+       3
+      ],
+      "y": [
+       -1,
+       7
+      ],
+      "fns": [
+       {
+        "e": "x^2+1",
+        "l": "f",
+        "c": 0
+       }
+      ],
+      "shade": {
+       "e": "x^2+1",
+       "a": 0,
+       "b": 2
+      },
+      "cap": "L’intégrale ∫₀² (x² + 1) dx = 14/3 est l’aire de la zone colorée sous la courbe."
+     },
+     {
+      "t": "form",
+      "title": "Propriétés",
+      "x": [
+       "Linéarité : ∫(αf + βg) = α∫f + β∫g",
+       "Chasles : ∫ₐᵇ f + ∫ᵦᶜ f = ∫ₐᶜ f",
+       "Positivité : si f ≥ 0 sur [a ; b] (a ≤ b), alors ∫ₐᵇ f ≥ 0",
+       "Croissance : si f ≤ g sur [a ; b], alors ∫ₐᵇ f ≤ ∫ₐᵇ g"
+      ]
+     },
+     {
+      "t": "def",
+      "title": "Valeur moyenne",
+      "x": "La **valeur moyenne** de f sur [a ; b] (a < b) est **μ = (1/(b − a)) ∫ₐᵇ f(x) dx**. C’est la hauteur du rectangle de base [a ; b] qui a la même aire que le domaine sous la courbe."
+     },
+     {
+      "t": "ex",
+      "title": "Valeur moyenne",
+      "q": "Valeur moyenne de f(x) = x² sur [0 ; 3].",
+      "s": [
+       "∫₀³ x² dx = [x³/3]₀³ = 9.",
+       "μ = 9/(3 − 0) = **3**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Aire entre deux courbes"
+     },
+     {
+      "t": "ex",
+      "title": "Aire entre deux courbes",
+      "q": "Calculer l’aire du domaine compris entre y = x et y = x² sur [0 ; 1].",
+      "s": [
+       "Sur [0 ; 1], x ≥ x² : l’aire est ∫₀¹ (x − x²) dx.",
+       "= [x²/2 − x³/3]₀¹ = 1/2 − 1/3 = **1/6**."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "plot",
+      "x": [
+       -0.2,
+       1.4
+      ],
+      "y": [
+       -0.2,
+       1.5
+      ],
+      "fns": [
+       {
+        "e": "x",
+        "l": "y = x",
+        "c": 0
+       },
+       {
+        "e": "x^2",
+        "l": "y = x²",
+        "c": 1,
+        "dom": [
+         0,
+         1.2
+        ]
+       }
+      ],
+      "shade": {
+       "e": "x",
+       "a": 0,
+       "b": 1,
+       "c": 3
+      },
+      "cap": "Aire entre la droite y = x et la parabole y = x² sur [0 ; 1] : 1/6 d’unité d’aire."
+     },
+     {
+      "t": "h",
+      "x": "Intégration par parties"
+     },
+     {
+      "t": "form",
+      "title": "Formule",
+      "x": [
+       "∫ₐᵇ u′(x)v(x) dx = [u(x)v(x)]ₐᵇ − ∫ₐᵇ u(x)v′(x) dx"
+      ],
+      "n": "on choisit v facile à dériver et u′ facile à intégrer."
+     },
+     {
+      "t": "ex",
+      "title": "Intégration par parties",
+      "q": "Calculer ∫₀¹ x e⁻ˣ dx.",
+      "s": [
+       "On pose v(x) = x, v′ = 1 ; u′(x) = e⁻ˣ, u(x) = −e⁻ˣ.",
+       "∫₀¹ x e⁻ˣ dx = [−x e⁻ˣ]₀¹ + ∫₀¹ e⁻ˣ dx = −e⁻¹ + [−e⁻ˣ]₀¹ = −e⁻¹ − e⁻¹ + 1.",
+       "Résultat : **1 − 2/e ≈ 0,264**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Intégrale de ln",
+      "q": "Calculer ∫₁ᵉ ln x dx.",
+      "s": [
+       "Posons v = ln x, v′ = 1/x ; u′ = 1, u = x.",
+       "∫₁ᵉ ln x dx = [x ln x]₁ᵉ − ∫₁ᵉ 1 dx = (e − 0) − (e − 1) = **1**."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "∫ₐᵇ f = F(b) − F(a) ; si f ≥ 0, c’est une aire.",
+       "Linéarité, Chasles, positivité, croissance.",
+       "Valeur moyenne : (1/(b − a))∫ₐᵇ f.",
+       "Intégration par parties : [uv] − ∫uv′."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Si f change de signe, ∫f n’est pas l’aire : les parties sous l’axe comptent négativement. Une aire est toujours positive."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "∫₀¹ 2x dx vaut…",
+      "o": [
+       "1",
+       "2",
+       "0",
+       "1/2"
+      ],
+      "a": 0,
+      "e": "[x²]₀¹ = 1."
+     },
+     {
+      "q": "La valeur moyenne de f(x) = 2x sur [0 ; 4] est…",
+      "o": [
+       "4",
+       "8",
+       "16",
+       "2"
+      ],
+      "a": 0,
+      "e": "∫₀⁴ 2x dx = 16 ; 16/4 = 4."
+     },
+     {
+      "q": "Si f ≥ 0 sur [a ; b], ∫ₐᵇ f représente…",
+      "o": [
+       "une aire",
+       "une pente",
+       "une dérivée",
+       "une longueur de courbe"
+      ],
+      "a": 0,
+      "e": "C’est l’aire sous la courbe, en unités d’aire."
+     },
+     {
+      "q": "∫₁ᵉ (1/x) dx vaut…",
+      "o": [
+       "1",
+       "e",
+       "0",
+       "e − 1"
+      ],
+      "a": 0,
+      "e": "[ln x]₁ᵉ = 1 − 0 = 1."
+     },
+     {
+      "q": "L’intégration par parties exprime ∫u′v comme…",
+      "o": [
+       "[uv] − ∫uv′",
+       "∫u′ × ∫v",
+       "uv + ∫uv′",
+       "[u′v′]"
+      ],
+      "a": 0,
+      "e": "C’est la formule issue de la dérivée d’un produit."
+     }
+    ],
+    "gloss": [
+     [
+      "Intégrale",
+      "Nombre F(b) − F(a) associé à f sur [a ; b]."
+     ],
+     [
+      "Unité d’aire",
+      "Aire du rectangle formé par les unités des axes."
+     ],
+     [
+      "Valeur moyenne",
+      "Moyenne continue de f sur un intervalle."
+     ],
+     [
+      "Intégration par parties",
+      "Technique de calcul issue de (uv)′ = u′v + uv′."
+     ]
+    ]
+   },
+   {
+    "id": "espace",
+    "title": "Géométrie dans l’espace",
+    "time": 18,
+    "sum": "Se repérer dans l’espace, utiliser vecteurs, droites et plans (représentations paramétriques, équations cartésiennes), le produit scalaire et l’orthogonalité.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Dans un repère orthonormé (O ; i, j, k) de l’espace, un point a trois coordonnées (x ; y ; z). Les formules du plan se prolongent avec une coordonnée de plus."
+     },
+     {
+      "t": "form",
+      "title": "Formules dans l’espace",
+      "x": [
+       "AB a pour coordonnées (x_B − x_A ; y_B − y_A ; z_B − z_A)",
+       "‖u‖ = √(x² + y² + z²) ;  AB = √((x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²)",
+       "Milieu de [AB] : ((x_A + x_B)/2 ; (y_A + y_B)/2 ; (z_A + z_B)/2)",
+       "u · v = xx′ + yy′ + zz′ = ‖u‖‖v‖cos θ"
+      ]
+     },
+     {
+      "t": "def",
+      "title": "Colinéarité et coplanarité",
+      "x": "Deux vecteurs sont **colinéaires** si l’un est multiple de l’autre. Trois vecteurs u, v, w (avec u et v non colinéaires) sont **coplanaires** s’il existe des réels α et β tels que w = αu + βv. Quatre points A, B, C, D sont coplanaires si les vecteurs AB, AC, AD sont coplanaires."
+     },
+     {
+      "t": "h",
+      "x": "Droites et plans"
+     },
+     {
+      "t": "def",
+      "title": "Représentation paramétrique d’une droite",
+      "x": "La droite passant par A(x_A ; y_A ; z_A) de **vecteur directeur** u(a ; b ; c) est l’ensemble des points M(x ; y ; z) tels que **x = x_A + ta, y = y_A + tb, z = z_A + tc** (t ∈ R)."
+     },
+     {
+      "t": "def",
+      "title": "Plan et vecteur normal",
+      "x": "Un **vecteur normal** à un plan P est un vecteur non nul orthogonal à tous les vecteurs de P. Si n(a ; b ; c) est normal à P, alors P a une **équation cartésienne ax + by + cz + d = 0**. Un plan est déterminé par un point et un vecteur normal."
+     },
+     {
+      "t": "ex",
+      "title": "Produit scalaire et angle",
+      "q": "A(1 ; 0 ; 2), B(3 ; 1 ; 0), C(0 ; 2 ; 1). Calculer AB · AC et l’angle BAC.",
+      "s": [
+       "AB = (2 ; 1 ; −2) et AC = (−1 ; 2 ; −1).",
+       "AB · AC = −2 + 2 + 2 = **2**. ‖AB‖ = √9 = 3 et ‖AC‖ = √6.",
+       "cos(BAC) = 2/(3√6) ≈ 0,272 donc **BAC ≈ 74,2°**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Équation du plan (ABC)",
+      "q": "Avec les mêmes points, trouver un vecteur normal puis l’équation de (ABC).",
+      "s": [
+       "On cherche n(a ; b ; c) orthogonal à AB et AC : 2a + b − 2c = 0 et −a + 2b − c = 0.",
+       "Le vecteur n(3 ; 4 ; 5) convient : 6 + 4 − 10 = 0 et −3 + 8 − 5 = 0.",
+       "Plan : 3x + 4y + 5z + d = 0 ; A ∈ plan : 3 + 10 + d = 0 donc d = −13. **(ABC) : 3x + 4y + 5z − 13 = 0**. Contrôle : B → 9 + 4 − 13 = 0 ✔ ; C → 8 + 5 − 13 = 0 ✔."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Intersection droite-plan",
+      "q": "Droite d : x = t, y = 1 + t, z = 2 − t. Où coupe-t-elle le plan 3x + 4y + 5z − 13 = 0 ?",
+      "s": [
+       "On remplace x, y, z dans l’équation du plan : 3t + 4(1 + t) + 5(2 − t) − 13 = 0.",
+       "On développe : 3t + 4 + 4t + 10 − 5t − 13 = 2t + 1 = 0 donc t = −1/2.",
+       "Point d’intersection : (−1/2 ; 1/2 ; 5/2). (Vérification : −1,5 + 2 + 12,5 − 13 = 0 ✔.)"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Orthogonalité"
+     },
+     {
+      "t": "fig",
+      "type": "diagram",
+      "w": 380,
+      "h": 300,
+      "shapes": [
+       {
+        "k": "line",
+        "x1": 60,
+        "y1": 250,
+        "x2": 220,
+        "y2": 250
+       },
+       {
+        "k": "line",
+        "x1": 220,
+        "y1": 250,
+        "x2": 290,
+        "y2": 200
+       },
+       {
+        "k": "line",
+        "x1": 60,
+        "y1": 90,
+        "x2": 220,
+        "y2": 90
+       },
+       {
+        "k": "line",
+        "x1": 220,
+        "y1": 90,
+        "x2": 290,
+        "y2": 40
+       },
+       {
+        "k": "line",
+        "x1": 290,
+        "y1": 40,
+        "x2": 130,
+        "y2": 40
+       },
+       {
+        "k": "line",
+        "x1": 130,
+        "y1": 40,
+        "x2": 60,
+        "y2": 90
+       },
+       {
+        "k": "line",
+        "x1": 60,
+        "y1": 250,
+        "x2": 60,
+        "y2": 90
+       },
+       {
+        "k": "line",
+        "x1": 220,
+        "y1": 250,
+        "x2": 220,
+        "y2": 90
+       },
+       {
+        "k": "line",
+        "x1": 290,
+        "y1": 200,
+        "x2": 290,
+        "y2": 40
+       },
+       {
+        "k": "line",
+        "x1": 290,
+        "y1": 200,
+        "x2": 130,
+        "y2": 200,
+        "c": "#9aa5b5"
+       },
+       {
+        "k": "line",
+        "x1": 130,
+        "y1": 200,
+        "x2": 60,
+        "y2": 250,
+        "c": "#9aa5b5"
+       },
+       {
+        "k": "line",
+        "x1": 130,
+        "y1": 200,
+        "x2": 130,
+        "y2": 40,
+        "c": "#9aa5b5"
+       },
+       {
+        "k": "arrow",
+        "x1": 60,
+        "y1": 250,
+        "x2": 290,
+        "y2": 40,
+        "c": "#d1242f",
+        "dash": true
+       },
+       {
+        "k": "path",
+        "d": "M220 250 L130 200 L60 90 Z",
+        "c": "#2563eb",
+        "fill": "rgba(37,99,235,0.15)"
+       },
+       {
+        "k": "text",
+        "x": 42,
+        "y": 268,
+        "t": "A",
+        "b": true
+       },
+       {
+        "k": "text",
+        "x": 228,
+        "y": 268,
+        "t": "B",
+        "b": true
+       },
+       {
+        "k": "text",
+        "x": 300,
+        "y": 208,
+        "t": "C",
+        "b": true
+       },
+       {
+        "k": "text",
+        "x": 112,
+        "y": 210,
+        "t": "D",
+        "b": true
+       },
+       {
+        "k": "text",
+        "x": 42,
+        "y": 88,
+        "t": "E",
+        "b": true
+       },
+       {
+        "k": "text",
+        "x": 236,
+        "y": 78,
+        "t": "F",
+        "b": true
+       },
+       {
+        "k": "text",
+        "x": 300,
+        "y": 38,
+        "t": "G",
+        "b": true
+       },
+       {
+        "k": "text",
+        "x": 112,
+        "y": 36,
+        "t": "H",
+        "b": true
+       }
+      ],
+      "cap": "Cube ABCDEFGH : la diagonale (AG) est orthogonale au plan (BDE)."
+     },
+     {
+      "t": "ex",
+      "title": "Orthogonalité dans un cube",
+      "q": "Dans le repère (A ; AB, AD, AE) du cube d’arête 1, montrer que (AG) ⊥ (BDE).",
+      "s": [
+       "A(0 ; 0 ; 0), B(1 ; 0 ; 0), D(0 ; 1 ; 0), E(0 ; 0 ; 1), G(1 ; 1 ; 1). AG = (1 ; 1 ; 1).",
+       "BD = (−1 ; 1 ; 0) et BE = (−1 ; 0 ; 1) : AG · BD = −1 + 1 = 0 ; AG · BE = −1 + 1 = 0.",
+       "AG est orthogonal à deux vecteurs non colinéaires du plan (BDE) : **(AG) ⊥ (BDE)**, et AG est un vecteur normal de (BDE) d’équation x + y + z − 1 = 0."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "Une droite est orthogonale à un plan si elle est orthogonale à **deux vecteurs non colinéaires** du plan.",
+       "Plan ax + by + cz + d = 0 : vecteur normal (a ; b ; c).",
+       "Droite : représentation paramétrique, point + vecteur directeur.",
+       "Intersection : substituer la représentation paramétrique dans l’équation du plan."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Deux droites de l’espace qui ne se coupent pas ne sont pas forcément parallèles : elles peuvent être **non coplanaires**."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La distance entre A(0 ; 0 ; 0) et B(1 ; 2 ; 2) est…",
+      "o": [
+       "3",
+       "5",
+       "√5",
+       "9"
+      ],
+      "a": 0,
+      "e": "√(1 + 4 + 4) = 3."
+     },
+     {
+      "q": "Un vecteur normal au plan 2x − y + 4z = 5 est…",
+      "o": [
+       "(2 ; −1 ; 4)",
+       "(2 ; 1 ; 4)",
+       "(5 ; 0 ; 0)",
+       "(4 ; −1 ; 2)"
+      ],
+      "a": 0,
+      "e": "Les coefficients de x, y, z donnent un vecteur normal."
+     },
+     {
+      "q": "u(1 ; 2 ; −1) et v(3 ; −1 ; 1) sont…",
+      "o": [
+       "orthogonaux",
+       "colinéaires",
+       "égaux",
+       "de même norme"
+      ],
+      "a": 0,
+      "e": "u · v = 3 − 2 − 1 = 0."
+     },
+     {
+      "q": "La droite de vecteur directeur (2 ; 0 ; 1) passant par (1 ; 1 ; 1) contient le point…",
+      "o": [
+       "(3 ; 1 ; 2)",
+       "(2 ; 1 ; 1)",
+       "(1 ; 3 ; 2)",
+       "(0 ; 0 ; 0)"
+      ],
+      "a": 0,
+      "e": "Pour t = 1 : (1 + 2 ; 1 ; 1 + 1)."
+     },
+     {
+      "q": "Pour prouver qu’une droite est orthogonale à un plan, il suffit qu’elle soit orthogonale à…",
+      "o": [
+       "deux vecteurs non colinéaires du plan",
+       "un seul vecteur du plan",
+       "l’axe des x",
+       "un point du plan"
+      ],
+      "a": 0,
+      "e": "Deux vecteurs non colinéaires engendrent le plan."
+     }
+    ],
+    "gloss": [
+     [
+      "Vecteur directeur",
+      "Vecteur qui donne la direction d’une droite."
+     ],
+     [
+      "Vecteur normal",
+      "Vecteur orthogonal à un plan."
+     ],
+     [
+      "Représentation paramétrique",
+      "Description d’une droite par x = …, y = …, z = … en fonction d’un paramètre t."
+     ],
+     [
+      "Équation cartésienne",
+      "Équation ax + by + cz + d = 0 d’un plan."
+     ],
+     [
+      "Coplanaires",
+      "Se trouvant dans un même plan."
+     ]
+    ]
+   },
+   {
+    "id": "denombrement-probas",
+    "title": "Dénombrement, loi binomiale et loi des grands nombres",
+    "time": 18,
+    "sum": "Dénombrer (listes, arrangements, combinaisons), appliquer la loi binomiale, utiliser les sommes de variables aléatoires et l’inégalité de concentration pour interpréter la loi des grands nombres.",
+    "blocks": [
+     {
+      "t": "h",
+      "x": "Dénombrement"
+     },
+     {
+      "t": "form",
+      "title": "Les quatre outils",
+      "x": [
+       "Liste (k-uplet) de k éléments parmi n, avec répétition : nᵏ",
+       "Permutations de n éléments : n! = n × (n − 1) × … × 1",
+       "Arrangements (k éléments ordonnés, sans répétition) : n!/(n − k)!",
+       "Combinaisons (k éléments, sans ordre) : C(n, k) = n!/(k!(n − k)!)"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Quel outil choisir ?",
+      "q": "(a) Codes de 4 chiffres. (b) Files d’attente de 5 personnes. (c) Mains de 5 cartes dans un jeu de 32. (d) Grilles de loto : 6 numéros parmi 49.",
+      "s": [
+       "(a) Répétitions possibles, ordre important : 10⁴ = **10 000**.",
+       "(b) Permutations de 5 : 5! = **120**.",
+       "(c) Ordre sans importance : C(32, 5) = **201 376**.",
+       "(d) C(49, 6) = **13 983 816**."
+      ]
+     },
+     {
+      "t": "form",
+      "title": "Propriétés des combinaisons",
+      "x": [
+       "C(n, 0) = C(n, n) = 1 ;  C(n, 1) = n",
+       "Symétrie : C(n, k) = C(n, n − k)",
+       "Pascal : C(n, k) + C(n, k + 1) = C(n + 1, k + 1)",
+       "Binôme : (a + b)ⁿ = Σ C(n, k) aᵏ bⁿ⁻ᵏ  et  Σ C(n, k) = 2ⁿ"
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "n \\ k",
+       "0",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "rows": [
+       [
+        "0",
+        "1",
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "1",
+        "1",
+        "1",
+        "",
+        "",
+        ""
+       ],
+       [
+        "2",
+        "1",
+        "2",
+        "1",
+        "",
+        ""
+       ],
+       [
+        "3",
+        "1",
+        "3",
+        "3",
+        "1",
+        ""
+       ],
+       [
+        "4",
+        "1",
+        "4",
+        "6",
+        "4",
+        "1"
+       ]
+      ],
+      "cap": "Triangle de Pascal : chaque terme est la somme des deux termes situés au-dessus."
+     },
+     {
+      "t": "h",
+      "x": "Loi binomiale, rappels et applications"
+     },
+     {
+      "t": "p",
+      "x": "Si X compte les succès dans n épreuves de Bernoulli indépendantes de probabilité de succès p, alors **P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ**, **E(X) = np** et **V(X) = np(1 − p)**. Le coefficient C(n, k) est le nombre de chemins de l’arbre à k succès."
+     },
+     {
+      "t": "ex",
+      "title": "Au moins un succès",
+      "q": "Quelle est la probabilité d’obtenir au moins un 6 en lançant 4 fois un dé ? Combien de lancers faut-il pour dépasser 99 % ?",
+      "s": [
+       "Soit X le nombre de 6 : X suit B(4 ; 1/6). P(X ≥ 1) = 1 − P(X = 0) = 1 − (5/6)⁴ ≈ **0,518**.",
+       "Pour n lancers : 1 − (5/6)ⁿ > 0,99 ⇔ (5/6)ⁿ < 0,01 ⇔ n > ln 0,01/ln(5/6) ≈ 25,3.",
+       "Il faut **26 lancers** au moins."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "chart",
+      "kind": "bars",
+      "labels": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10",
+       "11",
+       "12",
+       "13",
+       "14",
+       "15",
+       "16",
+       "17",
+       "18",
+       "19",
+       "20"
+      ],
+      "vals": [
+       0.0,
+       0.0,
+       0.0002,
+       0.0011,
+       0.0046,
+       0.0148,
+       0.037,
+       0.0739,
+       0.1201,
+       0.1602,
+       0.1762,
+       0.1602,
+       0.1201,
+       0.0739,
+       0.037,
+       0.0148,
+       0.0046,
+       0.0011,
+       0.0002,
+       0.0,
+       0.0
+      ],
+      "xl": "k",
+      "yl": "P(X = k)",
+      "cap": "Loi binomiale B(20 ; 0,5) : symétrique autour de l’espérance 10. P(X ≥ 15) ≈ 0,021."
+     },
+     {
+      "t": "h",
+      "x": "Sommes de variables aléatoires"
+     },
+     {
+      "t": "key",
+      "x": [
+       "**E(X + Y) = E(X) + E(Y)** et E(aX + b) = aE(X) + b, toujours.",
+       "Si X et Y sont **indépendantes** : V(X + Y) = V(X) + V(Y) ; et V(aX + b) = a²V(X).",
+       "Une loi binomiale B(n ; p) est la somme de n variables de Bernoulli indépendantes : E = np, V = np(1 − p)."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Somme de deux variables",
+      "q": "X et Y sont indépendantes, E(X) = 3, V(X) = 2, E(Y) = 5, V(Y) = 4. Calculer E(2X − Y) et V(X + Y).",
+      "s": [
+       "E(2X − Y) = 2E(X) − E(Y) = 6 − 5 = **1**.",
+       "V(X + Y) = V(X) + V(Y) = **6** (indépendance).",
+       "V(2X − Y) = 4V(X) + V(Y) = 12 (les variances s’additionnent même pour une différence)."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Concentration et loi des grands nombres"
+     },
+     {
+      "t": "def",
+      "title": "Inégalité de Bienaymé-Tchebychev",
+      "x": "Pour toute variable aléatoire X d’espérance μ et de variance V, et tout δ > 0 : **P(|X − μ| ≥ δ) ≤ V/δ²**. Cette inégalité majore la probabilité de s’écarter de l’espérance."
+     },
+     {
+      "t": "ex",
+      "title": "Application à une binomiale",
+      "q": "X suit B(100 ; 0,5). Majorer P(|X − 50| ≥ 10).",
+      "s": [
+       "E(X) = 50, V(X) = 100 × 0,5 × 0,5 = 25.",
+       "P(|X − 50| ≥ 10) ≤ 25/10² = **0,25**.",
+       "(La valeur exacte, environ 0,057, est plus petite : l’inégalité donne seulement une borne.)"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Loi des grands nombres",
+      "q": "Pour la moyenne Mₙ de n lancers d’une pièce équilibrée, majorer P(|Mₙ − 0,5| ≥ 0,05) avec n = 1000.",
+      "s": [
+       "E(Mₙ) = 0,5 et V(Mₙ) = p(1 − p)/n = 0,25/1000.",
+       "P(|Mₙ − 0,5| ≥ 0,05) ≤ 0,25/(1000 × 0,05²) = **0,1**.",
+       "Quand n augmente, cette borne tend vers 0 : la moyenne se concentre autour de l’espérance (**loi des grands nombres**)."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "chart",
+      "kind": "bars",
+      "labels": [
+       "0",
+       "",
+       "",
+       "",
+       "",
+       "5",
+       "",
+       "",
+       "",
+       "",
+       "10",
+       "",
+       "",
+       "",
+       "",
+       "15",
+       "",
+       "",
+       "",
+       "",
+       "20",
+       "",
+       "",
+       "",
+       "",
+       "25",
+       "",
+       "",
+       "",
+       "",
+       "30",
+       "",
+       "",
+       "",
+       "",
+       "35",
+       "",
+       "",
+       "",
+       "",
+       "40",
+       "",
+       "",
+       "",
+       "",
+       "45",
+       "",
+       "",
+       "",
+       "",
+       "50"
+      ],
+      "vals": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0001,
+       0.0003,
+       0.0008,
+       0.002,
+       0.0044,
+       0.0087,
+       0.016,
+       0.027,
+       0.0419,
+       0.0598,
+       0.0788,
+       0.096,
+       0.108,
+       0.1123,
+       0.108,
+       0.096,
+       0.0788,
+       0.0598,
+       0.0419,
+       0.027,
+       0.016,
+       0.0087,
+       0.0044,
+       0.002,
+       0.0008,
+       0.0003,
+       0.0001,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "xl": "k",
+      "yl": "P(X = k)",
+      "cap": "Loi binomiale B(50 ; 0,5) : plus n grandit, plus la loi se concentre autour de l’espérance 25 relativement à l’étendue 0–50."
+     },
+     {
+      "t": "warn",
+      "x": "L’inégalité de concentration est un majorant parfois très large. De même, la loi des grands nombres porte sur la **moyenne** : elle n’annonce pas qu’un écart de pile se « rattrapera »."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Le nombre de façons de choisir 3 élèves parmi 8 est…",
+      "o": [
+       "56",
+       "336",
+       "24",
+       "512"
+      ],
+      "a": 0,
+      "e": "C(8, 3) = 8·7·6/6 = 56."
+     },
+     {
+      "q": "Combien de mots de 3 lettres (répétitions autorisées) avec les 26 lettres ?",
+      "o": [
+       "26³",
+       "26 × 25 × 24",
+       "C(26, 3)",
+       "3²⁶"
+      ],
+      "a": 0,
+      "e": "Liste de 3 éléments avec répétition : 26³ = 17 576."
+     },
+     {
+      "q": "C(6, 2) est égal à…",
+      "o": [
+       "C(6, 4)",
+       "C(6, 3)",
+       "C(5, 2)",
+       "6 × 2"
+      ],
+      "a": 0,
+      "e": "Symétrie : C(n, k) = C(n, n − k)."
+     },
+     {
+      "q": "X suit B(40 ; 0,25). Sa variance est…",
+      "o": [
+       "7,5",
+       "10",
+       "30",
+       "0,25"
+      ],
+      "a": 0,
+      "e": "V = np(1 − p) = 40 × 0,25 × 0,75 = 7,5."
+     },
+     {
+      "q": "Si X et Y sont indépendantes, V(X + Y) =…",
+      "o": [
+       "V(X) + V(Y)",
+       "V(X) × V(Y)",
+       "E(X) + E(Y)",
+       "V(X) − V(Y)"
+      ],
+      "a": 0,
+      "e": "Les variances s’additionnent pour des variables indépendantes."
+     },
+     {
+      "q": "L’inégalité de Bienaymé-Tchebychev majore…",
+      "o": [
+       "P(|X − E(X)| ≥ δ)",
+       "E(X)",
+       "V(X)",
+       "P(X = 0)"
+      ],
+      "a": 0,
+      "e": "Elle borne la probabilité d’un écart d’au moins δ à l’espérance."
+     }
+    ],
+    "gloss": [
+     [
+      "Combinaison",
+      "Choix non ordonné de k éléments parmi n : C(n, k)."
+     ],
+     [
+      "Factorielle",
+      "n! = n × (n − 1) × … × 1."
+     ],
+     [
+      "Variables indépendantes",
+      "Variables dont les valeurs n’influent pas l’une sur l’autre."
+     ],
+     [
+      "Loi des grands nombres",
+      "La moyenne de n répétitions se rapproche de l’espérance quand n augmente."
+     ],
+     [
+      "Concentration",
+      "Majoration de la probabilité de s’écarter de l’espérance."
+     ]
+    ]
+   }
+  ]
+ }
+}

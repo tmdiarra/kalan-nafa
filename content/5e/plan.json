@@ -1,0 +1,835 @@
+{
+ "id": "5e.t1",
+ "level": "5e",
+ "title": "Trimestre 1 : plan de 14 jours",
+ "days": [
+  {
+   "day": 1,
+   "code": "DIAG",
+   "kind": "diagnostic",
+   "theme": "Cap sur le Gauteng : Évaluation Diagnostique des 4 matières",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "fr",
+     "skill": "5e.fr.classes-grammaticales",
+     "topic": "Diagnostic : Récit de voyage, classes de mots et temps du récit",
+     "lesson": "5e.d01-fr",
+     "activities": [
+      "5e.fr-01",
+      "5e.fr-02",
+      "5e.fr-03",
+      "5e.fr-04"
+     ],
+     "dictation": "5e.dict-d01"
+    },
+    {
+     "subject": "ma",
+     "skill": "5e.ma.priorites-operatoires",
+     "topic": "Diagnostic : Priorités opératoires, relatifs, fractions et géométrie",
+     "lesson": "5e.d01-ma",
+     "activities": [
+      "5e.ma-01",
+      "5e.ma-02",
+      "5e.ma-03",
+      "5e.ma-04"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.etats-de-la-matiere",
+     "topic": "Diagnostic : États de la matière, mélanges et sécurité",
+     "lesson": "5e.d01-ch",
+     "activities": [
+      "5e.ch-01",
+      "5e.ch-02",
+      "5e.ch-03",
+      "5e.ch-04"
+     ]
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.securite-laboratoire",
+     "topic": "Diagnostic : Sécurité au laboratoire, verrerie et unités (masse/volume)",
+     "lesson": "5e.d01-ph",
+     "activities": [
+      "5e.ph-01",
+      "5e.ph-02",
+      "5e.ph-03",
+      "5e.ph-04"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "code": "REV",
+   "kind": "revision",
+   "theme": "Fil conducteur : L’Eau, les Fleuves et les Mesures de Volume",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "5e.ma.priorites-operatoires",
+     "topic": "Priorités opératoires : calculs avec et sans parenthèses",
+     "lesson": "5e.d02-ma",
+     "activities": [
+      "5e.ma-05",
+      "5e.ma-06",
+      "5e.ma-07",
+      "5e.ma-08"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "5e.fr.classes-grammaticales",
+     "topic": "Classes grammaticales (natures) et écriture descriptive d’un paysage aquatique",
+     "lesson": "5e.d02-fr",
+     "activities": [
+      "5e.fr-05",
+      "5e.fr-06",
+      "5e.fr-07",
+      "5e.fr-08"
+     ],
+     "dictation": "5e.dict-d02"
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.mesure-des-volumes",
+     "topic": "Mesurer le volume d’un liquide : éprouvette graduée et ménisque",
+     "lesson": "5e.d02-ph",
+     "activities": [
+      "5e.ph-05",
+      "5e.ph-06",
+      "5e.ph-07",
+      "5e.ph-08"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.etats-de-la-matiere",
+     "topic": "Les 3 états physiques de l’eau et leurs propriétés macroscopiques",
+     "lesson": "5e.d02-ch",
+     "activities": [
+      "5e.ch-05",
+      "5e.ch-06",
+      "5e.ch-07",
+      "5e.ch-08"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "code": "REV",
+   "kind": "revision",
+   "theme": "Fil conducteur : Sommets du Drakensberg, Températures et Nombres Relatifs",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "fr",
+     "skill": "5e.fr.temps-du-recit",
+     "topic": "Le système des temps du récit : Imparfait et Passé simple",
+     "lesson": "5e.d03-fr",
+     "activities": [
+      "5e.fr-09",
+      "5e.fr-10",
+      "5e.fr-11",
+      "5e.fr-12"
+     ],
+     "dictation": "5e.dict-d03"
+    },
+    {
+     "subject": "ma",
+     "skill": "5e.ma.nombres-relatifs",
+     "topic": "Nombres relatifs (1) : repérage sur une droite graduée et comparaison",
+     "lesson": "5e.d03-ma",
+     "activities": [
+      "5e.ma-09",
+      "5e.ma-10",
+      "5e.ma-11",
+      "5e.ma-12"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.etats-de-la-matiere",
+     "topic": "Les changements d’état de la matière et leur vocabulaire précis",
+     "lesson": "5e.d03-ch",
+     "activities": [
+      "5e.ch-09",
+      "5e.ch-10",
+      "5e.ch-11",
+      "5e.ch-12"
+     ]
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.demarche-scientifique",
+     "topic": "Mesure de température, lecture d’échelles et démarche scientifique",
+     "lesson": "5e.d03-ph",
+     "activities": [
+      "5e.ph-09",
+      "5e.ph-10",
+      "5e.ph-11",
+      "5e.ph-12"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "code": "REV",
+   "kind": "revision",
+   "theme": "Fil conducteur : Architecture, Symétrie Centrale et Modèle Particulaire",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "5e.ma.symetrie-centrale",
+     "topic": "Symétrie centrale : symétrique d’un point, d’un segment, d’une figure",
+     "lesson": "5e.d04-ma",
+     "activities": [
+      "5e.ma-13",
+      "5e.ma-14",
+      "5e.ma-15",
+      "5e.ma-16"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "5e.fr.fonctions-grammaticales",
+     "topic": "Les fonctions essentielles dans la phrase : Sujet, COD, COI, Attribut du sujet",
+     "lesson": "5e.d04-fr",
+     "activities": [
+      "5e.fr-13",
+      "5e.fr-14",
+      "5e.fr-15",
+      "5e.fr-16"
+     ],
+     "dictation": "5e.dict-d04"
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.mesure-des-masses",
+     "topic": "Mesurer la masse : balance électronique, fonction Tare et conversions",
+     "lesson": "5e.d04-ph",
+     "activities": [
+      "5e.ph-13",
+      "5e.ph-14",
+      "5e.ph-15",
+      "5e.ph-16"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.modele-particulaire",
+     "topic": "Le modèle particulaire de la matière (solide, liquide, gaz)",
+     "lesson": "5e.d04-ch",
+     "activities": [
+      "5e.ch-13",
+      "5e.ch-14",
+      "5e.ch-15",
+      "5e.ch-16"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "code": "REV",
+   "kind": "revision",
+   "theme": "Fil conducteur : Recettes, Dosages, Fractions et Mélanges",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "fr",
+     "skill": "5e.fr.temps-du-recit",
+     "topic": "Accords complexes dans le groupe nominal et accords sujet-verbe",
+     "lesson": "5e.d05-fr",
+     "activities": [
+      "5e.fr-17",
+      "5e.fr-18",
+      "5e.fr-19",
+      "5e.fr-20"
+     ],
+     "dictation": "5e.dict-d05"
+    },
+    {
+     "subject": "ma",
+     "skill": "5e.ma.fractions",
+     "topic": "Fractions (1) : égalité de fractions, simplification et comparaison",
+     "lesson": "5e.d05-ma",
+     "activities": [
+      "5e.ma-17",
+      "5e.ma-18",
+      "5e.ma-19",
+      "5e.ma-20"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.melanges-et-separation",
+     "topic": "Mélanges homogènes et hétérogènes : décantation et filtration",
+     "lesson": "5e.d05-ch",
+     "activities": [
+      "5e.ch-17",
+      "5e.ch-18",
+      "5e.ch-19",
+      "5e.ch-20"
+     ]
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.mesure-des-volumes",
+     "topic": "Mesurer le volume d’un solide par déplacement d’eau",
+     "lesson": "5e.d05-ph",
+     "activities": [
+      "5e.ph-17",
+      "5e.ph-18",
+      "5e.ph-19",
+      "5e.ph-20"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "code": "WE",
+   "kind": "weekend",
+   "theme": "Samedi Ludique (2h30) : Sciences et Lettres au Jardin",
+   "weekend": true,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "5e.ma.symetrie-centrale",
+     "topic": "Défi Calcul Mental Chronométré & Pavages Symétriques sur Canevas",
+     "lesson": "5e.d06-ma",
+     "activities": [
+      "5e.ma-21",
+      "5e.ma-22",
+      "5e.ma-23",
+      "5e.ma-24"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "5e.fr.ecriture-et-oral",
+     "topic": "Atelier d’écriture créative et d’oral : Seul face à la nature sauvage",
+     "lesson": "5e.d06-fr",
+     "activities": [
+      "5e.fr-21",
+      "5e.fr-22",
+      "5e.fr-23",
+      "5e.fr-24"
+     ],
+     "dictation": "5e.dict-d06"
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.melanges-et-separation",
+     "topic": "Expérience ludique : La chromatographie des feutres à l’eau",
+     "lesson": "5e.d06-ch",
+     "activities": [
+      "5e.ch-21",
+      "5e.ch-22",
+      "5e.ch-23",
+      "5e.ch-24"
+     ]
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.conversions-unites",
+     "topic": "Défi Métrologie en Cuisine : Verres doseurs et conversions rapides",
+     "lesson": "5e.d06-ph",
+     "activities": [
+      "5e.ph-21",
+      "5e.ph-22",
+      "5e.ph-23",
+      "5e.ph-24"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "code": "EVAL1",
+   "kind": "evaluation",
+   "theme": "Jour 7 : Évaluation Intermédiaire de Mi-Parcours (Notée sur 20)",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "fr",
+     "skill": "5e.fr.temps-du-recit",
+     "topic": "Évaluation Intermédiaire Français (Notée sur 20)",
+     "lesson": "5e.d07-fr",
+     "activities": [
+      "5e.fr-25",
+      "5e.fr-26",
+      "5e.fr-27",
+      "5e.fr-28",
+      "5e.fr-29"
+     ],
+     "dictation": "5e.dict-d07"
+    },
+    {
+     "subject": "ma",
+     "skill": "5e.ma.nombres-relatifs",
+     "topic": "Évaluation Intermédiaire Mathématiques (Notée sur 20)",
+     "lesson": "5e.d07-ma",
+     "activities": [
+      "5e.ma-25",
+      "5e.ma-26",
+      "5e.ma-27",
+      "5e.ma-28",
+      "5e.ma-29"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.modele-particulaire",
+     "topic": "Évaluation Intermédiaire Chimie (Notée sur 20)",
+     "lesson": "5e.d07-ch",
+     "activities": [
+      "5e.ch-25",
+      "5e.ch-26",
+      "5e.ch-27",
+      "5e.ch-28",
+      "5e.ch-29"
+     ]
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.mesure-des-volumes",
+     "topic": "Évaluation Intermédiaire Physique (Notée sur 20)",
+     "lesson": "5e.d07-ph",
+     "activities": [
+      "5e.ph-25",
+      "5e.ph-26",
+      "5e.ph-27",
+      "5e.ph-28",
+      "5e.ph-29"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "code": "REV",
+   "kind": "revision",
+   "theme": "Fil conducteur : Océans, Profondeurs, Addition de Relatifs et Solutions",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "5e.ma.nombres-relatifs",
+     "topic": "Nombres relatifs (2) : Additionner deux nombres relatifs",
+     "lesson": "5e.d08-ma",
+     "activities": [
+      "5e.ma-30",
+      "5e.ma-31",
+      "5e.ma-32",
+      "5e.ma-33"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "5e.fr.fonctions-grammaticales",
+     "topic": "Les compléments circonstanciels (Temps, Lieu, Manière, Cause, Moyen)",
+     "lesson": "5e.d08-fr",
+     "activities": [
+      "5e.fr-30",
+      "5e.fr-31",
+      "5e.fr-32",
+      "5e.fr-33"
+     ],
+     "dictation": "5e.dict-d08"
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.mesure-des-masses",
+     "topic": "Conservation de la masse lors d’une dissolution et d’un changement d’état",
+     "lesson": "5e.d08-ph",
+     "activities": [
+      "5e.ph-30",
+      "5e.ph-31",
+      "5e.ph-32",
+      "5e.ph-33"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.dissolution",
+     "topic": "Dissolution, solutions aqueuses, soluté, solvant et saturation",
+     "lesson": "5e.d08-ch",
+     "activities": [
+      "5e.ch-30",
+      "5e.ch-31",
+      "5e.ch-32",
+      "5e.ch-33"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "code": "REV",
+   "kind": "revision",
+   "theme": "Fil conducteur : Cartographie, Angles des Triangles et Distillation",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "fr",
+     "skill": "5e.fr.fonctions-grammaticales",
+     "topic": "Phrase simple et phrase complexe (juxtaposition, coordination, subordination)",
+     "lesson": "5e.d09-fr",
+     "activities": [
+      "5e.fr-34",
+      "5e.fr-35",
+      "5e.fr-36",
+      "5e.fr-37"
+     ],
+     "dictation": "5e.dict-d09"
+    },
+    {
+     "subject": "ma",
+     "skill": "5e.ma.triangles",
+     "topic": "Triangles (1) : Somme des angles d’un triangle et triangles particuliers",
+     "lesson": "5e.d09-ma",
+     "activities": [
+      "5e.ma-34",
+      "5e.ma-35",
+      "5e.ma-36",
+      "5e.ma-37"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.melanges-et-separation",
+     "topic": "Séparer les constituants d’un mélange homogène : évaporation et distillation",
+     "lesson": "5e.d09-ch",
+     "activities": [
+      "5e.ch-34",
+      "5e.ch-35",
+      "5e.ch-36",
+      "5e.ch-37"
+     ]
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.conversions-unites",
+     "topic": "Masse et volume de l’eau : relation physique et proportionnalité",
+     "lesson": "5e.d09-ph",
+     "activities": [
+      "5e.ph-34",
+      "5e.ph-35",
+      "5e.ph-36",
+      "5e.ph-37"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "code": "REV",
+   "kind": "revision",
+   "theme": "Fil conducteur : Expéditions dans le Karoo, Soustraction de Relatifs et Gaz",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "5e.ma.nombres-relatifs",
+     "topic": "Nombres relatifs (3) : Soustraction de relatifs et introduction à la multiplication",
+     "lesson": "5e.d10-ma",
+     "activities": [
+      "5e.ma-38",
+      "5e.ma-39",
+      "5e.ma-40",
+      "5e.ma-41"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "5e.fr.lecture-litteraire",
+     "topic": "Lexique, champ lexical de la nature et figures de style (comparaison, métaphore)",
+     "lesson": "5e.d10-fr",
+     "activities": [
+      "5e.fr-38",
+      "5e.fr-39",
+      "5e.fr-40",
+      "5e.fr-41"
+     ],
+     "dictation": "5e.dict-d10"
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.demarche-scientifique",
+     "topic": "Volume et compression d’un gaz dans une seringue : protocole et mesures",
+     "lesson": "5e.d10-ph",
+     "activities": [
+      "5e.ph-38",
+      "5e.ph-39",
+      "5e.ph-40",
+      "5e.ph-41"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.air-et-gaz",
+     "topic": "L’air et les propriétés physiques des gaz",
+     "lesson": "5e.d10-ch",
+     "activities": [
+      "5e.ch-38",
+      "5e.ch-39",
+      "5e.ch-40",
+      "5e.ch-41"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "code": "REV",
+   "kind": "revision",
+   "theme": "Fil conducteur : Ponts, Inégalité Triangulaire et Variations de Volume",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "fr",
+     "skill": "5e.fr.ecriture-et-oral",
+     "topic": "Rédaction narrative complète : schéma narratif et cohérence du texte",
+     "lesson": "5e.d11-fr",
+     "activities": [
+      "5e.fr-42",
+      "5e.fr-43",
+      "5e.fr-44",
+      "5e.fr-45"
+     ],
+     "dictation": "5e.dict-d11"
+    },
+    {
+     "subject": "ma",
+     "skill": "5e.ma.triangles",
+     "topic": "Triangles (2) : Inégalité triangulaire et constructibilité d’un triangle",
+     "lesson": "5e.d11-ma",
+     "activities": [
+      "5e.ma-42",
+      "5e.ma-43",
+      "5e.ma-44",
+      "5e.ma-45"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.dissolution",
+     "topic": "Conservation de la masse et variation du volume lors de la solidification",
+     "lesson": "5e.d11-ch",
+     "activities": [
+      "5e.ch-42",
+      "5e.ch-43",
+      "5e.ch-44",
+      "5e.ch-45"
+     ]
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.mesure-des-masses",
+     "topic": "Comparer des matériaux : masse à volume égal et flottabilité",
+     "lesson": "5e.d11-ph",
+     "activities": [
+      "5e.ph-42",
+      "5e.ph-43",
+      "5e.ph-44",
+      "5e.ph-45"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "code": "WE",
+   "kind": "weekend",
+   "theme": "Samedi Rallye des Explorateurs (2h30) : Opérations sur les Fractions & Enquêtes",
+   "weekend": true,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "5e.ma.fractions",
+     "topic": "Fractions (2) : Additionner, soustraire et multiplier des fractions",
+     "lesson": "5e.d12-ma",
+     "activities": [
+      "5e.ma-46",
+      "5e.ma-47",
+      "5e.ma-48",
+      "5e.ma-49"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "5e.fr.temps-du-recit",
+     "topic": "Chasse aux fautes et maîtrise de la lecture expressive",
+     "lesson": "5e.d12-fr",
+     "activities": [
+      "5e.fr-46",
+      "5e.fr-47",
+      "5e.fr-48",
+      "5e.fr-49"
+     ],
+     "dictation": "5e.dict-d12"
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.melanges-et-separation",
+     "topic": "Enquête au Laboratoire : Identifier des substances et schématiser un protocole",
+     "lesson": "5e.d12-ch",
+     "activities": [
+      "5e.ch-46",
+      "5e.ch-47",
+      "5e.ch-48",
+      "5e.ch-49"
+     ]
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.conversions-unites",
+     "topic": "Chasse aux erreurs de comptes rendus et conversions $m^3 / dm^3 / cm^3$",
+     "lesson": "5e.d12-ph",
+     "activities": [
+      "5e.ph-46",
+      "5e.ph-47",
+      "5e.ph-48",
+      "5e.ph-49"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "code": "REV",
+   "kind": "revision",
+   "theme": "Jour 13 : Grande Révision Générale T1 & Pièges Classiques à Éviter",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "fr",
+     "skill": "5e.fr.fonctions-grammaticales",
+     "topic": "Synthèse Générale Français T1 : Grammaire, Conjugaison, Lecture et Rédaction",
+     "lesson": "5e.d13-fr",
+     "activities": [
+      "5e.fr-50",
+      "5e.fr-51",
+      "5e.fr-52",
+      "5e.fr-53",
+      "5e.fr-54"
+     ],
+     "dictation": "5e.dict-d13"
+    },
+    {
+     "subject": "ma",
+     "skill": "5e.ma.priorites-operatoires",
+     "topic": "Synthèse Générale Mathématiques T1 : Priorités, Relatifs, Fractions, Symétrie, Triangles",
+     "lesson": "5e.d13-ma",
+     "activities": [
+      "5e.ma-50",
+      "5e.ma-51",
+      "5e.ma-52",
+      "5e.ma-53",
+      "5e.ma-54"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.etats-de-la-matiere",
+     "topic": "Synthèse Générale Chimie T1 : Matière, Modèle Particulaire et Mélanges",
+     "lesson": "5e.d13-ch",
+     "activities": [
+      "5e.ch-50",
+      "5e.ch-51",
+      "5e.ch-52",
+      "5e.ch-53",
+      "5e.ch-54"
+     ]
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.conversions-unites",
+     "topic": "Synthèse Générale Physique T1 : Sécurité, Verrerie, Masse, Volume et Conversions",
+     "lesson": "5e.d13-ph",
+     "activities": [
+      "5e.ph-50",
+      "5e.ph-51",
+      "5e.ph-52",
+      "5e.ph-53",
+      "5e.ph-54"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "code": "EVAL2",
+   "kind": "evaluation",
+   "theme": "Jour 14 : Contrôle Bilan Final de Fin de Trimestre 1 (Noté sur 20 par matière)",
+   "weekend": false,
+   "tasks": [
+    {
+     "subject": "ma",
+     "skill": "5e.ma.fractions",
+     "topic": "Contrôle Final de Fin de Trimestre 1 – Mathématiques (Noté sur 20)",
+     "lesson": "5e.d14-ma",
+     "activities": [
+      "5e.ma-55",
+      "5e.ma-56",
+      "5e.ma-57",
+      "5e.ma-58",
+      "5e.ma-59",
+      "5e.ma-60"
+     ]
+    },
+    {
+     "subject": "fr",
+     "skill": "5e.fr.lecture-litteraire",
+     "topic": "Contrôle Final de Fin de Trimestre 1 – Français (Noté sur 20)",
+     "lesson": "5e.d14-fr",
+     "activities": [
+      "5e.fr-55",
+      "5e.fr-56",
+      "5e.fr-57",
+      "5e.fr-58",
+      "5e.fr-59",
+      "5e.fr-60"
+     ],
+     "dictation": "5e.dict-d14"
+    },
+    {
+     "subject": "ph",
+     "skill": "5e.ph.demarche-scientifique",
+     "topic": "Contrôle Final de Fin de Trimestre 1 – Physique (Noté sur 20)",
+     "lesson": "5e.d14-ph",
+     "activities": [
+      "5e.ph-55",
+      "5e.ph-56",
+      "5e.ph-57",
+      "5e.ph-58",
+      "5e.ph-59",
+      "5e.ph-60"
+     ]
+    },
+    {
+     "subject": "ch",
+     "skill": "5e.ch.dissolution",
+     "topic": "Contrôle Final de Fin de Trimestre 1 – Chimie (Noté sur 20)",
+     "lesson": "5e.d14-ch",
+     "activities": [
+      "5e.ch-55",
+      "5e.ch-56",
+      "5e.ch-57",
+      "5e.ch-58",
+      "5e.ch-59",
+      "5e.ch-60"
+     ]
+    }
+   ]
+  }
+ ]
+}

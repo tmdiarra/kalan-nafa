@@ -1,0 +1,73 @@
+/* DRAFT skill map for CM1 (cycle 3), proposed from the programme structure. Teacher review needed before publication. */
+const S = (id, subject, title, prereq) => ({ id, subject, title, prereq });
+module.exports = {
+  level: { label: 'CM1', cycle: 3, ages: '9–10 ans', theme: 'junior', scale: 'stars' },
+  subjects: [{ id: 'fr', name: 'Français', color: '#D6336C' }, { id: 'ma', name: 'Mathématiques', color: '#2C6BD8' },
+    { id: 'hg', name: 'Histoire et géographie', color: '#B8860B' }, { id: 'st', name: 'Sciences et technologie', color: '#2E9E5B' },
+    { id: 'an', name: 'Anglais', color: '#7B3FC4' }],
+  skills: [
+    S('lecture-comprehension', 'fr', 'Lire et comprendre des textes variés : récit, documentaire, poème'),
+    S('classes-mots', 'fr', 'Les classes de mots : nom, déterminant, adjectif, pronom, adverbe'),
+    S('sujet-cod', 'fr', 'Sujet et complément d’objet direct', ['classes-mots']),
+    S('attribut-complements', 'fr', 'Attribut du sujet et compléments circonstanciels', ['sujet-cod']),
+    S('phrase-simple-complexe', 'fr', 'Phrase simple, phrase complexe, propositions', ['sujet-cod']),
+    S('temps-simples', 'fr', 'Présent, imparfait, passé simple et futur', ['sujet-cod']),
+    S('passe-compose-pqp', 'fr', 'Passé composé et plus-que-parfait', ['temps-simples']),
+    S('accord-participe', 'fr', 'Accord du participe passé avec être et avoir (cas simples)', ['passe-compose-pqp']),
+    S('homophones', 'fr', 'Homophones grammaticaux et lexicaux', ['classes-mots']),
+    S('vocabulaire', 'fr', 'Vocabulaire : familles de mots, synonymes, sens figuré, dictionnaire'),
+    S('ecrire-recit', 'fr', 'Écrire un récit, une description, un texte explicatif'),
+    S('dictee', 'fr', 'Dictées et relecture orthographique', ['homophones']),
+    S('nombres-million', 'ma', 'Nombres entiers jusqu’au million : lire, écrire, comparer'),
+    S('addition-soustraction', 'ma', 'Additionner et soustraire des entiers', ['nombres-million']),
+    S('multiplication', 'ma', 'Multiplication posée : un ou deux chiffres au multiplicateur', ['nombres-million']),
+    S('division-euclidienne', 'ma', 'Division euclidienne : quotient et reste', ['multiplication']),
+    S('fractions', 'ma', 'Fractions : lire, écrire, placer sur une droite, comparer', ['division-euclidienne']),
+    S('decimaux', 'ma', 'Nombres décimaux : dixièmes, centièmes, comparer et ranger', ['fractions']),
+    S('operations-decimaux', 'ma', 'Additionner et soustraire des décimaux', ['decimaux', 'addition-soustraction']),
+    S('proportionnalite', 'ma', 'Proportionnalité : tableaux et situations simples', ['multiplication']),
+    S('problemes', 'ma', 'Résoudre des problèmes à plusieurs étapes', ['addition-soustraction', 'multiplication']),
+    S('longueurs-masses', 'ma', 'Longueurs, masses, contenances et conversions', ['decimaux']),
+    S('durees', 'ma', 'Durées et calculs avec le temps'),
+    S('perimetre-aire', 'ma', 'Périmètre et aire du rectangle, du carré et du triangle rectangle', ['multiplication']),
+    S('angles', 'ma', 'Angles : reconnaître, comparer, tracer avec le gabarit et le rapporteur'),
+    S('droites-figures', 'ma', 'Droites parallèles et perpendiculaires ; rectangle, carré, losange', ['angles']),
+    S('symetrie', 'ma', 'Symétrie axiale', ['droites-figures']),
+    S('solides', 'ma', 'Solides : cube, pavé droit, patrons'),
+    S('donnees', 'ma', 'Lire et construire tableaux et graphiques'),
+    S('hist-gaulois-romains', 'hg', 'Histoire : et avant la France ? Gaulois, Gallo-Romains, premiers chrétiens'),
+    S('hist-charlemagne', 'hg', 'Histoire : le temps des rois, Charlemagne et Clovis'),
+    S('hist-moyen-age', 'hg', 'Histoire : le Moyen Âge, la société féodale', ['hist-charlemagne']),
+    S('hist-temps-des-rois', 'hg', 'Histoire : le temps des rois, jusqu’à Louis XIV', ['hist-moyen-age']),
+    S('geo-habiter', 'hg', 'Géographie : découvrir les lieux où j’habite'),
+    S('geo-se-loger', 'hg', 'Géographie : se loger, travailler, se déplacer en France'),
+    S('geo-consommer', 'hg', 'Géographie : consommer en France et dans le monde'),
+    S('st-matiere', 'st', 'Matière : états, mélanges, eau et air'),
+    S('st-vivant', 'st', 'Le vivant : classification, développement, alimentation'),
+    S('st-energie', 'st', 'Énergie : sources, conversions et circuits simples'),
+    S('st-objets-techniques', 'st', 'Objets techniques : besoin, fonction, matériaux'),
+    S('st-terre', 'st', 'La planète Terre : saisons, jour et nuit, Soleil'),
+    S('an-comprendre', 'an', 'Comprendre un message oral et écrit simple'),
+    S('an-parler-ecrire', 'an', 'Se présenter, décrire, poser des questions', ['an-comprendre']),
+    S('an-grammaire', 'an', 'Present simple, to be, to have, there is/are', ['an-comprendre'])
+  ],
+  lessons: [
+    { skill: 'decimaux', title: 'Les nombres décimaux', minutes: 10, summary: 'Un nombre décimal a une partie entière et une partie décimale.',
+      blocks: [{ kind: 'text', text: 'Dans 3,25 : 3 est la partie entière, 25 la partie décimale. Le premier chiffre après la virgule compte les dixièmes, le deuxième les centièmes.' },
+        { kind: 'example', title: 'Exemple', text: '3,25 = 3 unités + 2 dixièmes + 5 centièmes. On a aussi 1/4 = 0,25.' }] },
+    { skill: 'division-euclidienne', title: 'Division euclidienne', minutes: 8, summary: 'dividende = diviseur × quotient + reste, avec reste < diviseur.',
+      blocks: [{ kind: 'text', text: 'Diviser 47 par 5 : 47 = 5 × 9 + 2. Le quotient est 9 et le reste est 2. Le reste est toujours plus petit que le diviseur.' }] }
+  ],
+  activities: [
+    { skill: 'operations-decimaux', type: 'typed', kind: 'number', difficulty: 1, prompt: 'Calcule 3,5 + 2,25.', answer: '5.75', solution: 'On aligne les virgules : 3,50 + 2,25 = 5,75.' },
+    { skill: 'decimaux', type: 'typed', kind: 'number', difficulty: 1, prompt: 'Écris 1/4 sous forme décimale.', answer: '0.25', solution: '1 ÷ 4 = 0,25.' },
+    { skill: 'division-euclidienne', type: 'typed', kind: 'number', difficulty: 1, prompt: 'Quel est le reste de la division euclidienne de 47 par 5 ?', answer: '2', solution: '47 = 5 × 9 + 2. Le reste est 2.' },
+    { skill: 'division-euclidienne', type: 'typed', kind: 'number', difficulty: 1, prompt: 'Quel est le quotient de la division euclidienne de 47 par 5 ?', answer: '9', solution: '47 = 5 × 9 + 2. Le quotient est 9.' },
+    { skill: 'perimetre-aire', type: 'typed', kind: 'number', difficulty: 1, prompt: 'Quelle est l’aire, en cm², d’un rectangle de 9 cm sur 4 cm ?', answer: '36', solution: 'A = 9 × 4 = 36 cm².' },
+    { skill: 'sujet-cod', type: 'choice', difficulty: 1, prompt: 'Dans « Les enfants jouent dans la cour », quel est le sujet du verbe ?', options: ['Les enfants', 'jouent', 'dans la cour', 'la cour'], answer: 0, solution: 'On demande « Qui est-ce qui joue ? » : les enfants.' },
+    { skill: 'hist-charlemagne', type: 'choice', difficulty: 1, prompt: 'Qui est couronné empereur à Rome à Noël 800 ?', options: ['Charlemagne', 'Clovis', 'Louis XIV', 'Napoléon'], answer: 0, solution: 'Charlemagne est couronné empereur par le pape Léon III.' },
+    { skill: 'st-matiere', type: 'choice', difficulty: 1, prompt: 'À l’état gazeux, l’eau s’appelle…', options: ['la vapeur d’eau', 'la glace', 'la rosée', 'la neige'], answer: 0, solution: 'L’eau gazeuse est de la vapeur d’eau, invisible.' }
+  ]
+};
+
+require('../../../tools/genlib.js').merge(module.exports, require('./maths.js'));

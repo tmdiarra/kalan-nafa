@@ -1,0 +1,106 @@
+/* ===== COURS : français ===== diapo = [illustration, texte lu à voix haute, [mots à toucher], gros affichage] */
+const COURSES_FR=[
+{id:'c-fr-01',node:'FR-PHO-01',t:'Découper les mots en syllabes',ic:'👏',s:[
+ ['👏','Un mot se découpe en petits morceaux. On les appelle des syllabes.'],
+ ['🍌','Ba, na, ne. Banane a trois syllabes. Je tape dans mes mains : une, deux, trois.',['ba','na','ne']],
+ ['🐱','Chat n’a qu’une syllabe. Je tape une seule fois.',['chat']],
+ ['🦁','Lion se dit li, on. Il a deux syllabes. Je tape deux fois.',['li','on']],
+ ['🐘','Élé, phant. Éléphant a trois syllabes : é, lé, phant.',['é','lé','phant']],
+ ['🎯','À toi maintenant ! Écoute bien chaque mot, puis tape ses syllabes.']]},
+{id:'c-fr-02',node:'FR-COD-01',t:'Les voyelles a, i, o',ic:'🅰️',s:[
+ ['🔤','Les voyelles sont des lettres qui chantent. Aujourd’hui, on découvre a, i et o.',['a','i','o']],
+ ['✈️','Le a, comme dans avion. On ouvre grand la bouche : a.',['a','avion','arbre'],'a'],
+ ['🏝️','Le i, comme dans île. On sourit bien large : i.',['i','île','ici'],'i'],
+ ['🍊','Le o, comme dans orange. On arrondit la bouche : o.',['o','orange','olive'],'o'],
+ ['🎶','Écoute chaque son. Retrouve la bonne lettre.']]},
+{id:'c-fr-03',node:'FR-COD-02',t:'Les voyelles u, é, e',ic:'🔠',s:[
+ ['🔤','Voici trois nouvelles voyelles : u, é et e.',['u','é','e']],
+ ['🌙','Le u, comme dans lune. On avance les lèvres comme pour un bisou : u.',['u','lune','mur'],'u'],
+ ['🐴','Le é, comme dans été. Il porte un accent qui monte : é.',['é','été','bébé'],'é'],
+ ['🍇','Le e, comme dans le et petit. On le dit tout doux : eu.',['le','petit','demain'],'e'],
+ ['🎧','Écoute bien la différence entre u, é et e.']]},
+{id:'c-fr-04',node:'FR-COD-03',t:'Les lettres l, r, m, s',ic:'🔡',s:[
+ ['🔡','Les consonnes se disent avec une voyelle à côté. Voici l, r, m et s.',['l','r','m','s']],
+ ['🌙','Le l se dit le. Comme dans lune et lavabo.',['le','lune','lavabo'],'l'],
+ ['🐭','Le r se dit re. Comme dans rat et rose.',['re','rat','rose'],'r'],
+ ['🍎','Le m se dit me. Comme dans mur et maman.',['me','mur','maman'],'m'],
+ ['🐍','Le s se dit se. Comme dans sac et salade.',['se','sac','salade'],'s'],
+ ['🎯','Entraîne-toi à reconnaître chaque lettre.']]},
+{id:'c-fr-05',node:'FR-COD-04',t:'Les lettres p, t, n, f',ic:'🔡',s:[
+ ['🔡','Quatre nouvelles consonnes : p, t, n et f.',['p','t','n','f']],
+ ['🐧','Le p se dit pe. Comme dans papa et pomme.',['pe','papa','pomme'],'p'],
+ ['🐢','Le t se dit te. Comme dans tortue et table.',['te','tortue','table'],'t'],
+ ['🌰','Le n se dit ne. Comme dans nid et nuit.',['ne','nid','nuit'],'n'],
+ ['🔥','Le f se dit fe. Comme dans feu et fée.',['fe','feu','fée'],'f'],
+ ['🎯','Écoute, regarde, puis choisis la bonne lettre.']]},
+{id:'c-fr-06',node:'FR-SYL-01',t:'Lire des syllabes',ic:'🧩',s:[
+ ['🧩','Pour lire, on colle une consonne et une voyelle. Cela fait une syllabe.'],
+ ['🌙','Le l et le a font la. Je dis l, a, la.',['l','a','la'],'l + a = la'],
+ ['🐭','Le r et le a font ra. Je dis r, a, ra.',['r','a','ra'],'r + a = ra'],
+ ['🍎','Le m et le i font mi. Je dis m, i, mi.',['m','i','mi'],'m + i = mi'],
+ ['🎵','Avec la, ra, mi, on peut lire des mots : la-mi, ra-mi, mi-ra.',['la','mi','ra']],
+ ['🎯','À toi de coller les lettres et de lire les syllabes.']]},
+{id:'c-fr-07',node:'FR-MOT-01',t:'Lire des mots',ic:'📚',s:[
+ ['📚','Pour lire un mot, je lis chaque syllabe, puis je les colle ensemble.'],
+ ['🐭','Ra, t. Rat. Je lis ra, puis t, et je colle : rat.',['ra','t','rat']],
+ ['🌙','Lu, ne. Lune. Je lis lu, puis ne, et je colle : lune.',['lu','ne','lune']],
+ ['🍅','To, ma, te. Tomate. Trois syllabes, un mot.',['to','ma','te','tomate']],
+ ['🔎','Je regarde bien l’image, mais je lis avec mes yeux, pas avec ma devinette.'],
+ ['🎯','Lis les mots et touche la bonne image.']]},
+{id:'c-fr-08',node:'FR-GCX-ou',t:'Le son ou',ic:'🐻',s:[
+ ['🐻','Deux lettres, un seul son. O et u ensemble font ou.',['o','u','ou'],'o + u = ou'],
+ ['🐻','Ou comme dans ours. On avance les lèvres : ou.',['ou','ours','loup']],
+ ['🦉','Ou comme dans hibou, et aussi dans genou.',['hibou','genou','chou']],
+ ['🥕','Ou comme dans souris, mouton et pou.',['souris','mouton']],
+ ['👀','Quand je vois o et u côte à côte, je lis ou.'],
+ ['🎯','Cherche le son ou dans les mots.']]},
+{id:'c-fr-09',node:'FR-GCX-on',t:'Le son on',ic:'🎈',s:[
+ ['🎈','O et n ensemble font on. On entend le son dans le nez : on.',['o','n','on'],'o + n = on'],
+ ['🎈','On comme dans ballon.',['ballon','mon','son']],
+ ['🍋','On comme dans citron et dans maison.',['citron','maison','pont']],
+ ['🐘','On comme dans l’éléphant, qui a une trompe.',['trompe','bonbon']],
+ ['🎯','Retrouve le son on dans les mots.']]},
+{id:'c-fr-10',node:'FR-GCX-an',t:'Le son an, en',ic:'🏖️',s:[
+ ['🏖️','Voici un son qui s’écrit de deux façons : an et en. On entend la même chose.',['an','en'],'an = en'],
+ ['⛺','An comme dans tente, dans maman et dans grand.',['an','maman','grand']],
+ ['👶','En comme dans enfant, dans dent et dans vent.',['enfant','dent','vent']],
+ ['🍌','Dans banane, on entend an. Dans lentement, on entend en.',['banane','lentement']],
+ ['🎯','Écoute le son et choisis le mot qui le contient.']]},
+{id:'c-fr-11',node:'FR-GCX-ch',t:'Le son ch',ic:'🐱',s:[
+ ['🤫','C et h ensemble font ch. C’est le son de chut ! On souffle doucement.',['ch','chut'],'c + h = ch'],
+ ['🐱','Ch comme dans chat.',['chat','chien','cheval']],
+ ['🧣','Ch comme dans écharpe, chaussure et chapeau.',['écharpe','chaussure','chapeau']],
+ ['🎯','Retrouve le son ch dans les mots.']]},
+{id:'c-fr-12',node:'FR-GRA-01',t:'La phrase : majuscule et point',ic:'✍️',s:[
+ ['✍️','Une phrase dit quelque chose. Elle commence par une majuscule et elle finit par un point.'],
+ ['🐘','Le grand éléphant boit. La phrase commence par une majuscule, le L.',['majuscule'],'Le grand éléphant boit.'],
+ ['🐘','À la fin, je mets un point. Le point dit : j’ai terminé.',['point'],'Le grand éléphant boit.'],
+ ['❓','Un mot seul n’est pas une phrase. Éléphant, ce n’est pas une phrase.'],
+ ['🎯','Remets les mots dans l’ordre pour fabriquer une phrase.']]},
+{id:'c-fr-13',node:'FR-GRA-02',t:'Le nom et le petit mot devant',ic:'🏷️',s:[
+ ['🏷️','Un nom, c’est le mot qui désigne une personne, un animal ou une chose.'],
+ ['🐶','Un chien, une chatte, le cheval, la girafe. Ce sont des noms.',['chien','chatte','cheval','girafe']],
+ ['🔎','Devant le nom, on met un petit mot : le, la, un ou une.',['le','la','un','une']],
+ ['👦','Pour un garçon ou un animal mâle, on dit le ou un : le garçon, un lion.',['le garçon','un lion']],
+ ['👧','Pour une fille ou une femelle, on dit la ou une : la fille, une lionne.',['la fille','une lionne']],
+ ['🎯','Choisis le bon petit mot devant chaque nom.']]},
+{id:'c-fr-14',node:'FR-GRA-03',t:'Le verbe : ce que l’on fait',ic:'🏃',s:[
+ ['🏃','Le verbe dit ce que l’on fait, ou ce qui se passe.'],
+ ['🐇','Le lapin saute. Que fait le lapin ? Il saute. Saute est le verbe.',['saute']],
+ ['🐟','Le poisson nage. Nager, c’est un verbe.',['nage','nager']],
+ ['🎈','Mina mange, dort, court et chante. Tous ces mots disent une action.',['mange','dort','court','chante']],
+ ['🔎','Pour trouver le verbe, je me demande : qu’est-ce qu’il fait ?'],
+ ['🎯','Cherche le verbe dans chaque phrase.']]},
+{id:'c-fr-15',node:'FR-GRA-04',t:'Masculin et féminin',ic:'👫',s:[
+ ['👫','Dans une phrase, les mots peuvent être au masculin ou au féminin.'],
+ ['🦁','Un lion, un petit chat. Avec un, on est au masculin.',['un lion','un chat']],
+ ['🦁','Une lionne, une petite chatte. Avec une, on est au féminin.',['une lionne','une chatte']],
+ ['🎓','Un ami, une amie. Un voisin, une voisine. Souvent, on ajoute un e pour le féminin.',['ami','amie','voisin','voisine']],
+ ['🎯','Dis si le mot est masculin ou féminin.']]},
+{id:'c-fr-16',node:'FR-GRA-05',t:'Un ou plusieurs : le pluriel',ic:'🍎',s:[
+ ['🍎','Quand il y a un seul objet, on est au singulier. Une pomme.'],
+ ['🍎','Quand il y a plusieurs objets, on est au pluriel. Des pommes. On ajoute souvent un s.',['pomme','pommes'],'pomme → pommes'],
+ ['🐘','Un éléphant, des éléphants. Le s ne s’entend pas, mais on l’écrit.',['éléphant','éléphants']],
+ ['👀','Pour savoir, je regarde les petits mots : un, une, le, la pour un seul. Des, les pour plusieurs.',['un','une','des','les']],
+ ['🎯','Choisis : un seul, ou plusieurs ?']]}
+];

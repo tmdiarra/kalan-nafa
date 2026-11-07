@@ -1,0 +1,580 @@
+[
+ {
+  "id": "cm1.fr.lecture-comprehension",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Lire et comprendre des textes variés : récit, documentaire, poème",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.fr.classes-mots",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Les classes de mots : nom, déterminant, adjectif, pronom, adverbe",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.fr.sujet-cod",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Sujet et complément d’objet direct",
+  "prereq": [
+   "cm1.fr.classes-mots"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.fr.attribut-complements",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Attribut du sujet et compléments circonstanciels",
+  "prereq": [
+   "cm1.fr.sujet-cod"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.fr.phrase-simple-complexe",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Phrase simple, phrase complexe, propositions",
+  "prereq": [
+   "cm1.fr.sujet-cod"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.fr.temps-simples",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Présent, imparfait, passé simple et futur",
+  "prereq": [
+   "cm1.fr.sujet-cod"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.fr.passe-compose-pqp",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Passé composé et plus-que-parfait",
+  "prereq": [
+   "cm1.fr.temps-simples"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.fr.accord-participe",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Accord du participe passé avec être et avoir (cas simples)",
+  "prereq": [
+   "cm1.fr.passe-compose-pqp"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.fr.homophones",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Homophones grammaticaux et lexicaux",
+  "prereq": [
+   "cm1.fr.classes-mots"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.fr.vocabulaire",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Vocabulaire : familles de mots, synonymes, sens figuré, dictionnaire",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.fr.ecrire-recit",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Écrire un récit, une description, un texte explicatif",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.fr.dictee",
+  "level": "cm1",
+  "subject": "fr",
+  "title": "Dictées et relecture orthographique",
+  "prereq": [
+   "cm1.fr.homophones"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.nombres-million",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Nombres entiers jusqu’au million : lire, écrire, comparer",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.addition-soustraction",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Additionner et soustraire des entiers",
+  "prereq": [
+   "cm1.ma.nombres-million"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.multiplication",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Multiplication posée : un ou deux chiffres au multiplicateur",
+  "prereq": [
+   "cm1.ma.nombres-million"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.division-euclidienne",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Division euclidienne : quotient et reste",
+  "prereq": [
+   "cm1.ma.multiplication"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.fractions",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Fractions : lire, écrire, placer sur une droite, comparer",
+  "prereq": [
+   "cm1.ma.division-euclidienne"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.decimaux",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Nombres décimaux : dixièmes, centièmes, comparer et ranger",
+  "prereq": [
+   "cm1.ma.fractions"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.operations-decimaux",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Additionner et soustraire des décimaux",
+  "prereq": [
+   "cm1.ma.decimaux",
+   "cm1.ma.addition-soustraction"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.proportionnalite",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Proportionnalité : tableaux et situations simples",
+  "prereq": [
+   "cm1.ma.multiplication"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.problemes",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Résoudre des problèmes à plusieurs étapes",
+  "prereq": [
+   "cm1.ma.addition-soustraction",
+   "cm1.ma.multiplication"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.longueurs-masses",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Longueurs, masses, contenances et conversions",
+  "prereq": [
+   "cm1.ma.decimaux"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.durees",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Durées et calculs avec le temps",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.perimetre-aire",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Périmètre et aire du rectangle, du carré et du triangle rectangle",
+  "prereq": [
+   "cm1.ma.multiplication"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.angles",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Angles : reconnaître, comparer, tracer avec le gabarit et le rapporteur",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.droites-figures",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Droites parallèles et perpendiculaires ; rectangle, carré, losange",
+  "prereq": [
+   "cm1.ma.angles"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.symetrie",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Symétrie axiale",
+  "prereq": [
+   "cm1.ma.droites-figures"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.solides",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Solides : cube, pavé droit, patrons",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.ma.donnees",
+  "level": "cm1",
+  "subject": "ma",
+  "title": "Lire et construire tableaux et graphiques",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.hg.hist-gaulois-romains",
+  "level": "cm1",
+  "subject": "hg",
+  "title": "Histoire : et avant la France ? Gaulois, Gallo-Romains, premiers chrétiens",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.hg.hist-charlemagne",
+  "level": "cm1",
+  "subject": "hg",
+  "title": "Histoire : le temps des rois, Charlemagne et Clovis",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.hg.hist-moyen-age",
+  "level": "cm1",
+  "subject": "hg",
+  "title": "Histoire : le Moyen Âge, la société féodale",
+  "prereq": [
+   "cm1.hg.hist-charlemagne"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.hg.hist-temps-des-rois",
+  "level": "cm1",
+  "subject": "hg",
+  "title": "Histoire : le temps des rois, jusqu’à Louis XIV",
+  "prereq": [
+   "cm1.hg.hist-moyen-age"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.hg.geo-habiter",
+  "level": "cm1",
+  "subject": "hg",
+  "title": "Géographie : découvrir les lieux où j’habite",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.hg.geo-se-loger",
+  "level": "cm1",
+  "subject": "hg",
+  "title": "Géographie : se loger, travailler, se déplacer en France",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.hg.geo-consommer",
+  "level": "cm1",
+  "subject": "hg",
+  "title": "Géographie : consommer en France et dans le monde",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.st.st-matiere",
+  "level": "cm1",
+  "subject": "st",
+  "title": "Matière : états, mélanges, eau et air",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.st.st-vivant",
+  "level": "cm1",
+  "subject": "st",
+  "title": "Le vivant : classification, développement, alimentation",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.st.st-energie",
+  "level": "cm1",
+  "subject": "st",
+  "title": "Énergie : sources, conversions et circuits simples",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.st.st-objets-techniques",
+  "level": "cm1",
+  "subject": "st",
+  "title": "Objets techniques : besoin, fonction, matériaux",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.st.st-terre",
+  "level": "cm1",
+  "subject": "st",
+  "title": "La planète Terre : saisons, jour et nuit, Soleil",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.an.an-comprendre",
+  "level": "cm1",
+  "subject": "an",
+  "title": "Comprendre un message oral et écrit simple",
+  "prereq": [],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.an.an-parler-ecrire",
+  "level": "cm1",
+  "subject": "an",
+  "title": "Se présenter, décrire, poser des questions",
+  "prereq": [
+   "cm1.an.an-comprendre"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ },
+ {
+  "id": "cm1.an.an-grammaire",
+  "level": "cm1",
+  "subject": "an",
+  "title": "Present simple, to be, to have, there is/are",
+  "prereq": [
+   "cm1.an.an-comprendre"
+  ],
+  "official": {
+   "cycle": 3,
+   "status": "unmapped",
+   "note": "Draft skill proposed from the cycle programme. A teacher must check it and map it to the programme expectation."
+  }
+ }
+]

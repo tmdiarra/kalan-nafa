@@ -1,0 +1,1271 @@
+[
+ {
+  "id": "6e.fractions-q1",
+  "skill": "6e.ma.fractions",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Un gâteau est partagé en 8 parts égales. Léa en mange 3. Quelle fraction du gâteau a-t-elle mangée ?",
+  "options": [
+   "3/8",
+   "8/3",
+   "5/8",
+   "3/5"
+  ],
+  "answer": 0,
+  "solution": "On prend 3 parts sur 8 : 3/8."
+ },
+ {
+  "id": "6e.fractions-q2",
+  "skill": "6e.ma.fractions",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Quelle fraction est égale à 1/2 ?",
+  "options": [
+   "2/4",
+   "1/4",
+   "2/3",
+   "3/4"
+  ],
+  "answer": 0,
+  "solution": "2/4 : on multiplie le numérateur et le dénominateur par 2."
+ },
+ {
+  "id": "6e.fractions-q3",
+  "skill": "6e.ma.fractions",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Écris 3/4 sous forme décimale.",
+  "answer": "0.75",
+  "hint": "Pense à 3 quarts d’euro.",
+  "solution": "3 ÷ 4 = 0,75."
+ },
+ {
+  "id": "6e.priorites-q1",
+  "skill": "6e.ma.priorites",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 3 + 4 × 5.",
+  "answer": "23",
+  "solution": "On calcule 4 × 5 = 20, puis 3 + 20 = 23."
+ },
+ {
+  "id": "6e.priorites-q2",
+  "skill": "6e.ma.priorites",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule (3 + 4) × 5.",
+  "answer": "35",
+  "solution": "Les parenthèses d’abord : 7 × 5 = 35."
+ },
+ {
+  "id": "6e.priorites-q3",
+  "skill": "6e.ma.priorites",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Dans 12 − 2 × 3, quelle opération effectue-t-on en premier ?",
+  "options": [
+   "La soustraction",
+   "La multiplication"
+  ],
+  "answer": 1,
+  "solution": "La multiplication passe avant la soustraction : 12 − 6 = 6."
+ },
+ {
+  "id": "6e.decimaux-q1",
+  "skill": "6e.ma.decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris sous forme décimale : 7 dixièmes et 5 centièmes.",
+  "answer": "0.75",
+  "solution": "7 dixièmes = 0,7 et 5 centièmes = 0,05. Au total : 0,75."
+ },
+ {
+  "id": "6e.decimaux-q2",
+  "skill": "6e.ma.decimaux",
+  "type": "order",
+  "difficulty": 2,
+  "prompt": "Range ces nombres du plus petit au plus grand.",
+  "items": [
+   "0,09",
+   "0,9",
+   "1,05",
+   "1,5"
+  ],
+  "solution": "0,09 < 0,9 < 1,05 < 1,5."
+ },
+ {
+  "id": "6e.perimetres-q1",
+  "skill": "6e.ma.perimetres",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le périmètre, en cm, d’un rectangle de 8 cm sur 5 cm ?",
+  "answer": "26",
+  "solution": "P = 2 × (8 + 5) = 26 cm."
+ },
+ {
+  "id": "6e.perimetres-q2",
+  "skill": "6e.ma.perimetres",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le périmètre, en cm, d’un carré de côté 6,5 cm ?",
+  "answer": "26",
+  "solution": "P = 4 × 6,5 = 26 cm."
+ },
+ {
+  "id": "6e.aires-q1",
+  "skill": "6e.ma.aires",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quelle est l’aire, en cm², d’un rectangle de 7 cm sur 4 cm ?",
+  "answer": "28",
+  "solution": "A = 7 × 4 = 28 cm²."
+ },
+ {
+  "id": "6e.aires-q2",
+  "skill": "6e.ma.aires",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quelle est l’aire, en cm², d’un triangle de base 10 cm et de hauteur 6 cm ?",
+  "answer": "30",
+  "solution": "A = 10 × 6 ÷ 2 = 30 cm²."
+ },
+ {
+  "id": "6e.classes-grammaticales-q1",
+  "skill": "6e.fr.classes-grammaticales",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Dans « Le chat dort », quelle est la nature du mot « chat » ?",
+  "options": [
+   "Nom",
+   "Verbe",
+   "Adjectif",
+   "Adverbe"
+  ],
+  "answer": 0,
+  "solution": "« Chat » désigne un animal : c’est un nom."
+ },
+ {
+  "id": "6e.temps-futur-present-q1",
+  "skill": "6e.fr.temps-futur-present",
+  "type": "typed",
+  "difficulty": 1,
+  "prompt": "Conjugue « chanter » au présent : nous …",
+  "answer": "chantons",
+  "solution": "Au présent, la terminaison de « nous » est -ons : nous chantons."
+ },
+ {
+  "id": "6e.hist-humanite-q1",
+  "skill": "6e.hg.hist-humanite",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Quelle période voit apparaître l’agriculture et l’élevage ?",
+  "options": [
+   "Le Néolithique",
+   "L’Antiquité romaine",
+   "Le Moyen Âge",
+   "L’époque moderne"
+  ],
+  "answer": 0,
+  "solution": "Au Néolithique, les groupes humains deviennent peu à peu sédentaires."
+ },
+ {
+  "id": "6e.etats-matiere-q1",
+  "skill": "6e.pc.etats-matiere",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Comment s’appelle le passage de l’état liquide à l’état solide ?",
+  "options": [
+   "Solidification",
+   "Fusion",
+   "Vaporisation",
+   "Condensation"
+  ],
+  "answer": 0,
+  "solution": "Liquide vers solide : la solidification (l’eau qui gèle)."
+ },
+ {
+  "id": "6e.an-present-q1",
+  "skill": "6e.an.an-present",
+  "type": "typed",
+  "difficulty": 1,
+  "prompt": "Complète : She ___ (to be) happy.",
+  "answer": "is",
+  "solution": "Avec « she », le verbe to be s’écrit « is »."
+ },
+ {
+  "id": "6e.nombres-entiers-q1",
+  "skill": "6e.ma.nombres-entiers",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 6 millions 576 mille 612.",
+  "answer": "6576612",
+  "solution": "6 millions → 6 000 000 ; on ajoute 576 milliers et 612 unités : 6 576 612."
+ },
+ {
+  "id": "6e.nombres-entiers-q2",
+  "skill": "6e.ma.nombres-entiers",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 6 millions 865 mille 542.",
+  "answer": "6865542",
+  "solution": "6 millions → 6 000 000 ; on ajoute 865 milliers et 542 unités : 6 865 542."
+ },
+ {
+  "id": "6e.nombres-entiers-q3",
+  "skill": "6e.ma.nombres-entiers",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 2 millions 577 mille 611.",
+  "answer": "2577611",
+  "solution": "2 millions → 2 000 000 ; on ajoute 577 milliers et 611 unités : 2 577 611."
+ },
+ {
+  "id": "6e.nombres-entiers-q4",
+  "skill": "6e.ma.nombres-entiers",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Quel est le chiffre des milliers dans 359 335 ?",
+  "options": [
+   "9",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Le chiffre des milliers est le quatrième en partant de la droite : 9."
+ },
+ {
+  "id": "6e.nombres-entiers-q5",
+  "skill": "6e.ma.nombres-entiers",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Quel est le chiffre des milliers dans 168 100 ?",
+  "options": [
+   "8",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Le chiffre des milliers est le quatrième en partant de la droite : 8."
+ },
+ {
+  "id": "6e.nombres-entiers-q6",
+  "skill": "6e.ma.nombres-entiers",
+  "type": "order",
+  "difficulty": 2,
+  "prompt": "Range ces nombres du plus petit au plus grand.",
+  "items": [
+   "49 118",
+   "71 520",
+   "360 757",
+   "566 756"
+  ],
+  "solution": "49 118 < 71 520 < 360 757 < 566 756."
+ },
+ {
+  "id": "6e.decimaux-q3",
+  "skill": "6e.ma.decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris sous forme décimale : 4 dixièmes et 5 centièmes.",
+  "answer": "0.45",
+  "solution": "4 dixièmes = 0,4 et 5 centièmes = 0,05. Total : 0,45."
+ },
+ {
+  "id": "6e.decimaux-q4",
+  "skill": "6e.ma.decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris sous forme décimale : 3 dixièmes et 4 centièmes.",
+  "answer": "0.34",
+  "solution": "3 dixièmes = 0,3 et 4 centièmes = 0,04. Total : 0,34."
+ },
+ {
+  "id": "6e.decimaux-q5",
+  "skill": "6e.ma.decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris sous forme décimale : 5 dixièmes et 9 centièmes.",
+  "answer": "0.59",
+  "solution": "5 dixièmes = 0,5 et 9 centièmes = 0,09. Total : 0,59."
+ },
+ {
+  "id": "6e.decimaux-q6",
+  "skill": "6e.ma.decimaux",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Quel est le plus grand : 6,59 ou 6,56 ?",
+  "options": [
+   "6,59",
+   "6,56"
+  ],
+  "answer": 0,
+  "solution": "On compare chiffre par chiffre : 6,59 est le plus grand."
+ },
+ {
+  "id": "6e.decimaux-q7",
+  "skill": "6e.ma.decimaux",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Quel est le plus grand : 2,84 ou 2,88 ?",
+  "options": [
+   "2,84",
+   "2,88"
+  ],
+  "answer": 1,
+  "solution": "On compare chiffre par chiffre : 2,88 est le plus grand."
+ },
+ {
+  "id": "6e.decimaux-q8",
+  "skill": "6e.ma.decimaux",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Quel est le plus grand : 5 ou 5,07 ?",
+  "options": [
+   "5",
+   "5,07"
+  ],
+  "answer": 1,
+  "solution": "On compare chiffre par chiffre : 5,07 est le plus grand."
+ },
+ {
+  "id": "6e.decimaux-q9",
+  "skill": "6e.ma.decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le chiffre des centièmes dans 1,613 ?",
+  "answer": "1",
+  "solution": "Le chiffre des centièmes est le deuxième chiffre après la virgule."
+ },
+ {
+  "id": "6e.decimaux-q10",
+  "skill": "6e.ma.decimaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le chiffre des centièmes dans 3,529 ?",
+  "answer": "2",
+  "solution": "Le chiffre des centièmes est le deuxième chiffre après la virgule."
+ },
+ {
+  "id": "6e.addition-soustraction-q1",
+  "skill": "6e.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 67,55 + 83,75.",
+  "answer": "151.3",
+  "solution": "On aligne les virgules : 67,55 + 83,75 = 151,3."
+ },
+ {
+  "id": "6e.addition-soustraction-q2",
+  "skill": "6e.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 75,21 + 5,84.",
+  "answer": "81.05",
+  "solution": "On aligne les virgules : 75,21 + 5,84 = 81,05."
+ },
+ {
+  "id": "6e.addition-soustraction-q3",
+  "skill": "6e.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 42,25 + 35,21.",
+  "answer": "77.46",
+  "solution": "On aligne les virgules : 42,25 + 35,21 = 77,46."
+ },
+ {
+  "id": "6e.addition-soustraction-q4",
+  "skill": "6e.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 41,82 − 4,17.",
+  "answer": "37.65",
+  "solution": "On aligne les virgules : 41,82 − 4,17 = 37,65."
+ },
+ {
+  "id": "6e.addition-soustraction-q5",
+  "skill": "6e.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 29,19 − 4,45.",
+  "answer": "24.74",
+  "solution": "On aligne les virgules : 29,19 − 4,45 = 24,74."
+ },
+ {
+  "id": "6e.addition-soustraction-q6",
+  "skill": "6e.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 58,12 − 2,84.",
+  "answer": "55.28",
+  "solution": "On aligne les virgules : 58,12 − 2,84 = 55,28."
+ },
+ {
+  "id": "6e.addition-soustraction-q7",
+  "skill": "6e.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 6 + 7,6 + 3.",
+  "answer": "16.6",
+  "solution": "On additionne : 6 + 7,6 + 3 = 16,6."
+ },
+ {
+  "id": "6e.addition-soustraction-q8",
+  "skill": "6e.ma.addition-soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 6 + 1,2 + 3.",
+  "answer": "10.2",
+  "solution": "On additionne : 6 + 1,2 + 3 = 10,2."
+ },
+ {
+  "id": "6e.fractions-decimales-q1",
+  "skill": "6e.ma.fractions-decimales",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris 509/1000 sous forme décimale.",
+  "answer": "0.509",
+  "solution": "509 ÷ 1000 = 0,509."
+ },
+ {
+  "id": "6e.fractions-decimales-q2",
+  "skill": "6e.ma.fractions-decimales",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris 54/100 sous forme décimale.",
+  "answer": "0.54",
+  "solution": "54 ÷ 100 = 0,54."
+ },
+ {
+  "id": "6e.fractions-decimales-q3",
+  "skill": "6e.ma.fractions-decimales",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris 492/1000 sous forme décimale.",
+  "answer": "0.492",
+  "solution": "492 ÷ 1000 = 0,492."
+ },
+ {
+  "id": "6e.fractions-decimales-q4",
+  "skill": "6e.ma.fractions-decimales",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Écris 2/4 sous forme décimale.",
+  "answer": "0.5",
+  "solution": "2 ÷ 4 = 0,5."
+ },
+ {
+  "id": "6e.fractions-decimales-q5",
+  "skill": "6e.ma.fractions-decimales",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Écris 3/5 sous forme décimale.",
+  "answer": "0.6",
+  "solution": "3 ÷ 5 = 0,6."
+ },
+ {
+  "id": "6e.fractions-decimales-q6",
+  "skill": "6e.ma.fractions-decimales",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Écris 1/2 sous forme décimale.",
+  "answer": "0.5",
+  "solution": "1 ÷ 2 = 0,5."
+ },
+ {
+  "id": "6e.fractions-q4",
+  "skill": "6e.ma.fractions",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Une pizza est coupée en 13 parts égales. On en mange 4. Quelle fraction a-t-on mangée ?",
+  "options": [
+   "4/13",
+   "13/4",
+   "4/14",
+   "9/13"
+  ],
+  "answer": 0,
+  "solution": "On prend 4 parts sur 13 : 4/13."
+ },
+ {
+  "id": "6e.fractions-q5",
+  "skill": "6e.ma.fractions",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Une pizza est coupée en 9 parts égales. On en mange 1. Quelle fraction a-t-on mangée ?",
+  "options": [
+   "1/9",
+   "9/1",
+   "1/10",
+   "8/9"
+  ],
+  "answer": 0,
+  "solution": "On prend 1 parts sur 9 : 1/9."
+ },
+ {
+  "id": "6e.fractions-q6",
+  "skill": "6e.ma.fractions",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Une pizza est coupée en 5 parts égales. On en mange 3. Quelle fraction a-t-on mangée ?",
+  "options": [
+   "3/5",
+   "5/3",
+   "3/6",
+   "2/5"
+  ],
+  "answer": 0,
+  "solution": "On prend 3 parts sur 5 : 3/5."
+ },
+ {
+  "id": "6e.fractions-q7",
+  "skill": "6e.ma.fractions",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Quelle fraction est égale à 1/3 ?",
+  "options": [
+   "5/15",
+   "6/8",
+   "5/3",
+   "1/15"
+  ],
+  "answer": 0,
+  "solution": "On multiplie le numérateur et le dénominateur par 5 : 5/15."
+ },
+ {
+  "id": "6e.fractions-q8",
+  "skill": "6e.ma.fractions",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Quelle fraction est égale à 2/5 ?",
+  "options": [
+   "10/25",
+   "7/10",
+   "10/5",
+   "2/25"
+  ],
+  "answer": 0,
+  "solution": "On multiplie le numérateur et le dénominateur par 5 : 10/25."
+ },
+ {
+  "id": "6e.multiplication-q1",
+  "skill": "6e.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 2,4 × 2.",
+  "answer": "4.8",
+  "solution": "24 × 2 = 48, puis on divise par 10 : 4,8."
+ },
+ {
+  "id": "6e.multiplication-q2",
+  "skill": "6e.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 4,7 × 2.",
+  "answer": "9.4",
+  "solution": "47 × 2 = 94, puis on divise par 10 : 9,4."
+ },
+ {
+  "id": "6e.multiplication-q3",
+  "skill": "6e.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 3,4 × 4.",
+  "answer": "13.6",
+  "solution": "34 × 4 = 136, puis on divise par 10 : 13,6."
+ },
+ {
+  "id": "6e.multiplication-q4",
+  "skill": "6e.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 2,22 × 10.",
+  "answer": "22.2",
+  "solution": "On déplace la virgule de 1 rang vers la droite : 22,2."
+ },
+ {
+  "id": "6e.multiplication-q5",
+  "skill": "6e.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 4,39 × 1 000.",
+  "answer": "4390",
+  "solution": "On déplace la virgule de 3 rangs vers la droite : 4 390."
+ },
+ {
+  "id": "6e.multiplication-q6",
+  "skill": "6e.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 5,53 × 100.",
+  "answer": "553",
+  "solution": "On déplace la virgule de 2 rangs vers la droite : 553."
+ },
+ {
+  "id": "6e.multiplication-q7",
+  "skill": "6e.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 14 × 42.",
+  "answer": "588",
+  "solution": "14 × 42 = 588."
+ },
+ {
+  "id": "6e.multiplication-q8",
+  "skill": "6e.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 14 × 47.",
+  "answer": "658",
+  "solution": "14 × 47 = 658."
+ },
+ {
+  "id": "6e.division-euclidienne-q1",
+  "skill": "6e.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le quotient de la division euclidienne de 247 par 8 ?",
+  "answer": "30",
+  "solution": "247 = 8 × 30 + 7."
+ },
+ {
+  "id": "6e.division-euclidienne-q2",
+  "skill": "6e.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le quotient de la division euclidienne de 62 par 10 ?",
+  "answer": "6",
+  "solution": "62 = 10 × 6 + 2."
+ },
+ {
+  "id": "6e.division-euclidienne-q3",
+  "skill": "6e.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le quotient de la division euclidienne de 163 par 8 ?",
+  "answer": "20",
+  "solution": "163 = 8 × 20 + 3."
+ },
+ {
+  "id": "6e.division-euclidienne-q4",
+  "skill": "6e.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le reste de la division euclidienne de 122 par 10 ?",
+  "answer": "2",
+  "solution": "122 = 10 × 12 + 2."
+ },
+ {
+  "id": "6e.division-euclidienne-q5",
+  "skill": "6e.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le reste de la division euclidienne de 44 par 7 ?",
+  "answer": "2",
+  "solution": "44 = 7 × 6 + 2."
+ },
+ {
+  "id": "6e.division-euclidienne-q6",
+  "skill": "6e.ma.division-euclidienne",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le reste de la division euclidienne de 449 par 11 ?",
+  "answer": "9",
+  "solution": "449 = 11 × 40 + 9."
+ },
+ {
+  "id": "6e.division-euclidienne-q7",
+  "skill": "6e.ma.division-euclidienne",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Lequel de ces nombres est divisible par 3 ?",
+  "options": [
+   "90",
+   "91",
+   "92",
+   "94"
+  ],
+  "answer": 0,
+  "solution": "La somme des chiffres de 90 est 9, un multiple de 3."
+ },
+ {
+  "id": "6e.division-decimale-q1",
+  "skill": "6e.ma.division-decimale",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 12 ÷ 8. Donne le résultat sous forme décimale exacte.",
+  "answer": "1.5",
+  "solution": "12 ÷ 8 = 1,5 car 8 × 1,5 = 12."
+ },
+ {
+  "id": "6e.division-decimale-q2",
+  "skill": "6e.ma.division-decimale",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 42 ÷ 5. Donne le résultat sous forme décimale exacte.",
+  "answer": "8.4",
+  "solution": "42 ÷ 5 = 8,4 car 5 × 8,4 = 42."
+ },
+ {
+  "id": "6e.division-decimale-q3",
+  "skill": "6e.ma.division-decimale",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 12 ÷ 4. Donne le résultat sous forme décimale exacte.",
+  "answer": "3",
+  "solution": "12 ÷ 4 = 3 car 4 × 3 = 12."
+ },
+ {
+  "id": "6e.division-decimale-q4",
+  "skill": "6e.ma.division-decimale",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 42 ÷ 2. Donne le résultat sous forme décimale exacte.",
+  "answer": "21",
+  "solution": "42 ÷ 2 = 21 car 2 × 21 = 42."
+ },
+ {
+  "id": "6e.priorites-q4",
+  "skill": "6e.ma.priorites",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 17 + 4 × 4.",
+  "answer": "33",
+  "solution": "On respecte les priorités : le résultat est 33."
+ },
+ {
+  "id": "6e.priorites-q5",
+  "skill": "6e.ma.priorites",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule (12 + 2) × 3.",
+  "answer": "42",
+  "solution": "On respecte les priorités : le résultat est 42."
+ },
+ {
+  "id": "6e.priorites-q6",
+  "skill": "6e.ma.priorites",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 68 − 8 × 3.",
+  "answer": "44",
+  "solution": "On respecte les priorités : le résultat est 44."
+ },
+ {
+  "id": "6e.priorites-q7",
+  "skill": "6e.ma.priorites",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 6 × 2 + 3 × 2.",
+  "answer": "18",
+  "solution": "On respecte les priorités : le résultat est 18."
+ },
+ {
+  "id": "6e.proportionnalite-q1",
+  "skill": "6e.ma.proportionnalite",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "6 cahiers coûtent 27 €. Combien coûtent 10 cahiers (en €) ?",
+  "answer": "45",
+  "solution": "Un cahier coûte 27 ÷ 6 = 4,5 €, donc 10 cahiers coûtent 45 €."
+ },
+ {
+  "id": "6e.proportionnalite-q2",
+  "skill": "6e.ma.proportionnalite",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "4 cahiers coûtent 20 €. Combien coûtent 6 cahiers (en €) ?",
+  "answer": "30",
+  "solution": "Un cahier coûte 20 ÷ 4 = 5 €, donc 6 cahiers coûtent 30 €."
+ },
+ {
+  "id": "6e.proportionnalite-q3",
+  "skill": "6e.ma.proportionnalite",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "6 cahiers coûtent 21 €. Combien coûtent 9 cahiers (en €) ?",
+  "answer": "31.5",
+  "solution": "Un cahier coûte 21 ÷ 6 = 3,5 €, donc 9 cahiers coûtent 31,5 €."
+ },
+ {
+  "id": "6e.proportionnalite-q4",
+  "skill": "6e.ma.proportionnalite",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "4 cahiers coûtent 14 €. Combien coûtent 10 cahiers (en €) ?",
+  "answer": "35",
+  "solution": "Un cahier coûte 14 ÷ 4 = 3,5 €, donc 10 cahiers coûtent 35 €."
+ },
+ {
+  "id": "6e.pourcentages-q1",
+  "skill": "6e.ma.pourcentages",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 50 % de 10.",
+  "answer": "5",
+  "solution": "50 % de 10 = 10 × 50 ÷ 100 = 5."
+ },
+ {
+  "id": "6e.pourcentages-q2",
+  "skill": "6e.ma.pourcentages",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 25 % de 96.",
+  "answer": "24",
+  "solution": "25 % de 96 = 96 × 25 ÷ 100 = 24."
+ },
+ {
+  "id": "6e.pourcentages-q3",
+  "skill": "6e.ma.pourcentages",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 10 % de 170.",
+  "answer": "17",
+  "solution": "10 % de 170 = 170 × 10 ÷ 100 = 17."
+ },
+ {
+  "id": "6e.pourcentages-q4",
+  "skill": "6e.ma.pourcentages",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 75 % de 80.",
+  "answer": "60",
+  "solution": "75 % de 80 = 80 × 75 ÷ 100 = 60."
+ },
+ {
+  "id": "6e.perimetres-q3",
+  "skill": "6e.ma.perimetres",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le périmètre, en cm, d’un rectangle de 15 cm sur 10 cm ?",
+  "answer": "50",
+  "solution": "P = 2 × (15 + 10) = 50 cm."
+ },
+ {
+  "id": "6e.perimetres-q4",
+  "skill": "6e.ma.perimetres",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le périmètre, en cm, d’un rectangle de 3 cm sur 7 cm ?",
+  "answer": "20",
+  "solution": "P = 2 × (3 + 7) = 20 cm."
+ },
+ {
+  "id": "6e.aires-q3",
+  "skill": "6e.ma.aires",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quelle est l’aire, en cm², d’un rectangle de 3 cm sur 24 cm ?",
+  "answer": "72",
+  "solution": "A = 3 × 24 = 72 cm²."
+ },
+ {
+  "id": "6e.aires-q4",
+  "skill": "6e.ma.aires",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quelle est l’aire, en cm², d’un triangle de base 34 cm et de hauteur 10 cm ?",
+  "answer": "170",
+  "solution": "A = base × hauteur ÷ 2 = 34 × 10 ÷ 2 = 170 cm²."
+ },
+ {
+  "id": "6e.aires-q5",
+  "skill": "6e.ma.aires",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quelle est l’aire, en cm², d’un triangle de base 16 cm et de hauteur 16 cm ?",
+  "answer": "128",
+  "solution": "A = base × hauteur ÷ 2 = 16 × 16 ÷ 2 = 128 cm²."
+ },
+ {
+  "id": "6e.durees-q1",
+  "skill": "6e.ma.durees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "1 h 55 min, c’est combien de minutes ?",
+  "answer": "115",
+  "solution": "1 × 60 + 55 = 115 minutes."
+ },
+ {
+  "id": "6e.durees-q2",
+  "skill": "6e.ma.durees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un film commence à 13 h 00 et dure 1 h 8 min. Combien de minutes dure-t-il ?",
+  "answer": "68",
+  "solution": "1 × 60 + 8 = 68 minutes."
+ },
+ {
+  "id": "6e.durees-q3",
+  "skill": "6e.ma.durees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "5 h 7 min, c’est combien de minutes ?",
+  "answer": "307",
+  "solution": "5 × 60 + 7 = 307 minutes."
+ },
+ {
+  "id": "6e.durees-q4",
+  "skill": "6e.ma.durees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un film commence à 15 h 00 et dure 2 h 10 min. Combien de minutes dure-t-il ?",
+  "answer": "130",
+  "solution": "2 × 60 + 10 = 130 minutes."
+ },
+ {
+  "id": "6e.problemes-q1",
+  "skill": "6e.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "Léa achète 3 livres à 8,2 € l’un. Elle paie avec 40 €. Combien la caissière lui rend-elle (en €) ?",
+  "answer": "15.4",
+  "solution": "Prix total : 3 × 8,2 = 24,6 €. Monnaie : 40 − 24,6 = 15,4 €."
+ },
+ {
+  "id": "6e.problemes-q2",
+  "skill": "6e.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "Léa achète 3 livres à 6,8 € l’un. Elle paie avec 40 €. Combien la caissière lui rend-elle (en €) ?",
+  "answer": "19.6",
+  "solution": "Prix total : 3 × 6,8 = 20,4 €. Monnaie : 40 − 20,4 = 19,6 €."
+ },
+ {
+  "id": "6e.problemes-q3",
+  "skill": "6e.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "Léa achète 5 livres à 6,8 € l’un. Elle paie avec 50 €. Combien la caissière lui rend-elle (en €) ?",
+  "answer": "16",
+  "solution": "Prix total : 5 × 6,8 = 34 €. Monnaie : 50 − 34 = 16 €."
+ },
+ {
+  "id": "6e.problemes-q4",
+  "skill": "6e.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 3,
+  "prompt": "Léa achète 2 livres à 8,6 € l’un. Elle paie avec 30 €. Combien la caissière lui rend-elle (en €) ?",
+  "answer": "12.8",
+  "solution": "Prix total : 2 × 8,6 = 17,2 €. Monnaie : 30 − 17,2 = 12,8 €."
+ },
+ {
+  "id": "6e.angles-q1",
+  "skill": "6e.ma.angles",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Un angle de 120° est…",
+  "options": [
+   "obtus",
+   "aigu",
+   "droit",
+   "plat"
+  ],
+  "answer": 0,
+  "solution": "120° est compris entre 90° et 180° : l’angle est obtus."
+ },
+ {
+  "id": "6e.angles-q2",
+  "skill": "6e.ma.angles",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Un angle de 35° est…",
+  "options": [
+   "aigu",
+   "obtus",
+   "droit",
+   "plat"
+  ],
+  "answer": 0,
+  "solution": "35° est inférieur à 90° : l’angle est aigu."
+ },
+ {
+  "id": "6e.angles-q3",
+  "skill": "6e.ma.angles",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Combien mesure un angle droit ?",
+  "options": [
+   "90°",
+   "180°",
+   "45°",
+   "360°"
+  ],
+  "answer": 0,
+  "solution": "Un angle droit mesure 90°."
+ },
+ {
+  "id": "6e.droites-q1",
+  "skill": "6e.ma.droites",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Deux droites perpendiculaires forment un angle de…",
+  "options": [
+   "90°",
+   "45°",
+   "180°",
+   "60°"
+  ],
+  "answer": 0,
+  "solution": "Perpendiculaires signifie « qui se coupent à angle droit »."
+ },
+ {
+  "id": "6e.droites-q2",
+  "skill": "6e.ma.droites",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Deux droites qui ne se coupent jamais sont…",
+  "options": [
+   "parallèles",
+   "perpendiculaires",
+   "sécantes",
+   "confondues"
+  ],
+  "answer": 0,
+  "solution": "Des droites qui ne se coupent jamais sont parallèles."
+ },
+ {
+  "id": "6e.figures-planes-q1",
+  "skill": "6e.ma.figures-planes",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Quelle figure a quatre côtés égaux et quatre angles droits ?",
+  "options": [
+   "Le carré",
+   "Le rectangle",
+   "Le losange",
+   "Le trapèze"
+  ],
+  "answer": 0,
+  "solution": "Le carré a quatre côtés égaux et quatre angles droits."
+ },
+ {
+  "id": "6e.figures-planes-q2",
+  "skill": "6e.ma.figures-planes",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Un triangle qui a ses trois côtés de même longueur s’appelle…",
+  "options": [
+   "équilatéral",
+   "isocèle",
+   "rectangle",
+   "quelconque"
+  ],
+  "answer": 0,
+  "solution": "Trois côtés égaux : triangle équilatéral."
+ },
+ {
+  "id": "6e.symetrie-axiale-q1",
+  "skill": "6e.ma.symetrie-axiale",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Combien un carré a-t-il d’axes de symétrie ?",
+  "options": [
+   "4",
+   "2",
+   "1",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "Un carré a 4 axes : 2 médianes et 2 diagonales."
+ },
+ {
+  "id": "6e.symetrie-axiale-q2",
+  "skill": "6e.ma.symetrie-axiale",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Combien un triangle équilatéral a-t-il d’axes de symétrie ?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "Un axe passe par chaque sommet : 3 axes."
+ },
+ {
+  "id": "6e.solides-q1",
+  "skill": "6e.ma.solides",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Combien un cube a-t-il de faces ?",
+  "options": [
+   "6",
+   "4",
+   "8",
+   "12"
+  ],
+  "answer": 0,
+  "solution": "Un cube a 6 faces carrées."
+ },
+ {
+  "id": "6e.solides-q2",
+  "skill": "6e.ma.solides",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Combien un pavé droit a-t-il de sommets ?",
+  "options": [
+   "8",
+   "6",
+   "12",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Un pavé droit a 8 sommets."
+ },
+ {
+  "id": "6e.solides-q3",
+  "skill": "6e.ma.solides",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le volume, en cm³, d’un pavé droit de 4 cm sur 3 cm sur 3 cm ?",
+  "answer": "36",
+  "solution": "V = 4 × 3 × 3 = 36 cm³."
+ },
+ {
+  "id": "6e.solides-q4",
+  "skill": "6e.ma.solides",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le volume, en cm³, d’un pavé droit de 5 cm sur 8 cm sur 6 cm ?",
+  "answer": "240",
+  "solution": "V = 5 × 8 × 6 = 240 cm³."
+ },
+ {
+  "id": "6e.donnees-q1",
+  "skill": "6e.ma.donnees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Un tableau donne le nombre de livres prêtés : lundi 9, mardi 8, mercredi 17. Combien de livres ont été prêtés en tout ?",
+  "answer": "34",
+  "solution": "9 + 8 + 17 = 34."
+ },
+ {
+  "id": "6e.donnees-q2",
+  "skill": "6e.ma.donnees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Un tableau donne le nombre de livres prêtés : lundi 13, mardi 16, mercredi 18. Combien de livres ont été prêtés en tout ?",
+  "answer": "47",
+  "solution": "13 + 16 + 18 = 47."
+ },
+ {
+  "id": "6e.donnees-q3",
+  "skill": "6e.ma.donnees",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Un tableau donne le nombre de livres prêtés : lundi 16, mardi 16, mercredi 19. Combien de livres ont été prêtés en tout ?",
+  "answer": "51",
+  "solution": "16 + 16 + 19 = 51."
+ },
+ {
+  "id": "6e.algorithmique-q1",
+  "skill": "6e.ma.algorithmique",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Un robot exécute « répéter 7 fois : avancer de 8 pas ». Combien de pas fait-il en tout ?",
+  "answer": "56",
+  "solution": "7 × 8 = 56 pas."
+ },
+ {
+  "id": "6e.algorithmique-q2",
+  "skill": "6e.ma.algorithmique",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Un robot exécute « répéter 2 fois : avancer de 8 pas ». Combien de pas fait-il en tout ?",
+  "answer": "16",
+  "solution": "2 × 8 = 16 pas."
+ },
+ {
+  "id": "6e.algorithmique-q3",
+  "skill": "6e.ma.algorithmique",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Un robot exécute « répéter 9 fois : avancer de 7 pas ». Combien de pas fait-il en tout ?",
+  "answer": "63",
+  "solution": "9 × 7 = 63 pas."
+ }
+]

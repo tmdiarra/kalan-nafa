@@ -1,0 +1,10404 @@
+{
+"anglais-1ere": {
+"note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+"sources": [
+[
+"Éduscol — Langues vivantes (programmes du lycée)",
+"https://eduscol.education.fr/"
+],
+[
+"Ministère de l’Éducation nationale — Programmes du lycée",
+"https://www.education.gouv.fr/"
+],
+[
+"Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+"https://www.coe.int/fr/web/common-european-framework-reference-languages"
+],
+[
+"Éduscol — Bulletin officiel de l’Éducation nationale",
+"https://www.education.gouv.fr/bo"
+]
+],
+"chapters": [
+{
+"id": "axes",
+"title": "Les axes culturels de première",
+"time": 12,
+"sum": "Connaître les six axes du programme, leurs notions et le vocabulaire pour les traiter à l’oral et à l’écrit.",
+"blocks": [
+{
+"t": "p",
+"x": "En première, le programme s’organise en **axes culturels** (au moins six sur huit à traiter dans l’année, selon l’énoncé du programme). Chaque axe est une porte d’entrée pour étudier des documents variés : articles, discours, œuvres d’art, extraits littéraires, films. Le niveau visé est **B1+** en LVA et B1 en LVB."
+},
+{
+"t": "table",
+"head": [
+"Axe",
+"Questions typiques",
+"Notions / exemples"
+],
+"rows": [
+[
+"Identités et échanges",
+"Qui suis-je ? Comment les cultures se rencontrent-elles ?",
+"migrations, métissage, diaspora, langue et identité"
+],
+[
+"Espace privé et espace public",
+"Où finit la vie privée ?",
+"famille, surveillance, logement, rue, frontières"
+],
+[
+"Art et pouvoir",
+"L’art est-il un outil de pouvoir ou de contestation ?",
+"propagande, street art, protest song, censure"
+],
+[
+"Citoyenneté et mondes virtuels",
+"Comment être citoyen en ligne ?",
+"fake news, vote, réseaux sociaux, cyberharcèlement"
+],
+[
+"Fictions et réalités",
+"Où est la frontière entre vrai et faux ?",
+"science-fiction, dystopie, médias, storytelling"
+],
+[
+"Innovations scientifiques et responsabilité",
+"Le progrès est-il toujours positif ?",
+"intelligence artificielle, génétique, climat, éthique"
+]
+],
+"cap": "Les six axes de première générale (LVA/LVB)."
+},
+{
+"t": "h",
+"x": "Vocabulaire par axe"
+},
+{
+"t": "table",
+"head": [
+"Axe",
+"English",
+"Français"
+],
+"rows": [
+[
+"Identités",
+"a sense of belonging",
+"un sentiment d’appartenance"
+],
+[
+"Identités",
+"the melting pot",
+"le creuset (culturel)"
+],
+[
+"Espace privé / public",
+"privacy",
+"la vie privée"
+],
+[
+"Espace privé / public",
+"surveillance",
+"la surveillance"
+],
+[
+"Art et pouvoir",
+"to challenge authority",
+"contester l’autorité"
+],
+[
+"Art et pouvoir",
+"censorship",
+"la censure"
+],
+[
+"Citoyenneté et monde virtuel",
+"fake news / misinformation",
+"fausses informations"
+],
+[
+"Citoyenneté et monde virtuel",
+"to cast a vote",
+"voter"
+],
+[
+"Fictions et réalités",
+"a dystopia",
+"une dystopie"
+],
+[
+"Fictions et réalités",
+"to blur the line",
+"brouiller la frontière"
+],
+[
+"Innovations",
+"a breakthrough",
+"une avancée majeure"
+],
+[
+"Innovations",
+"ethical concerns",
+"préoccupations éthiques"
+]
+]
+},
+{
+"t": "warn",
+"x": "Chaque axe se traite avec **plusieurs documents** : ne vous contentez pas d’un seul exemple. Pour l’oral, préparez au moins deux références culturelles par axe."
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Identifier la nature, la source, la date",
+"c": 0
+},
+{
+"t": "Dégager le thème et l’axe",
+"c": 2
+}
+],
+[
+{
+"t": "Repérer le point de vue de l’auteur",
+"c": 2
+},
+{
+"t": "Rattacher à d’autres documents",
+"c": 1
+}
+]
+],
+"cap": "Démarche pour analyser un document dans un axe."
+},
+{
+"t": "ex",
+"title": "Rattacher un document à un axe",
+"q": "Un article parle d’une application qui surveille les déplacements des élèves. Quel axe ?",
+"s": [
+"Thème : surveillance, vie privée.",
+"Axe : **espace privé et espace public**.",
+"Notions mobilisables : privacy, control, trust, safety versus freedom."
+]
+},
+{
+"t": "tip",
+"title": "Préparer un axe pour l’oral",
+"x": [
+"Rédigez une problématique en une question.",
+"Choisissez trois documents (texte, image, discours).",
+"Notez cinq mots-clés et deux connecteurs.",
+"Entraînez-vous à parler 3 minutes sans lire."
+]
+},
+{
+"t": "key",
+"x": [
+"Six axes à connaître et à illustrer avec des exemples précis.",
+"Un axe = une problématique + des documents.",
+"Vocabulaire spécifique à chaque axe.",
+"Niveau B1+ : expliquer, nuancer, justifier."
+]
+}
+],
+"quiz": [
+{
+"q": "Le thème « fake news » relève surtout de l’axe :",
+"o": [
+"Art et pouvoir",
+"Citoyenneté et mondes virtuels",
+"Identités et échanges",
+"Espace privé"
+],
+"a": 1,
+"e": "La désinformation en ligne interroge la citoyenneté numérique."
+},
+{
+"q": "« Privacy » se traduit par :",
+"o": [
+"privilège",
+"vie privée",
+"prison",
+"public"
+],
+"a": 1,
+"e": "Privacy = vie privée."
+},
+{
+"q": "Un document de propagande relève plutôt de :",
+"o": [
+"Art et pouvoir",
+"Innovations",
+"Fictions et réalités uniquement",
+"Aucun axe"
+],
+"a": 0,
+"e": "La propagande illustre le lien entre art/image et pouvoir."
+},
+{
+"q": "Que doit comporter la préparation d’un axe pour l’oral ?",
+"o": [
+"Un seul document",
+"Une problématique et plusieurs documents",
+"Un texte appris par cœur",
+"Une traduction"
+],
+"a": 1,
+"e": "Il faut une question directrice et des documents variés."
+}
+],
+"gloss": [
+[
+"Axe culturel",
+"Grand thème du programme servant à regrouper des documents."
+],
+[
+"Dystopia",
+"Société imaginaire cauchemardesque."
+],
+[
+"Censorship",
+"Contrôle ou interdiction de l’expression."
+],
+[
+"Sense of belonging",
+"Sentiment d’appartenir à un groupe."
+]
+]
+},
+{
+"id": "complex",
+"title": "Structures complexes et subordonnées",
+"time": 14,
+"sum": "Construire des phrases complexes avec des subordonnées de temps, de but, de cause, de concession et de condition.",
+"blocks": [
+{
+"t": "p",
+"x": "À partir de B1+, on ne se contente plus de phrases simples : on relie les idées avec des **subordonnées**. Voici les types les plus fréquents."
+},
+{
+"t": "table",
+"head": [
+"Type",
+"Conjonctions",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"Temps",
+"when, while, as soon as, before, after, until, since",
+"As soon as she arrived, it began to rain.",
+"Dès qu’elle est arrivée, il s’est mis à pleuvoir."
+],
+[
+"But",
+"so that, in order to, so as to",
+"He saved money so that he could travel.",
+"Il a économisé pour pouvoir voyager."
+],
+[
+"Cause",
+"because, since, as",
+"Since it was late, we left.",
+"Comme il était tard, nous sommes partis."
+],
+[
+"Concession",
+"although, though, even though, whereas",
+"Though he was tired, he went on.",
+"Bien que fatigué, il a continué."
+],
+[
+"Condition",
+"if, unless, provided that, as long as",
+"I’ll come unless it rains.",
+"Je viendrai sauf s’il pleut."
+]
+],
+"cap": "Les subordonnées courantes."
+},
+{
+"t": "warn",
+"x": "Après **when, as soon as, until, before, after** à sens futur, on emploie le **présent** et non will : *I’ll call you when I arrive.* (pas *when I will arrive*)."
+},
+{
+"t": "h",
+"x": "Unless, provided that, as long as"
+},
+{
+"t": "p",
+"x": "**Unless** = *if … not* : *Unless you hurry, you’ll be late* = *If you don’t hurry, you’ll be late.* **Provided that / as long as** = *à condition que*."
+},
+{
+"t": "h",
+"x": "But : so that, to, in order to"
+},
+{
+"t": "table",
+"head": [
+"Même sujet",
+"Sujets différents"
+],
+"rows": [
+[
+"He studies **in order to** pass.",
+"He explains slowly **so that** we understand."
+],
+[
+"She left early **so as not to** be late.",
+"I’ll send it **so that** you can read it."
+]
+],
+"cap": "Même sujet : to + base ; sujets différents : so that + proposition."
+},
+{
+"t": "h",
+"x": "Les propositions relatives"
+},
+{
+"t": "table",
+"head": [
+"Pronom",
+"Emploi",
+"Exemple"
+],
+"rows": [
+[
+"who",
+"personne (sujet)",
+"The woman who called is my aunt."
+],
+[
+"whom / who",
+"personne (objet)",
+"The man (whom) I met is a doctor."
+],
+[
+"which",
+"chose",
+"The book which I read was long."
+],
+[
+"that",
+"personne ou chose (sans virgule)",
+"The film that I saw was great."
+],
+[
+"whose",
+"possession",
+"The girl whose bag was stolen cried."
+],
+[
+"where / when",
+"lieu / temps",
+"The town where I was born is small."
+]
+],
+"cap": "Relatives : déterminatives (sans virgule) ou explicatives (avec virgules)."
+},
+{
+"t": "p",
+"x": "Dans la relative **explicative**, on met des virgules et on ne peut pas employer *that* : *My brother, who lives in Leeds, is a nurse.* Quand le pronom est **objet**, on peut l’omettre : *The film I saw.*"
+},
+{
+"t": "warn",
+"x": "Pas de *what* pour « ce que » après un nom : *the thing that / which*. *What* s’emploie seul : *I know what you mean.*"
+},
+{
+"t": "ex",
+"title": "Relier deux phrases",
+"q": "« I met a girl. She plays the cello. » (une phrase)",
+"s": [
+"Sujet = personne : who.",
+"**I met a girl who plays the cello.**"
+]
+},
+{
+"t": "key",
+"x": [
+"Subordonnées : temps, but, cause, concession, condition.",
+"Après when/as soon as : présent à sens futur.",
+"Unless = if … not.",
+"who/which/that/whose ; explicative = virgules."
+]
+}
+],
+"quiz": [
+{
+"q": "« I’ll phone you when I ___ home. »",
+"o": [
+"will arrive",
+"arrive",
+"arrived",
+"would arrive"
+],
+"a": 1,
+"e": "Après when à sens futur : présent."
+},
+{
+"q": "« ___ you hurry, you’ll miss the train. »",
+"o": [
+"Unless",
+"If",
+"Provided",
+"Although"
+],
+"a": 0,
+"e": "Unless = if you don’t hurry."
+},
+{
+"q": "« The man ___ car was stolen called the police. »",
+"o": [
+"who",
+"which",
+"whose",
+"whom"
+],
+"a": 2,
+"e": "Whose exprime la possession."
+},
+{
+"q": "Quelle phrase est correcte ?",
+"o": [
+"He works hard in order that passing.",
+"He works hard in order to pass.",
+"He works hard for pass.",
+"He works hard so that to pass."
+],
+"a": 1,
+"e": "In order to + base (même sujet)."
+},
+{
+"q": "Quel mot ne peut pas introduire une relative explicative ?",
+"o": [
+"who",
+"which",
+"that",
+"whose"
+],
+"a": 2,
+"e": "That ne s’emploie pas après une virgule."
+}
+],
+"gloss": [
+[
+"Subordinate clause",
+"Proposition dépendante d’une principale."
+],
+[
+"Relative clause",
+"Proposition introduite par who, which, that…"
+],
+[
+"Unless",
+"À moins que, sauf si."
+],
+[
+"Whereas",
+"Alors que (opposition)."
+]
+]
+},
+{
+"id": "ing",
+"title": "Formes en -ing : gérondif, participe présent, verbe + -ing ou infinitif",
+"time": 13,
+"sum": "Distinguer les emplois de -ing et de l’infinitif et éviter les erreurs fréquentes.",
+"blocks": [
+{
+"t": "p",
+"x": "La forme en **-ing** a plusieurs emplois : verbe progressif (*I am reading*), **nom verbal** (gérondif : *Reading is fun*), **participe présent** (*Walking home, I met Tom*), après une préposition (*after leaving*)."
+},
+{
+"t": "table",
+"head": [
+"Emploi",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"Sujet",
+"Swimming is good for you.",
+"Nager est bon pour la santé."
+],
+[
+"Après préposition",
+"He left without saying goodbye.",
+"Il est parti sans dire au revoir."
+],
+[
+"Après certains verbes",
+"I enjoy cooking.",
+"J’aime cuisiner."
+],
+[
+"Participe présent",
+"Seeing the police, he ran away.",
+"Voyant la police, il s’est enfui."
+],
+[
+"Cause / simultanéité",
+"Working abroad, she learnt Spanish.",
+"En travaillant à l’étranger…"
+]
+],
+"cap": "Les emplois du -ing."
+},
+{
+"t": "h",
+"x": "Verbe + -ing ou verbe + to + base ?"
+},
+{
+"t": "table",
+"head": [
+"Suivis de -ing",
+"Suivis de to + base",
+"Les deux (sens différent)"
+],
+"rows": [
+[
+"enjoy, avoid, mind, finish, suggest, keep, give up",
+"want, decide, hope, plan, manage, refuse, promise",
+"remember, forget, stop, try"
+]
+],
+"cap": "Il faut apprendre quelques listes."
+},
+{
+"t": "table",
+"head": [
+"Verbe",
+"+ -ing",
+"+ to + base"
+],
+"rows": [
+[
+"stop",
+"He stopped smoking. (il a arrêté)",
+"He stopped to smoke. (il s’est arrêté pour fumer)"
+],
+[
+"remember",
+"I remember meeting her. (souvenir)",
+"Remember to lock the door. (ne pas oublier)"
+],
+[
+"try",
+"Try adding salt. (essayer comme test)",
+"I tried to open it. (tenter)"
+]
+],
+"cap": "Trois verbes au sens différent."
+},
+{
+"t": "warn",
+"x": "Après une **préposition**, on emploie toujours -ing : *interested in learning*, *thanks for coming*. Jamais l’infinitif : *interested in to learn* est faux."
+},
+{
+"t": "h",
+"x": "To-infinitive de but et après adjectifs"
+},
+{
+"t": "p",
+"x": "*I came here **to learn** English.* (but) ; *It’s difficult **to understand**.* (après adjectif). **Verbes de perception** : *I saw him **cross** the road* (action complète) / *I saw him **crossing** the road* (action en cours)."
+},
+{
+"t": "ex",
+"title": "Choisir la bonne forme",
+"q": "Complétez : « She suggested (go) to the cinema, but I decided (stay) at home. »",
+"s": [
+"Suggest + -ing : **going**.",
+"Decide + to + base : **to stay**."
+]
+},
+{
+"t": "key",
+"x": [
+"Après préposition : -ing.",
+"Enjoy, avoid, finish, suggest : -ing.",
+"Want, hope, decide, plan : to + base.",
+"Stop, remember, try : sens différent."
+]
+}
+],
+"quiz": [
+{
+"q": "« I look forward to ___ you. »",
+"o": [
+"see",
+"seeing",
+"to see",
+"saw"
+],
+"a": 1,
+"e": "To est ici une préposition : -ing."
+},
+{
+"q": "« He decided ___ abroad. »",
+"o": [
+"studying",
+"to study",
+"study",
+"studied"
+],
+"a": 1,
+"e": "Decide + to + base."
+},
+{
+"q": "« She stopped to drink » signifie :",
+"o": [
+"Elle a arrêté de boire.",
+"Elle s’est arrêtée pour boire.",
+"Elle a bu moins.",
+"Elle ne boit plus."
+],
+"a": 1,
+"e": "Stop + to = s’arrêter afin de."
+},
+{
+"q": "Quelle phrase est correcte ?",
+"o": [
+"I enjoy to swim.",
+"I enjoy swimming.",
+"I enjoy swim.",
+"I enjoying swimming."
+],
+"a": 1,
+"e": "Enjoy + -ing."
+}
+],
+"gloss": [
+[
+"Gerund",
+"Forme en -ing employée comme nom."
+],
+[
+"Present participle",
+"Forme en -ing à valeur verbale ou adjectivale."
+],
+[
+"Infinitive",
+"Base verbale précédée de to."
+],
+[
+"Preposition",
+"Mot de liaison (in, on, without…)."
+]
+]
+},
+{
+"id": "hypotheses",
+"title": "Hypothèses, regrets et souhaits : 3e conditionnel et wish",
+"time": 13,
+"sum": "Exprimer des hypothèses sur le passé, des regrets et des souhaits.",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Type",
+"Structure",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"1er conditionnel",
+"if + présent, will",
+"If you study, you will pass.",
+"Si tu étudies, tu réussiras."
+],
+[
+"2e conditionnel",
+"if + preterit, would + base",
+"If I lived in London, I would visit museums.",
+"Si je vivais à Londres…"
+],
+[
+"3e conditionnel",
+"if + past perfect, would have + p.p.",
+"If I had left earlier, I wouldn’t have missed the bus.",
+"Si j’étais parti plus tôt, je n’aurais pas raté le bus."
+]
+],
+"cap": "Les trois conditionnels."
+},
+{
+"t": "def",
+"title": "3e conditionnel",
+"x": "Il exprime un **irréel du passé** : on imagine que le passé aurait pu être différent. Il sert à formuler un regret ou à analyser des causes (en histoire par exemple)."
+},
+{
+"t": "ex",
+"title": "Raisonner sur l’histoire",
+"q": "Formulez une hypothèse historique avec le 3e conditionnel.",
+"s": [
+"If women had been allowed to vote earlier, they would have changed the laws sooner.",
+"If Rosa Parks hadn’t refused to give up her seat, the boycott might not have begun that day."
+]
+},
+{
+"t": "h",
+"x": "Wish et if only"
+},
+{
+"t": "table",
+"head": [
+"Situation",
+"Structure",
+"Exemple"
+],
+"rows": [
+[
+"Regret sur le présent",
+"wish + preterit",
+"I wish I **had** more time. (j’aimerais en avoir)"
+],
+[
+"Regret sur le passé",
+"wish + past perfect",
+"I wish I **had studied** more."
+],
+[
+"Reproche / agacement",
+"wish + would",
+"I wish you **would** listen!"
+],
+[
+"Souhait fort",
+"if only + même structure",
+"If only I **knew**!"
+]
+],
+"cap": "Wish ≠ hope : *hope* concerne l’avenir possible (*I hope you win*)."
+},
+{
+"t": "warn",
+"x": "Après *wish*, on emploie *were* pour tous les sujets (style soigné) : *I wish I **were** taller.* Après *if*, avec le 3e type, jamais *would have* dans la proposition en if."
+},
+{
+"t": "h",
+"x": "Mélanges et variantes"
+},
+{
+"t": "table",
+"head": [
+"Variante",
+"Exemple"
+],
+"rows": [
+[
+"Mixte (passé → présent)",
+"If I had taken that job, I would be rich now."
+],
+[
+"Inversion (soutenu)",
+"Had I known, I would have come."
+],
+[
+"Might / could",
+"If I had worked, I might have succeeded."
+],
+[
+"as if / as though",
+"He talks as if he knew everything."
+]
+],
+"cap": "Variantes de niveau B2."
+},
+{
+"t": "tip",
+"title": "Écrire un regret",
+"x": [
+"Identifiez le fait réel (I didn’t study).",
+"Transformez en irréel : I wish I had studied.",
+"Ajoutez la conséquence : …I would have passed."
+]
+},
+{
+"t": "key",
+"x": [
+"3e conditionnel : if + had + p.p., would have + p.p.",
+"Wish + preterit : regret présent ; wish + had + p.p. : regret passé.",
+"Wish + would : reproche.",
+"Jamais would après if."
+]
+}
+],
+"quiz": [
+{
+"q": "« If I ___ harder, I would have passed. »",
+"o": [
+"worked",
+"had worked",
+"would work",
+"have worked"
+],
+"a": 1,
+"e": "3e conditionnel : if + past perfect."
+},
+{
+"q": "« I wish I ___ a car. » (je n’en ai pas)",
+"o": [
+"have",
+"had",
+"would have",
+"had had"
+],
+"a": 1,
+"e": "Regret au présent : wish + preterit."
+},
+{
+"q": "« I wish you ___ stop talking! »",
+"o": [
+"will",
+"would",
+"did",
+"had"
+],
+"a": 1,
+"e": "Wish + would pour exprimer l’agacement."
+},
+{
+"q": "Quelle phrase est correcte ?",
+"o": [
+"If he would have known, he would come.",
+"If he had known, he would have come.",
+"If he knew, he would have come.",
+"If he has known, he would come."
+],
+"a": 1,
+"e": "Structure du 3e conditionnel."
+},
+{
+"q": "« Had I known » équivaut à :",
+"o": [
+"If I knew",
+"If I had known",
+"If I know",
+"Because I knew"
+],
+"a": 1,
+"e": "Inversion littéraire de if I had known."
+}
+],
+"gloss": [
+[
+"Wish",
+"Verbe pour exprimer un souhait ou un regret."
+],
+[
+"Irréel du passé",
+"Hypothèse sur ce qui ne s’est pas produit."
+],
+[
+"Past perfect",
+"had + participe passé."
+],
+[
+"Inversion",
+"Place du verbe auxiliaire avant le sujet."
+]
+]
+},
+{
+"id": "lexique",
+"title": "Lexique : argumentation, médias, art et politique",
+"time": 14,
+"sum": "Enrichir son vocabulaire pour débattre et analyser des documents sur les médias, l’art et la politique.",
+"blocks": [
+{
+"t": "h",
+"x": "Médias"
+},
+{
+"t": "table",
+"head": [
+"English",
+"Français"
+],
+"rows": [
+[
+"the press / the media",
+"la presse / les médias"
+],
+[
+"a headline",
+"un gros titre"
+],
+[
+"an editorial",
+"un éditorial"
+],
+[
+"a reliable source",
+"une source fiable"
+],
+[
+"to fact-check",
+"vérifier les faits"
+],
+[
+"biased",
+"partial"
+],
+[
+"a journalist / a reporter",
+"un journaliste / un reporter"
+],
+[
+"the audience",
+"le public"
+]
+]
+},
+{
+"t": "h",
+"x": "Art"
+},
+{
+"t": "table",
+"head": [
+"English",
+"Français"
+],
+"rows": [
+[
+"a painting / a sculpture",
+"une peinture / une sculpture"
+],
+[
+"a mural",
+"une fresque murale"
+],
+[
+"an exhibition",
+"une exposition"
+],
+[
+"to depict / to portray",
+"représenter, dépeindre"
+],
+[
+"the foreground / the background",
+"premier plan / arrière-plan"
+],
+[
+"a protest song",
+"une chanson contestataire"
+]
+]
+},
+{
+"t": "h",
+"x": "Politique"
+},
+{
+"t": "table",
+"head": [
+"English",
+"Français"
+],
+"rows": [
+[
+"a government",
+"un gouvernement"
+],
+[
+"an election / a ballot",
+"une élection / un scrutin"
+],
+[
+"a law / a bill",
+"une loi / un projet de loi"
+],
+[
+"a policy",
+"une politique"
+],
+[
+"to vote / to run for office",
+"voter / se présenter"
+],
+[
+"a democracy / a dictatorship",
+"démocratie / dictature"
+],
+[
+"equal rights",
+"l’égalité des droits"
+],
+[
+"a campaign",
+"une campagne"
+]
+]
+},
+{
+"t": "h",
+"x": "Argumentation : analyser et nuancer"
+},
+{
+"t": "table",
+"head": [
+"Fonction",
+"Formules"
+],
+"rows": [
+[
+"Annoncer",
+"This document deals with… / The author argues that…"
+],
+[
+"Comparer",
+"Both texts… whereas the second… / Unlike…"
+],
+[
+"Nuancer",
+"to some extent, it depends on, not necessarily"
+],
+[
+"Mettre en garde",
+"One should be careful about…"
+],
+[
+"Conclure",
+"This shows that… / This raises the question of…"
+]
+],
+"cap": "Formules d’analyse."
+},
+{
+"t": "warn",
+"x": "Ne dites pas *the media is* ni *the press say* : *media* est un pluriel (*the media are*, mais l’usage courant tolère le singulier). Ne confondez pas **to assist** (aider) et **to attend** (assister à)."
+},
+{
+"t": "ex",
+"title": "Décrire une image",
+"q": "Décrivez en 3 phrases une affiche politique.",
+"s": [
+"The poster shows a woman holding a banner in the foreground.",
+"In the background, a crowd is marching.",
+"It aims to encourage people to vote."
+]
+},
+{
+"t": "key",
+"x": [
+"Une famille de mots par thème : médias, art, politique.",
+"Verbes de description : depict, portray, show.",
+"Nuancer : to some extent, it depends.",
+"Citez, comparez, concluez."
+]
+}
+],
+"quiz": [
+{
+"q": "« A headline » est :",
+"o": [
+"un ligne de tête",
+"un gros titre",
+"un éditorial",
+"un lecteur"
+],
+"a": 1,
+"e": "Headline = gros titre."
+},
+{
+"q": "« To depict » signifie :",
+"o": [
+"dépenser",
+"dépeindre",
+"dépendre",
+"décevoir"
+],
+"a": 1,
+"e": "To depict = représenter."
+},
+{
+"q": "« A bill » en politique :",
+"o": [
+"une facture",
+"un projet de loi",
+"un billet",
+"un scrutin"
+],
+"a": 1,
+"e": "Bill = projet de loi."
+},
+{
+"q": "Pour nuancer on dira :",
+"o": [
+"to some extent",
+"never",
+"always",
+"by no means"
+],
+"a": 0,
+"e": "To some extent = dans une certaine mesure."
+}
+],
+"gloss": [
+[
+"Headline",
+"Titre d’un article."
+],
+[
+"Biased",
+"Qui manque d’objectivité."
+],
+[
+"Mural",
+"Peinture murale."
+],
+[
+"Policy",
+"Ligne politique."
+]
+]
+},
+{
+"id": "outils",
+"title": "Outils : prise de parole de 3 minutes, synthèse, lettre formelle",
+"time": 14,
+"sum": "Maîtriser les trois productions types : exposé oral de 3 minutes, synthèse de documents et lettre formelle.",
+"blocks": [
+{
+"t": "h",
+"x": "Prise de parole en continu : 3 minutes"
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Introduction : accroche, problématique, plan",
+"c": 0
+},
+{
+"t": "Partie 1 : idée + exemple",
+"c": 2
+}
+],
+[
+{
+"t": "Partie 2 : idée + exemple",
+"c": 2
+},
+{
+"t": "Conclusion : bilan + avis personnel",
+"c": 1
+}
+]
+],
+"cap": "Plan d’une prise de parole de 3 minutes."
+},
+{
+"t": "tip",
+"title": "Préparer et réussir son oral",
+"x": [
+"Choisissez un axe et formulez une problématique.",
+"Notez 5 à 8 mots-clés (pas de rédaction complète).",
+"Employez des connecteurs : first, then, finally.",
+"Chronométrez-vous ; parlez lentement, regardez l’examinateur."
+]
+},
+{
+"t": "h",
+"x": "Synthèse de documents"
+},
+{
+"t": "steps",
+"x": [
+"Lisez chaque document et notez thème, auteur, point de vue.",
+"Dégagez une problématique commune.",
+"Faites un plan thématique (pas document par document).",
+"Rédigez en reformulant, avec comparaisons : *Document A shows…, whereas document B…*",
+"Ajoutez une courte conclusion."
+]
+},
+{
+"t": "h",
+"x": "Lettre formelle"
+},
+{
+"t": "table",
+"head": [
+"Élément",
+"Modèle",
+"Traduction"
+],
+"rows": [
+[
+"Ouverture",
+"Dear Sir or Madam, / Dear Mr Brown,",
+"Madame, Monsieur"
+],
+[
+"Objet",
+"I am writing to apply for / to complain about…",
+"Je vous écris pour…"
+],
+[
+"Développement",
+"I would be grateful if you could… ",
+"Je vous serais reconnaissant de…"
+],
+[
+"Fermeture",
+"I look forward to hearing from you.",
+"J’attends votre réponse."
+],
+[
+"Signature",
+"Yours faithfully, (Sir/Madam) / Yours sincerely, (nom connu)",
+"Cordialement"
+]
+],
+"cap": "Formules d’une lettre formelle."
+},
+{
+"t": "table",
+"head": [
+"Informel",
+"Formel"
+],
+"rows": [
+[
+"I’m writing to ask…",
+"I am writing to enquire…"
+],
+[
+"Can you…?",
+"Would you be so kind as to…?"
+],
+[
+"Thanks a lot",
+"Thank you in advance"
+],
+[
+"I want",
+"I would like"
+]
+],
+"cap": "Registre : pas de contractions dans une lettre formelle."
+},
+{
+"t": "warn",
+"x": "Dans une lettre formelle : pas de contractions (*I am* et non *I’m*), pas d’argot, un ton poli. *Yours faithfully* si on ne connaît pas le nom, *Yours sincerely* sinon."
+},
+{
+"t": "ex",
+"title": "Rédiger une ouverture",
+"q": "Vous écrivez à un directeur de musée pour demander un tarif de groupe.",
+"s": [
+"Dear Sir or Madam,",
+"I am writing to enquire whether a reduced rate is available for school groups.",
+"I would be grateful if you could send me further details.",
+"Yours faithfully, Awa Diallo."
+]
+},
+{
+"t": "key",
+"x": [
+"Oral : 3 minutes, plan clair, mots-clés.",
+"Synthèse : plan thématique et reformulation.",
+"Lettre formelle : pas de contractions, formules figées.",
+"Faithfully / sincerely selon le destinataire."
+]
+}
+],
+"quiz": [
+{
+"q": "Quelle fermeture après « Dear Sir or Madam » ?",
+"o": [
+"Yours sincerely",
+"Yours faithfully",
+"Best",
+"Love"
+],
+"a": 1,
+"e": "Faithfully quand on ignore le nom."
+},
+{
+"q": "Une synthèse de documents s’organise :",
+"o": [
+"document par document",
+"selon un plan thématique",
+"au hasard",
+"en recopiant"
+],
+"a": 1,
+"e": "On croise les documents autour de thèmes."
+},
+{
+"q": "Dans une lettre formelle on écrit :",
+"o": [
+"I’m writing",
+"I am writing",
+"Hey",
+"Yo"
+],
+"a": 1,
+"e": "Pas de contractions."
+},
+{
+"q": "Pour un oral de 3 minutes, il faut :",
+"o": [
+"lire un texte entier",
+"utiliser des mots-clés",
+"parler vite",
+"éviter l’introduction"
+],
+"a": 1,
+"e": "Les notes sont des mots-clés."
+}
+],
+"gloss": [
+[
+"Synthesis",
+"Texte croisant plusieurs documents."
+],
+[
+"Formal letter",
+"Lettre de registre soutenu."
+],
+[
+"Enquire",
+"Se renseigner (formel)."
+],
+[
+"Keyword",
+"Mot-clé d’aide-mémoire."
+]
+]
+},
+{
+"id": "culture",
+"title": "Culture : suffragettes, droits civiques, Brexit, Commonwealth",
+"time": 14,
+"sum": "Connaître les grands moments de l’histoire politique et sociale du monde anglophone.",
+"blocks": [
+{
+"t": "fig",
+"type": "timeline",
+"events": [
+{
+"y": 1903,
+"t": "Fondation de la WSPU"
+},
+{
+"y": 1918,
+"t": "Vote partiel des Britanniques"
+},
+{
+"y": 1928,
+"t": "Suffrage égal au RU"
+},
+{
+"y": 1955,
+"t": "Boycott de Montgomery"
+},
+{
+"y": 1963,
+"t": "I have a dream"
+},
+{
+"y": 1965,
+"t": "Voting Rights Act"
+},
+{
+"y": 2016,
+"t": "Référendum du Brexit"
+},
+{
+"y": 2020,
+"t": "Brexit effectif"
+}
+],
+"from": 1895,
+"to": 2025,
+"cap": "Repères historiques du monde anglophone."
+},
+{
+"t": "h",
+"x": "Les suffragettes"
+},
+{
+"t": "p",
+"x": "Au Royaume-Uni, les **suffragettes** de Emmeline Pankhurst (WSPU, 1903) ont mené une action militante pour le droit de vote des femmes. Les **suffragists** (Millicent Fawcett) préféraient des moyens pacifiques. En 1918, les femmes de plus de 30 ans obtiennent le droit de vote ; en 1928, il devient égal à celui des hommes."
+},
+{
+"t": "h",
+"x": "Le mouvement des droits civiques aux États-Unis"
+},
+{
+"t": "table",
+"head": [
+"Date",
+"Événement",
+"Vocabulaire"
+],
+"rows": [
+[
+"1955",
+"Rosa Parks refuse de céder sa place ; boycott des bus de Montgomery",
+"segregation, boycott"
+],
+[
+"1963",
+"Marche sur Washington ; discours « I have a dream » de Martin Luther King",
+"civil rights, nonviolence"
+],
+[
+"1964-65",
+"Civil Rights Act, Voting Rights Act",
+"equal rights, to ban discrimination"
+]
+],
+"cap": "Les étapes principales du combat pour l’égalité."
+},
+{
+"t": "h",
+"x": "Brexit et Commonwealth"
+},
+{
+"t": "p",
+"x": "En 2016, les Britanniques votent par référendum (environ 52 % contre 48 %) pour quitter l’Union européenne ; le Royaume-Uni la quitte officiellement le 31 janvier 2020. Le **Commonwealth** regroupe plus de cinquante États membres d’anciennes colonies britanniques."
+},
+{
+"t": "table",
+"head": [
+"English",
+"Français"
+],
+"rows": [
+[
+"to leave the EU",
+"quitter l’UE"
+],
+[
+"a referendum",
+"un référendum"
+],
+[
+"to campaign for/against",
+"faire campagne pour/contre"
+],
+[
+"a turnout",
+"un taux de participation"
+],
+[
+"suffrage / the right to vote",
+"le droit de vote"
+],
+[
+"a movement",
+"un mouvement"
+]
+]
+},
+{
+"t": "ex",
+"title": "Rédiger un paragraphe historique",
+"q": "Présentez en 3 phrases le mouvement des suffragettes.",
+"s": [
+"The suffragettes were women who fought for the right to vote in Britain.",
+"Led by Emmeline Pankhurst, they organised protests and sometimes broke the law.",
+"In 1928, women finally obtained equal voting rights."
+]
+},
+{
+"t": "warn",
+"x": "Attention aux dates et aux nuances : tous les Britanniques n’ont pas voté pour le Brexit (Écosse et Irlande du Nord ont voté majoritairement pour rester)."
+},
+{
+"t": "key",
+"x": [
+"Suffragettes : 1903-1928.",
+"Droits civiques : 1955, 1963, 1964-65.",
+"Brexit : 2016 (vote), 2020 (sortie).",
+"Commonwealth : anciennes colonies britanniques."
+]
+}
+],
+"quiz": [
+{
+"q": "Qui dirigea les suffragettes ?",
+"o": [
+"Millicent Fawcett",
+"Emmeline Pankhurst",
+"Rosa Parks",
+"Margaret Thatcher"
+],
+"a": 1,
+"e": "Emmeline Pankhurst fonda la WSPU en 1903."
+},
+{
+"q": "Le boycott de Montgomery commence en :",
+"o": [
+"1903",
+"1955",
+"1963",
+"2016"
+],
+"a": 1,
+"e": "Après le refus de Rosa Parks, décembre 1955."
+},
+{
+"q": "Le discours « I have a dream » est prononcé en :",
+"o": [
+"1955",
+"1963",
+"1980",
+"1920"
+],
+"a": 1,
+"e": "Marche sur Washington, 28 août 1963."
+},
+{
+"q": "Le Brexit est voté en :",
+"o": [
+"2008",
+"2016",
+"2020",
+"1973"
+],
+"a": 1,
+"e": "Référendum du 23 juin 2016."
+}
+],
+"gloss": [
+[
+"Suffragette",
+"Militante britannique pour le droit de vote des femmes."
+],
+[
+"Segregation",
+"Séparation légale des groupes."
+],
+[
+"Referendum",
+"Vote direct sur une question."
+],
+[
+"Civil rights",
+"Droits civiques."
+]
+]
+}
+]
+},
+"anglais-2nde": {
+"note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+"sources": [
+[
+"Éduscol — Langues vivantes (programmes du lycée)",
+"https://eduscol.education.fr/"
+],
+[
+"Ministère de l’Éducation nationale — Programmes du lycée",
+"https://www.education.gouv.fr/"
+],
+[
+"Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+"https://www.coe.int/fr/web/common-european-framework-reference-languages"
+],
+[
+"Éduscol — Bulletin officiel de l’Éducation nationale",
+"https://www.education.gouv.fr/bo"
+]
+],
+"chapters": [
+{
+"id": "identity-present",
+"title": "Identité, vie quotidienne et temps du présent",
+"time": 12,
+"sum": "Se présenter, parler de sa routine et de ses projets en utilisant le présent simple, le présent en be + V-ing et le vocabulaire de l’identité.",
+"blocks": [
+{
+"t": "p",
+"x": "Le thème **vie quotidienne et identité** est le point de départ de la seconde : on apprend à se présenter, à décrire ses habitudes, ses goûts et sa famille. Le niveau visé est **B1** du CECRL : parler de sujets familiers de façon claire et suivie."
+},
+{
+"t": "h",
+"x": "Présent simple ou présent en be + V-ing ?"
+},
+{
+"t": "table",
+"head": [
+"Forme",
+"Emploi",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"Present simple",
+"habitudes, vérités générales, goûts",
+"I **play** football every Saturday.",
+"Je joue au foot chaque samedi."
+],
+[
+"Present simple (3e pers.)",
+"ajouter -s / -es / -ies",
+"She **studies** English. He **watches** TV.",
+"Elle étudie l’anglais. Il regarde la télé."
+],
+[
+"Present continuous",
+"action en cours, situation provisoire, projet arrangé",
+"I **am doing** my homework. We **are leaving** tomorrow.",
+"Je fais mes devoirs. Nous partons demain."
+],
+[
+"Stative verbs (pas de -ing)",
+"verbes d’état : know, like, want, believe, prefer",
+"I **like** this song. (not *I am liking*)",
+"J’aime cette chanson."
+]
+],
+"cap": "Deux présents, deux points de vue : l’habitude et le moment."
+},
+{
+"t": "warn",
+"x": "En anglais, on ne traduit pas « Je joue au foot depuis 3 ans » par le présent simple : on emploie le present perfect (voir le chapitre suivant)."
+},
+{
+"t": "h",
+"x": "Adverbes de fréquence et place dans la phrase"
+},
+{
+"t": "table",
+"head": [
+"Adverbe",
+"Sens",
+"Exemple"
+],
+"rows": [
+[
+"always",
+"toujours",
+"She always wears a cap."
+],
+[
+"usually / often",
+"d’habitude / souvent",
+"We often eat at school."
+],
+[
+"sometimes",
+"parfois",
+"I sometimes take the bus."
+],
+[
+"rarely / hardly ever",
+"rarement",
+"He hardly ever complains."
+],
+[
+"never",
+"jamais",
+"They never miss a match."
+]
+],
+"cap": "L’adverbe se place **avant** le verbe lexical mais **après** be : *She is always late.*"
+},
+{
+"t": "h",
+"x": "Vocabulaire de l’identité"
+},
+{
+"t": "table",
+"head": [
+"English",
+"Français"
+],
+"rows": [
+[
+"to introduce oneself",
+"se présenter"
+],
+[
+"a nickname",
+"un surnom"
+],
+[
+"background",
+"origines, milieu"
+],
+[
+"a hobby / a pastime",
+"un loisir"
+],
+[
+"to get along with",
+"s’entendre avec"
+],
+[
+"siblings",
+"frères et sœurs"
+],
+[
+"be keen on / be into",
+"être passionné de"
+],
+[
+"teenager / adolescent",
+"adolescent"
+],
+[
+"to belong to",
+"appartenir à"
+],
+[
+"self-confidence",
+"confiance en soi"
+]
+],
+"cap": "Lexique de l’identité"
+},
+{
+"t": "ex",
+"title": "Se présenter en 5 phrases",
+"q": "Présentez-vous en anglais (nom, âge, ville, loisir, projet).",
+"s": [
+"Hello, my name is Awa and I am sixteen.",
+"I live in Lyon with my parents and my two siblings.",
+"I am really into basketball: I play twice a week.",
+"At the moment I am learning Spanish too.",
+"Next summer I am going to visit my grandparents in Dakar."
+]
+},
+{
+"t": "key",
+"x": [
+"Present simple : habitudes ; present continuous : action en cours.",
+"Pas de -ing pour les verbes d’état (like, know, want).",
+"Adverbes de fréquence : avant le verbe, après be.",
+"Un présent simple à la 3e personne prend -s."
+]
+}
+],
+"quiz": [
+{
+"q": "Quelle phrase est correcte ?",
+"o": [
+"She is liking pop music.",
+"She likes pop music.",
+"She like pop music.",
+"She does likes pop music."
+],
+"a": 1,
+"e": "Like est un verbe d’état (pas de -ing) et la 3e personne prend -s."
+},
+{
+"q": "Où place-t-on « always » ?",
+"o": [
+"He always is late.",
+"He is always late.",
+"Always he is late.",
+"He is late always."
+],
+"a": 1,
+"e": "Après be, avant les autres verbes."
+},
+{
+"q": "« Look! It ___ . »",
+"o": [
+"rains",
+"is raining",
+"rain",
+"does rain"
+],
+"a": 1,
+"e": "Action en cours au moment où l’on parle : present continuous."
+},
+{
+"q": "Traduction de « Je m’entends bien avec ma sœur » :",
+"o": [
+"I get along well with my sister.",
+"I entend my sister well.",
+"I hear well my sister.",
+"I am agreeing my sister."
+],
+"a": 0,
+"e": "To get along with = s’entendre avec."
+}
+],
+"gloss": [
+[
+"Stative verb",
+"Verbe d’état qui ne s’emploie pas à la forme en -ing (know, like, want)."
+],
+[
+"Present continuous",
+"be + V-ing : action en cours ou projet arrangé."
+],
+[
+"Siblings",
+"Frères et sœurs."
+],
+[
+"Background",
+"Origines, parcours, milieu d’une personne."
+]
+]
+},
+{
+"id": "past",
+"title": "Les temps du passé : preterit et present perfect",
+"time": 14,
+"sum": "Distinguer le prétérit (passé daté) du present perfect (lien avec le présent) et raconter une histoire au passé.",
+"blocks": [
+{
+"t": "p",
+"x": "Le passé est la grande difficulté du français vers l’anglais : le passé composé français correspond tantôt au **preterit**, tantôt au **present perfect**. La clé : **le moment est-il daté / terminé ?**"
+},
+{
+"t": "table",
+"head": [
+"Temps",
+"Formation",
+"Emploi",
+"Exemple"
+],
+"rows": [
+[
+"Preterit (past simple)",
+"V-ed ou forme irrégulière",
+"action terminée, située dans le passé",
+"I **visited** London in 2019."
+],
+[
+"Present perfect",
+"have/has + participe passé",
+"lien avec le présent : bilan, expérience, durée (for/since)",
+"I **have visited** London twice."
+],
+[
+"Past continuous",
+"was/were + V-ing",
+"action en cours dans le passé (arrière-plan)",
+"I **was walking** when it started to rain."
+],
+[
+"Past perfect",
+"had + participe passé",
+"action antérieure à une autre action passée",
+"She **had left** before I arrived."
+]
+],
+"cap": "Les quatre temps du passé du programme de seconde."
+},
+{
+"t": "fig",
+"type": "timeline",
+"events": [
+{
+"y": 2019,
+"t": "I visited London (preterit)"
+},
+{
+"y": 2022,
+"t": "I moved to Paris (preterit)"
+},
+{
+"y": 2026,
+"t": "I have lived here since 2022"
+}
+],
+"periods": [
+{
+"a": 2022,
+"b": 2026,
+"t": "since 2022 / for 4 years"
+}
+],
+"from": 2018,
+"to": 2027,
+"cap": "Le prétérit se place sur un point daté ; le present perfect relie un moment du passé au présent."
+},
+{
+"t": "h",
+"x": "Marqueurs de temps"
+},
+{
+"t": "table",
+"head": [
+"Avec le preterit",
+"Avec le present perfect"
+],
+"rows": [
+[
+"yesterday, last week, in 2015, ago",
+"already, yet, just, ever, never"
+],
+[
+"When did you arrive? — Two days ago.",
+"Have you ever been to Delhi?"
+],
+[
+"I met her **in May**.",
+"I have known her **since May / for six months**."
+]
+],
+"cap": "Si une date précise est donnée, on utilise le prétérit."
+},
+{
+"t": "warn",
+"x": "Faux ami de construction : *I live here since 2022* est faux. On dit **I have lived here since 2022**. De même : *How long have you been learning English?*"
+},
+{
+"t": "h",
+"x": "Quelques verbes irréguliers essentiels"
+},
+{
+"t": "table",
+"head": [
+"Base",
+"Preterit",
+"Past participle",
+"Français"
+],
+"rows": [
+[
+"go",
+"went",
+"gone",
+"aller"
+],
+[
+"see",
+"saw",
+"seen",
+"voir"
+],
+[
+"take",
+"took",
+"taken",
+"prendre"
+],
+[
+"write",
+"wrote",
+"written",
+"écrire"
+],
+[
+"buy",
+"bought",
+"bought",
+"acheter"
+],
+[
+"leave",
+"left",
+"left",
+"partir"
+],
+[
+"begin",
+"began",
+"begun",
+"commencer"
+],
+[
+"be",
+"was/were",
+"been",
+"être"
+]
+]
+},
+{
+"t": "ex",
+"title": "Choisir le bon temps",
+"q": "Complétez : « I ___ (lose) my keys yesterday and I still ___ (not find) them. »",
+"s": [
+"« Yesterday » est un marqueur daté : **lost** (preterit).",
+"« Still » + conséquence présente : **haven’t found** (present perfect).",
+"Phrase : I lost my keys yesterday and I haven’t found them yet."
+]
+},
+{
+"t": "tip",
+"title": "Raconter un souvenir",
+"x": [
+"Situez la scène (past continuous) : *It was raining…*",
+"Racontez les événements (preterit) : *I opened the door…*",
+"Évoquez ce qui s’était passé avant (past perfect) : *I had forgotten my umbrella.*"
+]
+},
+{
+"t": "key",
+"x": [
+"Date précise ou fin de période = preterit.",
+"Bilan, expérience, durée jusqu’à maintenant = present perfect.",
+"For = durée ; since = point de départ.",
+"Past perfect = passé du passé."
+]
+}
+],
+"quiz": [
+{
+"q": "« I ___ him last week. »",
+"o": [
+"have seen",
+"saw",
+"see",
+"was seeing"
+],
+"a": 1,
+"e": "Last week est un marqueur daté : preterit."
+},
+{
+"q": "« She ___ in Manchester since 2020. »",
+"o": [
+"lives",
+"lived",
+"has lived",
+"is living"
+],
+"a": 2,
+"e": "Since + durée jusqu’à maintenant : present perfect."
+},
+{
+"q": "Quel est le participe passé de « write » ?",
+"o": [
+"wrote",
+"writed",
+"written",
+"wroten"
+],
+"a": 2,
+"e": "write – wrote – written."
+},
+{
+"q": "« When I arrived, the film ___ . »",
+"o": [
+"already started",
+"had already started",
+"has already started",
+"already starts"
+],
+"a": 1,
+"e": "Action antérieure à « arrived » : past perfect."
+},
+{
+"q": "Quelle phrase est correcte ?",
+"o": [
+"Have you finished yesterday?",
+"Did you finish yesterday?",
+"Do you finished yesterday?",
+"Are you finishing yesterday?"
+],
+"a": 1,
+"e": "Yesterday impose le prétérit, avec did + base verbale."
+}
+],
+"gloss": [
+[
+"Preterit",
+"Temps du passé pour une action terminée et datée."
+],
+[
+"Present perfect",
+"have + participe passé : lien entre passé et présent."
+],
+[
+"Past participle",
+"Troisième forme du verbe (gone, seen, written)."
+],
+[
+"Past perfect",
+"had + participe passé : action antérieure à une autre."
+]
+]
+},
+{
+"id": "modals",
+"title": "Modaux, conditionnel et hypothèses",
+"time": 13,
+"sum": "Exprimer l’obligation, la permission, la capacité, la possibilité et formuler des hypothèses avec if.",
+"blocks": [
+{
+"t": "p",
+"x": "Les **modaux** (can, could, may, might, must, should, will, would) sont suivis de la **base verbale sans to** et n’ont pas de -s à la 3e personne : *She can swim*, jamais *She cans*."
+},
+{
+"t": "table",
+"head": [
+"Modal",
+"Valeur",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"can / could",
+"capacité, permission",
+"She can speak three languages.",
+"Elle sait parler trois langues."
+],
+[
+"may / might",
+"possibilité (might = plus faible)",
+"It might rain tonight.",
+"Il se pourrait qu’il pleuve."
+],
+[
+"must",
+"obligation forte, déduction",
+"You must wear a helmet. He must be tired.",
+"Tu dois… Il doit être fatigué."
+],
+[
+"have to",
+"obligation extérieure",
+"I have to wake up at 6.",
+"Je dois (je suis obligé de)…"
+],
+[
+"should / ought to",
+"conseil",
+"You should sleep more.",
+"Tu devrais dormir plus."
+],
+[
+"mustn’t / don’t have to",
+"interdiction / absence d’obligation",
+"You mustn’t smoke. You don’t have to come.",
+"Il est interdit… Tu n’es pas obligé."
+]
+],
+"cap": "Les modaux essentiels."
+},
+{
+"t": "warn",
+"x": "**Mustn’t** (interdit) et **don’t have to** (pas obligé) n’ont pas le même sens. Au passé, must est remplacé par **had to**."
+},
+{
+"t": "h",
+"x": "Le conditionnel : if + hypothèse"
+},
+{
+"t": "table",
+"head": [
+"Type",
+"Structure",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"Réel (type 1)",
+"if + présent, will + base",
+"If it rains, we will stay home.",
+"S’il pleut, nous resterons."
+],
+[
+"Irréel du présent (type 2)",
+"if + preterit, would + base",
+"If I had more time, I would travel.",
+"Si j’avais plus de temps, je voyagerais."
+],
+[
+"Irréel du passé (type 3)",
+"if + past perfect, would have + p.p.",
+"If I had known, I would have called.",
+"Si j’avais su, j’aurais appelé."
+]
+],
+"cap": "Trois types d’hypothèses (le type 3 est approfondi en première)."
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Hypothèse possible ?",
+"c": 0,
+"id": "a"
+},
+{
+"t": "Oui : if + present, will",
+"c": 2,
+"id": "b"
+}
+],
+[
+{
+"t": "Imaginaire, présent ?",
+"c": 0,
+"id": "c"
+},
+{
+"t": "if + preterit, would",
+"c": 3,
+"id": "d"
+}
+],
+[
+{
+"t": "Regret, passé ?",
+"c": 0,
+"id": "e"
+},
+{
+"t": "if + had + p.p., would have + p.p.",
+"c": 1,
+"id": "f"
+}
+]
+],
+"edges": [
+[
+"a",
+"b",
+"oui"
+],
+[
+"a",
+"c",
+"non"
+],
+[
+"c",
+"d",
+"oui"
+],
+[
+"c",
+"e",
+"non"
+],
+[
+"e",
+"f",
+"oui"
+]
+],
+"cap": "Choisir la bonne structure conditionnelle."
+},
+{
+"t": "warn",
+"x": "On n’emploie **jamais would dans la proposition en if** : *If I would have time* est faux. On écrit *If I had time*."
+},
+{
+"t": "ex",
+"title": "Transformer",
+"q": "Mettez au bon temps : « If she (study) harder, she (pass) the exam. » (irréel du passé)",
+"s": [
+"Type 3 : if + past perfect, would have + participe passé.",
+"If she **had studied** harder, she **would have passed** the exam."
+]
+},
+{
+"t": "key",
+"x": [
+"Modaux + base verbale, sans -s ni to.",
+"Mustn’t = interdit ; don’t have to = pas nécessaire.",
+"Type 1 : if + présent, will. Type 2 : if + preterit, would.",
+"Jamais would après if."
+]
+}
+],
+"quiz": [
+{
+"q": "« You ___ park here: it’s forbidden. »",
+"o": [
+"don’t have to",
+"mustn’t",
+"shouldn’t to",
+"can’t to"
+],
+"a": 1,
+"e": "Mustn’t exprime l’interdiction."
+},
+{
+"q": "« If I ___ rich, I would buy a boat. »",
+"o": [
+"am",
+"will be",
+"were",
+"would be"
+],
+"a": 2,
+"e": "Type 2 : if + preterit (were/was)."
+},
+{
+"q": "Quelle phrase est correcte ?",
+"o": [
+"She cans swim.",
+"She can to swim.",
+"She can swim.",
+"She cans to swim."
+],
+"a": 2,
+"e": "Modal + base verbale, sans -s ni to."
+},
+{
+"q": "« If it rains tomorrow, we ___ the match. »",
+"o": [
+"would cancel",
+"will cancel",
+"cancelled",
+"would have cancelled"
+],
+"a": 1,
+"e": "Hypothèse possible : if + présent, will."
+},
+{
+"q": "« You don’t have to come » signifie :",
+"o": [
+"Il est interdit de venir.",
+"Tu n’es pas obligé de venir.",
+"Tu ne peux pas venir.",
+"Tu ne dois pas venir."
+],
+"a": 1,
+"e": "Don’t have to = absence d’obligation."
+}
+],
+"gloss": [
+[
+"Modal",
+"Auxiliaire (can, must, should…) suivi de la base verbale."
+],
+[
+"Conditional",
+"Mode de l’hypothèse : would + base."
+],
+[
+"Mustn’t",
+"Interdiction."
+],
+[
+"Ought to",
+"Conseil, équivalent de should."
+]
+]
+},
+{
+"id": "passive-reported",
+"title": "Voix passive et discours indirect",
+"time": 13,
+"sum": "Passer de l’actif au passif et rapporter des paroles en adaptant temps, pronoms et repères.",
+"blocks": [
+{
+"t": "h",
+"x": "La voix passive"
+},
+{
+"t": "def",
+"title": "Passif",
+"x": "Structure : **be (au temps voulu) + participe passé**. On l’emploie quand l’agent est inconnu, évident ou moins important que l’action."
+},
+{
+"t": "table",
+"head": [
+"Temps",
+"Actif",
+"Passif"
+],
+"rows": [
+[
+"Présent",
+"They make cars here.",
+"Cars **are made** here."
+],
+[
+"Preterit",
+"Shakespeare wrote Hamlet.",
+"Hamlet **was written** by Shakespeare."
+],
+[
+"Present perfect",
+"They have built a school.",
+"A school **has been built**."
+],
+[
+"Futur",
+"They will announce the results.",
+"The results **will be announced**."
+],
+[
+"Modal",
+"You must send the form.",
+"The form **must be sent**."
+]
+],
+"cap": "Le complément d’agent est introduit par **by**."
+},
+{
+"t": "warn",
+"x": "Le français « On a volé mon vélo » donne souvent un passif : *My bike was stolen*. Attention aussi : *I was given a book* est correct (le bénéficiaire peut être sujet)."
+},
+{
+"t": "h",
+"x": "Le discours indirect (reported speech)"
+},
+{
+"t": "p",
+"x": "On rapporte des paroles avec *say, tell, ask*. Si le verbe introducteur est au passé, on « recule » d’un temps et on change les repères."
+},
+{
+"t": "table",
+"head": [
+"Discours direct",
+"Discours indirect"
+],
+"rows": [
+[
+"« I am tired. »",
+"She said (that) she **was** tired."
+],
+[
+"« I live in Leeds. »",
+"He said he **lived** in Leeds."
+],
+[
+"« I have finished. »",
+"She said she **had finished**."
+],
+[
+"« I will help you. »",
+"He said he **would** help me."
+],
+[
+"« I can swim. »",
+"She said she **could** swim."
+],
+[
+"now / today / tomorrow / here",
+"then / that day / the next day / there"
+]
+],
+"cap": "Concordance des temps en discours indirect."
+},
+{
+"t": "table",
+"head": [
+"Type",
+"Direct",
+"Indirect"
+],
+"rows": [
+[
+"Question ouverte",
+"« Where do you live? »",
+"He asked me **where I lived**."
+],
+[
+"Question fermée",
+"« Are you ready? »",
+"She asked **if / whether I was** ready."
+],
+[
+"Ordre",
+"« Close the door! »",
+"He told me **to close** the door."
+]
+],
+"cap": "Dans une question indirecte, l’ordre est celui d’une phrase affirmative (pas d’inversion, pas de do)."
+},
+{
+"t": "ex",
+"title": "Rapporter",
+"q": "Mettez au discours indirect : « I don’t know where you are going », she said.",
+"s": [
+"Verbe introducteur au passé : present → preterit.",
+"She said she **didn’t know where I was going**.",
+"Les pronoms changent aussi : you → I."
+]
+},
+{
+"t": "key",
+"x": [
+"Passif = be + participe passé (+ by agent).",
+"Verbe introducteur au passé : on recule d’un temps.",
+"Question indirecte : ordre affirmatif, ask + if/whether.",
+"Ordre indirect : tell + personne + to + base."
+]
+}
+],
+"quiz": [
+{
+"q": "Passif de « They sold the house » :",
+"o": [
+"The house is sold.",
+"The house was sold.",
+"The house has sold.",
+"The house sold."
+],
+"a": 1,
+"e": "Preterit actif -> was + participe passé."
+},
+{
+"q": "« I’m hungry », he said. -> He said he ___ hungry.",
+"o": [
+"is",
+"was",
+"has been",
+"would be"
+],
+"a": 1,
+"e": "Présent -> preterit."
+},
+{
+"q": "« Where do you work? » -> She asked me ___ .",
+"o": [
+"where did I work",
+"where I worked",
+"where do I work",
+"where I work did"
+],
+"a": 1,
+"e": "Pas d’inversion en question indirecte ; recul du temps."
+},
+{
+"q": "« Open the window! » -> He told me ___ .",
+"o": [
+"opening the window",
+"to open the window",
+"that I open the window",
+"open the window"
+],
+"a": 1,
+"e": "Ordre indirect : tell + to + base."
+},
+{
+"q": "Quelle phrase est au passif ?",
+"o": [
+"The film was directed by Ava DuVernay.",
+"She directs a film.",
+"They have watched it.",
+"He is directing."
+],
+"a": 0,
+"e": "Be + participe passé + by + agent."
+}
+],
+"gloss": [
+[
+"Passive voice",
+"Forme où le sujet subit l’action."
+],
+[
+"Reported speech",
+"Discours indirect."
+],
+[
+"Backshift",
+"Recul des temps en discours indirect."
+],
+[
+"Agent",
+"Celui qui fait l’action, introduit par by."
+]
+]
+},
+{
+"id": "opinion",
+"title": "Exprimer son opinion et argumenter : connecteurs",
+"time": 12,
+"sum": "Maîtriser les connecteurs logiques et les formules d’opinion pour écrire un paragraphe argumentatif.",
+"blocks": [
+{
+"t": "p",
+"x": "Argumenter, c’est donner son avis, l’appuyer par des **arguments** et des **exemples**, puis conclure. Les connecteurs rendent le raisonnement visible, ce qui compte beaucoup dans les évaluations."
+},
+{
+"t": "h",
+"x": "Donner son opinion"
+},
+{
+"t": "table",
+"head": [
+"English",
+"Français"
+],
+"rows": [
+[
+"In my opinion / To my mind",
+"À mon avis"
+],
+[
+"I (strongly) believe that…",
+"Je crois (fermement) que…"
+],
+[
+"As far as I’m concerned,…",
+"En ce qui me concerne,…"
+],
+[
+"I tend to think that…",
+"J’ai tendance à penser que…"
+],
+[
+"I am convinced that…",
+"Je suis convaincu que…"
+],
+[
+"I can’t agree with… / I disagree",
+"Je ne suis pas d’accord"
+]
+],
+"cap": "Opinion : varier les formules plutôt que répéter « I think »."
+},
+{
+"t": "h",
+"x": "Les connecteurs logiques"
+},
+{
+"t": "table",
+"head": [
+"Fonction",
+"Connecteurs",
+"Exemple"
+],
+"rows": [
+[
+"Ajouter",
+"moreover, besides, in addition, furthermore",
+"Moreover, it is cheaper."
+],
+[
+"Opposer",
+"but, however, yet, whereas, on the other hand",
+"Young people like it; older people, however, don’t."
+],
+[
+"Concéder",
+"although, even though, despite + nom/-ing",
+"Although it is expensive, it is useful."
+],
+[
+"Cause",
+"because, since, as, due to, thanks to",
+"Due to the strike, we stayed home."
+],
+[
+"Conséquence",
+"so, therefore, as a result, consequently",
+"He studied; as a result, he passed."
+],
+[
+"Illustrer",
+"for example, for instance, such as",
+"Many sports, such as rugby, are popular."
+],
+[
+"Conclure",
+"to sum up, in conclusion, all in all",
+"All in all, I think so."
+]
+],
+"cap": "Connecteurs par fonction."
+},
+{
+"t": "warn",
+"x": "**Although** + proposition ; **despite / in spite of** + nom ou -ing. *Despite of* n’existe pas. Et *because of* + nom, *because* + proposition."
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Topic sentence : thèse",
+"c": 0
+},
+{
+"t": "Argument 1 + exemple",
+"c": 2
+}
+],
+[
+{
+"t": "Argument 2 + exemple",
+"c": 2
+},
+{
+"t": "Concession / contre-argument",
+"c": 3
+}
+],
+[
+{
+"t": "Conclusion",
+"c": 1
+}
+]
+],
+"cap": "Structure d’un paragraphe argumentatif de 150 mots."
+},
+{
+"t": "ex",
+"title": "Améliorer une phrase",
+"q": "Réécrivez avec un connecteur : « Social media is useful. It is dangerous for privacy. »",
+"s": [
+"Concession : **Although social media is useful, it is dangerous for privacy.**",
+"Ou opposition : Social media is useful; however, it is dangerous for privacy."
+]
+},
+{
+"t": "tip",
+"title": "Écrire un paragraphe argumentatif",
+"x": [
+"Énoncez clairement votre thèse en une phrase.",
+"Donnez deux arguments, chacun avec un exemple précis.",
+"Prévoyez une objection et répondez-y (concession).",
+"Concluez en reformulant la thèse sans copier."
+]
+},
+{
+"t": "key",
+"x": [
+"Variez les formules d’opinion.",
+"Un connecteur = une relation logique précise.",
+"Although + proposition ; despite + nom/-ing.",
+"Un argument sans exemple reste faible."
+]
+}
+],
+"quiz": [
+{
+"q": "« ___ the rain, we went out. »",
+"o": [
+"Although",
+"Despite",
+"Because",
+"So"
+],
+"a": 1,
+"e": "Despite est suivi d’un nom (the rain)."
+},
+{
+"q": "Quel connecteur exprime la conséquence ?",
+"o": [
+"however",
+"moreover",
+"as a result",
+"whereas"
+],
+"a": 2,
+"e": "As a result = en conséquence."
+},
+{
+"q": "« ___ it was late, he kept working. »",
+"o": [
+"Despite",
+"Even though",
+"Due to",
+"Thanks to"
+],
+"a": 1,
+"e": "Even though + proposition (concession)."
+},
+{
+"q": "Traduction de « en ce qui me concerne » :",
+"o": [
+"As far as I’m concerned",
+"By far I am",
+"As long as me",
+"For me concerning"
+],
+"a": 0,
+"e": "As far as I’m concerned,…"
+}
+],
+"gloss": [
+[
+"Connector",
+"Mot de liaison logique."
+],
+[
+"Thesis",
+"Idée défendue dans un texte argumentatif."
+],
+[
+"Concession",
+"Admettre un point adverse avant de nuancer."
+],
+[
+"Topic sentence",
+"Phrase d’introduction d’un paragraphe."
+]
+]
+},
+{
+"id": "themes",
+"title": "Thèmes : voyages, migrations, jeunesse, sciences, environnement",
+"time": 14,
+"sum": "Acquérir le lexique et les idées clés des cinq thèmes de seconde pour parler et écrire.",
+"blocks": [
+{
+"t": "p",
+"x": "Cinq thèmes structurent l’année. Pour chacun : un vocabulaire utile, deux ou trois idées et un exemple concret réutilisable à l’oral et à l’écrit."
+},
+{
+"t": "table",
+"head": [
+"Thème",
+"Vocabulaire clé",
+"Idée / exemple"
+],
+"rows": [
+[
+"Voyages et migrations",
+"a refugee, an immigrant, a border, to settle, a passport, to flee, a host country",
+"Migrations : pourquoi partir (war, poverty) et accueil ; ex. la Windrush generation arrivée en Grande-Bretagne en 1948."
+],
+[
+"Jeunesse et société",
+"peer pressure, bullying, a teenager, school life, a gap year, to fit in",
+"Réseaux sociaux, harcèlement, engagement des jeunes (Malala Yousafzai)."
+],
+[
+"Sciences et innovations",
+"an invention, a breakthrough, artificial intelligence, a device, research, to cure",
+"Intelligence artificielle, vaccins, énergies renouvelables."
+],
+[
+"Environnement",
+"climate change, global warming, pollution, to recycle, renewable energy, a landfill",
+"Réduire les déchets, le rôle de Greta Thunberg."
+],
+[
+"Vie quotidienne et identité",
+"a routine, a hobby, family ties, a nickname",
+"Cf. chapitre 1."
+]
+],
+"cap": "Les thèmes de seconde."
+},
+{
+"t": "h",
+"x": "Lexique des migrations et des voyages"
+},
+{
+"t": "table",
+"head": [
+"English",
+"Français"
+],
+"rows": [
+[
+"a refugee / an asylum seeker",
+"un réfugié / un demandeur d’asile"
+],
+[
+"to emigrate / to immigrate",
+"émigrer / immigrer"
+],
+[
+"to cross a border",
+"franchir une frontière"
+],
+[
+"a journey / a trip / a trip abroad",
+"un voyage"
+],
+[
+"to look for a better life",
+"chercher une vie meilleure"
+],
+[
+"culture shock",
+"choc culturel"
+]
+]
+},
+{
+"t": "h",
+"x": "Lexique de l’environnement"
+},
+{
+"t": "table",
+"head": [
+"English",
+"Français"
+],
+"rows": [
+[
+"global warming",
+"réchauffement climatique"
+],
+[
+"greenhouse gases",
+"gaz à effet de serre"
+],
+[
+"to reduce / to cut",
+"réduire"
+],
+[
+"endangered species",
+"espèces menacées"
+],
+[
+"sea level rise",
+"montée du niveau de la mer"
+],
+[
+"to raise awareness",
+"sensibiliser"
+]
+]
+},
+{
+"t": "warn",
+"x": "Faux amis : *actually* = en fait (pas « actuellement » = currently) ; *to attend* = assister à (pas « attendre » = to wait) ; *a library* = une bibliothèque (pas « librairie » = bookshop)."
+},
+{
+"t": "ex",
+"title": "Présenter une opinion sur un thème",
+"q": "Écrire trois phrases sur « Should countries open their borders? »",
+"s": [
+"In my opinion, countries should welcome refugees because they flee war.",
+"Moreover, immigrants often contribute to the economy.",
+"However, governments must organise integration carefully."
+]
+},
+{
+"t": "key",
+"x": [
+"Un thème = vocabulaire + idées + un exemple concret.",
+"Attention aux faux amis (actually, attend, library).",
+"Réutilisez les connecteurs du chapitre précédent."
+]
+}
+],
+"quiz": [
+{
+"q": "« Actually » signifie :",
+"o": [
+"actuellement",
+"en fait",
+"autrefois",
+"activement"
+],
+"a": 1,
+"e": "Actually = en fait. Actuellement = currently."
+},
+{
+"q": "« A refugee » est :",
+"o": [
+"un voyageur",
+"un réfugié",
+"un refus",
+"un régime"
+],
+"a": 1,
+"e": "Refugee = réfugié."
+},
+{
+"q": "« To raise awareness » :",
+"o": [
+"élever un enfant",
+"sensibiliser",
+"réveiller",
+"se lever"
+],
+"a": 1,
+"e": "Raise awareness = sensibiliser."
+},
+{
+"q": "Quelle expression parle du climat ?",
+"o": [
+"global warming",
+"culture shock",
+"peer pressure",
+"a gap year"
+],
+"a": 0,
+"e": "Global warming = réchauffement climatique."
+}
+],
+"gloss": [
+[
+"Refugee",
+"Personne qui fuit son pays à cause de la guerre ou des persécutions."
+],
+[
+"Global warming",
+"Hausse de la température moyenne de la planète."
+],
+[
+"Peer pressure",
+"Pression exercée par les camarades."
+],
+[
+"Breakthrough",
+"Découverte majeure."
+]
+]
+},
+{
+"id": "methods",
+"title": "Méthodes : compréhension, notes, reformulation, expression",
+"time": 14,
+"sum": "Maîtriser des stratégies pour comprendre un document écrit ou oral et s’exprimer à l’écrit et à l’oral.",
+"blocks": [
+{
+"t": "h",
+"x": "Compréhension de l’écrit"
+},
+{
+"t": "steps",
+"x": [
+"Observez le **paratexte** : titre, source, date, image.",
+"Lisez en entier pour le sens général (qui, quoi, où, quand).",
+"Repérez les mots-clés et les connecteurs.",
+"Relisez pour répondre précisément ; justifiez par une citation brève.",
+"Ne traduisez pas mot à mot ; déduisez les mots inconnus du contexte."
+]
+},
+{
+"t": "h",
+"x": "Compréhension de l’oral"
+},
+{
+"t": "tip",
+"title": "Avant, pendant, après l’écoute",
+"x": [
+"Avant : lisez la consigne, devinez le thème et le type de document.",
+"Pendant (1re écoute) : notez noms, chiffres, lieux, dates.",
+"Pendant (2e écoute) : vérifiez et complétez, repérez le ton.",
+"Après : rédigez une réponse en phrases complètes."
+]
+},
+{
+"t": "h",
+"x": "Prise de notes"
+},
+{
+"t": "table",
+"head": [
+"Technique",
+"Exemple"
+],
+"rows": [
+[
+"Abréviations",
+"w/ (with), b/c (because), e.g., →"
+],
+[
+"Symboles",
+"↑ increase, ↓ decrease, = equals"
+],
+[
+"Mots-clés seuls",
+"pas de phrases complètes"
+],
+[
+"Colonnes",
+"arguments pour / contre"
+]
+],
+"cap": "Notes courtes mais lisibles."
+},
+{
+"t": "h",
+"x": "Reformulation"
+},
+{
+"t": "p",
+"x": "Reformuler, c’est redire avec ses propres mots sans trahir le sens : changer le mot (synonyme), la structure (actif/passif) ou la nature du mot (verbe → nom)."
+},
+{
+"t": "table",
+"head": [
+"Original",
+"Reformulation"
+],
+"rows": [
+[
+"Many young people use social media.",
+"A large number of teenagers are on social networks."
+],
+[
+"The government built a new school.",
+"A new school was built by the government."
+],
+[
+"He is too young to vote.",
+"He isn’t old enough to vote."
+]
+]
+},
+{
+"t": "fig",
+"type": "cycle",
+"items": [
+"Analyser le sujet",
+"Faire un plan",
+"Rédiger",
+"Relire et corriger"
+],
+"center": "Écrire",
+"cap": "Le cycle de l’écriture."
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Introduction : annoncer",
+"c": 0
+},
+{
+"t": "Développement 1",
+"c": 2
+}
+],
+[
+{
+"t": "Développement 2",
+"c": 2
+},
+{
+"t": "Conclusion",
+"c": 1
+}
+]
+],
+"cap": "Production orale en continu : 3 minutes."
+},
+{
+"t": "warn",
+"x": "Ne recopiez pas des phrases du texte : on évalue votre capacité à reformuler. Respectez aussi la consigne (nombre de mots)."
+},
+{
+"t": "key",
+"x": [
+"Lisez d’abord le paratexte.",
+"Notez des mots-clés, pas des phrases.",
+"Reformulez avec synonymes ou changement de structure.",
+"Un plan avant d’écrire."
+]
+}
+],
+"quiz": [
+{
+"q": "Que faut-il regarder en premier dans un article ?",
+"o": [
+"La dernière phrase",
+"Le paratexte",
+"Le premier mot inconnu",
+"Le dictionnaire"
+],
+"a": 1,
+"e": "Titre, source, date, image donnent le contexte."
+},
+{
+"q": "Reformuler consiste à :",
+"o": [
+"copier le texte",
+"redire avec ses propres mots",
+"traduire mot à mot",
+"résumer en un mot"
+],
+"a": 1,
+"e": "Il faut garder le sens avec d’autres formulations."
+},
+{
+"q": "Quelle abréviation signifie « because » ?",
+"o": [
+"w/",
+"b/c",
+"e.g.",
+"→"
+],
+"a": 1,
+"e": "b/c = because."
+},
+{
+"q": "Lors de la 2e écoute, on :",
+"o": [
+"arrête de noter",
+"vérifie et complète",
+"traduit",
+"dessine"
+],
+"a": 1,
+"e": "La 2e écoute sert à vérifier et compléter."
+}
+],
+"gloss": [
+[
+"Paratexte",
+"Éléments autour du texte : titre, source, image."
+],
+[
+"Skimming",
+"Lecture rapide pour le sens général."
+],
+[
+"Scanning",
+"Lecture ciblée d’une information précise."
+],
+[
+"Paraphrase",
+"Reformulation."
+]
+]
+},
+{
+"id": "culture",
+"title": "Culture : Royaume-Uni, États-Unis, Inde, Afrique anglophone",
+"time": 13,
+"sum": "Repérer les grands repères culturels et historiques du monde anglophone et aborder la lecture d’un roman court.",
+"blocks": [
+{
+"t": "fig",
+"type": "timeline",
+"events": [
+{
+"y": 1215,
+"t": "Magna Carta"
+},
+{
+"y": 1776,
+"t": "Indépendance des États-Unis"
+},
+{
+"y": 1947,
+"t": "Indépendance de l’Inde"
+},
+{
+"y": 1960,
+"t": "Indépendance du Nigeria"
+},
+{
+"y": 1994,
+"t": "Fin de l’apartheid"
+}
+],
+"from": 1200,
+"to": 2000,
+"cap": "Quelques repères de l’histoire du monde anglophone."
+},
+{
+"t": "table",
+"head": [
+"Pays / zone",
+"Repères",
+"Vocabulaire"
+],
+"rows": [
+[
+"Royaume-Uni",
+"monarchie parlementaire, quatre nations (England, Scotland, Wales, Northern Ireland)",
+"the Crown, the Commons, devolution"
+],
+[
+"États-Unis",
+"république fédérale, 50 États, Constitution de 1787",
+"Congress, the American Dream, melting pot"
+],
+[
+"Inde",
+"plus grande démocratie ; anglais langue associée ; colonie britannique jusqu’en 1947",
+"the Raj, independence, caste"
+],
+[
+"Afrique anglophone",
+"Nigeria, Ghana, Kenya, Afrique du Sud… ; anglais langue officielle ou véhiculaire",
+"Commonwealth, postcolonial, apartheid"
+]
+],
+"cap": "Quatre espaces culturels."
+},
+{
+"t": "def",
+"title": "Commonwealth",
+"x": "Association de pays, pour la plupart d’anciennes colonies britanniques, qui coopèrent sur des valeurs communes."
+},
+{
+"t": "h",
+"x": "Lire un roman court en anglais"
+},
+{
+"t": "steps",
+"x": [
+"Notez les personnages, le lieu, l’époque, le narrateur.",
+"Résumez chaque chapitre en une phrase.",
+"Relevez 10 mots nouveaux avec traduction.",
+"Relevez un thème (identité, exil, justice) et une citation brève.",
+"Préparez un avis personnel : *I enjoyed… because…*"
+]
+},
+{
+"t": "table",
+"head": [
+"English",
+"Français"
+],
+"rows": [
+[
+"the plot",
+"l’intrigue"
+],
+[
+"a character",
+"un personnage"
+],
+[
+"the narrator",
+"le narrateur"
+],
+[
+"the setting",
+"le cadre"
+],
+[
+"a theme",
+"un thème"
+],
+[
+"to take place",
+"se dérouler"
+]
+],
+"cap": "Vocabulaire du récit."
+},
+{
+"t": "p",
+"x": "Exemples d’œuvres possibles : nouvelles et romans courts d’auteurs africains anglophones comme Chinua Achebe (Nigeria) ou de la littérature britannique et américaine contemporaine ; le professeur choisit l’œuvre."
+},
+{
+"t": "ex",
+"title": "Présenter un personnage",
+"q": "Décrivez un personnage en trois phrases.",
+"s": [
+"The main character is a young girl who lives in Lagos.",
+"She is brave but sometimes impulsive.",
+"At the end, she decides to stay and fight for her village."
+]
+},
+{
+"t": "warn",
+"x": "Ne confondez pas **England** (nation), **Great Britain** (Angleterre, Écosse, Galles) et **United Kingdom** (+ Irlande du Nord)."
+},
+{
+"t": "key",
+"x": [
+"Quatre espaces : Royaume-Uni, États-Unis, Inde, Afrique anglophone.",
+"Repères : 1776, 1947, 1960, 1994.",
+"Lire un roman : personnages, lieu, thème, citation.",
+"UK ≠ England."
+]
+}
+],
+"quiz": [
+{
+"q": "L’indépendance de l’Inde date de :",
+"o": [
+"1776",
+"1947",
+"1960",
+"1994"
+],
+"a": 1,
+"e": "15 août 1947."
+},
+{
+"q": "Le Royaume-Uni comprend :",
+"o": [
+"l’Angleterre seule",
+"l’Angleterre, l’Écosse, le pays de Galles et l’Irlande du Nord",
+"seulement Londres",
+"les États-Unis"
+],
+"a": 1,
+"e": "Quatre nations."
+},
+{
+"q": "« The setting » d’un roman est :",
+"o": [
+"l’intrigue",
+"le cadre",
+"le narrateur",
+"la fin"
+],
+"a": 1,
+"e": "Setting = cadre spatio-temporel."
+},
+{
+"q": "Le Commonwealth est :",
+"o": [
+"une monnaie",
+"une association de pays liés à l’histoire britannique",
+"un traité militaire",
+"un parti"
+],
+"a": 1,
+"e": "Il réunit d’anciennes colonies britanniques notamment."
+}
+],
+"gloss": [
+[
+"Commonwealth",
+"Association d’États liés à l’empire britannique."
+],
+[
+"Postcolonial",
+"Qui concerne l’après-colonisation."
+],
+[
+"Setting",
+"Cadre d’un récit."
+],
+[
+"Plot",
+"Intrigue."
+]
+]
+}
+]
+},
+"anglais-Tle": {
+"note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+"sources": [
+[
+"Éduscol — Langues vivantes (programmes du lycée)",
+"https://eduscol.education.fr/"
+],
+[
+"Ministère de l’Éducation nationale — Programmes du lycée",
+"https://www.education.gouv.fr/"
+],
+[
+"Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+"https://www.coe.int/fr/web/common-european-framework-reference-languages"
+],
+[
+"Éduscol — Bulletin officiel de l’Éducation nationale",
+"https://www.education.gouv.fr/bo"
+]
+],
+"chapters": [
+{
+"id": "axes",
+"title": "Les axes de terminale et le niveau B2",
+"time": 12,
+"sum": "Comprendre les axes de terminale (cinq sur six à traiter), le niveau B2 attendu et les épreuves.",
+"blocks": [
+{
+"t": "p",
+"x": "En terminale, l’enseignement commun vise le niveau **B2 en LVA** et **B1 en LVB**. La spécialité **LLCER** (langues, littératures et cultures étrangères et régionales) approfondit les œuvres et la civilisation ; elle donne lieu à des épreuves écrite et orale. Les axes d’étude (cinq sur six à traiter dans l’année) sont :"
+},
+{
+"t": "table",
+"head": [
+"Axe",
+"Problématiques possibles",
+"Exemples de notions"
+],
+"rows": [
+[
+"Espace privé et espace public",
+"Comment concilier intimité et visibilité ?",
+"privacy, home, surveillance, gated communities"
+],
+[
+"Territoire et mémoire",
+"Comment un lieu garde-t-il la trace du passé ?",
+"monuments, slavery, colonialism, heritage"
+],
+[
+"Fictions et réalités",
+"Que nous disent les fictions du réel ?",
+"dystopia, deepfakes, post-truth"
+],
+[
+"Enjeux et formes de la communication",
+"Comment l’information circule-t-elle ?",
+"media, propaganda, social networks, speeches"
+],
+[
+"Citoyenneté et mondes virtuels",
+"Quels droits et devoirs en ligne ?",
+"digital rights, online activism, algorithms"
+],
+[
+"Axe 6 propre à l’aire anglophone",
+"Par exemple : le Royaume-Uni et ses nations",
+"devolution, Scotland, Wales, Northern Ireland"
+]
+],
+"cap": "Axes de terminale (sixième axe adapté par aire linguistique)."
+},
+{
+"t": "h",
+"x": "Zoom sur l’axe 6 : le Royaume-Uni et ses nations"
+},
+{
+"t": "table",
+"head": [
+"Nation",
+"Capitale",
+"Repères"
+],
+"rows": [
+[
+"England",
+"London",
+"la plus peuplée ; Parlement de Westminster"
+],
+[
+"Scotland",
+"Edinburgh",
+"Parlement écossais ; référendum d’indépendance de 2014 (le « non » l’emporte)"
+],
+[
+"Wales",
+"Cardiff",
+"langue galloise ; Senedd (parlement gallois)"
+],
+[
+"Northern Ireland",
+"Belfast",
+"accord du Vendredi saint (1998) après le conflit nord-irlandais"
+]
+],
+"cap": "Le Royaume-Uni et la dévolution (devolution) : transfert de pouvoirs aux nations."
+},
+{
+"t": "h",
+"x": "Niveau B2 : ce qu’on attend"
+},
+{
+"t": "table",
+"head": [
+"Compétence",
+"Descripteur B2"
+],
+"rows": [
+[
+"Comprendre l’oral",
+"suivre un discours étendu et des argumentations complexes sur un sujet connu"
+],
+[
+"Comprendre l’écrit",
+"lire des articles et rapports où l’auteur adopte un point de vue particulier"
+],
+[
+"S’exprimer à l’oral",
+"présenter un sujet de façon claire et détaillée, défendre un point de vue en pesant le pour et le contre"
+],
+[
+"Interagir",
+"participer activement à une discussion, spontanément et avec aisance"
+],
+[
+"Écrire",
+"rédiger un texte clair et détaillé, un essai, en respectant une structure"
+]
+],
+"cap": "Le niveau B2 du CECRL."
+},
+{
+"t": "warn",
+"x": "Le niveau B2 n’exige pas un anglais sans faute mais une langue **précise, nuancée et organisée**. Évitez les phrases trop simples : variez les structures."
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Nature, source, date",
+"c": 0
+},
+{
+"t": "Axe et notion",
+"c": 2
+}
+],
+[
+{
+"t": "Point de vue, procédés",
+"c": 2
+},
+{
+"t": "Mise en relation avec d’autres documents",
+"c": 1
+}
+]
+],
+"cap": "Parcours d’analyse d’un document de terminale."
+},
+{
+"t": "ex",
+"title": "Rattacher un document à un axe",
+"q": "Discours d’un militant sur la mémoire d’un monument controversé. Axe ?",
+"s": [
+"Un monument rappelle un passé historique : mémoire.",
+"Axe : **territoire et mémoire**.",
+"Questions : who gets remembered ? who decides ?"
+]
+},
+{
+"t": "key",
+"x": [
+"Terminale : B2 en LVA, B1 en LVB ; LLCER approfondit.",
+"Six axes, cinq à traiter.",
+"Le B2 demande précision, nuances, organisation.",
+"Toujours mettre en relation plusieurs documents."
+]
+}
+],
+"quiz": [
+{
+"q": "Le niveau visé en LVA en terminale est :",
+"o": [
+"A2",
+"B1",
+"B2",
+"C1"
+],
+"a": 2,
+"e": "Niveau B2 du CECRL."
+},
+{
+"q": "Un monument controversé relève de l’axe :",
+"o": [
+"Territoire et mémoire",
+"Fictions et réalités",
+"Citoyenneté et mondes virtuels",
+"Communication"
+],
+"a": 0,
+"e": "Il s’agit de mémoire dans l’espace."
+},
+{
+"q": "LLCER signifie :",
+"o": [
+"Langues, littératures et cultures étrangères et régionales",
+"Langues et lettres classiques",
+"Lecture et littérature",
+"Langage et communication"
+],
+"a": 0,
+"e": "C’est la spécialité de langues."
+},
+{
+"q": "Le B2 attend surtout :",
+"o": [
+"Une langue précise et nuancée",
+"Aucune erreur",
+"Seulement du vocabulaire",
+"Des phrases courtes"
+],
+"a": 0,
+"e": "On vise nuance et organisation."
+}
+],
+"gloss": [
+[
+"LLCER",
+"Spécialité Langues, littératures et cultures étrangères et régionales."
+],
+[
+"B2",
+"Niveau indépendant avancé du CECRL."
+],
+[
+"Heritage",
+"Patrimoine."
+],
+[
+"Post-truth",
+"Contexte où les faits comptent moins que l’émotion."
+]
+]
+},
+{
+"id": "emphase",
+"title": "Mise en relief, inversion et formes emphatiques",
+"time": 14,
+"sum": "Utiliser les structures emphatiques (cleft sentences, inversion, do emphatique) pour un style B2.",
+"blocks": [
+{
+"t": "p",
+"x": "Pour insister sur un élément, l’anglais dispose de plusieurs outils : phrases clivées, inversion après certains adverbes négatifs, *do* emphatique, pseudo-clivées."
+},
+{
+"t": "h",
+"x": "Les phrases clivées"
+},
+{
+"t": "table",
+"head": [
+"Structure",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"It is/was + élément + that/who",
+"It was Martin Luther King who gave that speech.",
+"C’est Martin Luther King qui a prononcé ce discours."
+],
+[
+"It was + lieu/temps + that",
+"It was in 1963 that he spoke.",
+"C’est en 1963 qu’il a parlé."
+],
+[
+"What + sujet + verb + is",
+"What I need is a break.",
+"Ce dont j’ai besoin, c’est d’une pause."
+],
+[
+"All I want is…",
+"All I want is to be heard.",
+"Tout ce que je veux, c’est être entendu."
+]
+],
+"cap": "Clivées et pseudo-clivées."
+},
+{
+"t": "h",
+"x": "L’inversion après un adverbe négatif ou restrictif"
+},
+{
+"t": "table",
+"head": [
+"Adverbe",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"Never",
+"Never have I seen such a crowd.",
+"Jamais je n’ai vu une telle foule."
+],
+[
+"Rarely / Seldom",
+"Rarely do politicians admit mistakes.",
+"Rarement…"
+],
+[
+"Not only … but also",
+"Not only did he lie, but he also refused to apologise.",
+"Non seulement il a menti, mais…"
+],
+[
+"Hardly … when / No sooner … than",
+"Hardly had she arrived when it rained. / No sooner had he left than…",
+"À peine… que…"
+],
+[
+"Only after / Only then",
+"Only then did I realise.",
+"C’est alors seulement que…"
+],
+[
+"Under no circumstances",
+"Under no circumstances should you open it.",
+"En aucun cas…"
+]
+],
+"cap": "L’inversion suit le schéma de la question : auxiliaire + sujet + verbe."
+},
+{
+"t": "warn",
+"x": "Après l’adverbe, l’inversion exige un **auxiliaire** : *Never I have seen* est faux ; si le verbe est simple, on ajoute *do/does/did* : *Rarely **does** he complain.*"
+},
+{
+"t": "h",
+"x": "Do emphatique et autres procédés"
+},
+{
+"t": "table",
+"head": [
+"Procédé",
+"Exemple"
+],
+"rows": [
+[
+"Do emphatique",
+"I **do** understand your point, but… / She **did** tell me!"
+],
+[
+"Inversion conditionnelle",
+"**Should** you need help, call me. **Were** I you, I would wait."
+],
+[
+"Intensifiers",
+"utterly, absolutely, by far, far from"
+],
+[
+"So … that",
+"So great was the pressure that he resigned."
+]
+]
+},
+{
+"t": "ex",
+"title": "Transformer pour insister",
+"q": "Réécrivez en insistant : « He rarely admits he is wrong. »",
+"s": [
+"Inversion après rarely : **Rarely does he admit that he is wrong.**",
+"Autre option : *It is rarely that he admits…* (moins fréquent)."
+]
+},
+{
+"t": "key",
+"x": [
+"Clivée : It is/was … that/who.",
+"Inversion : Never/Rarely/Hardly + auxiliaire + sujet.",
+"Do emphatique : I do know.",
+"Should/Were/Had en tête = si."
+]
+}
+],
+"quiz": [
+{
+"q": "« Never ___ such a speech. »",
+"o": [
+"I have heard",
+"have I heard",
+"I heard have",
+"did I heard"
+],
+"a": 1,
+"e": "Inversion : auxiliaire avant le sujet."
+},
+{
+"q": "« It was Rosa Parks ___ refused to move. »",
+"o": [
+"who",
+"whose",
+"whom",
+"which"
+],
+"a": 0,
+"e": "Phrase clivée : it was + personne + who."
+},
+{
+"q": "« Hardly had we arrived ___ it began to rain. »",
+"o": [
+"than",
+"when",
+"that",
+"while"
+],
+"a": 1,
+"e": "Hardly … when ; no sooner … than."
+},
+{
+"q": "« ___ you need help, call me. »",
+"o": [
+"Should",
+"Would",
+"Did",
+"Do"
+],
+"a": 0,
+"e": "Should you need = If you should need."
+},
+{
+"q": "Que fait « do » dans « I do like it » ?",
+"o": [
+"Il marque l’insistance",
+"Il forme le passé",
+"Il nie",
+"Il crée un passif"
+],
+"a": 0,
+"e": "Do emphatique."
+}
+],
+"gloss": [
+[
+"Cleft sentence",
+"Phrase clivée : It is … that."
+],
+[
+"Inversion",
+"Auxiliaire placé avant le sujet."
+],
+[
+"Emphasis",
+"Mise en relief."
+],
+[
+"Intensifier",
+"Mot qui renforce un adjectif ou un verbe."
+]
+]
+},
+{
+"id": "modaux",
+"title": "Nuances modales : déduction, reproche, regret",
+"time": 13,
+"sum": "Utiliser les modaux au passé et les nuances de probabilité pour analyser et argumenter à un niveau B2.",
+"blocks": [
+{
+"t": "h",
+"x": "Probabilité et déduction"
+},
+{
+"t": "table",
+"head": [
+"Degré de certitude",
+"Présent / futur",
+"Passé",
+"Traduction"
+],
+"rows": [
+[
+"Certitude positive",
+"He must be at home.",
+"He must have left.",
+"Il doit être / Il a dû partir."
+],
+[
+"Probable",
+"She should be here soon.",
+"—",
+"Elle devrait arriver."
+],
+[
+"Possible",
+"It may / might / could be true.",
+"It may/might/could have been a mistake.",
+"Ce pourrait être / ce pourrait avoir été…"
+],
+[
+"Certitude négative",
+"He can’t be serious.",
+"He can’t / couldn’t have done it.",
+"Il ne peut pas être sérieux / l’avoir fait."
+]
+],
+"cap": "Échelle de probabilité."
+},
+{
+"t": "warn",
+"x": "Pour la déduction, **must** (certain) ne s’oppose pas à *mustn’t* mais à **can’t** : *She can’t be at home, her car isn’t there.*"
+},
+{
+"t": "h",
+"x": "Regrets et reproches : modal + have + participe passé"
+},
+{
+"t": "table",
+"head": [
+"Structure",
+"Sens",
+"Exemple"
+],
+"rows": [
+[
+"should have + p.p.",
+"regret, reproche",
+"You should have told me. (tu aurais dû)"
+],
+[
+"shouldn’t have + p.p.",
+"regret négatif",
+"I shouldn’t have said that."
+],
+[
+"could have + p.p.",
+"possibilité non réalisée",
+"She could have won."
+],
+[
+"would have + p.p.",
+"hypothèse passée",
+"I would have helped."
+],
+[
+"needn’t have + p.p.",
+"action inutile faite",
+"You needn’t have come."
+]
+],
+"cap": "Les modaux du passé."
+},
+{
+"t": "h",
+"x": "Autres nuances"
+},
+{
+"t": "table",
+"head": [
+"Expression",
+"Sens",
+"Exemple"
+],
+"rows": [
+[
+"be bound to",
+"sûr de se produire",
+"Prices are bound to rise."
+],
+[
+"be likely to",
+"probable",
+"It is likely to rain."
+],
+[
+"may well",
+"bien possible",
+"This may well change things."
+],
+[
+"be supposed to",
+"censé",
+"You are supposed to wait."
+],
+[
+"used to / would",
+"habitudes passées",
+"We used to live there."
+]
+]
+},
+{
+"t": "ex",
+"title": "Analyser une situation",
+"q": "Un détective trouve une fenêtre ouverte. Exprimez trois degrés de certitude.",
+"s": [
+"Someone **must have** entered through the window. (certain)",
+"The thief **might have** been a child. (possible)",
+"It **can’t have been** the owner. (impossible)"
+]
+},
+{
+"t": "key",
+"x": [
+"Must / may / might / can’t + have + p.p. : déduction sur le passé.",
+"Should have + p.p. : reproche ou regret.",
+"Needn’t have : fait inutilement.",
+"Bound to, likely to : nuances de probabilité."
+]
+}
+],
+"quiz": [
+{
+"q": "« He wasn’t at the meeting. He ___ ill. »",
+"o": [
+"must have been",
+"must be",
+"can have been",
+"should be"
+],
+"a": 0,
+"e": "Déduction certaine sur le passé."
+},
+{
+"q": "« You ___ me earlier! » (reproche)",
+"o": [
+"should tell",
+"should have told",
+"must have told",
+"would told"
+],
+"a": 1,
+"e": "Should have + p.p. exprime le reproche."
+},
+{
+"q": "« She can’t have forgotten » signifie :",
+"o": [
+"Elle n’a peut-être pas oublié",
+"Il est impossible qu’elle ait oublié",
+"Elle devrait oublier",
+"Elle ne veut pas oublier"
+],
+"a": 1,
+"e": "Can’t have = certitude négative sur le passé."
+},
+{
+"q": "« You needn’t have come » :",
+"o": [
+"Tu n’aurais pas dû venir.",
+"Ce n’était pas nécessaire de venir (et tu l’as fait).",
+"Tu ne peux pas venir.",
+"Tu dois venir."
+],
+"a": 1,
+"e": "Needn’t have = action faite inutilement."
+}
+],
+"gloss": [
+[
+"Modal perfect",
+"Modal + have + participe passé."
+],
+[
+"Deduction",
+"Conclusion logique à partir d’indices."
+],
+[
+"Be bound to",
+"Être certain de."
+],
+[
+"Used to",
+"Habitude passée révolue."
+]
+]
+},
+{
+"id": "lexique",
+"title": "Lexique : politique, médias, environnement, justice, intelligence artificielle",
+"time": 15,
+"sum": "Maîtriser le lexique avancé des cinq grands domaines pour parler et écrire à un niveau B2.",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Domaine",
+"English",
+"Français"
+],
+"rows": [
+[
+"Politique",
+"a bill / to pass a law",
+"un projet de loi / voter une loi"
+],
+[
+"Politique",
+"the electorate",
+"l’électorat"
+],
+[
+"Politique",
+"a landslide victory",
+"une victoire écrasante"
+],
+[
+"Politique",
+"a coalition",
+"une coalition"
+],
+[
+"Médias",
+"a press release",
+"un communiqué de presse"
+],
+[
+"Médias",
+"clickbait",
+"piège à clics"
+],
+[
+"Médias",
+"an echo chamber",
+"une bulle de filtres"
+],
+[
+"Médias",
+"to go viral",
+"devenir viral"
+],
+[
+"Environnement",
+"carbon footprint",
+"empreinte carbone"
+],
+[
+"Environnement",
+"sustainable development",
+"développement durable"
+],
+[
+"Environnement",
+"to phase out fossil fuels",
+"éliminer progressivement les énergies fossiles"
+],
+[
+"Environnement",
+"biodiversity loss",
+"perte de biodiversité"
+],
+[
+"Justice",
+"a trial / a verdict",
+"un procès / un verdict"
+],
+[
+"Justice",
+"to sentence",
+"condamner"
+],
+[
+"Justice",
+"the rule of law",
+"l’État de droit"
+],
+[
+"Justice",
+"a miscarriage of justice",
+"une erreur judiciaire"
+],
+[
+"IA",
+"artificial intelligence (AI)",
+"intelligence artificielle"
+],
+[
+"IA",
+"an algorithm",
+"un algorithme"
+],
+[
+"IA",
+"bias in data",
+"biais dans les données"
+],
+[
+"IA",
+"a deepfake",
+"un hypertrucage"
+]
+],
+"cap": "Lexique de terminale par domaine."
+},
+{
+"t": "warn",
+"x": "Faux amis : *a prejudice* (un préjugé), *a sentence* peut être une peine ; *eventually* = finalement (pas « éventuellement » = possibly) ; *sensible* = raisonnable (sensitive = sensible)."
+},
+{
+"t": "h",
+"x": "Formules pour argumenter sur l’IA"
+},
+{
+"t": "table",
+"head": [
+"Pour",
+"Contre"
+],
+"rows": [
+[
+"AI can speed up medical research.",
+"AI may replace human jobs."
+],
+[
+"It helps make better decisions.",
+"It can reproduce bias."
+],
+[
+"It saves time on repetitive tasks.",
+"It raises privacy concerns."
+]
+],
+"cap": "Pour / contre : l’intelligence artificielle."
+},
+{
+"t": "tip",
+"title": "Apprendre le lexique efficacement",
+"x": [
+"Regroupez les mots par thème (cartes mentales).",
+"Apprenez les collocations : *to pass a law*, *to reach a verdict*.",
+"Employez chaque mot dans une phrase personnelle.",
+"Révisez à intervalles espacés."
+]
+},
+{
+"t": "ex",
+"title": "Écrire avec le lexique",
+"q": "Rédigez deux phrases sur l’environnement.",
+"s": [
+"Governments must phase out fossil fuels to reduce our carbon footprint.",
+"Otherwise, biodiversity loss will accelerate."
+]
+},
+{
+"t": "key",
+"x": [
+"Apprenez les collocations, pas seulement les mots isolés.",
+"Attention aux faux amis (eventually, sensible).",
+"Préparez un pour et un contre par domaine.",
+"Employez le lexique pour illustrer vos axes."
+]
+}
+],
+"quiz": [
+{
+"q": "« Eventually » signifie :",
+"o": [
+"éventuellement",
+"finalement",
+"évidemment",
+"exactement"
+],
+"a": 1,
+"e": "Eventually = finalement."
+},
+{
+"q": "« A deepfake » est :",
+"o": [
+"un hypertrucage",
+"une mauvaise actualité",
+"un filtre",
+"un algorithme"
+],
+"a": 0,
+"e": "Deepfake = hypertrucage."
+},
+{
+"q": "« The electorate » désigne :",
+"o": [
+"les élus",
+"l’électorat",
+"l’élection",
+"le gouvernement"
+],
+"a": 1,
+"e": "Electorate = ensemble des électeurs."
+},
+{
+"q": "« Carbon footprint » :",
+"o": [
+"empreinte carbone",
+"charbon",
+"pollution sonore",
+"énergie"
+],
+"a": 0,
+"e": "Empreinte carbone."
+}
+],
+"gloss": [
+[
+"Electorate",
+"Ensemble des électeurs."
+],
+[
+"Echo chamber",
+"Espace où l’on n’entend que ses propres opinions."
+],
+[
+"Verdict",
+"Décision d’un jury."
+],
+[
+"Algorithm",
+"Suite d’instructions de calcul."
+]
+]
+},
+{
+"id": "essai",
+"title": "Techniques : essai de 300 mots, synthèse et exposé de 5 minutes",
+"time": 16,
+"sum": "Rédiger un essai argumentatif structuré, faire une synthèse de documents et préparer un exposé de 5 minutes.",
+"blocks": [
+{
+"t": "h",
+"x": "L’essai argumentatif de 300 mots"
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Introduction : accroche, thèse, plan",
+"c": 0
+}
+],
+[
+{
+"t": "Paragraphe 1 : argument + exemple",
+"c": 2
+},
+{
+"t": "Paragraphe 2 : argument + exemple",
+"c": 2
+}
+],
+[
+{
+"t": "Paragraphe 3 : contre-argument + réfutation",
+"c": 3
+},
+{
+"t": "Conclusion : bilan + ouverture",
+"c": 1
+}
+]
+],
+"cap": "Structure d’un essai argumentatif."
+},
+{
+"t": "table",
+"head": [
+"Partie",
+"Mots (environ)",
+"Contenu"
+],
+"rows": [
+[
+"Introduction",
+"50",
+"accroche, présentation du sujet, thèse, annonce du plan"
+],
+[
+"Corps (3 paragraphes)",
+"200",
+"topic sentence, argument, exemple, lien"
+],
+[
+"Conclusion",
+"50",
+"reformulation, bilan nuancé, ouverture"
+]
+],
+"cap": "Répartition indicative."
+},
+{
+"t": "tip",
+"title": "Rédiger un essai efficace",
+"x": [
+"Analysez le sujet : mots-clés, question posée.",
+"Faites un plan : 2 ou 3 idées avec exemples.",
+"Rédigez en variant les connecteurs.",
+"Relisez : orthographe, accords, temps, nombre de mots."
+]
+},
+{
+"t": "h",
+"x": "Connecteurs de niveau B2"
+},
+{
+"t": "table",
+"head": [
+"Fonction",
+"Connecteurs"
+],
+"rows": [
+[
+"Concession",
+"admittedly, granted, while it is true that"
+],
+[
+"Opposition forte",
+"nevertheless, nonetheless, in contrast"
+],
+[
+"Conséquence",
+"hence, thus, which is why"
+],
+[
+"Insister",
+"above all, indeed, in fact"
+],
+[
+"Conclure",
+"on balance, all things considered, ultimately"
+]
+]
+},
+{
+"t": "h",
+"x": "La synthèse de documents"
+},
+{
+"t": "steps",
+"x": [
+"Repérez pour chaque document : auteur, date, thèse.",
+"Trouvez 2 ou 3 axes de comparaison.",
+"Rédigez par thème : *While A argues… B stresses…*",
+"Ne donnez pas votre avis (sauf demande contraire).",
+"Concluez sur la question posée."
+]
+},
+{
+"t": "h",
+"x": "L’exposé de 5 minutes"
+},
+{
+"t": "table",
+"head": [
+"Minute",
+"Contenu"
+],
+"rows": [
+[
+"0–1",
+"accroche et problématique, annonce du plan"
+],
+[
+"1–2",
+"première partie avec un exemple culturel"
+],
+[
+"2–3",
+"deuxième partie avec un exemple culturel"
+],
+[
+"3–4",
+"troisième partie, nuance"
+],
+[
+"4–5",
+"conclusion et ouverture"
+]
+],
+"cap": "Gestion du temps de l’exposé."
+},
+{
+"t": "warn",
+"x": "Ne lisez pas votre exposé : le jury apprécie le contact visuel. Évitez les listes de faits sans lien : chaque exemple doit servir un argument."
+},
+{
+"t": "ex",
+"title": "Introduction d’essai",
+"q": "Sujet : « Should social networks be regulated? » Écrivez une introduction.",
+"s": [
+"Hook : Every minute, millions of posts are shared online.",
+"Thesis : I believe social networks should be regulated.",
+"Plan : First, I will show that misinformation spreads quickly; then I will consider the issue of free speech."
+]
+},
+{
+"t": "key",
+"x": [
+"Essai : intro, 3 paragraphes, conclusion.",
+"Chaque paragraphe : topic sentence + argument + exemple.",
+"Synthèse : plan thématique, pas d’avis personnel.",
+"Exposé : mots-clés, chronomètre, exemples culturels."
+]
+}
+],
+"quiz": [
+{
+"q": "Une synthèse de documents doit :",
+"o": [
+"donner un avis personnel",
+"comparer les documents par thème",
+"traduire les textes",
+"résumer un seul document"
+],
+"a": 1,
+"e": "La synthèse croise les documents."
+},
+{
+"q": "Quel connecteur marque une concession ?",
+"o": [
+"admittedly",
+"hence",
+"above all",
+"thus"
+],
+"a": 0,
+"e": "Admittedly = certes."
+},
+{
+"q": "Une introduction contient :",
+"o": [
+"la conclusion",
+"accroche, thèse, plan",
+"seulement un exemple",
+"une citation sans lien"
+],
+"a": 1,
+"e": "Hook, thesis, plan."
+},
+{
+"q": "Quel est le but d’un contre-argument ?",
+"o": [
+"Se contredire",
+"Montrer qu’on a pesé le pour et le contre",
+"Allonger",
+"Éviter la thèse"
+],
+"a": 1,
+"e": "On le réfute pour renforcer la thèse."
+}
+],
+"gloss": [
+[
+"Hook",
+"Phrase d’accroche."
+],
+[
+"Thesis",
+"Position défendue."
+],
+[
+"Counter-argument",
+"Argument adverse."
+],
+[
+"Rebuttal",
+"Réfutation."
+]
+]
+},
+{
+"id": "memoire",
+"title": "Mémoire de l’esclavage, du colonialisme et mouvements civiques",
+"time": 15,
+"sum": "Connaître les faits essentiels et le vocabulaire de la mémoire de l’esclavage, du colonialisme et des luttes pour les droits.",
+"blocks": [
+{
+"t": "fig",
+"type": "timeline",
+"events": [
+{
+"y": 1807,
+"t": "Abolition de la traite (RU)"
+},
+{
+"y": 1833,
+"t": "Abolition de l’esclavage (Empire britannique)"
+},
+{
+"y": 1865,
+"t": "13e amendement (USA)"
+},
+{
+"y": 1948,
+"t": "Apartheid (Afrique du Sud)"
+},
+{
+"y": 1963,
+"t": "Marche sur Washington"
+},
+{
+"y": 1994,
+"t": "Mandela président"
+}
+],
+"from": 1800,
+"to": 2000,
+"cap": "Repères : de la traite négrière aux luttes pour l’égalité."
+},
+{
+"t": "p",
+"x": "**Le commerce triangulaire** (XVIe-XIXe siècles) a conduit des millions d’Africains vers les Amériques. L’Empire britannique abolit la traite en 1807 et l’esclavage dans la plupart de ses colonies en 1833 ; aux États-Unis, le 13e amendement l’abolit en 1865 après la guerre de Sécession."
+},
+{
+"t": "table",
+"head": [
+"English",
+"Français"
+],
+"rows": [
+[
+"the slave trade",
+"la traite négrière"
+],
+[
+"to abolish",
+"abolir"
+],
+[
+"enslaved people",
+"personnes réduites en esclavage"
+],
+[
+"reparations",
+"réparations"
+],
+[
+"to commemorate",
+"commémorer"
+],
+[
+"a memorial / a monument",
+"un mémorial / un monument"
+],
+[
+"decolonisation",
+"la décolonisation"
+],
+[
+"segregation / apartheid",
+"ségrégation / apartheid"
+]
+],
+"cap": "Lexique de la mémoire."
+},
+{
+"t": "h",
+"x": "Controverses mémorielles"
+},
+{
+"t": "p",
+"x": "Aujourd’hui, des débats portent sur les **statues** de personnages liés à l’esclavage, sur l’enseignement de l’histoire coloniale et sur d’éventuelles réparations. Pour traiter l’axe « territoire et mémoire », on peut comparer : *who is honoured ?*, *who is forgotten ?*, *who decides ?*"
+},
+{
+"t": "h",
+"x": "Mouvements civiques et leaders"
+},
+{
+"t": "table",
+"head": [
+"Personnalité",
+"Pays",
+"Rôle"
+],
+"rows": [
+[
+"Frederick Douglass",
+"États-Unis",
+"ancien esclave, abolitionniste"
+],
+[
+"Martin Luther King",
+"États-Unis",
+"leader non violent des droits civiques"
+],
+[
+"Malcolm X",
+"États-Unis",
+"militant pour l’affirmation des Noirs américains"
+],
+[
+"Nelson Mandela",
+"Afrique du Sud",
+"opposant à l’apartheid, président en 1994"
+],
+[
+"Mahatma Gandhi",
+"Inde",
+"désobéissance civile contre la domination britannique"
+]
+]
+},
+{
+"t": "warn",
+"x": "Soyez précis et prudent : dites *enslaved people* plutôt que *slaves* dans un contexte soutenu ; distinguez **faits** (dates, lois) et **interprétations** (débats mémoriels)."
+},
+{
+"t": "ex",
+"title": "Argumenter sur une statue",
+"q": "Should controversial statues be removed ? Donnez un argument pour et un contre.",
+"s": [
+"For: statues honour figures, so keeping those linked to slavery may offend descendants.",
+"Against: removing them may erase history; museums could contextualise them instead."
+]
+},
+{
+"t": "key",
+"x": [
+"1807, 1833, 1865 : trois dates d’abolition.",
+"Apartheid : jusqu’en 1994.",
+"Débats mémoriels : qui honore-t-on ?",
+"Citer des leaders et des faits précis."
+]
+}
+],
+"quiz": [
+{
+"q": "L’Empire britannique abolit l’esclavage en :",
+"o": [
+"1807",
+"1833",
+"1865",
+"1948"
+],
+"a": 1,
+"e": "Slavery Abolition Act, 1833 (la traite est abolie en 1807)."
+},
+{
+"q": "Qui a été le premier président noir de l’Afrique du Sud démocratique ?",
+"o": [
+"Mandela",
+"Gandhi",
+"Douglass",
+"King"
+],
+"a": 0,
+"e": "Nelson Mandela, 1994."
+},
+{
+"q": "« Reparations » signifie :",
+"o": [
+"réparations (compensations)",
+"retours",
+"rapports",
+"répétitions"
+],
+"a": 0,
+"e": "Compensation pour un préjudice historique."
+},
+{
+"q": "Le 13e amendement :",
+"o": [
+"abolit l’esclavage aux États-Unis",
+"donne le vote aux femmes",
+"crée l’ONU",
+"institue l’apartheid"
+],
+"a": 0,
+"e": "Ratifié en 1865."
+}
+],
+"gloss": [
+[
+"Abolition",
+"Suppression légale de l’esclavage."
+],
+[
+"Apartheid",
+"Régime de ségrégation raciale en Afrique du Sud."
+],
+[
+"Reparations",
+"Compensations pour un tort passé."
+],
+[
+"Civil disobedience",
+"Refus pacifique d’obéir à une loi injuste."
+]
+]
+},
+{
+"id": "postcolonial",
+"title": "Littérature postcoloniale et analyse d’une œuvre intégrale",
+"time": 15,
+"sum": "Analyser un texte littéraire et une œuvre intégrale (LLCER) avec les outils du commentaire en anglais.",
+"blocks": [
+{
+"t": "p",
+"x": "La **littérature postcoloniale** interroge l’héritage de la colonisation : identité, langue, mémoire, pouvoir. Des auteurs comme Chinua Achebe (Nigeria), Chimamanda Ngozi Adichie, Salman Rushdie ou Jamaica Kincaid sont souvent étudiés. Le choix des œuvres est fait par l’enseignant."
+},
+{
+"t": "h",
+"x": "Analyser un extrait"
+},
+{
+"t": "table",
+"head": [
+"Outil",
+"Questions",
+"Vocabulaire"
+],
+"rows": [
+[
+"Narrateur et point de vue",
+"Qui parle ? first-person / third-person narrator",
+"narrator, viewpoint, focalisation"
+],
+[
+"Cadre",
+"Où, quand ?",
+"setting, atmosphere"
+],
+[
+"Personnages",
+"Qui agit ? Quel conflit ?",
+"protagonist, antagonist, conflict"
+],
+[
+"Procédés",
+"Quelles images, répétitions ?",
+"metaphor, simile, irony, symbolism, repetition"
+],
+[
+"Thèmes",
+"Que dit le texte du monde ?",
+"identity, power, resistance, exile"
+]
+],
+"cap": "Grille d’analyse littéraire."
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Introduction : auteur, œuvre, extrait, problématique",
+"c": 0
+}
+],
+[
+{
+"t": "Partie 1 : What the text shows",
+"c": 2
+},
+{
+"t": "Partie 2 : How it is written",
+"c": 2
+}
+],
+[
+{
+"t": "Partie 3 : What it means / interpretation",
+"c": 3
+},
+{
+"t": "Conclusion",
+"c": 1
+}
+]
+],
+"cap": "Plan d’un commentaire de texte en anglais."
+},
+{
+"t": "table",
+"head": [
+"English",
+"Français"
+],
+"rows": [
+[
+"to convey",
+"transmettre"
+],
+[
+"to emphasise",
+"souligner"
+],
+[
+"to evoke",
+"évoquer"
+],
+[
+"a turning point",
+"un tournant"
+],
+[
+"a clash of cultures",
+"un choc des cultures"
+],
+[
+"the colonised / the colonisers",
+"colonisés / colonisateurs"
+]
+],
+"cap": "Verbes pour commenter."
+},
+{
+"t": "tip",
+"title": "Commenter un passage",
+"x": [
+"Situez l’extrait dans l’œuvre.",
+"Citez brièvement (quelques mots) et expliquez l’effet.",
+"Utilisez : *the author conveys… through…*",
+"Reliez au thème de l’axe et du parcours culturel."
+]
+},
+{
+"t": "warn",
+"x": "Ne racontez pas l’extrait (*paraphrase*) : analysez **comment** le texte produit du sens. Citez peu mais précisément."
+},
+{
+"t": "ex",
+"title": "Une phrase d’analyse",
+"q": "Rédigez une phrase sur un narrateur à la première personne.",
+"s": [
+"The use of a first-person narrator allows the reader to share the character’s feelings of isolation.",
+"It therefore conveys the theme of cultural alienation."
+]
+},
+{
+"t": "key",
+"x": [
+"Postcolonial : identité, langue, mémoire, pouvoir.",
+"Grille : narrateur, cadre, personnages, procédés, thèmes.",
+"Plan : montrer, analyser, interpréter.",
+"Évitez la paraphrase."
+]
+}
+],
+"quiz": [
+{
+"q": "Un narrateur à la 1re personne dit :",
+"o": [
+"I",
+"he",
+"they",
+"it"
+],
+"a": 0,
+"e": "First-person narrator."
+},
+{
+"q": "« To convey » signifie :",
+"o": [
+"convoyer",
+"transmettre",
+"convaincre",
+"condamner"
+],
+"a": 1,
+"e": "To convey = transmettre."
+},
+{
+"q": "La paraphrase, dans un commentaire, est :",
+"o": [
+"recommandée",
+"à éviter",
+"obligatoire",
+"utile en conclusion"
+],
+"a": 1,
+"e": "On doit analyser, pas reformuler."
+},
+{
+"q": "Un thème postcolonial fréquent est :",
+"o": [
+"la cuisine",
+"l’identité culturelle",
+"la météo",
+"le sport"
+],
+"a": 1,
+"e": "Identité, langue, mémoire."
+}
+],
+"gloss": [
+[
+"Postcolonial",
+"Qui concerne les suites de la colonisation."
+],
+[
+"Narrator",
+"Voix qui raconte."
+],
+[
+"Protagonist",
+"Personnage principal."
+],
+[
+"Symbolism",
+"Emploi de symboles."
+]
+]
+}
+]
+},
+"espagnol-1ere": {
+"note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+"sources": [
+[
+"Éduscol — Langues vivantes (programmes du lycée)",
+"https://eduscol.education.fr/"
+],
+[
+"Ministère de l’Éducation nationale — Programmes du lycée",
+"https://www.education.gouv.fr/"
+],
+[
+"Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+"https://www.coe.int/fr/web/common-european-framework-reference-languages"
+],
+[
+"Éduscol — Bulletin officiel de l’Éducation nationale",
+"https://www.education.gouv.fr/bo"
+]
+],
+"chapters": [
+{
+"id": "ejes",
+"title": "Les axes culturels de première en espagnol",
+"time": 12,
+"sum": "Connaître les axes du programme et le vocabulaire pour les aborder avec des documents hispanophones.",
+"blocks": [
+{
+"t": "p",
+"x": "En première, l’espagnol (LVB, niveau A2+/B1 ; LVA, B1+) s’organise autour des **axes culturels** du cycle terminal. La spécialité **LLCER espagnol** (4 h) ajoute l’étude d’œuvres littéraires et d’analyses culturelles."
+},
+{
+"t": "table",
+"head": [
+"Eje",
+"Pregunta",
+"Ejemplos"
+],
+"rows": [
+[
+"Identités et échanges",
+"¿Quiénes somos? ¿Cómo se mezclan las culturas?",
+"mestizaje, migración, lengua, diáspora"
+],
+[
+"Espace privé et espace public",
+"¿Dónde empieza lo privado?",
+"familia, vivienda, plaza, calle, vigilancia"
+],
+[
+"Art et pouvoir",
+"¿Puede el arte denunciar el poder?",
+"muralismo, canción protesta, censura"
+],
+[
+"Citoyenneté et mondes virtuels",
+"¿Cómo ser ciudadano en la red?",
+"redes sociales, bulos, participación"
+],
+[
+"Fictions et réalités",
+"¿Dónde está la frontera entre ficción y realidad?",
+"novela, cine, memoria, testimonio"
+]
+],
+"cap": "Axes de première pour l’espagnol."
+},
+{
+"t": "h",
+"x": "Vocabulaire clé par axe"
+},
+{
+"t": "table",
+"head": [
+"Español",
+"Français"
+],
+"rows": [
+[
+"la identidad",
+"l’identité"
+],
+[
+"el mestizaje",
+"le métissage"
+],
+[
+"el espacio público / privado",
+"l’espace public / privé"
+],
+[
+"denunciar",
+"dénoncer"
+],
+[
+"la censura",
+"la censure"
+],
+[
+"el bulo / la noticia falsa",
+"la fausse nouvelle"
+],
+[
+"la ciudadanía",
+"la citoyenneté"
+],
+[
+"el testimonio",
+"le témoignage"
+],
+[
+"la ficción / la realidad",
+"la fiction / la réalité"
+],
+[
+"el poder",
+"le pouvoir"
+]
+]
+},
+{
+"t": "warn",
+"x": "Un axe ne se réduit pas à un seul document : préparez au moins **deux exemples culturels** (œuvre, événement, personnalité) par axe et sachez les situer."
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Nature, auteur, date, contexte",
+"c": 0
+},
+{
+"t": "Thème, axe, idée principale",
+"c": 2
+}
+],
+[
+{
+"t": "Procédés et point de vue",
+"c": 2
+},
+{
+"t": "Lien avec d’autres documents",
+"c": 1
+}
+]
+],
+"cap": "Démarche d’analyse d’un document."
+},
+{
+"t": "tip",
+"title": "Présenter un document à l’oral",
+"x": [
+"Présentez : *Se trata de un artículo / una pintura…*",
+"Résumez l’idée : *El autor denuncia / defiende que…*",
+"Donnez un point de vue : *En mi opinión…*",
+"Reliez à l’axe : *Esto se relaciona con el eje…*"
+]
+},
+{
+"t": "ex",
+"title": "Rattacher à un axe",
+"q": "Un mural dénonce la répression d’une dictature. Quel axe ?",
+"s": [
+"Une œuvre artistique dénonce un pouvoir : **art et pouvoir**.",
+"Phrase : *El mural denuncia la represión de la dictadura.*"
+]
+},
+{
+"t": "key",
+"x": [
+"Cinq axes à connaître.",
+"Préparer deux exemples culturels par axe.",
+"Formules : se trata de…, el autor denuncia…",
+"Niveau A2+/B1 : expliquer et justifier."
+]
+}
+],
+"quiz": [
+{
+"q": "« Denunciar » signifie :",
+"o": [
+"dénoncer",
+"dénommer",
+"dénicher",
+"rendre"
+],
+"a": 0,
+"e": "Denunciar = dénoncer."
+},
+{
+"q": "Un mural contre une dictature relève de :",
+"o": [
+"Art et pouvoir",
+"Citoyenneté et mondes virtuels uniquement",
+"Identités uniquement",
+"Aucun axe"
+],
+"a": 0,
+"e": "L’art est ici un outil de contestation."
+},
+{
+"q": "« Un bulo » est :",
+"o": [
+"une bulle",
+"une fausse nouvelle",
+"un bureau",
+"un bulletin"
+],
+"a": 1,
+"e": "Bulo = fake news."
+},
+{
+"q": "Que fait-on pour préparer un axe ?",
+"o": [
+"Un seul exemple appris",
+"Plusieurs exemples culturels",
+"Rien",
+"Un résumé du manuel"
+],
+"a": 1,
+"e": "On prépare des références variées."
+}
+],
+"gloss": [
+[
+"Eje",
+"Axe culturel du programme."
+],
+[
+"Mestizaje",
+"Métissage."
+],
+[
+"Testimonio",
+"Témoignage."
+],
+[
+"Bulo",
+"Fausse information."
+]
+]
+},
+{
+"id": "subjuntivo",
+"title": "Subjonctif présent et imparfait, concordance des temps",
+"time": 16,
+"sum": "Former et employer le subjonctif présent et imparfait et respecter la concordance des temps.",
+"blocks": [
+{
+"t": "h",
+"x": "Rappel : subjonctif présent"
+},
+{
+"t": "table",
+"head": [
+"Verbe",
+"Présent du subjonctif"
+],
+"rows": [
+[
+"hablar",
+"hable, hables, hable, hablemos, habléis, hablen"
+],
+[
+"comer",
+"coma, comas, coma, comamos, comáis, coman"
+],
+[
+"tener",
+"tenga, tengas, tenga, tengamos, tengáis, tengan"
+],
+[
+"ir",
+"vaya, vayas, vaya, vayamos, vayáis, vayan"
+]
+]
+},
+{
+"t": "h",
+"x": "Le subjonctif imparfait"
+},
+{
+"t": "p",
+"x": "Formation : on prend la 3e personne du pluriel du **pretérito indefinido**, on enlève **-ron** et on ajoute **-ra, -ras, -ra, -ramos, -rais, -ran** (ou **-se, -ses, -se…**)."
+},
+{
+"t": "table",
+"head": [
+"Verbe",
+"Indefinido (ellos)",
+"Subjonctif imparfait (yo, tú, él, nosotros, vosotros, ellos)"
+],
+"rows": [
+[
+"hablar",
+"hablaron",
+"hablara, hablaras, hablara, habláramos, hablarais, hablaran"
+],
+[
+"comer",
+"comieron",
+"comiera, comieras, comiera, comiéramos, comierais, comieran"
+],
+[
+"tener",
+"tuvieron",
+"tuviera, tuvieras, tuviera, tuviéramos…"
+],
+[
+"ir / ser",
+"fueron",
+"fuera, fueras, fuera, fuéramos, fuerais, fueran"
+],
+[
+"hacer",
+"hicieron",
+"hiciera, hicieras, hiciera…"
+]
+],
+"cap": "Les verbes irréguliers de l’indefinido gardent leur radical."
+},
+{
+"t": "h",
+"x": "Concordance des temps"
+},
+{
+"t": "table",
+"head": [
+"Verbe principal",
+"Verbe subordonné",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"présent / futur / impératif",
+"subjonctif présent",
+"Quiero que vengas.",
+"Je veux que tu viennes."
+],
+[
+"indefinido / imperfecto / condicional",
+"subjonctif imparfait",
+"Quería que vinieras.",
+"Je voulais que tu viennes."
+],
+[
+"indefinido / imperfecto",
+"subjonctif imparfait",
+"Me alegró que ganara.",
+"Ça m’a réjoui qu’il gagne."
+],
+[
+"présent perfecto",
+"subjonctif présent",
+"Me ha pedido que le ayude.",
+"Il m’a demandé que je l’aide."
+]
+],
+"cap": "Verbe principal au passé → subjonctif imparfait."
+},
+{
+"t": "h",
+"x": "Déclencheurs usuels"
+},
+{
+"t": "table",
+"head": [
+"Valeur",
+"Expression",
+"Exemple"
+],
+"rows": [
+[
+"Souhait",
+"querer que, esperar que, ojalá",
+"Ojalá haya paz."
+],
+[
+"Doute / négation",
+"dudar que, no creer que, no es verdad que",
+"No creo que sea cierto."
+],
+[
+"Émotion",
+"alegrarse de que, temer que",
+"Temo que llegue tarde."
+],
+[
+"But",
+"para que, a fin de que",
+"Lo explico para que lo entiendas."
+],
+[
+"Temps futur",
+"cuando, hasta que, en cuanto",
+"Cuando llegues, llámame."
+],
+[
+"Concession",
+"aunque (hypothèse)",
+"Aunque llueva, saldré."
+]
+],
+"cap": "Quand le subjonctif est obligatoire."
+},
+{
+"t": "warn",
+"x": "**Creer que** + indicatif (*Creo que es verdad*) mais **no creer que** + subjonctif (*No creo que sea verdad*). Après **cuando** : subjonctif pour le futur (*cuando llegues*), indicatif pour une habitude (*cuando llego*)."
+},
+{
+"t": "ex",
+"title": "Concordance",
+"q": "Transformez : « Quiero que vengas » avec « Quería ».",
+"s": [
+"Verbe principal à l’imparfait → subjonctif imparfait.",
+"Venir : indefinido ellos « vinieron » → **vinieran**.",
+"**Quería que vinieras.**"
+]
+},
+{
+"t": "key",
+"x": [
+"Subjonctif imparfait : indefinido ellos − ron + ra.",
+"Principal au passé → subjonctif imparfait.",
+"No creer que, dudar que + subjonctif.",
+"Cuando + subjonctif pour le futur."
+]
+}
+],
+"quiz": [
+{
+"q": "Subjonctif imparfait de « tener » (yo) :",
+"o": [
+"tuviera",
+"tenga",
+"tuvo",
+"tendría"
+],
+"a": 0,
+"e": "Tuvieron → tuviera."
+},
+{
+"q": "« Quería que tú ___ (venir). »",
+"o": [
+"vengas",
+"vinieras",
+"vendrás",
+"vienes"
+],
+"a": 1,
+"e": "Principal à l’imparfait → subjonctif imparfait."
+},
+{
+"q": "« No creo que ___ verdad. »",
+"o": [
+"es",
+"sea",
+"será",
+"fue"
+],
+"a": 1,
+"e": "No creer que + subjonctif."
+},
+{
+"q": "« Cuando ___ a casa, te llamo. » (futur)",
+"o": [
+"llego",
+"llegue",
+"llegaré",
+"llegaba"
+],
+"a": 1,
+"e": "Cuando + subjonctif pour le futur."
+},
+{
+"q": "« Ojalá ___ paz en el mundo. »",
+"o": [
+"hay",
+"haya",
+"habrá",
+"había"
+],
+"a": 1,
+"e": "Ojalá + subjonctif."
+}
+],
+"gloss": [
+[
+"Imperfecto de subjuntivo",
+"Subjonctif imparfait en -ra/-se."
+],
+[
+"Concordancia de tiempos",
+"Accord des temps entre principale et subordonnée."
+],
+[
+"Aunque",
+"Bien que / même si."
+],
+[
+"En cuanto",
+"Dès que."
+]
+]
+},
+{
+"id": "imperativo",
+"title": "L’impératif affirmatif et négatif",
+"time": 14,
+"sum": "Former l’impératif, placer les pronoms et donner des ordres ou des conseils.",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Pronom",
+"hablar",
+"comer",
+"vivir"
+],
+"rows": [
+[
+"tú",
+"habla",
+"come",
+"vive"
+],
+[
+"usted",
+"hable",
+"coma",
+"viva"
+],
+[
+"nosotros",
+"hablemos",
+"comamos",
+"vivamos"
+],
+[
+"vosotros",
+"hablad",
+"comed",
+"vivid"
+],
+[
+"ustedes",
+"hablen",
+"coman",
+"vivan"
+]
+],
+"cap": "Impératif affirmatif : tú = 3e pers. du présent ; vosotros = infinitif − r + d ; les autres = subjonctif."
+},
+{
+"t": "table",
+"head": [
+"Verbe",
+"tú",
+"usted",
+"vosotros"
+],
+"rows": [
+[
+"decir",
+"di",
+"diga",
+"decid"
+],
+[
+"hacer",
+"haz",
+"haga",
+"haced"
+],
+[
+"ir",
+"ve",
+"vaya",
+"id"
+],
+[
+"poner",
+"pon",
+"ponga",
+"poned"
+],
+[
+"salir",
+"sal",
+"salga",
+"salid"
+],
+[
+"ser",
+"sé",
+"sea",
+"sed"
+],
+[
+"tener",
+"ten",
+"tenga",
+"tened"
+],
+[
+"venir",
+"ven",
+"venga",
+"venid"
+]
+],
+"cap": "Les huit impératifs irréguliers de tú."
+},
+{
+"t": "h",
+"x": "Impératif négatif"
+},
+{
+"t": "p",
+"x": "L’impératif **négatif** utilise le **subjonctif présent** pour toutes les personnes : *No hables, no comas, no vayas.*"
+},
+{
+"t": "table",
+"head": [
+"Affirmatif",
+"Négatif"
+],
+"rows": [
+[
+"Habla.",
+"No hables."
+],
+[
+"Come.",
+"No comas."
+],
+[
+"Hablad.",
+"No habléis."
+],
+[
+"Sal.",
+"No salgas."
+]
+]
+},
+{
+"t": "h",
+"x": "Place des pronoms"
+},
+{
+"t": "table",
+"head": [
+"Cas",
+"Règle",
+"Exemple"
+],
+"rows": [
+[
+"Affirmatif",
+"pronom collé après le verbe (accent si nécessaire)",
+"Dímelo. Cómpralo. Siéntate."
+],
+[
+"Négatif",
+"pronom avant le verbe",
+"No me lo digas. No lo compres."
+]
+],
+"cap": "Pronoms à l’impératif."
+},
+{
+"t": "warn",
+"x": "Au vosotros affirmatif réfléchi, le **-d** disparaît : *sentaos* (pas *sentados*), sauf *idos*. Mauvaise formation fréquente : *No habla* à la place de **No hables**."
+},
+{
+"t": "ex",
+"title": "Donner des consignes",
+"q": "Conseillez à un ami : « ne pas fumer, faire du sport, se coucher tôt » (tú).",
+"s": [
+"No fumes.",
+"Haz deporte.",
+"Acuéstate temprano."
+]
+},
+{
+"t": "key",
+"x": [
+"Affirmatif tú = 3e personne du présent.",
+"Négatif = subjonctif présent.",
+"Pronoms collés à l’affirmatif, séparés au négatif.",
+"Huit irréguliers : di, haz, ve, pon, sal, sé, ten, ven."
+]
+}
+],
+"quiz": [
+{
+"q": "Impératif affirmatif de « hablar » (tú) :",
+"o": [
+"habla",
+"hables",
+"hablas",
+"hable"
+],
+"a": 0,
+"e": "Tú affirmatif = habla."
+},
+{
+"q": "Impératif négatif de « comer » (tú) :",
+"o": [
+"come",
+"no comas",
+"no come",
+"no comes"
+],
+"a": 1,
+"e": "Négatif = subjonctif présent."
+},
+{
+"q": "« Hacer » à l’impératif (tú) :",
+"o": [
+"hace",
+"haz",
+"hagas",
+"hacé"
+],
+"a": 1,
+"e": "Haz."
+},
+{
+"q": "« Dis-le-moi » :",
+"o": [
+"Me lo dices",
+"Dímelo",
+"Me dilo",
+"Dime lo"
+],
+"a": 1,
+"e": "Pronoms collés : dímelo."
+}
+],
+"gloss": [
+[
+"Imperativo",
+"Mode de l’ordre."
+],
+[
+"Pronombre átono",
+"Pronom clitique (me, te, lo…)."
+],
+[
+"Tú / usted",
+"Tutoiement / vouvoiement."
+],
+[
+"Consejo",
+"Conseil."
+]
+]
+},
+{
+"id": "condicional",
+"title": "Conditionnel et hypothèses (si + subjonctif imparfait)",
+"time": 13,
+"sum": "Exprimer l’hypothèse irréelle et la politesse avec le conditionnel.",
+"blocks": [
+{
+"t": "p",
+"x": "Pour exprimer des hypothèses, l’espagnol combine **si + indicatif / subjonctif** et **futuro / condicional**."
+},
+{
+"t": "table",
+"head": [
+"Hypothèse",
+"Si + …",
+"Principale",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"Réelle (probable)",
+"présent de l’indicatif",
+"futur / présent / impératif",
+"Si llueve, me quedaré en casa.",
+"S’il pleut, je resterai à la maison."
+],
+[
+"Irréelle (présent)",
+"imparfait du subjonctif",
+"condicional",
+"Si tuviera dinero, viajaría.",
+"Si j’avais de l’argent, je voyagerais."
+],
+[
+"Irréelle (passé)",
+"plus-que-parfait du subjonctif",
+"condicional composé",
+"Si hubiera estudiado, habría aprobado.",
+"Si j’avais étudié, j’aurais réussi."
+]
+],
+"cap": "Les trois types d’hypothèses."
+},
+{
+"t": "warn",
+"x": "Après **si** hypothétique, **jamais** de futur ni de condicional : *Si tendría* est faux ; on dit **si tuviera**. (Le *si* d’une question indirecte se construit autrement : *No sé si vendrá*.)"
+},
+{
+"t": "h",
+"x": "Valeurs du condicional"
+},
+{
+"t": "table",
+"head": [
+"Valeur",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"Politesse",
+"¿Podrías ayudarme?",
+"Pourrais-tu m’aider ?"
+],
+[
+"Conseil",
+"Deberías descansar.",
+"Tu devrais te reposer."
+],
+[
+"Souhait irréel",
+"Me gustaría viajar.",
+"J’aimerais voyager."
+],
+[
+"Futur dans le passé",
+"Dijo que llegaría tarde.",
+"Il a dit qu’il arriverait tard."
+],
+[
+"Probabilité passée",
+"Serían las diez.",
+"Il devait être dix heures."
+]
+]
+},
+{
+"t": "h",
+"x": "Comme si, ojalá"
+},
+{
+"t": "p",
+"x": "*Como si* + subjonctif imparfait : *Habla como si fuera el jefe.* *Ojalá* + subjonctif présent (souhait possible) ou imparfait (peu probable) : *Ojalá tuviera más tiempo.*"
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Possible ?",
+"c": 0,
+"id": "a"
+},
+{
+"t": "si + présent / futur",
+"c": 2,
+"id": "b"
+}
+],
+[
+{
+"t": "Imaginaire (présent) ?",
+"c": 0,
+"id": "c"
+},
+{
+"t": "si + subj. imparfait / condicional",
+"c": 3,
+"id": "d"
+}
+],
+[
+{
+"t": "Regret (passé) ?",
+"c": 0,
+"id": "e"
+},
+{
+"t": "si + hubiera + p.p. / habría + p.p.",
+"c": 1,
+"id": "f"
+}
+]
+],
+"edges": [
+[
+"a",
+"b",
+"oui"
+],
+[
+"a",
+"c",
+"non"
+],
+[
+"c",
+"d",
+"oui"
+],
+[
+"c",
+"e",
+"non"
+],
+[
+"e",
+"f",
+"oui"
+]
+],
+"cap": "Quelle structure choisir ?"
+},
+{
+"t": "ex",
+"title": "Formuler une hypothèse",
+"q": "Complétez : « Si yo (ser) presidente, (cambiar) la educación. »",
+"s": [
+"Irréel du présent : si + subjonctif imparfait → **fuera**.",
+"Principale : condicional → **cambiaría**.",
+"Si yo fuera presidente, cambiaría la educación."
+]
+},
+{
+"t": "key",
+"x": [
+"Si + présent → futur.",
+"Si + subj. imparfait → condicional.",
+"Jamais de condicional après si hypothétique.",
+"Condicional = politesse, conseil, souhait."
+]
+}
+],
+"quiz": [
+{
+"q": "« Si ___ tiempo, viajaría más. »",
+"o": [
+"tendría",
+"tuviera",
+"tengo",
+"tendré"
+],
+"a": 1,
+"e": "Si + subj. imparfait."
+},
+{
+"q": "« Si llueve, ___ en casa. »",
+"o": [
+"me quedaría",
+"me quedaré",
+"me quedara",
+"me hubiera quedado"
+],
+"a": 1,
+"e": "Hypothèse réelle : si + présent, futur."
+},
+{
+"q": "« ¿Podrías ayudarme? » exprime :",
+"o": [
+"un ordre",
+"la politesse",
+"un regret",
+"un futur"
+],
+"a": 1,
+"e": "Condicional de politesse."
+},
+{
+"q": "Irréel du passé :",
+"o": [
+"si estudiaba, aprobaré",
+"si hubiera estudiado, habría aprobado",
+"si estudiara, aprobó",
+"si estudié, aprobaría"
+],
+"a": 1,
+"e": "Si + hubiera + p.p., habría + p.p."
+}
+],
+"gloss": [
+[
+"Hipótesis",
+"Hypothèse."
+],
+[
+"Condicional compuesto",
+"Conditionnel passé : habría + participe passé."
+],
+[
+"Como si",
+"Comme si."
+],
+[
+"Ojalá",
+"Pourvu que."
+]
+]
+},
+{
+"id": "pasiva",
+"title": "Voix passive, pasiva refleja et se impersonnel",
+"time": 13,
+"sum": "Distinguer la voix passive (ser + participe) de la pasiva refleja et du se impersonnel.",
+"blocks": [
+{
+"t": "h",
+"x": "La voix passive avec ser"
+},
+{
+"t": "p",
+"x": "**Ser + participe passé** (accordé avec le sujet) + **por** + agent : *La película fue dirigida por Almodóvar.* Elle est surtout écrite (presse, histoire) ; à l’oral, on préfère la forme active ou la pasiva refleja."
+},
+{
+"t": "table",
+"head": [
+"Actif",
+"Passif"
+],
+"rows": [
+[
+"Cervantes escribió el Quijote.",
+"El Quijote fue escrito por Cervantes."
+],
+[
+"Los vecinos construyeron la plaza.",
+"La plaza fue construida por los vecinos."
+],
+[
+"El gobierno aprobó las leyes.",
+"Las leyes fueron aprobadas."
+]
+],
+"cap": "Le participe s’accorde avec le sujet."
+},
+{
+"t": "h",
+"x": "La pasiva refleja"
+},
+{
+"t": "def",
+"title": "Pasiva refleja",
+"x": "**Se + verbe à la 3e personne** (singulier ou pluriel selon le sujet chose) : *Se venden pisos.* = Des appartements sont vendus. Employée avec des **choses**, sans complément d’agent."
+},
+{
+"t": "table",
+"head": [
+"Construction",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"Se + 3e pers. sing. (sujet singulier)",
+"Se habla español aquí.",
+"On parle espagnol ici."
+],
+[
+"Se + 3e pers. plur. (sujet pluriel)",
+"Se venden libros.",
+"Des livres sont vendus."
+],
+[
+"Se impersonnel (personne)",
+"Se vive bien aquí.",
+"On vit bien ici."
+],
+[
+"Se + a + personne COD",
+"Se busca a los desaparecidos.",
+"On recherche les disparus."
+]
+],
+"cap": "Pasiva refleja et se impersonnel."
+},
+{
+"t": "warn",
+"x": "Le verbe **s’accorde** avec le sujet de la pasiva refleja : *Se **venden** coches* (pas *se vende coches*). Pas de **por + agent** avec la pasiva refleja."
+},
+{
+"t": "h",
+"x": "Autres moyens d’éviter le « je »"
+},
+{
+"t": "table",
+"head": [
+"Moyen",
+"Exemple"
+],
+"rows": [
+[
+"3e personne du pluriel",
+"Dicen que habrá huelga. (on dit)"
+],
+[
+"uno / una",
+"Uno se acostumbra a todo."
+],
+[
+"Estar + participe (résultat)",
+"La puerta está cerrada."
+]
+]
+},
+{
+"t": "ex",
+"title": "Transformer",
+"q": "Transformez : « Los estudiantes publicaron una revista. » en passif puis en pasiva refleja.",
+"s": [
+"Passif : **Una revista fue publicada por los estudiantes.**",
+"Pasiva refleja : **Se publicó una revista.**"
+]
+},
+{
+"t": "key",
+"x": [
+"Passif : ser + p.p. + por.",
+"Pasiva refleja : se + verbe accordé avec le sujet chose.",
+"Se impersonnel : se + 3e pers. singulier.",
+"Estar + p.p. = résultat."
+]
+}
+],
+"quiz": [
+{
+"q": "« Se ___ coches usados. »",
+"o": [
+"vende",
+"venden",
+"vendió",
+"vendemos"
+],
+"a": 1,
+"e": "Sujet pluriel : se venden."
+},
+{
+"q": "« La novela fue ___ por García Márquez. »",
+"o": [
+"escrito",
+"escrita",
+"escribe",
+"escribir"
+],
+"a": 1,
+"e": "Participe accordé avec novela."
+},
+{
+"q": "« Se habla español » signifie :",
+"o": [
+"Il parle",
+"On parle espagnol",
+"Je parle",
+"Parlez"
+],
+"a": 1,
+"e": "Se impersonnel."
+},
+{
+"q": "La pasiva refleja admet :",
+"o": [
+"por + agent",
+"aucun agent exprimé",
+"toujours un verbe au pluriel",
+"un sujet personnel"
+],
+"a": 1,
+"e": "On ne mentionne pas l’agent."
+}
+],
+"gloss": [
+[
+"Voz pasiva",
+"Voix passive."
+],
+[
+"Pasiva refleja",
+"Se + 3e personne, sens passif."
+],
+[
+"Participio",
+"Participe passé."
+],
+[
+"Se impersonal",
+"Sans sujet précis (on)."
+]
+]
+},
+{
+"id": "lexico",
+"title": "Lexique et pratiques : débat, synthèse et résumé oral",
+"time": 15,
+"sum": "Maîtriser le vocabulaire de la politique, des migrations, de la mémoire et des arts et s’entraîner au débat et à la synthèse.",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Domaine",
+"Español",
+"Français"
+],
+"rows": [
+[
+"Politique",
+"el gobierno / el parlamento",
+"le gouvernement / le parlement"
+],
+[
+"Politique",
+"las elecciones / votar",
+"les élections / voter"
+],
+[
+"Politique",
+"la dictadura / la democracia",
+"la dictature / la démocratie"
+],
+[
+"Société",
+"la desigualdad",
+"l’inégalité"
+],
+[
+"Société",
+"los derechos humanos",
+"les droits de l’homme"
+],
+[
+"Société",
+"la huelga",
+"la grève"
+],
+[
+"Migrations",
+"el inmigrante / el refugiado",
+"l’immigré / le réfugié"
+],
+[
+"Migrations",
+"cruzar la frontera",
+"franchir la frontière"
+],
+[
+"Migrations",
+"buscar una vida mejor",
+"chercher une vie meilleure"
+],
+[
+"Mémoire",
+"la memoria histórica",
+"la mémoire historique"
+],
+[
+"Mémoire",
+"los desaparecidos",
+"les disparus"
+],
+[
+"Mémoire",
+"el exilio",
+"l’exil"
+],
+[
+"Arts",
+"el cuadro / el mural",
+"le tableau / la fresque"
+],
+[
+"Arts",
+"el pintor / el escritor",
+"le peintre / l’écrivain"
+],
+[
+"Arts",
+"la obra",
+"l’œuvre"
+]
+],
+"cap": "Lexique de première."
+},
+{
+"t": "h",
+"x": "Pratique : le débat"
+},
+{
+"t": "table",
+"head": [
+"Fonction",
+"Español",
+"Français"
+],
+"rows": [
+[
+"Donner son avis",
+"Pienso que… / A mi parecer…",
+"Je pense que… / À mon avis…"
+],
+[
+"Être d’accord",
+"Estoy de acuerdo / Tienes razón",
+"Je suis d’accord / Tu as raison"
+],
+[
+"Ne pas être d’accord",
+"No estoy de acuerdo / Al contrario",
+"Je ne suis pas d’accord / Au contraire"
+],
+[
+"Nuancer",
+"Por un lado… por otro lado…",
+"D’un côté… de l’autre…"
+],
+[
+"Conclure",
+"En definitiva, / Para concluir,",
+"En définitive / Pour conclure"
+]
+],
+"cap": "Formules du débat."
+},
+{
+"t": "h",
+"x": "Résumer oralement et faire une synthèse"
+},
+{
+"t": "steps",
+"x": [
+"Identifiez l’idée principale de chaque document.",
+"Notez des mots-clés (pas de phrases).",
+"Regroupez par thèmes communs.",
+"Présentez : *Los dos documentos tratan de… pero…*",
+"Concluez en une phrase."
+]
+},
+{
+"t": "warn",
+"x": "Pour le résumé oral, **ne lisez pas** vos notes. Reformulez : *El autor dice que…* ; n’écrivez pas votre avis dans une synthèse écrite sauf si on le demande."
+},
+{
+"t": "ex",
+"title": "Un court résumé oral",
+"q": "Résumez en trois phrases un article sur l’émigration vers l’Europe.",
+"s": [
+"El artículo trata de la emigración de jóvenes latinoamericanos a España.",
+"Explica que buscan trabajo y mejores condiciones de vida.",
+"En conclusión, la migración plantea retos económicos y humanos."
+]
+},
+{
+"t": "key",
+"x": [
+"Un lexique par domaine : politique, migrations, mémoire, arts.",
+"Formules du débat : por un lado… por otro lado.",
+"Synthèse : thèmes communs, reformulation.",
+"Résumé oral : mots-clés, pas de lecture."
+]
+}
+],
+"quiz": [
+{
+"q": "« Los desaparecidos » :",
+"o": [
+"les disparus",
+"les délégués",
+"les désaccords",
+"les devoirs"
+],
+"a": 0,
+"e": "Personnes disparues sous une dictature."
+},
+{
+"q": "« Por un lado… por otro lado » sert à :",
+"o": [
+"conclure",
+"nuancer",
+"remercier",
+"interroger"
+],
+"a": 1,
+"e": "Opposer deux aspects."
+},
+{
+"q": "« La huelga » est :",
+"o": [
+"la grève",
+"la grue",
+"la gueule",
+"la honte"
+],
+"a": 0,
+"e": "Huelga = grève."
+},
+{
+"q": "Dans une synthèse écrite, on :",
+"o": [
+"donne son avis systématiquement",
+"croise les documents",
+"traduit mot à mot",
+"copie un texte"
+],
+"a": 1,
+"e": "On compare et regroupe."
+}
+],
+"gloss": [
+[
+"Huelga",
+"Grève."
+],
+[
+"Desaparecido",
+"Personne disparue."
+],
+[
+"Exilio",
+"Exil."
+],
+[
+"Resumen",
+"Résumé."
+]
+]
+},
+{
+"id": "cultura",
+"title": "Culture : guerre civile, dictatures, Mères de la Plaza de Mayo, muralisme",
+"time": 16,
+"sum": "Situer les grands événements politiques et culturels du monde hispanique au XXe siècle.",
+"blocks": [
+{
+"t": "fig",
+"type": "timeline",
+"events": [
+{
+"y": 1910,
+"t": "Révolution mexicaine"
+},
+{
+"y": 1936,
+"t": "Guerre civile espagnole"
+},
+{
+"y": 1973,
+"t": "Coup d’État de Pinochet"
+},
+{
+"y": 1983,
+"t": "Démocratie en Argentine"
+}
+],
+"periods": [
+{
+"a": 1939,
+"b": 1975,
+"t": "Franquisme"
+}
+],
+"from": 1905,
+"to": 1990,
+"cap": "Repères du XXe siècle hispanique."
+},
+{
+"t": "h",
+"x": "La guerre civile espagnole (1936-1939)"
+},
+{
+"t": "p",
+"x": "Elle oppose les **républicains** (gouvernement élu du Frente Popular) aux **nationalistes** du général **Franco**, après le soulèvement militaire de juillet 1936. Elle s’achève par la victoire de Franco ; la dictature dure jusqu’à sa mort en **1975**. Le tableau **Guernica** de Picasso (1937) dénonce le bombardement de la ville basque."
+},
+{
+"t": "h",
+"x": "Dictatures latino-américaines"
+},
+{
+"t": "table",
+"head": [
+"Pays",
+"Dictature",
+"Fin"
+],
+"rows": [
+[
+"Chili",
+"Augusto Pinochet (1973-1990)",
+"retour à la démocratie en 1990"
+],
+[
+"Argentine",
+"junte militaire (1976-1983), « guerre sale »",
+"retour à la démocratie en 1983"
+],
+[
+"Espagne",
+"Francisco Franco (1939-1975)",
+"transition démocratique"
+]
+],
+"cap": "Les dictatures du XXe siècle."
+},
+{
+"t": "def",
+"title": "Madres de la Plaza de Mayo",
+"x": "Mouvement de mères argentines, né en 1977, qui défilent chaque jeudi sur la place de Mai à Buenos Aires, un foulard blanc sur la tête, pour réclamer la vérité sur leurs enfants **disparus** sous la dictature."
+},
+{
+"t": "h",
+"x": "Le muralisme mexicain"
+},
+{
+"t": "p",
+"x": "Après la révolution mexicaine, l’État commande des **fresques murales** pour éduquer le peuple. Les grands noms : **Diego Rivera**, **José Clemente Orozco**, **David Alfaro Siqueiros**. Les thèmes : histoire du Mexique, justice sociale, identité indigène."
+},
+{
+"t": "table",
+"head": [
+"Español",
+"Français"
+],
+"rows": [
+[
+"la dictadura",
+"la dictature"
+],
+[
+"el golpe de Estado",
+"le coup d’État"
+],
+[
+"la guerra civil",
+"la guerre civile"
+],
+[
+"el exilio",
+"l’exil"
+],
+[
+"el desaparecido",
+"le disparu"
+],
+[
+"la memoria",
+"la mémoire"
+],
+[
+"el mural",
+"la fresque"
+]
+]
+},
+{
+"t": "warn",
+"x": "Soyez précis et nuancé : une guerre civile et une dictature sont deux réalités différentes. Ne comparez pas sans justifier ; appuyez-vous sur des faits (dates, lieux)."
+},
+{
+"t": "ex",
+"title": "Présenter les Madres",
+"q": "Écrivez trois phrases sur les Madres de la Plaza de Mayo.",
+"s": [
+"Las Madres de la Plaza de Mayo son mujeres argentinas que buscan a sus hijos desaparecidos.",
+"Desde 1977, marchan cada jueves con un pañuelo blanco.",
+"Su lucha simboliza la defensa de los derechos humanos."
+]
+},
+{
+"t": "key",
+"x": [
+"1936-1939 guerre civile ; Franco jusqu’en 1975.",
+"Chili 1973 ; Argentine 1976-1983.",
+"Madres : foulard blanc, depuis 1977.",
+"Muralisme : Rivera, Orozco, Siqueiros."
+]
+}
+],
+"quiz": [
+{
+"q": "La guerre civile espagnole débute en :",
+"o": [
+"1914",
+"1936",
+"1945",
+"1975"
+],
+"a": 1,
+"e": "Juillet 1936."
+},
+{
+"q": "Qui a peint Guernica ?",
+"o": [
+"Picasso",
+"Rivera",
+"Dalí",
+"Goya"
+],
+"a": 0,
+"e": "Picasso en 1937."
+},
+{
+"q": "Les Madres de la Plaza de Mayo viennent de :",
+"o": [
+"Chili",
+"Mexique",
+"Argentine",
+"Espagne"
+],
+"a": 2,
+"e": "Buenos Aires, depuis 1977."
+},
+{
+"q": "Le muralisme mexicain :",
+"o": [
+"art mural public après la révolution",
+"musique populaire",
+"poésie baroque",
+"architecture coloniale"
+],
+"a": 0,
+"e": "Rivera, Orozco, Siqueiros."
+}
+],
+"gloss": [
+[
+"Golpe de Estado",
+"Coup d’État."
+],
+[
+"Junta militar",
+"Régime dirigé par des militaires."
+],
+[
+"Muralismo",
+"Mouvement de peinture murale mexicain."
+],
+[
+"Pañuelo blanco",
+"Foulard blanc des Madres."
+]
+]
+}
+]
+},
+"espagnol-2nde": {
+"note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+"sources": [
+[
+"Éduscol — Langues vivantes (programmes du lycée)",
+"https://eduscol.education.fr/"
+],
+[
+"Ministère de l’Éducation nationale — Programmes du lycée",
+"https://www.education.gouv.fr/"
+],
+[
+"Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+"https://www.coe.int/fr/web/common-european-framework-reference-languages"
+],
+[
+"Éduscol — Bulletin officiel de l’Éducation nationale",
+"https://www.education.gouv.fr/bo"
+]
+],
+"chapters": [
+{
+"id": "presente",
+"title": "Le présent de l’indicatif et se présenter",
+"time": 13,
+"sum": "Conjuguer les verbes réguliers et irréguliers au présent et se présenter en espagnol.",
+"blocks": [
+{
+"t": "p",
+"x": "Le présent de l’indicatif sert à parler des **habitudes**, de ce qui se passe maintenant et de **vérités générales**. L’espagnol a trois groupes : verbes en **-ar**, **-er**, **-ir**. Le pronom sujet est souvent omis, car la terminaison indique la personne."
+},
+{
+"t": "table",
+"head": [
+"Pronom",
+"hablar (parler)",
+"comer (manger)",
+"vivir (vivre)"
+],
+"rows": [
+[
+"yo",
+"hablo",
+"como",
+"vivo"
+],
+[
+"tú",
+"hablas",
+"comes",
+"vives"
+],
+[
+"él / ella / usted",
+"habla",
+"come",
+"vive"
+],
+[
+"nosotros/as",
+"hablamos",
+"comemos",
+"vivimos"
+],
+[
+"vosotros/as",
+"habláis",
+"coméis",
+"vivís"
+],
+[
+"ellos / ellas / ustedes",
+"hablan",
+"comen",
+"viven"
+]
+],
+"cap": "Verbes réguliers au présent."
+},
+{
+"t": "h",
+"x": "Les verbes irréguliers fréquents"
+},
+{
+"t": "table",
+"head": [
+"Type",
+"Verbe",
+"Conjugaison (yo, tú, él, nosotros, vosotros, ellos)",
+"Traduction"
+],
+"rows": [
+[
+"e → ie",
+"querer",
+"quiero, quieres, quiere, queremos, queréis, quieren",
+"vouloir"
+],
+[
+"o → ue",
+"poder",
+"puedo, puedes, puede, podemos, podéis, pueden",
+"pouvoir"
+],
+[
+"e → i",
+"pedir",
+"pido, pides, pide, pedimos, pedís, piden",
+"demander"
+],
+[
+"1re pers. irrégulière",
+"hacer / tener / salir",
+"hago / tengo / salgo",
+"faire / avoir / sortir"
+],
+[
+"Très irrégulier",
+"ir",
+"voy, vas, va, vamos, vais, van",
+"aller"
+],
+[
+"Très irrégulier",
+"ser",
+"soy, eres, es, somos, sois, son",
+"être"
+]
+],
+"cap": "La diphtongaison touche toutes les personnes sauf nosotros et vosotros."
+},
+{
+"t": "warn",
+"x": "**Ne traduisez pas « on » par un pronom sujet** : « on parle espagnol ici » = *aquí se habla español*. Et n’oubliez pas **l’accord** : *mis hermanas viven*, pas *vive*."
+},
+{
+"t": "h",
+"x": "Se présenter"
+},
+{
+"t": "table",
+"head": [
+"Español",
+"Français"
+],
+"rows": [
+[
+"Me llamo Awa y tengo dieciséis años.",
+"Je m’appelle Awa et j’ai seize ans."
+],
+[
+"Soy francesa, vivo en Lyon.",
+"Je suis française, j’habite à Lyon."
+],
+[
+"Tengo dos hermanos y un perro.",
+"J’ai deux frères et un chien."
+],
+[
+"Me gusta el baloncesto.",
+"J’aime le basket."
+],
+[
+"Estudio en el instituto Victor Hugo.",
+"J’étudie au lycée Victor Hugo."
+]
+],
+"cap": "Se présenter : edad avec *tener*, jamais *ser*."
+},
+{
+"t": "ex",
+"title": "Conjuguer",
+"q": "Complétez : « Nosotros (querer) ir al cine pero mis padres (poder) llevarnos solo el sábado. »",
+"s": [
+"Querer : nosotros → **queremos** (pas de diphtongue).",
+"Poder : ellos → **pueden** (o → ue).",
+"Phrase : Nosotros queremos ir al cine pero mis padres pueden llevarnos solo el sábado."
+]
+},
+{
+"t": "key",
+"x": [
+"-ar / -er / -ir : trois terminaisons.",
+"Diphtongaison (e→ie, o→ue) sauf nosotros/vosotros.",
+"Âge : tener ... años.",
+"Pronom sujet facultatif."
+]
+}
+],
+"quiz": [
+{
+"q": "« Yo ___ (tener) quince años. »",
+"o": [
+"soy",
+"tengo",
+"tiento",
+"tenigo"
+],
+"a": 1,
+"e": "L’âge se dit avec tener : tengo."
+},
+{
+"q": "« Ellos ___ (poder) venir. »",
+"o": [
+"podan",
+"pueden",
+"poden",
+"puden"
+],
+"a": 1,
+"e": "Poder : o → ue, sauf nosotros/vosotros."
+},
+{
+"q": "« Nosotros ___ (querer) »",
+"o": [
+"quieremos",
+"queremos",
+"quermos",
+"quieren"
+],
+"a": 1,
+"e": "Pas de diphtongue à nosotros."
+},
+{
+"q": "« Vivís » correspond à :",
+"o": [
+"tú",
+"vosotros",
+"ellos",
+"nosotros"
+],
+"a": 1,
+"e": "Vosotros vivís."
+}
+],
+"gloss": [
+[
+"Diptongación",
+"Changement de voyelle (e→ie, o→ue) dans certains verbes."
+],
+[
+"Tener … años",
+"Dire son âge."
+],
+[
+"Pronombre sujeto",
+"Pronom sujet, souvent omis."
+],
+[
+"Vosotros",
+"Vous (pluriel familier, Espagne)."
+]
+]
+},
+{
+"id": "serestar",
+"title": "Ser, estar, haber et description",
+"time": 13,
+"sum": "Choisir correctement entre ser et estar et employer hay pour décrire un lieu.",
+"blocks": [
+{
+"t": "p",
+"x": "Le français n’a qu’un verbe « être » ; l’espagnol en a deux. **Ser** exprime ce qui est **permanent ou définitoire**, **estar** ce qui est **temporaire ou localisé**."
+},
+{
+"t": "table",
+"head": [
+"Emploi",
+"SER",
+"ESTAR"
+],
+"rows": [
+[
+"Identité, profession",
+"Soy profesor.",
+"—"
+],
+[
+"Origine, nationalité",
+"Es de Dakar. Soy francesa.",
+"—"
+],
+[
+"Caractère, aspect physique",
+"Ella es simpática y alta.",
+"—"
+],
+[
+"Heure, date",
+"Son las tres.",
+"—"
+],
+[
+"Matière, possession",
+"Es de madera. Es de Ana.",
+"—"
+],
+[
+"Lieu (situation)",
+"—",
+"Estoy en casa. Madrid está en España."
+],
+[
+"État temporaire",
+"—",
+"Estoy cansada. Está triste."
+],
+[
+"Action en cours",
+"—",
+"Estoy estudiando."
+],
+[
+"Résultat",
+"—",
+"La ventana está abierta."
+]
+],
+"cap": "Ser = quoi / qui ; estar = où / comment (état)."
+},
+{
+"t": "h",
+"x": "Adjectifs qui changent de sens"
+},
+{
+"t": "table",
+"head": [
+"Adjectif",
+"Con SER",
+"Con ESTAR"
+],
+"rows": [
+[
+"aburrido",
+"ennuyeux (Es aburrido)",
+"ennuyé (Está aburrido)"
+],
+[
+"listo",
+"malin",
+"prêt"
+],
+[
+"malo",
+"méchant / mauvais",
+"malade"
+],
+[
+"bueno",
+"bon (caractère)",
+"en bonne santé / bon (goût)"
+],
+[
+"verde",
+"vert",
+"pas mûr"
+],
+[
+"despierto",
+"vif d’esprit",
+"éveillé"
+]
+],
+"cap": "Le sens change avec le verbe."
+},
+{
+"t": "h",
+"x": "Hay et estar"
+},
+{
+"t": "table",
+"head": [
+"Verbe",
+"Emploi",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"hay",
+"il y a (nom indéfini)",
+"Hay un parque en mi barrio.",
+"Il y a un parc dans mon quartier."
+],
+[
+"está / están",
+"localiser quelque chose de déterminé",
+"El parque está cerca.",
+"Le parc est près d’ici."
+]
+],
+"cap": "*Hay* ne s’emploie qu’avec un article indéfini, un nombre ou aucun article."
+},
+{
+"t": "warn",
+"x": "Piège : *El libro **es** en la mesa* est faux ; on dit **está** pour la situation d’un objet. Exception : un **événement** se situe avec ser : *La fiesta es en mi casa*."
+},
+{
+"t": "ex",
+"title": "Choisir ser ou estar",
+"q": "« Mi hermana (…) médica y (…) en el hospital. Hoy (…) muy cansada. »",
+"s": [
+"Profession : **es** médica.",
+"Lieu : **está** en el hospital.",
+"État temporaire : **está** muy cansada."
+]
+},
+{
+"t": "key",
+"x": [
+"Ser : identité, origine, caractère, heure, matière.",
+"Estar : lieu, état, action en cours (estar + gerundio).",
+"Hay = il y a ; indéfini.",
+"Certains adjectifs changent de sens."
+]
+}
+],
+"quiz": [
+{
+"q": "« Mi madre ___ de Madrid. »",
+"o": [
+"está",
+"es",
+"hay",
+"tiene"
+],
+"a": 1,
+"e": "L’origine s’exprime avec ser."
+},
+{
+"q": "« El libro ___ en la mesa. »",
+"o": [
+"es",
+"está",
+"hay",
+"son"
+],
+"a": 1,
+"e": "Situation d’un objet : estar."
+},
+{
+"q": "« Es listo » signifie :",
+"o": [
+"Il est prêt",
+"Il est malin",
+"Il est malade",
+"Il est ennuyé"
+],
+"a": 1,
+"e": "Ser listo = malin ; estar listo = prêt."
+},
+{
+"q": "« ___ un gato en el jardín. »",
+"o": [
+"Está",
+"Es",
+"Hay",
+"Están"
+],
+"a": 2,
+"e": "Hay avec un nom indéfini."
+},
+{
+"q": "« Estoy estudiando » exprime :",
+"o": [
+"une habitude",
+"une action en cours",
+"un lieu",
+"une origine"
+],
+"a": 1,
+"e": "Estar + gerundio = action en cours."
+}
+],
+"gloss": [
+[
+"Ser",
+"Verbe être (identité, caractéristiques)."
+],
+[
+"Estar",
+"Verbe être (lieu, état)."
+],
+[
+"Hay",
+"Il y a."
+],
+[
+"Gerundio",
+"Forme en -ando/-iendo."
+]
+]
+},
+{
+"id": "pasado",
+"title": "Pretérito indefinido et imperfecto",
+"time": 15,
+"sum": "Raconter au passé en distinguant les actions ponctuelles (indefinido) et les descriptions ou habitudes (imperfecto).",
+"blocks": [
+{
+"t": "h",
+"x": "Le pretérito indefinido"
+},
+{
+"t": "table",
+"head": [
+"Pronom",
+"hablar",
+"comer",
+"vivir"
+],
+"rows": [
+[
+"yo",
+"hablé",
+"comí",
+"viví"
+],
+[
+"tú",
+"hablaste",
+"comiste",
+"viviste"
+],
+[
+"él",
+"habló",
+"comió",
+"vivió"
+],
+[
+"nosotros",
+"hablamos",
+"comimos",
+"vivimos"
+],
+[
+"vosotros",
+"hablasteis",
+"comisteis",
+"vivisteis"
+],
+[
+"ellos",
+"hablaron",
+"comieron",
+"vivieron"
+]
+],
+"cap": "Indefinido régulier : action terminée."
+},
+{
+"t": "table",
+"head": [
+"Verbe",
+"Formes (yo / él / ellos)",
+"Traduction"
+],
+"rows": [
+[
+"ser / ir",
+"fui / fue / fueron",
+"être / aller"
+],
+[
+"hacer",
+"hice / hizo / hicieron",
+"faire"
+],
+[
+"tener",
+"tuve / tuvo / tuvieron",
+"avoir"
+],
+[
+"estar",
+"estuve / estuvo / estuvieron",
+"être"
+],
+[
+"decir",
+"dije / dijo / dijeron",
+"dire"
+],
+[
+"poder",
+"pude / pudo / pudieron",
+"pouvoir"
+],
+[
+"dar / ver",
+"di, vi / dio, vio",
+"donner / voir"
+]
+],
+"cap": "Indefinidos irréguliers très fréquents (sans accent)."
+},
+{
+"t": "h",
+"x": "L’imperfecto"
+},
+{
+"t": "table",
+"head": [
+"Pronom",
+"-ar : hablar",
+"-er / -ir : comer, vivir"
+],
+"rows": [
+[
+"yo",
+"hablaba",
+"comía, vivía"
+],
+[
+"tú",
+"hablabas",
+"comías, vivías"
+],
+[
+"él",
+"hablaba",
+"comía, vivía"
+],
+[
+"nosotros",
+"hablábamos",
+"comíamos, vivíamos"
+],
+[
+"vosotros",
+"hablabais",
+"comíais, vivíais"
+],
+[
+"ellos",
+"hablaban",
+"comían, vivían"
+]
+],
+"cap": "Imperfecto : seulement trois verbes irréguliers : ser (era), ir (iba), ver (veía)."
+},
+{
+"t": "table",
+"head": [
+"Emploi",
+"Indefinido",
+"Imperfecto"
+],
+"rows": [
+[
+"Valeur",
+"action terminée, ponctuelle",
+"habitude, description, action en cours"
+],
+[
+"Marqueurs",
+"ayer, el año pasado, de repente, una vez",
+"antes, siempre, todos los días, de niño"
+],
+[
+"Exemple",
+"Ayer **fui** al cine.",
+"De niño **iba** al cine los sábados."
+]
+],
+"cap": "Indefinido ou imperfecto ?"
+},
+{
+"t": "fig",
+"type": "timeline",
+"events": [
+{
+"y": 2018,
+"t": "Llegó a Madrid (indefinido)"
+},
+{
+"y": 2020,
+"t": "Empezó la universidad (indefinido)"
+}
+],
+"periods": [
+{
+"a": 2012,
+"b": 2018,
+"t": "Vivía en Dakar (imperfecto)"
+}
+],
+"from": 2011,
+"to": 2022,
+"cap": "L’imperfecto décrit le décor ; l’indefinido marque les événements."
+},
+{
+"t": "warn",
+"x": "« Il pleuvait quand je suis sorti » : *Llovía cuando salí* (décor + événement). Ne mélangez pas : *llovió cuando salía* change le sens."
+},
+{
+"t": "ex",
+"title": "Raconter",
+"q": "Mettez au passé : « Cuando (ser) niño, (vivir) en Sevilla. Un día (conocer) a mi mejor amigo. »",
+"s": [
+"Description / habitude : **era**, **vivía**.",
+"Événement : **conocí**.",
+"Phrase : Cuando era niño, vivía en Sevilla. Un día conocí a mi mejor amigo."
+]
+},
+{
+"t": "key",
+"x": [
+"Indefinido : action terminée (hablé, fue, hizo).",
+"Imperfecto : décor, habitude (hablaba, era, iba).",
+"Trois irréguliers seulement à l’imperfecto : ser, ir, ver.",
+"Marqueurs : ayer / siempre, antes."
+]
+}
+],
+"quiz": [
+{
+"q": "« Ayer ___ al cine. »",
+"o": [
+"iba",
+"fui",
+"voy",
+"iré"
+],
+"a": 1,
+"e": "Ayer + action ponctuelle : indefinido."
+},
+{
+"q": "« De niño ___ en el campo. »",
+"o": [
+"viví",
+"vivía",
+"vivo",
+"viviré"
+],
+"a": 1,
+"e": "Habitude passée : imperfecto."
+},
+{
+"q": "L’imperfecto de « ser » (yo) :",
+"o": [
+"fui",
+"era",
+"soy",
+"sería"
+],
+"a": 1,
+"e": "Era."
+},
+{
+"q": "« Él ___ (hacer) la tarea. » (indefinido)",
+"o": [
+"hizo",
+"hació",
+"hice",
+"hacía"
+],
+"a": 0,
+"e": "Hacer : hizo (z devant o)."
+},
+{
+"q": "Quel verbe est irrégulier à l’imperfecto ?",
+"o": [
+"hablar",
+"comer",
+"ir",
+"vivir"
+],
+"a": 2,
+"e": "Ir : iba."
+}
+],
+"gloss": [
+[
+"Indefinido",
+"Passé simple espagnol (action terminée)."
+],
+[
+"Imperfecto",
+"Passé de la durée, de l’habitude."
+],
+[
+"Marcador temporal",
+"Mot qui indique le temps (ayer, siempre)."
+],
+[
+"De repente",
+"Soudain."
+]
+]
+},
+{
+"id": "futuro",
+"title": "Futuro, condicional et ir a + infinitif",
+"time": 13,
+"sum": "Parler de l’avenir et formuler politesse ou hypothèse avec futuro et condicional.",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Pronom",
+"hablar",
+"comer",
+"vivir"
+],
+"rows": [
+[
+"yo",
+"hablaré",
+"comeré",
+"viviré"
+],
+[
+"tú",
+"hablarás",
+"comerás",
+"vivirás"
+],
+[
+"él",
+"hablará",
+"comerá",
+"vivirá"
+],
+[
+"nosotros",
+"hablaremos",
+"comeremos",
+"viviremos"
+],
+[
+"vosotros",
+"hablaréis",
+"comeréis",
+"viviréis"
+],
+[
+"ellos",
+"hablarán",
+"comerán",
+"vivirán"
+]
+],
+"cap": "Futuro simple : infinitif + é, ás, á, emos, éis, án."
+},
+{
+"t": "table",
+"head": [
+"Verbe",
+"Radical irrégulier",
+"Exemple"
+],
+"rows": [
+[
+"tener",
+"tendr-",
+"tendré"
+],
+[
+"poder",
+"podr-",
+"podré"
+],
+[
+"hacer",
+"har-",
+"haré"
+],
+[
+"decir",
+"dir-",
+"diré"
+],
+[
+"salir",
+"saldr-",
+"saldré"
+],
+[
+"venir",
+"vendr-",
+"vendré"
+]
+],
+"cap": "Radicaux irréguliers (même radical au condicional)."
+},
+{
+"t": "h",
+"x": "Le condicional"
+},
+{
+"t": "table",
+"head": [
+"Pronom",
+"hablar",
+"tener"
+],
+"rows": [
+[
+"yo",
+"hablaría",
+"tendría"
+],
+[
+"tú",
+"hablarías",
+"tendrías"
+],
+[
+"él",
+"hablaría",
+"tendría"
+],
+[
+"nosotros",
+"hablaríamos",
+"tendríamos"
+],
+[
+"vosotros",
+"hablaríais",
+"tendríais"
+],
+[
+"ellos",
+"hablarían",
+"tendrían"
+]
+],
+"cap": "Infinitif (ou radical irrégulier) + ía, ías, ía, íamos, íais, ían."
+},
+{
+"t": "table",
+"head": [
+"Emploi",
+"Futuro",
+"Condicional",
+"Traduction"
+],
+"rows": [
+[
+"Avenir",
+"Mañana iré a Madrid.",
+"—",
+"Demain j’irai à Madrid."
+],
+[
+"Hypothèse (présent)",
+"Serán las diez.",
+"Serían las diez.",
+"Il doit être dix heures (présent) / il devait être…"
+],
+[
+"Politesse",
+"—",
+"¿Podría ayudarme?",
+"Pourriez-vous m’aider ?"
+],
+[
+"Souhait / conseil",
+"—",
+"Yo que tú, estudiaría más.",
+"À ta place, j’étudierais plus."
+],
+[
+"Futur dans le passé",
+"—",
+"Dijo que vendría.",
+"Il a dit qu’il viendrait."
+]
+],
+"cap": "Valeurs du futuro et du condicional."
+},
+{
+"t": "h",
+"x": "Ir a + infinitif"
+},
+{
+"t": "p",
+"x": "Le futur proche se forme avec **ir a + infinitif** : *Voy a estudiar esta tarde.* (Je vais étudier cet après-midi.) Très employé à l’oral à la place du futuro."
+},
+{
+"t": "warn",
+"x": "Après **si** (hypothèse réelle), on emploie le **présent** et non le futur : *Si llueve, me quedaré en casa.* (pas *si lloverá*)."
+},
+{
+"t": "ex",
+"title": "Transformer",
+"q": "Transformez en futur : « Voy a viajar y voy a conocer Perú. »",
+"s": [
+"Viajar → **viajaré**.",
+"Conocer → **conoceré**.",
+"Viajaré y conoceré Perú."
+]
+},
+{
+"t": "key",
+"x": [
+"Futuro = infinitif + terminaisons ; radicaux irréguliers.",
+"Condicional : mêmes radicaux + -ía.",
+"Ir a + infinitif = futur proche.",
+"Si + présent + futur."
+]
+}
+],
+"quiz": [
+{
+"q": "« Mañana (nosotros, tener) un examen. »",
+"o": [
+"tendremos",
+"teneremos",
+"tendríamos",
+"tenemos a"
+],
+"a": 0,
+"e": "Radical irrégulier tendr- + emos."
+},
+{
+"q": "« ¿Podría ayudarme? » est :",
+"o": [
+"un ordre",
+"une formule de politesse",
+"un futur lointain",
+"un passé"
+],
+"a": 1,
+"e": "Le condicional adoucit la demande."
+},
+{
+"q": "« Si llueve, ___ en casa. »",
+"o": [
+"me quedo",
+"me quedaré",
+"me quedaría",
+"me quedé"
+],
+"a": 1,
+"e": "Si + présent, futur."
+},
+{
+"q": "« Voy a comer » veut dire :",
+"o": [
+"J’ai mangé",
+"Je vais manger",
+"Je mangeais",
+"Je mangerais"
+],
+"a": 1,
+"e": "Ir a + infinitif = futur proche."
+}
+],
+"gloss": [
+[
+"Futuro",
+"Temps de l’avenir."
+],
+[
+"Condicional",
+"Temps de l’hypothèse, de la politesse."
+],
+[
+"Ir a + infinitivo",
+"Futur proche."
+],
+[
+"Radical irregular",
+"Racine modifiée pour certains verbes."
+]
+]
+},
+{
+"id": "subjuntivo",
+"title": "Introduction au subjonctif présent",
+"time": 14,
+"sum": "Former le subjonctif présent et reconnaître les expressions qui l’exigent.",
+"blocks": [
+{
+"t": "p",
+"x": "Le **subjonctif** exprime le souhait, le doute, l’ordre, l’émotion : ce n’est pas un fait établi. En seconde, on en découvre les bases (A2+/B1)."
+},
+{
+"t": "h",
+"x": "Formation"
+},
+{
+"t": "p",
+"x": "On part de la 1re personne du présent (**yo**), on enlève le **-o** et on ajoute les terminaisons **inversées** : les verbes en **-ar** prennent -e, les verbes en **-er/-ir** prennent -a."
+},
+{
+"t": "table",
+"head": [
+"Pronom",
+"hablar",
+"comer",
+"vivir"
+],
+"rows": [
+[
+"yo",
+"hable",
+"coma",
+"viva"
+],
+[
+"tú",
+"hables",
+"comas",
+"vivas"
+],
+[
+"él",
+"hable",
+"coma",
+"viva"
+],
+[
+"nosotros",
+"hablemos",
+"comamos",
+"vivamos"
+],
+[
+"vosotros",
+"habléis",
+"comáis",
+"viváis"
+],
+[
+"ellos",
+"hablen",
+"coman",
+"vivan"
+]
+],
+"cap": "Subjuntivo presente régulier."
+},
+{
+"t": "table",
+"head": [
+"Verbe",
+"Subjonctif (yo, tú, él…)"
+],
+"rows": [
+[
+"tener",
+"tenga, tengas, tenga, tengamos, tengáis, tengan"
+],
+[
+"hacer",
+"haga, hagas, haga…"
+],
+[
+"ir",
+"vaya, vayas, vaya, vayamos, vayáis, vayan"
+],
+[
+"ser",
+"sea, seas, sea, seamos, seáis, sean"
+],
+[
+"estar",
+"esté, estés, esté…"
+],
+[
+"saber",
+"sepa, sepas, sepa…"
+]
+],
+"cap": "Irréguliers fréquents : basés sur yo (tengo → tenga), sauf ir, ser, estar, saber, dar, haber."
+},
+{
+"t": "h",
+"x": "Quand l’utiliser ?"
+},
+{
+"t": "table",
+"head": [
+"Valeur",
+"Déclencheur",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"Souhait",
+"quiero que, espero que, ojalá",
+"Quiero que vengas.",
+"Je veux que tu viennes."
+],
+[
+"Ordre / conseil",
+"te aconsejo que, es mejor que",
+"Te aconsejo que estudies.",
+"Je te conseille d’étudier."
+],
+[
+"Doute",
+"dudo que, no creo que",
+"No creo que sea verdad.",
+"Je ne crois pas que ce soit vrai."
+],
+[
+"Émotion",
+"me alegra que, es una pena que",
+"Me alegra que estés aquí.",
+"Ça me réjouit que tu sois ici."
+],
+[
+"But",
+"para que",
+"Te llamo para que vengas.",
+"Je t’appelle pour que tu viennes."
+]
+],
+"cap": "Les principaux déclencheurs."
+},
+{
+"t": "warn",
+"x": "Le subjonctif apparaît quand **les deux verbes ont des sujets différents** : *Quiero que vengas*. Si le sujet est le même, on emploie l’infinitif : *Quiero venir*."
+},
+{
+"t": "ex",
+"title": "Compléter",
+"q": "« Espero que mi hermano (aprobar) el examen. » « Quiero (ir) al cine. »",
+"s": [
+"Deux sujets → subjonctif : **apruebe**.",
+"Même sujet → infinitif : **ir**."
+]
+},
+{
+"t": "key",
+"x": [
+"Subjonctif : -ar → -e ; -er/-ir → -a.",
+"Déclencheurs : quiero que, espero que, dudo que, ojalá, para que.",
+"Mêmes sujets : infinitif.",
+"Irréguliers : ir, ser, estar, saber, dar."
+]
+}
+],
+"quiz": [
+{
+"q": "« Quiero que tú (venir) mañana. »",
+"o": [
+"vienes",
+"vengas",
+"vendrás",
+"venir"
+],
+"a": 1,
+"e": "Quiero que + subjonctif : vengas."
+},
+{
+"q": "Subjonctif de « hablar » (yo) :",
+"o": [
+"hablo",
+"hable",
+"hablaré",
+"hablaba"
+],
+"a": 1,
+"e": "-ar donne -e."
+},
+{
+"q": "« Quiero ___ (yo, comer) pizza. »",
+"o": [
+"comer",
+"que coma",
+"coma",
+"comes"
+],
+"a": 0,
+"e": "Même sujet : infinitif."
+},
+{
+"q": "« Ojalá » se construit avec :",
+"o": [
+"indicatif",
+"subjonctif",
+"impératif",
+"gérondif"
+],
+"a": 1,
+"e": "Ojalá + subjonctif : souhait."
+},
+{
+"q": "Subjonctif de « ir » (yo) :",
+"o": [
+"vaya",
+"vea",
+"vaye",
+"ida"
+],
+"a": 0,
+"e": "Ir : vaya."
+}
+],
+"gloss": [
+[
+"Subjuntivo",
+"Mode du souhait, du doute, de l’émotion."
+],
+[
+"Ojalá",
+"Pourvu que."
+],
+[
+"Para que",
+"Pour que."
+],
+[
+"Desear",
+"Souhaiter."
+]
+]
+},
+{
+"id": "lexico",
+"title": "Lexique : famille, ville, voyages, loisirs, santé, école",
+"time": 15,
+"sum": "Acquérir le vocabulaire de base de six domaines de la vie quotidienne.",
+"blocks": [
+{
+"t": "h",
+"x": "La famille et l’école"
+},
+{
+"t": "table",
+"head": [
+"Español",
+"Français"
+],
+"rows": [
+[
+"la abuela / el abuelo",
+"la grand-mère / le grand-père"
+],
+[
+"el tío / la tía",
+"l’oncle / la tante"
+],
+[
+"el primo / la prima",
+"le cousin / la cousine"
+],
+[
+"el instituto",
+"le lycée"
+],
+[
+"la asignatura",
+"la matière"
+],
+[
+"los deberes",
+"les devoirs"
+],
+[
+"aprobar / suspender",
+"réussir / échouer"
+],
+[
+"el horario",
+"l’emploi du temps"
+]
+],
+"cap": "Famille et école"
+},
+{
+"t": "h",
+"x": "La ville et les voyages"
+},
+{
+"t": "table",
+"head": [
+"Español",
+"Français"
+],
+"rows": [
+[
+"la calle / la plaza",
+"la rue / la place"
+],
+[
+"el ayuntamiento",
+"la mairie"
+],
+[
+"la estación",
+"la gare"
+],
+[
+"el billete",
+"le billet"
+],
+[
+"la maleta",
+"la valise"
+],
+[
+"el alojamiento",
+"l’hébergement"
+],
+[
+"¿Dónde está…?",
+"Où est… ?"
+],
+[
+"gire a la derecha",
+"tournez à droite"
+]
+],
+"cap": "Ville et voyages"
+},
+{
+"t": "h",
+"x": "Loisirs et santé"
+},
+{
+"t": "table",
+"head": [
+"Español",
+"Français"
+],
+"rows": [
+[
+"ver una película",
+"regarder un film"
+],
+[
+"salir con amigos",
+"sortir avec des amis"
+],
+[
+"practicar un deporte",
+"pratiquer un sport"
+],
+[
+"me duele la cabeza",
+"j’ai mal à la tête"
+],
+[
+"tengo fiebre / tos",
+"j’ai de la fièvre / de la toux"
+],
+[
+"el médico / la farmacia",
+"le médecin / la pharmacie"
+],
+[
+"estar resfriado",
+"être enrhumé"
+]
+],
+"cap": "Loisirs et santé"
+},
+{
+"t": "warn",
+"x": "Faux amis : **la librería** = la librairie (pas bibliothèque = *biblioteca*) ; **el collar** = le collier (pas le col) ; **embarazada** = enceinte (pas embarrassée = *avergonzada*)."
+},
+{
+"t": "h",
+"x": "Expressions utiles"
+},
+{
+"t": "table",
+"head": [
+"Situation",
+"Expression",
+"Traduction"
+],
+"rows": [
+[
+"Gusto",
+"Me gusta / me encanta",
+"J’aime / j’adore"
+],
+[
+"Goûts pluriels",
+"Me gustan los deportes",
+"J’aime les sports"
+],
+[
+"Demander",
+"¿Cuánto cuesta?",
+"Combien ça coûte ?"
+],
+[
+"Rendez-vous",
+"Quedamos a las cinco",
+"On se retrouve à cinq heures"
+]
+],
+"cap": "Gustar : le sujet est la chose aimée."
+},
+{
+"t": "ex",
+"title": "Dire ce que l’on aime",
+"q": "Dites que vous aimez la musique et que vous détestez les mathématiques.",
+"s": [
+"Me gusta la música.",
+"Odio las matemáticas. (ou : No me gustan las matemáticas.)"
+]
+},
+{
+"t": "key",
+"x": [
+"Vocabulaire par thème : famille, école, ville, voyages, santé.",
+"Gustar s’accorde avec la chose aimée.",
+"Attention aux faux amis.",
+"Me duele + partie du corps."
+]
+}
+],
+"quiz": [
+{
+"q": "« Los deberes » :",
+"o": [
+"les devoirs",
+"les devoirs de l’État",
+"les professeurs",
+"les droits"
+],
+"a": 0,
+"e": "Los deberes = les devoirs scolaires."
+},
+{
+"q": "« Me gustan los libros » car :",
+"o": [
+"libros est pluriel",
+"gustar est irrégulier",
+"libro est masculin",
+"pas de raison"
+],
+"a": 0,
+"e": "Gustar s’accorde avec l’objet aimé."
+},
+{
+"q": "« La biblioteca » est :",
+"o": [
+"la librairie",
+"la bibliothèque",
+"la bibliothèque municipale uniquement",
+"le laboratoire"
+],
+"a": 1,
+"e": "Biblioteca = bibliothèque ; librería = librairie."
+},
+{
+"q": "« Me duele la cabeza » :",
+"o": [
+"j’ai mal à la tête",
+"je pense à la tête",
+"j’ai un chapeau",
+"je dors"
+],
+"a": 0,
+"e": "Doler = faire mal."
+}
+],
+"gloss": [
+[
+"Gustar",
+"Plaire (verbe d’affectivité)."
+],
+[
+"Aprobar",
+"Réussir (un examen)."
+],
+[
+"Suspender",
+"Échouer."
+],
+[
+"Quedar",
+"Se donner rendez-vous."
+]
+]
+},
+{
+"id": "cultura",
+"title": "Culture : fêtes, musique, gastronomie et poésie",
+"time": 14,
+"sum": "Découvrir les fêtes, la musique, la cuisine du monde hispanophone et lire des poèmes de Machado et de Gloria Fuertes.",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Fête",
+"Pays",
+"Description"
+],
+"rows": [
+[
+"Día de Muertos",
+"Mexique",
+"1er-2 novembre ; on honore les défunts avec des autels (ofrendas), fleurs de cempasúchil, sucre en crâne ; patrimoine immatériel de l’UNESCO"
+],
+[
+"Semana Santa",
+"Espagne (Séville), Amérique latine",
+"processions religieuses la semaine avant Pâques"
+],
+[
+"La Tomatina",
+"Buñol (Espagne)",
+"bataille de tomates, en août"
+],
+[
+"Las Fallas",
+"Valence",
+"fêtes de mars, sculptures brûlées"
+],
+[
+"Carnaval de Barranquilla",
+"Colombie",
+"carnaval de février, inscrit à l’UNESCO"
+]
+],
+"cap": "Fêtes du monde hispanique."
+},
+{
+"t": "h",
+"x": "Musique"
+},
+{
+"t": "table",
+"head": [
+"Genre",
+"Origine",
+"Exemple"
+],
+"rows": [
+[
+"flamenco",
+"Andalousie",
+"guitare, cante, baile"
+],
+[
+"salsa",
+"Caraïbes / New York",
+"Celia Cruz"
+],
+[
+"tango",
+"Argentine / Uruguay",
+"Carlos Gardel"
+],
+[
+"reggaetón",
+"Porto Rico",
+"rythme moderne"
+],
+[
+"cumbia",
+"Colombie",
+"musique populaire"
+]
+],
+"cap": "Rythmes latino-américains."
+},
+{
+"t": "h",
+"x": "Gastronomie"
+},
+{
+"t": "table",
+"head": [
+"Plat",
+"Pays",
+"Contenu"
+],
+"rows": [
+[
+"tortilla de patatas",
+"Espagne",
+"omelette aux pommes de terre"
+],
+[
+"paella",
+"Valence",
+"riz, safran, fruits de mer ou poulet"
+],
+[
+"tacos",
+"Mexique",
+"tortilla garnie"
+],
+[
+"ceviche",
+"Pérou",
+"poisson cru mariné au citron vert"
+],
+[
+"empanadas",
+"Argentine",
+"chaussons farcis"
+]
+]
+},
+{
+"t": "h",
+"x": "Poésie : Machado et Gloria Fuertes"
+},
+{
+"t": "p",
+"x": "**Antonio Machado** (1875-1939), poète espagnol de la Génération de 98, écrit des vers sur le temps, la route, la vie. Un vers célèbre : *« Caminante, no hay camino, se hace camino al andar »* : le chemin se construit en marchant. **Gloria Fuertes** (1917-1998), poétesse madrilène, écrit de façon simple, humoristique et humaniste, y compris pour les enfants."
+},
+{
+"t": "tip",
+"title": "Lire un poème",
+"x": [
+"Lisez à voix haute et repérez le rythme.",
+"Identifiez le thème et le ton (joie, mélancolie…).",
+"Relevez les images (métaphores) et les répétitions.",
+"Rédigez en 3 phrases : thème, procédé, effet."
+]
+},
+{
+"t": "warn",
+"x": "Un poème ne se traduit pas mot à mot : cherchez le sens général. N’inventez pas de citations ; restez sur ce que vous comprenez du texte."
+},
+{
+"t": "ex",
+"title": "Présenter une fête",
+"q": "Rédigez trois phrases sur le Día de Muertos.",
+"s": [
+"El Día de Muertos es una fiesta mexicana que se celebra el 1 y el 2 de noviembre.",
+"Las familias preparan altares con flores y comida.",
+"Es una manera de recordar con alegría a los difuntos."
+]
+},
+{
+"t": "key",
+"x": [
+"Día de Muertos, Semana Santa : fêtes à décrire.",
+"Musique : flamenco, salsa, tango, cumbia.",
+"Machado : le chemin se fait en marchant.",
+"Gloria Fuertes : poésie simple et humaniste."
+]
+}
+],
+"quiz": [
+{
+"q": "Le Día de Muertos est célébré :",
+"o": [
+"en Espagne en avril",
+"au Mexique début novembre",
+"en Argentine en juillet",
+"à Cuba en mai"
+],
+"a": 1,
+"e": "1er et 2 novembre, au Mexique."
+},
+{
+"q": "Le tango vient de :",
+"o": [
+"Argentine / Uruguay",
+"Colombie",
+"Mexique",
+"Chili"
+],
+"a": 0,
+"e": "Région du Río de la Plata."
+},
+{
+"q": "Le ceviche est un plat :",
+"o": [
+"péruvien",
+"espagnol",
+"mexicain",
+"argentin"
+],
+"a": 0,
+"e": "Plat typique du Pérou."
+},
+{
+"q": "Antonio Machado est :",
+"o": [
+"un poète espagnol",
+"un peintre",
+"un chanteur",
+"un roi"
+],
+"a": 0,
+"e": "Poète de la Génération de 98."
+}
+],
+"gloss": [
+[
+"Ofrenda",
+"Offrande, autel du Día de Muertos."
+],
+[
+"Semana Santa",
+"Semaine sainte."
+],
+[
+"Poema",
+"Poème."
+],
+[
+"Génération de 98",
+"Mouvement d’écrivains espagnols après 1898."
+]
+]
+},
+{
+"id": "metodos",
+"title": "Méthodes : dialogues, jeux de rôle, courts textes et compréhension",
+"time": 14,
+"sum": "Savoir comprendre un document, écrire un texte de 80 mots et mener un dialogue.",
+"blocks": [
+{
+"t": "h",
+"x": "Compréhension écrite"
+},
+{
+"t": "steps",
+"x": [
+"Lisez le titre, la source, les images.",
+"Repérez les mots transparents (cognates) : *importante*, *familia*.",
+"Lisez en entier pour le sens global.",
+"Soulignez les mots-clés, déduisez les mots inconnus.",
+"Répondez en reformulant, avec des phrases complètes."
+]
+},
+{
+"t": "h",
+"x": "Compréhension orale"
+},
+{
+"t": "tip",
+"title": "Écouter un document",
+"x": [
+"Avant : lisez les questions et anticipez.",
+"1re écoute : notez les chiffres, noms, lieux.",
+"2e écoute : vérifiez et complétez.",
+"Après : répondez sans copier de mots entendus au hasard."
+]
+},
+{
+"t": "h",
+"x": "Écrire un texte de 80 mots"
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Introduction : présenter le sujet",
+"c": 0
+},
+{
+"t": "Idée 1 + exemple",
+"c": 2
+}
+],
+[
+{
+"t": "Idée 2 + exemple",
+"c": 2
+},
+{
+"t": "Conclusion : opinion",
+"c": 1
+}
+]
+],
+"cap": "Plan d’un petit texte de 80 mots."
+},
+{
+"t": "table",
+"head": [
+"Fonction",
+"Español",
+"Français"
+],
+"rows": [
+[
+"Commencer",
+"En primer lugar,",
+"Tout d’abord,"
+],
+[
+"Ajouter",
+"además, también",
+"de plus, aussi"
+],
+[
+"Opposer",
+"pero, sin embargo",
+"mais, cependant"
+],
+[
+"Cause",
+"porque, ya que",
+"parce que, puisque"
+],
+[
+"Conséquence",
+"por eso, así que",
+"c’est pourquoi, donc"
+],
+[
+"Conclure",
+"en conclusión, para terminar",
+"en conclusion"
+]
+],
+"cap": "Connecteurs de base."
+},
+{
+"t": "h",
+"x": "Dialogues et jeux de rôle"
+},
+{
+"t": "table",
+"head": [
+"Situation",
+"Español",
+"Français"
+],
+"rows": [
+[
+"Saluer",
+"Hola, ¿qué tal?",
+"Salut, ça va ?"
+],
+[
+"Demander poliment",
+"¿Podría decirme dónde está…?",
+"Pourriez-vous me dire où est… ?"
+],
+[
+"Réagir",
+"¡Qué interesante! / ¡No me digas!",
+"Comme c’est intéressant ! / Pas possible !"
+],
+[
+"Relancer",
+"¿Y tú?",
+"Et toi ?"
+],
+[
+"Prendre congé",
+"Hasta luego, gracias.",
+"À bientôt, merci."
+]
+],
+"cap": "Formules d’interaction."
+},
+{
+"t": "warn",
+"x": "Attention aux signes : **¿ … ?** et **¡ … !** s’écrivent au début et à la fin des phrases. N’oubliez pas les accents (*qué*, *cómo*) ni la **ñ**."
+},
+{
+"t": "ex",
+"title": "Mini-dialogue",
+"q": "Au restaurant : commandez et demandez l’addition.",
+"s": [
+"— Buenos días. ¿Qué desean tomar?",
+"— Quiero una paella y agua, por favor.",
+"— ¿Algo más? — No, gracias. ¿Nos trae la cuenta?"
+]
+},
+{
+"t": "key",
+"x": [
+"Mots transparents : appuyez-vous dessus.",
+"Texte de 80 mots : plan simple + connecteurs.",
+"Signes ¿ ¡ obligatoires.",
+"Dialogue : saluer, demander, relancer, remercier."
+]
+}
+],
+"quiz": [
+{
+"q": "« Sin embargo » signifie :",
+"o": [
+"cependant",
+"donc",
+"aussi",
+"parce que"
+],
+"a": 0,
+"e": "Sin embargo = cependant."
+},
+{
+"q": "Quelle ponctuation est correcte ?",
+"o": [
+"Qué tal?",
+"¿Qué tal?",
+"¿Qué tal",
+"Qué tal¿"
+],
+"a": 1,
+"e": "On ouvre et on ferme avec ¿ ?."
+},
+{
+"q": "« Por eso » exprime :",
+"o": [
+"la cause",
+"la conséquence",
+"l’opposition",
+"la comparaison"
+],
+"a": 1,
+"e": "Por eso = c’est pourquoi."
+},
+{
+"q": "Pour comprendre un texte, on commence par :",
+"o": [
+"traduire",
+"observer titre et images",
+"lire la dernière ligne",
+"chercher chaque mot"
+],
+"a": 1,
+"e": "Paratexte d’abord."
+}
+],
+"gloss": [
+[
+"Cognado",
+"Mot transparent proche du français."
+],
+[
+"Conector",
+"Mot de liaison."
+],
+[
+"Interacción",
+"Échange oral."
+],
+[
+"Cuenta",
+"Addition."
+]
+]
+}
+]
+},
+"espagnol-Tle": {
+"note": "Chapitres rédigés d’après les programmes officiels de langues vivantes A et B du lycée (BOEN, Éduscol) et les niveaux du CECRL ; contenus recoupés avec les sources citées. Vérifiez toujours le texte en vigueur.",
+"sources": [
+[
+"Éduscol — Langues vivantes (programmes du lycée)",
+"https://eduscol.education.fr/"
+],
+[
+"Ministère de l’Éducation nationale — Programmes du lycée",
+"https://www.education.gouv.fr/"
+],
+[
+"Cadre européen commun de référence (CECRL) — Conseil de l’Europe",
+"https://www.coe.int/fr/web/common-european-framework-reference-languages"
+],
+[
+"Éduscol — Bulletin officiel de l’Éducation nationale",
+"https://www.education.gouv.fr/bo"
+]
+],
+"chapters": [
+{
+"id": "ejes",
+"title": "Les axes de terminale en espagnol et le niveau B2",
+"time": 12,
+"sum": "Connaître les six axes (cinq à traiter), dont les métissages du monde hispanique, et le niveau attendu.",
+"blocks": [
+{
+"t": "p",
+"x": "En terminale, l’espagnol vise le niveau **B2 en LVA** et **B1 en LVB**. La spécialité **LLCER** (6 h) donne lieu à une épreuve écrite de 3 h 30 et à une épreuve orale de 20 minutes ; elle comporte aussi des œuvres et un programme limitatif. Cinq axes sur six sont traités."
+},
+{
+"t": "table",
+"head": [
+"Eje",
+"Pregunta",
+"Ejemplos"
+],
+"rows": [
+[
+"Espace privé et espace public",
+"¿Cómo se articulan lo íntimo y lo colectivo?",
+"vivienda, barrio, vigilancia, plazas"
+],
+[
+"Territoire et mémoire",
+"¿Cómo conserva un territorio la memoria?",
+"monumentos, dictaduras, desaparecidos"
+],
+[
+"Fictions et réalités",
+"¿Qué revela la ficción de la realidad?",
+"realismo mágico, cine, periodismo"
+],
+[
+"Enjeux et formes de la communication",
+"¿Cómo circula la información?",
+"medios, propaganda, discursos"
+],
+[
+"Citoyenneté et mondes virtuels",
+"¿Qué derechos y deberes en la red?",
+"redes, bulos, activismo digital"
+],
+[
+"Métissages dans le monde hispanique",
+"¿Qué riqueza aportan los mestizajes?",
+"culturas indígenas, afrodescendientes, lenguas, gastronomía"
+]
+],
+"cap": "Axes de terminale (sixième axe propre à l’aire hispanophone)."
+},
+{
+"t": "h",
+"x": "Ce que le niveau B2 exige"
+},
+{
+"t": "table",
+"head": [
+"Compétence",
+"Attente B2"
+],
+"rows": [
+[
+"Oral (compréhension)",
+"comprendre des discours et reportages complexes"
+],
+[
+"Écrit (compréhension)",
+"comprendre des articles et textes littéraires contemporains"
+],
+[
+"Expression orale",
+"exposé clair et détaillé (5 minutes), argumentation"
+],
+[
+"Interaction",
+"échanger avec spontanéité et nuance"
+],
+[
+"Expression écrite",
+"écrire un texte structuré, nuancé, avec des connecteurs variés"
+]
+]
+},
+{
+"t": "warn",
+"x": "Au B2, évitez la liste de phrases simples : variez les subordonnées, les connecteurs, les temps et les nuances (subjonctif, conditionnel, probabilité)."
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Problématique de l’axe",
+"c": 0
+},
+{
+"t": "Documents et exemples",
+"c": 2
+}
+],
+[
+{
+"t": "Analyse croisée",
+"c": 2
+},
+{
+"t": "Conclusion et ouverture",
+"c": 1
+}
+]
+],
+"cap": "Parcours d’une présentation de dossier culturel."
+},
+{
+"t": "ex",
+"title": "Associer un thème à un axe",
+"q": "Un article sur le mélange des cuisines indigène, africaine et européenne en Amérique latine. Axe ?",
+"s": [
+"Il s’agit d’une rencontre de cultures dans l’espace hispanique.",
+"Axe : **métissages dans le monde hispanique**."
+]
+},
+{
+"t": "key",
+"x": [
+"B2 : nuance, précision, organisation.",
+"Six axes, cinq à traiter ; un axe propre à l’aire hispanique : les métissages.",
+"LLCER : écrit 3 h 30, oral 20 min.",
+"Toujours croiser plusieurs documents."
+]
+}
+],
+"quiz": [
+{
+"q": "Le niveau attendu en LVA en terminale est :",
+"o": [
+"A2",
+"B1",
+"B2",
+"C1"
+],
+"a": 2,
+"e": "B2 en LVA."
+},
+{
+"q": "Un document sur le syncrétisme des cultures appartient à l’axe :",
+"o": [
+"Métissages",
+"Mondes virtuels",
+"Espace privé",
+"Communication"
+],
+"a": 0,
+"e": "Rencontre des cultures = métissages."
+},
+{
+"q": "Durée de l’épreuve écrite LLCER :",
+"o": [
+"1 h",
+"2 h",
+"3 h 30",
+"4 h 30"
+],
+"a": 2,
+"e": "3 h 30."
+},
+{
+"q": "Durée de l’épreuve orale LLCER :",
+"o": [
+"10 min",
+"20 min",
+"30 min",
+"45 min"
+],
+"a": 1,
+"e": "20 minutes."
+}
+],
+"gloss": [
+[
+"Mestizaje",
+"Métissage culturel et biologique."
+],
+[
+"LLCER",
+"Spécialité Langues, littératures et cultures étrangères et régionales."
+],
+[
+"Eje",
+"Axe d’étude."
+],
+[
+"Programa limitativo",
+"Œuvres imposées pour une année."
+]
+]
+},
+{
+"id": "pluscuamperfecto",
+"title": "Subjonctif plus-que-parfait et hypothèses sur le passé",
+"time": 14,
+"sum": "Former et employer le plus-que-parfait du subjonctif pour exprimer regrets et hypothèses irréelles.",
+"blocks": [
+{
+"t": "def",
+"title": "Pluscuamperfecto de subjuntivo",
+"x": "**hubiera / hubiese + participe passé** : *hubiera hablado, hubiera comido, hubiera vivido*. Il exprime ce qui **n’a pas eu lieu** dans le passé."
+},
+{
+"t": "table",
+"head": [
+"Pronom",
+"Auxiliaire (haber)",
+"Exemple avec hablar"
+],
+"rows": [
+[
+"yo",
+"hubiera",
+"hubiera hablado"
+],
+[
+"tú",
+"hubieras",
+"hubieras hablado"
+],
+[
+"él",
+"hubiera",
+"hubiera hablado"
+],
+[
+"nosotros",
+"hubiéramos",
+"hubiéramos hablado"
+],
+[
+"vosotros",
+"hubierais",
+"hubierais hablado"
+],
+[
+"ellos",
+"hubieran",
+"hubieran hablado"
+]
+],
+"cap": "Le participe est invariable (sauf quelques irréguliers : dicho, hecho, escrito, visto, puesto, vuelto, abierto, roto)."
+},
+{
+"t": "h",
+"x": "Les trois emplois principaux"
+},
+{
+"t": "table",
+"head": [
+"Emploi",
+"Structure",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"Irréel du passé",
+"si + hubiera + p.p., habría + p.p.",
+"Si hubiera estudiado, habría aprobado.",
+"Si j’avais étudié, j’aurais réussi."
+],
+[
+"Regret / souhait",
+"ojalá + hubiera + p.p.",
+"Ojalá hubiera venido.",
+"Si seulement il était venu."
+],
+[
+"Subordonnée après verbe au passé",
+"verbe principal passé + que + hubiera",
+"Lamentó que no hubieran avisado.",
+"Il a regretté qu’on n’ait pas prévenu."
+],
+[
+"Comme si",
+"como si + hubiera",
+"Habló como si hubiera visto todo.",
+"Il parlait comme s’il avait tout vu."
+]
+],
+"cap": "Plus-que-parfait du subjonctif."
+},
+{
+"t": "h",
+"x": "Concordance des temps : tableau complet"
+},
+{
+"t": "table",
+"head": [
+"Principale",
+"Antériorité",
+"Simultanéité",
+"Postériorité"
+],
+"rows": [
+[
+"Présent / futur",
+"Dudo que haya venido",
+"Dudo que venga",
+"Dudo que venga mañana"
+],
+[
+"Passé",
+"Dudaba que hubiera venido",
+"Dudaba que viniera",
+"Dudaba que viniera al día siguiente"
+]
+],
+"cap": "Pour le passé, subjonctif imparfait ou plus-que-parfait."
+},
+{
+"t": "warn",
+"x": "On peut utiliser **hubiera** à la place de **habría** dans la principale (*Si hubiera sabido, hubiera ido*), mais **jamais** *habría* après *si* hypothétique : *Si habría sabido* est incorrect."
+},
+{
+"t": "ex",
+"title": "Regretter",
+"q": "Transformez : « No estudié y suspendí » en regret.",
+"s": [
+"Ojalá hubiera estudiado.",
+"Si hubiera estudiado, no habría suspendido."
+]
+},
+{
+"t": "ex",
+"title": "Subordonnée au passé",
+"q": "« Me dolió que no me ___ (llamar). » ",
+"s": [
+"Verbe principal à l’indefinido, action antérieure → plus-que-parfait.",
+"**hubieran llamado** / hubiera llamado selon le sujet : Me dolió que no me hubieran llamado."
+]
+},
+{
+"t": "key",
+"x": [
+"Hubiera + participe passé.",
+"Si + hubiera p.p. → habría / hubiera p.p.",
+"Ojalá hubiera p.p. = regret.",
+"Jamais habría après si."
+]
+}
+],
+"quiz": [
+{
+"q": "« Si ___ (saber), habría venido. »",
+"o": [
+"hubiera sabido",
+"habría sabido",
+"sabía",
+"supiera"
+],
+"a": 0,
+"e": "Si + plus-que-parfait du subjonctif."
+},
+{
+"q": "« Ojalá hubiera venido » exprime :",
+"o": [
+"un souhait réalisé",
+"un regret",
+"un ordre",
+"un futur"
+],
+"a": 1,
+"e": "Souhait irréalisé du passé."
+},
+{
+"q": "Formation de « hubiera » :",
+"o": [
+"haber à l’imparfait du subjonctif",
+"ser au présent",
+"estar à l’indefinido",
+"tener au conditionnel"
+],
+"a": 0,
+"e": "Hubiera = imparfait du subjonctif de haber."
+},
+{
+"q": "Forme incorrecte :",
+"o": [
+"Si hubiera sabido",
+"Si habría sabido",
+"Si supiera",
+"Si sabes"
+],
+"a": 1,
+"e": "Habría ne suit jamais si hypothétique."
+}
+],
+"gloss": [
+[
+"Pluscuamperfecto",
+"Temps composé du passé antérieur."
+],
+[
+"Antelación",
+"Antériorité."
+],
+[
+"Lamentar",
+"Regretter."
+],
+[
+"Participio irregular",
+"Participe passé irrégulier."
+]
+]
+},
+{
+"id": "probabilidad",
+"title": "Expression de la probabilité et de la supposition",
+"time": 13,
+"sum": "Exprimer la certitude, la probabilité et le doute avec les bons modes et temps.",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Degré",
+"Expressions",
+"Mode",
+"Exemple"
+],
+"rows": [
+[
+"Certitude",
+"seguro que, está claro que, sin duda",
+"indicatif",
+"Seguro que viene. (Il viendra sûrement.)"
+],
+[
+"Forte probabilité",
+"probablemente, seguramente",
+"indicatif ou subjonctif",
+"Probablemente llegará tarde."
+],
+[
+"Possibilité",
+"quizás, tal vez, acaso, puede que, es posible que",
+"subjonctif (ou indicatif si certitude)",
+"Quizás venga mañana. (peut-être)"
+],
+[
+"Doute",
+"dudo que, no creo que",
+"subjonctif",
+"No creo que sea verdad."
+]
+],
+"cap": "Échelle de probabilité."
+},
+{
+"t": "h",
+"x": "Le futur et le conditionnel de probabilité"
+},
+{
+"t": "table",
+"head": [
+"Temps",
+"Valeur",
+"Exemple",
+"Traduction"
+],
+"rows": [
+[
+"Futuro simple",
+"hypothèse sur le présent",
+"Estará enfermo.",
+"Il doit être malade."
+],
+[
+"Futuro perfecto",
+"hypothèse sur le passé récent",
+"Habrá llegado ya.",
+"Il doit être déjà arrivé."
+],
+[
+"Condicional simple",
+"hypothèse sur le passé",
+"Tendría veinte años.",
+"Il devait avoir vingt ans."
+],
+[
+"Condicional compuesto",
+"hypothèse sur un passé antérieur",
+"Habría salido antes.",
+"Il avait dû partir avant."
+],
+[
+"Deber de + infinitif",
+"supposition",
+"Debe de estar cansada.",
+"Elle doit être fatiguée."
+]
+],
+"cap": "Probabilité exprimée par les temps verbaux."
+},
+{
+"t": "warn",
+"x": "**Deber + infinitif** = obligation (*Debes estudiar*) ; **deber de + infinitif** = supposition (*Debe de estar enfermo*). L’usage courant tolère la confusion, mais l’examen valorise la distinction."
+},
+{
+"t": "h",
+"x": "Quizás, tal vez, a lo mejor"
+},
+{
+"t": "table",
+"head": [
+"Expression",
+"Mode",
+"Exemple"
+],
+"rows": [
+[
+"quizás / tal vez",
+"subjonctif (doute) ou indicatif (plus sûr)",
+"Quizás venga / viene."
+],
+[
+"a lo mejor",
+"toujours indicatif",
+"A lo mejor viene."
+],
+[
+"puede que",
+"subjonctif",
+"Puede que llueva."
+],
+[
+"igual / lo mismo (familier)",
+"indicatif",
+"Igual llega tarde."
+]
+]
+},
+{
+"t": "ex",
+"title": "Nuancer",
+"q": "Exprimez trois degrés de certitude sur l’avenir du français en Amérique.",
+"s": [
+"Seguro que seguirá creciendo.",
+"Probablemente habrá más hablantes.",
+"Quizás haya cambios en el vocabulario."
+]
+},
+{
+"t": "key",
+"x": [
+"Certitude : indicatif ; doute : subjonctif.",
+"A lo mejor : toujours indicatif.",
+"Futuro/condicional = suppositions.",
+"Deber de = supposition."
+]
+}
+],
+"quiz": [
+{
+"q": "« A lo mejor » se construit avec :",
+"o": [
+"indicatif",
+"subjonctif",
+"infinitif",
+"impératif"
+],
+"a": 0,
+"e": "Toujours indicatif."
+},
+{
+"q": "« Habrá llegado » exprime :",
+"o": [
+"probabilité sur le passé récent",
+"ordre",
+"futur lointain",
+"regret"
+],
+"a": 0,
+"e": "Futuro perfecto de probabilité."
+},
+{
+"q": "« Debe de estar cansado » signifie :",
+"o": [
+"Il doit se reposer",
+"Il doit sûrement être fatigué",
+"Il devait être fatigué hier",
+"Il ne doit pas être fatigué"
+],
+"a": 1,
+"e": "Deber de = supposition."
+},
+{
+"q": "« Quizás » + doute :",
+"o": [
+"indicatif",
+"subjonctif",
+"gérondif",
+"participe"
+],
+"a": 1,
+"e": "Quizás + subjonctif marque le doute."
+}
+],
+"gloss": [
+[
+"Probabilidad",
+"Probabilité."
+],
+[
+"Quizás",
+"Peut-être."
+],
+[
+"A lo mejor",
+"Peut-être (avec indicatif)."
+],
+[
+"Deber de",
+"Marque la supposition."
+]
+]
+},
+{
+"id": "rapportado",
+"title": "Discours rapporté complexe",
+"time": 14,
+"sum": "Transposer des paroles et des questions au discours indirect avec changements de temps et de repères.",
+"blocks": [
+{
+"t": "p",
+"x": "Quand le verbe d’introduction est au **présent**, on ne change pas le temps ; quand il est au **passé**, il y a concordance des temps."
+},
+{
+"t": "table",
+"head": [
+"Discours direct",
+"Discours indirect (verbe principal au passé)",
+"Traduction"
+],
+"rows": [
+[
+"«Estoy cansado.»",
+"Dijo que estaba cansado.",
+"Il a dit qu’il était fatigué."
+],
+[
+"«Llegué ayer.»",
+"Dijo que había llegado el día anterior.",
+"Il a dit qu’il était arrivé la veille."
+],
+[
+"«Iré mañana.»",
+"Dijo que iría al día siguiente.",
+"Il a dit qu’il irait le lendemain."
+],
+[
+"«He terminado.»",
+"Dijo que había terminado.",
+"Il a dit qu’il avait terminé."
+],
+[
+"«Ven aquí.»",
+"Me dijo que fuera allí.",
+"Il m’a dit de venir là."
+],
+[
+"«¿Dónde vives?»",
+"Preguntó dónde vivía.",
+"Il a demandé où je vivais."
+],
+[
+"«¿Vienes?»",
+"Preguntó si venía.",
+"Il a demandé si je venais."
+]
+],
+"cap": "Concordance des temps (verbe d’introduction au passé)."
+},
+{
+"t": "table",
+"head": [
+"Repère direct",
+"Repère indirect"
+],
+"rows": [
+[
+"hoy",
+"ese día"
+],
+[
+"ayer",
+"el día anterior / la víspera"
+],
+[
+"mañana",
+"al día siguiente"
+],
+[
+"ahora",
+"entonces"
+],
+[
+"aquí",
+"allí"
+],
+[
+"este",
+"ese / aquel"
+]
+],
+"cap": "Changement de repères."
+},
+{
+"t": "h",
+"x": "Verbes introducteurs variés (B2)"
+},
+{
+"t": "table",
+"head": [
+"Verbe",
+"Sens",
+"Construction",
+"Exemple"
+],
+"rows": [
+[
+"afirmar / asegurar",
+"affirmer",
+"que + indicatif",
+"Aseguró que lo sabía."
+],
+[
+"negar",
+"nier",
+"que + subjonctif",
+"Negó que fuera culpable."
+],
+[
+"pedir / rogar",
+"demander",
+"que + subjonctif",
+"Pidió que se callaran."
+],
+[
+"prometer",
+"promettre",
+"infinitif / que + condicional",
+"Prometió volver."
+],
+[
+"advertir",
+"avertir",
+"que + indicatif / subj.",
+"Advirtió que hacía frío."
+],
+[
+"reconocer",
+"reconnaître",
+"que + indicatif",
+"Reconoció que se había equivocado."
+]
+],
+"cap": "Choisir le verbe qui nuance le ton."
+},
+{
+"t": "warn",
+"x": "Quand l’ordre est rapporté, le verbe est au **subjonctif imparfait** : *Me dijo que viniera* (pas *que venía*). Et **preguntar si** pour une question fermée."
+},
+{
+"t": "ex",
+"title": "Rapporter",
+"q": "Mettez au discours indirect : « Mañana no iré a clase », dijo Marta.",
+"s": [
+"Verbe au passé → concordance.",
+"Marta dijo que **al día siguiente no iría a clase**."
+]
+},
+{
+"t": "key",
+"x": [
+"Verbe principal au passé : concordance des temps.",
+"Repères temporels : ayer → el día anterior.",
+"Ordre : subjonctif imparfait.",
+"Varier les verbes introducteurs."
+]
+}
+],
+"quiz": [
+{
+"q": "« Estoy bien » → Dijo que ___ bien.",
+"o": [
+"está",
+"estaba",
+"estuvo",
+"estará"
+],
+"a": 1,
+"e": "Présent → imparfait."
+},
+{
+"q": "« Iré mañana » → Dijo que ___ al día siguiente.",
+"o": [
+"iré",
+"iría",
+"iba",
+"vaya"
+],
+"a": 1,
+"e": "Futur → condicional."
+},
+{
+"q": "« Ven » → Me dijo que ___ .",
+"o": [
+"viniera",
+"vengo",
+"vendré",
+"venía"
+],
+"a": 0,
+"e": "Ordre rapporté : subjonctif imparfait."
+},
+{
+"q": "« ¿Vienes? » → Preguntó ___ venía.",
+"o": [
+"que",
+"si",
+"donde",
+"porque"
+],
+"a": 1,
+"e": "Question fermée : si."
+}
+],
+"gloss": [
+[
+"Estilo indirecto",
+"Discours indirect."
+],
+[
+"Concordancia",
+"Accord des temps."
+],
+[
+"Verbo introductor",
+"Verbe qui introduit les paroles."
+],
+[
+"La víspera",
+"Le jour d’avant."
+]
+]
+},
+{
+"id": "lexico",
+"title": "Lexique : économie, environnement, migrations, droits de l’homme",
+"time": 15,
+"sum": "Acquérir le vocabulaire avancé de quatre domaines clés du programme.",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Domaine",
+"Español",
+"Français"
+],
+"rows": [
+[
+"Économie",
+"el desempleo / el paro",
+"le chômage"
+],
+[
+"Économie",
+"la deuda",
+"la dette"
+],
+[
+"Économie",
+"el crecimiento económico",
+"la croissance économique"
+],
+[
+"Économie",
+"la desigualdad social",
+"l’inégalité sociale"
+],
+[
+"Économie",
+"el mercado laboral",
+"le marché du travail"
+],
+[
+"Environnement",
+"el cambio climático",
+"le changement climatique"
+],
+[
+"Environnement",
+"la deforestación",
+"la déforestation"
+],
+[
+"Environnement",
+"las energías renovables",
+"les énergies renouvelables"
+],
+[
+"Environnement",
+"la sequía",
+"la sécheresse"
+],
+[
+"Environnement",
+"el medioambiente",
+"l’environnement"
+],
+[
+"Migrations",
+"el migrante / el emigrante",
+"le migrant / l’émigrant"
+],
+[
+"Migrations",
+"la patera / el cayuco",
+"l’embarcation de fortune"
+],
+[
+"Migrations",
+"el asilo",
+"l’asile"
+],
+[
+"Migrations",
+"la acogida",
+"l’accueil"
+],
+[
+"Migrations",
+"la remesa",
+"l’argent envoyé aux proches"
+],
+[
+"Droits de l’homme",
+"la libertad de expresión",
+"la liberté d’expression"
+],
+[
+"Droits de l’homme",
+"la discriminación",
+"la discrimination"
+],
+[
+"Droits de l’homme",
+"los pueblos indígenas",
+"les peuples autochtones"
+],
+[
+"Droits de l’homme",
+"la igualdad de género",
+"l’égalité des sexes"
+],
+[
+"Droits de l’homme",
+"la justicia",
+"la justice"
+]
+],
+"cap": "Lexique de terminale."
+},
+{
+"t": "warn",
+"x": "Faux amis : **la sequía** (sécheresse), **embarazada** (enceinte), **la carrera** (études, course ; pas « carrière » seulement), **el éxito** (réussite, pas « sortie »), **actualmente** = en ce moment (pas « actuellement » au sens de réellement)."
+},
+{
+"t": "h",
+"x": "Connecteurs de niveau B2"
+},
+{
+"t": "table",
+"head": [
+"Fonction",
+"Español",
+"Français"
+],
+"rows": [
+[
+"Concession",
+"si bien, a pesar de que, aun así",
+"bien que, malgré, même ainsi"
+],
+[
+"Cause",
+"dado que, puesto que, debido a",
+"étant donné que, puisque, à cause de"
+],
+[
+"Conséquence",
+"por consiguiente, de ahí que + subj.",
+"par conséquent, d’où"
+],
+[
+"Opposition",
+"en cambio, por el contrario",
+"en revanche, au contraire"
+],
+[
+"Illustrer",
+"por ejemplo, como",
+"par exemple, comme"
+]
+],
+"cap": "Connecteurs pour l’argumentation."
+},
+{
+"t": "tip",
+"title": "Construire un paragraphe argumenté",
+"x": [
+"Énoncez l’idée en une phrase.",
+"Développez avec un connecteur de cause ou conséquence.",
+"Appuyez-vous sur un exemple chiffré ou culturel.",
+"Concluez par une nuance (*aun así*)."
+]
+},
+{
+"t": "ex",
+"title": "Écrire sur l’environnement",
+"q": "Rédigez deux phrases sur le changement climatique en Amérique latine.",
+"s": [
+"El cambio climático provoca sequías que afectan a los agricultores.",
+"Aun así, las energías renovables ofrecen una oportunidad de desarrollo."
+]
+},
+{
+"t": "key",
+"x": [
+"Quatre champs lexicaux à maîtriser.",
+"Faux amis : sequía, éxito, carrera.",
+"Connecteurs B2 : dado que, aun así, por consiguiente.",
+"De ahí que + subjonctif."
+]
+}
+],
+"quiz": [
+{
+"q": "« El paro » signifie :",
+"o": [
+"la pause",
+"le chômage",
+"le parc",
+"l’arrêt"
+],
+"a": 1,
+"e": "Paro = chômage."
+},
+{
+"q": "« A pesar de que » + :",
+"o": [
+"indicatif ou subjonctif selon le sens",
+"toujours infinitif",
+"toujours impératif",
+"participe"
+],
+"a": 0,
+"e": "Concession : indicatif (fait) ou subjonctif (hypothèse)."
+},
+{
+"q": "« De ahí que » est suivi de :",
+"o": [
+"indicatif",
+"subjonctif",
+"infinitif",
+"gérondif"
+],
+"a": 1,
+"e": "De ahí que + subjonctif."
+},
+{
+"q": "« El éxito » signifie :",
+"o": [
+"la sortie",
+"la réussite",
+"l’exil",
+"l’exercice"
+],
+"a": 1,
+"e": "Éxito = réussite."
+}
+],
+"gloss": [
+[
+"Paro",
+"Chômage."
+],
+[
+"Sequía",
+"Sécheresse."
+],
+[
+"Acogida",
+"Accueil."
+],
+[
+"Remesa",
+"Argent envoyé aux proches par un migrant."
+]
+]
+},
+{
+"id": "historia",
+"title": "Culture : Conquista, indépendances, boom latino-américain, mouvements indigènes",
+"time": 17,
+"sum": "Situer les grandes étapes de l’histoire et de la littérature hispano-américaines.",
+"blocks": [
+{
+"t": "fig",
+"type": "timeline",
+"events": [
+{
+"y": 1492,
+"t": "Arrivée de Colomb"
+},
+{
+"y": 1521,
+"t": "Chute de Tenochtitlan"
+},
+{
+"y": 1810,
+"t": "Début des indépendances"
+},
+{
+"y": 1824,
+"t": "Bataille d’Ayacucho"
+},
+{
+"y": 1967,
+"t": "Cien años de soledad"
+},
+{
+"y": 1994,
+"t": "Soulèvement zapatiste"
+}
+],
+"from": 1480,
+"to": 2010,
+"cap": "Repères : de la Conquista aux mouvements indigènes."
+},
+{
+"t": "h",
+"x": "Conquête et rencontres de civilisations"
+},
+{
+"t": "p",
+"x": "À partir de 1492, la Couronne espagnole conquiert l’Amérique : **Hernán Cortés** prend Tenochtitlan (1521, empire aztèque), **Francisco Pizarro** l’empire inca (1532-1533). Ces événements provoquent des violences, des épidémies, l’encomienda et un important **métissage**. Le débat de Valladolid (1550-1551) oppose Las Casas à Sepúlveda sur la condition des Indiens."
+},
+{
+"t": "h",
+"x": "Les indépendances"
+},
+{
+"t": "table",
+"head": [
+"Libérateur",
+"Zone",
+"Repère"
+],
+"rows": [
+[
+"Simón Bolívar",
+"Venezuela, Colombie, Équateur, Pérou, Bolivie",
+"grande Colombie ; Congrès de Panamá (1826)"
+],
+[
+"José de San Martín",
+"Argentine, Chili, Pérou",
+"traversée des Andes (1817)"
+],
+[
+"Miguel Hidalgo",
+"Mexique",
+"Grito de Dolores (1810)"
+]
+],
+"cap": "Les principaux acteurs des indépendances (1810-1825)."
+},
+{
+"t": "p",
+"x": "La bataille d’**Ayacucho** (1824) met fin à la domination espagnole en Amérique du Sud ; **Cuba** et **Porto Rico** restent espagnols jusqu’en **1898**."
+},
+{
+"t": "h",
+"x": "Le boom latino-américain"
+},
+{
+"t": "p",
+"x": "À partir des années 1960, des écrivains comme **Gabriel García Márquez** (Colombie), **Julio Cortázar** (Argentine), **Mario Vargas Llosa** (Pérou) ou **Carlos Fuentes** (Mexique) connaissent un succès mondial. *Cien años de soledad* (1967) popularise le **réalisme magique** : le surnaturel est présenté avec naturel dans un monde réel."
+},
+{
+"t": "def",
+"title": "Realismo mágico",
+"x": "Style littéraire où l’**extraordinaire** (prodiges, fantômes) apparaît naturellement dans un cadre réaliste, ce qui permet d’exprimer l’histoire, la mémoire et la réalité sociale de l’Amérique latine."
+},
+{
+"t": "h",
+"x": "Mouvements indigènes"
+},
+{
+"t": "table",
+"head": [
+"Mouvement",
+"Pays",
+"Revendications"
+],
+"rows": [
+[
+"EZLN (zapatistes)",
+"Mexique (Chiapas)",
+"soulèvement le 1er janvier 1994 ; autonomie, terre, droits"
+],
+[
+"Mouvement indigène équatorien (CONAIE)",
+"Équateur",
+"territoire, eau, plurinationalité"
+],
+[
+"Mouvements mapuche",
+"Chili / Argentine",
+"terres ancestrales, reconnaissance"
+],
+[
+"Rigoberta Menchú",
+"Guatemala",
+"prix Nobel de la paix 1992, droits des peuples autochtones"
+]
+]
+},
+{
+"t": "warn",
+"x": "Évitez les simplifications (« les Espagnols ont tout détruit ») : montrez la **complexité** (alliances indigènes, violences, métissage, débats de l’époque)."
+},
+{
+"t": "ex",
+"title": "Présenter le réalisme magique",
+"q": "Donnez une phrase sur Cien años de soledad.",
+"s": [
+"La novela cuenta la historia de la familia Buendía en el pueblo imaginario de Macondo.",
+"Mezcla lo real y lo extraordinario para reflexionar sobre la historia latinoamericana."
+]
+},
+{
+"t": "key",
+"x": [
+"1492, 1521, 1810-1824, 1898.",
+"Libérateurs : Bolívar, San Martín, Hidalgo.",
+"Boom : García Márquez, Cortázar, Vargas Llosa.",
+"Mouvements indigènes : zapatistes, CONAIE, Menchú."
+]
+}
+],
+"quiz": [
+{
+"q": "Qui a conquis l’empire aztèque ?",
+"o": [
+"Pizarro",
+"Cortés",
+"Bolívar",
+"Colomb"
+],
+"a": 1,
+"e": "Hernán Cortés, 1521."
+},
+{
+"q": "Le réalisme magique associe :",
+"o": [
+"le réel et l’extraordinaire",
+"la science-fiction et la guerre",
+"la poésie et la musique",
+"l’histoire et l’économie"
+],
+"a": 0,
+"e": "Le merveilleux apparaît naturellement dans le réel."
+},
+{
+"q": "Le Grito de Dolores date de :",
+"o": [
+"1492",
+"1810",
+"1898",
+"1994"
+],
+"a": 1,
+"e": "Miguel Hidalgo, 1810."
+},
+{
+"q": "L’EZLN se soulève en :",
+"o": [
+"1810",
+"1917",
+"1994",
+"2010"
+],
+"a": 2,
+"e": "1er janvier 1994, Chiapas."
+},
+{
+"q": "Qui est l’auteur de Cien años de soledad ?",
+"o": [
+"Vargas Llosa",
+"García Márquez",
+"Cortázar",
+"Fuentes"
+],
+"a": 1,
+"e": "Gabriel García Márquez, 1967."
+}
+],
+"gloss": [
+[
+"Conquista",
+"Conquête espagnole de l’Amérique."
+],
+[
+"Libertador",
+"Libérateur (Bolívar…)."
+],
+[
+"Realismo mágico",
+"Style mêlant réel et extraordinaire."
+],
+[
+"Pueblos indígenas",
+"Peuples autochtones."
+]
+]
+},
+{
+"id": "metodos",
+"title": "Méthodes : commentaire dirigé, synthèse et exposé de 5 minutes",
+"time": 16,
+"sum": "Maîtriser le commentaire dirigé, la synthèse de documents, l’exposé de 5 minutes et l’analyse d’une œuvre intégrale.",
+"blocks": [
+{
+"t": "h",
+"x": "La synthèse de documents"
+},
+{
+"t": "steps",
+"x": [
+"Lisez chaque document : nature, auteur, thèse.",
+"Dégagez une problématique commune.",
+"Faites un plan thématique en 2 ou 3 parties.",
+"Rédigez : *El documento 1 muestra que… mientras que el documento 2…*",
+"Concluez en répondant à la problématique."
+]
+},
+{
+"t": "h",
+"x": "Le commentaire dirigé"
+},
+{
+"t": "fig",
+"type": "flow",
+"rows": [
+[
+{
+"t": "Présenter le document : nature, auteur, contexte",
+"c": 0
+},
+{
+"t": "Répondre aux questions du guide",
+"c": 2
+}
+],
+[
+{
+"t": "Analyser les procédés et le point de vue",
+"c": 2
+},
+{
+"t": "Conclure : portée du texte",
+"c": 1
+}
+]
+],
+"cap": "Structure d’un commentaire dirigé."
+},
+{
+"t": "table",
+"head": [
+"Fonction",
+"Español",
+"Français"
+],
+"rows": [
+[
+"Présenter",
+"Se trata de un extracto de la novela…",
+"Il s’agit d’un extrait du roman…"
+],
+[
+"Résumer",
+"El autor relata / denuncia / describe…",
+"L’auteur raconte / dénonce / décrit…"
+],
+[
+"Analyser",
+"Esto se refleja en… / Cabe destacar que…",
+"Cela se reflète dans… / Il faut souligner que…"
+],
+[
+"Nuancer",
+"Si bien es cierto que…",
+"S’il est vrai que…"
+],
+[
+"Conclure",
+"En definitiva, el texto muestra que…",
+"En définitive, le texte montre que…"
+]
+],
+"cap": "Formules d’analyse."
+},
+{
+"t": "h",
+"x": "L’exposé de 5 minutes"
+},
+{
+"t": "table",
+"head": [
+"Temps",
+"Contenu"
+],
+"rows": [
+[
+"0 min 30",
+"accroche, problématique, annonce du plan"
+],
+[
+"1 min",
+"première partie : idée + exemple"
+],
+[
+"2 min 30",
+"deuxième partie : idée + exemple"
+],
+[
+"4 min",
+"troisième partie ou nuance"
+],
+[
+"5 min",
+"conclusion + ouverture"
+]
+],
+"cap": "Répartition du temps."
+},
+{
+"t": "tip",
+"title": "Réussir son exposé",
+"x": [
+"Choisissez une problématique précise.",
+"Appuyez-vous sur 3 documents ou références différents.",
+"Travaillez la prononciation, regardez le jury.",
+"Préparez l’entretien : opinions, définitions, exemples supplémentaires."
+]
+},
+{
+"t": "h",
+"x": "Étudier une œuvre intégrale"
+},
+{
+"t": "table",
+"head": [
+"Outil",
+"Questions"
+],
+"rows": [
+[
+"Contexte",
+"Quand, où a-t-elle été écrite ? Quelle histoire ?"
+],
+[
+"Structure",
+"Narrateur, temps, personnages, lieux"
+],
+[
+"Thèmes",
+"mémoire, identité, pouvoir, métissage"
+],
+[
+"Style",
+"réalisme magique, ironie, images"
+],
+[
+"Avis personnel",
+"Qu’ai-je compris, aimé, questionné ?"
+]
+],
+"cap": "Fiche de lecture."
+},
+{
+"t": "warn",
+"x": "Ne racontez pas le texte : **analysez-le**. Évitez les citations trop longues ; commentez l’effet produit (*produce un efecto de…*)."
+},
+{
+"t": "ex",
+"title": "Une phrase de commentaire",
+"q": "Commentez l’effet d’un narrateur omniscient dans un récit historique.",
+"s": [
+"El narrador omnisciente permite conocer los pensamientos de todos los personajes.",
+"Así se refleja la complejidad de la historia colectiva."
+]
+},
+{
+"t": "key",
+"x": [
+"Synthèse : plan thématique, croisement des documents.",
+"Commentaire dirigé : répondre au guide avec des preuves.",
+"Exposé : 5 min, 3 parties, exemples culturels.",
+"Œuvre intégrale : contexte, thèmes, style."
+]
+}
+],
+"quiz": [
+{
+"q": "Une synthèse doit :",
+"o": [
+"comparer les documents autour de thèmes",
+"raconter chaque document séparément",
+"donner son opinion",
+"traduire les textes"
+],
+"a": 0,
+"e": "Plan thématique."
+},
+{
+"q": "« Cabe destacar que » signifie :",
+"o": [
+"Il faut souligner que",
+"Il faut cacher que",
+"Il faut calculer que",
+"Il faut casser que"
+],
+"a": 0,
+"e": "Formule d’analyse."
+},
+{
+"q": "La durée de l’exposé est de :",
+"o": [
+"2 min",
+"5 min",
+"10 min",
+"20 min"
+],
+"a": 1,
+"e": "Exposé de 5 minutes."
+},
+{
+"q": "Dans un commentaire, il faut éviter :",
+"o": [
+"la paraphrase",
+"l’analyse",
+"les exemples",
+"le plan"
+],
+"a": 0,
+"e": "Analysez au lieu de raconter."
+}
+],
+"gloss": [
+[
+"Comentario dirigido",
+"Commentaire guidé par des questions."
+],
+[
+"Síntesis",
+"Synthèse de documents."
+],
+[
+"Obra íntegra",
+"Œuvre lue en entier."
+],
+[
+"Exposición",
+"Exposé."
+]
+]
+}
+]
+}
+}

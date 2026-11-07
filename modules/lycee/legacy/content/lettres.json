@@ -1,0 +1,6764 @@
+{
+ "francais-2nde": {
+  "note": "Chapitres rédigés d'après le programme officiel de français de seconde générale et technologique (Éduscol) et recoupés avec les sources citées.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — programmes",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Bulletin officiel de l'éducation nationale",
+    "https://bo.education.gouv.fr/"
+   ]
+  ],
+  "chapters": [
+   {
+    "id": "genres-registres",
+    "title": "Genres, registres et énonciation",
+    "time": 12,
+    "sum": "Distinguer les grands genres littéraires, reconnaître les registres et repérer qui parle, à qui, quand.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Lire un texte littéraire, c'est d'abord se demander **quel genre** il relève, **quel ton** il adopte et **qui parle**. Ces trois questions orientent toute analyse."
+     },
+     {
+      "t": "def",
+      "title": "Genre littéraire",
+      "x": "Catégorie qui regroupe des textes aux caractéristiques communes de forme et de fonction : poésie, roman et récit, théâtre, littérature d'idées (essai, fable, lettre, discours)."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Objet d'étude",
+       "Siècles étudiés",
+       "Intention dominante",
+       "Exemples d'auteurs"
+      ],
+      "rows": [
+       [
+        "Poésie",
+        "Moyen Âge – XVIIIe",
+        "Exprimer, célébrer, émouvoir",
+        "Ronsard, Du Bellay, La Fontaine"
+       ],
+       [
+        "Roman et récit",
+        "XVIIIe – XXIe",
+        "Raconter, représenter le monde",
+        "Prévost, Hugo, Balzac"
+       ],
+       [
+        "Théâtre",
+        "XVIIe – XXIe",
+        "Représenter une action devant un public",
+        "Molière, Racine, Hugo"
+       ],
+       [
+        "Littérature d'idées",
+        "XVIe – XVIIIe",
+        "Convaincre, persuader, critiquer",
+        "Montaigne, Montesquieu, Voltaire"
+       ]
+      ],
+      "cap": "Les quatre objets d'étude du programme de Seconde."
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Lire un texte : trois questions préalables.",
+      "rows": [
+       [
+        {
+         "t": "Quel genre ?",
+         "c": 0
+        },
+        {
+         "t": "Quel registre ?",
+         "c": 1
+        },
+        {
+         "t": "Qui parle, à qui ?",
+         "c": 2
+        }
+       ],
+       [
+        {
+         "t": "Projet de lecture",
+         "c": 3
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Les registres"
+     },
+     {
+      "t": "p",
+      "x": "Un **registre** est la tonalité d'un texte : l'effet qu'il cherche à produire sur le lecteur. Un même texte peut en mêler plusieurs."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Registre",
+       "Effet recherché",
+       "Indices fréquents"
+      ],
+      "rows": [
+       [
+        "Lyrique",
+        "Faire partager des sentiments personnels",
+        "Première personne, exclamations, images, rythme musical"
+       ],
+       [
+        "Pathétique",
+        "Susciter la pitié",
+        "Vocabulaire de la souffrance, interjections, phrases brisées"
+       ],
+       [
+        "Tragique",
+        "Montrer un destin inéluctable",
+        "Fatalité, mort, impuissance du héros"
+       ],
+       [
+        "Comique",
+        "Faire rire",
+        "Quiproquos, exagérations, jeux de mots, répétitions"
+       ],
+       [
+        "Satirique",
+        "Se moquer pour critiquer",
+        "Ironie, caricature, hyperbole"
+       ],
+       [
+        "Épique",
+        "Magnifier un héros ou un combat",
+        "Hyperboles, rythme ample, grands êtres"
+       ],
+       [
+        "Polémique",
+        "Attaquer une idée ou une personne",
+        "Termes violents, questions oratoires, antithèses"
+       ],
+       [
+        "Didactique",
+        "Instruire",
+        "Présent de vérité générale, explications, exemples"
+       ]
+      ],
+      "cap": "Les principaux registres et leurs indices."
+     },
+     {
+      "t": "h",
+      "x": "L'énonciation : qui parle, à qui ?"
+     },
+     {
+      "t": "p",
+      "x": "Pour situer un texte, on relève la **situation d'énonciation** : l'énonciateur (qui parle), le destinataire (à qui), le moment et le lieu. Les marqueurs sont les pronoms personnels, les déterminants possessifs, les temps verbaux et les indicateurs de temps."
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Énonciation ancrée** : je, tu, ici, maintenant, passé composé et présent d'énonciation (discours, lettre, théâtre).",
+       "**Énonciation coupée** : il, elle, passé simple et imparfait, absence de repères liés à la situation (récit historique).",
+       "**Distinction** auteur / narrateur ou locuteur : la voix du texte n'est pas forcément celle de l'écrivain."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Identifier un registre",
+      "q": "Quel est le registre dominant dans : « Hélas ! que n'ai-je mille vies pour te pleurer encore ! » ? (phrase inventée pour l'exercice)",
+      "s": [
+       "Indices : interjection « Hélas », exclamation, hyperbole « mille vies », première personne.",
+       "Les trois indices renvoient à l'expression d'une douleur personnelle : registre **lyrique**, avec une teinte **pathétique** (appel à la pitié)."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne dites pas « le texte est triste » : nommez le registre (pathétique, lyrique…) et **justifiez avec des procédés précis** relevés dans le texte."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Genre = forme + fonction ; registre = tonalité.",
+       "Un texte peut mêler plusieurs registres : cherchez le dominant.",
+       "Toujours situer l'énonciation avant de commenter."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Le registre qui cherche à susciter la pitié est :",
+      "o": [
+       "comique",
+       "pathétique",
+       "épique",
+       "didactique"
+      ],
+      "a": 1,
+      "e": "Le pathétique touche la compassion du lecteur ou du spectateur."
+     },
+     {
+      "q": "Un récit au passé simple et à la troisième personne relève plutôt de :",
+      "o": [
+       "l'énonciation ancrée",
+       "l'énonciation coupée",
+       "du discours direct",
+       "du lyrisme"
+      ],
+      "a": 1,
+      "e": "Passé simple et absence de je/tu actuels marquent un récit coupé de la situation d'énonciation."
+     },
+     {
+      "q": "Les termes violents et les questions oratoires indiquent surtout le registre :",
+      "o": [
+       "polémique",
+       "lyrique",
+       "tragique",
+       "didactique"
+      ],
+      "a": 0,
+      "e": "Le polémique attaque et cherche à provoquer."
+     },
+     {
+      "q": "L'auteur et le narrateur d'un roman sont :",
+      "o": [
+       "toujours la même personne",
+       "à distinguer",
+       "l'un le prénom de l'autre",
+       "identiques à la première personne"
+      ],
+      "a": 1,
+      "e": "Le narrateur est une voix créée par l'auteur, même s'il dit « je »."
+     },
+     {
+      "q": "Un quiproquo relève du registre :",
+      "o": [
+       "tragique",
+       "épique",
+       "comique",
+       "pathétique"
+      ],
+      "a": 2,
+      "e": "Le quiproquo est un procédé comique fondé sur un malentendu."
+     }
+    ],
+    "gloss": [
+     [
+      "Registre",
+      "Tonalité d'un texte, effet produit sur le lecteur."
+     ],
+     [
+      "Énonciation",
+      "Situation dans laquelle un texte est produit : qui parle, à qui, quand."
+     ],
+     [
+      "Genre",
+      "Catégorie de textes aux caractères communs."
+     ],
+     [
+      "Ironie",
+      "Dire le contraire de ce que l'on pense pour critiquer."
+     ],
+     [
+      "Hyperbole",
+      "Exagération expressive."
+     ]
+    ]
+   },
+   {
+    "id": "poesie",
+    "title": "La poésie du Moyen Âge au XVIIIe siècle",
+    "time": 14,
+    "sum": "Comprendre la versification, les formes fixes et les grandes figures de style, et situer Ronsard, Du Bellay et La Fontaine.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "La poésie joue sur le **sens**, les **sons** et le **rythme**. Pour l'analyser, on étudie la forme du poème, puis ses images et ses sonorités."
+     },
+     {
+      "t": "fig",
+      "type": "timeline",
+      "cap": "La poésie du Moyen Âge au XVIIIe siècle : quelques repères.",
+      "events": [
+       {
+        "y": 1160,
+        "t": "Lyrisme des troubadours"
+       },
+       {
+        "y": 1460,
+        "t": "Villon"
+       },
+       {
+        "y": 1549,
+        "t": "Défense de la Pléiade"
+       },
+       {
+        "y": 1668,
+        "t": "Fables de La Fontaine"
+       }
+      ],
+      "periods": [
+       {
+        "a": 1100,
+        "b": 1500,
+        "t": "Moyen Âge"
+       },
+       {
+        "a": 1500,
+        "b": 1600,
+        "t": "Renaissance"
+       },
+       {
+        "a": 1600,
+        "b": 1715,
+        "t": "Classicisme"
+       }
+      ],
+      "from": 1100,
+      "to": 1750
+     },
+     {
+      "t": "h",
+      "x": "Versification"
+     },
+     {
+      "t": "def",
+      "title": "Alexandrin",
+      "x": "Vers de **douze syllabes**, souvent coupé en deux hémistiches de six syllabes (la césure). Le *e* muet se compte devant une consonne mais s'élide devant une voyelle ; en fin de vers, il ne compte pas."
+     },
+     {
+      "t": "ex",
+      "title": "Scander un vers",
+      "q": "Scander le début d'un vers de Du Bellay : « Heureux qui, comme Ulysse, a fait un beau voyage ».",
+      "s": [
+       "On compte : Heu-reux (2) qui (3) com- (4) m'U- (5) lys- (6) s'a (7) fait (8) un (9) beau (10) voy- (11) a- (12) ge (e final non compté).",
+       "Il y a 12 syllabes : c'est un **alexandrin**. La césure tombe après « Ulysse » (6e syllabe) : les hémistiches sont équilibrés."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Notion",
+       "Définition",
+       "Exemple de repérage"
+      ],
+      "rows": [
+       [
+        "Rime",
+        "Retour d'un même son en fin de vers",
+        "suivie (aa), croisée (abab), embrassée (abba)"
+       ],
+       [
+        "Strophe",
+        "Groupe de vers",
+        "quatrain (4), tercet (3), huitain (8)"
+       ],
+       [
+        "Enjambement",
+        "La phrase déborde sur le vers suivant",
+        "met en relief le mot rejeté"
+       ],
+       [
+        "Hétérométrie",
+        "Vers de longueurs différentes",
+        "les fables de La Fontaine mêlent vers de 10, 8, 12 syllabes"
+       ]
+      ],
+      "cap": "Outils de versification."
+     },
+     {
+      "t": "h",
+      "x": "Formes poétiques"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Sonnet** : 14 vers, deux quatrains puis deux tercets ; forme privilégiée de Ronsard et Du Bellay.",
+       "**Ballade** : trois strophes et un envoi, avec un refrain (forme médiévale, reprise par Villon).",
+       "**Fable** : court récit en vers qui illustre une morale (La Fontaine).",
+       "**Ode, élégie, épigramme** : formes héritées de l'Antiquité."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Les figures de style"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Figure",
+       "Définition",
+       "Effet"
+      ],
+      "rows": [
+       [
+        "Comparaison",
+        "Rapprochement de deux éléments avec un outil (comme, tel…)",
+        "Illustre, rend vivant"
+       ],
+       [
+        "Métaphore",
+        "Comparaison sans outil",
+        "Image forte, condense l'idée"
+       ],
+       [
+        "Personnification",
+        "Attribuer des traits humains à une chose ou un animal",
+        "Rend concret, anime"
+       ],
+       [
+        "Anaphore",
+        "Répétition de mots en début de phrase ou de vers",
+        "Insiste, crée un rythme"
+       ],
+       [
+        "Antithèse",
+        "Opposition de deux idées",
+        "Met en relief un contraste"
+       ],
+       [
+        "Oxymore",
+        "Association de deux termes contradictoires",
+        "Exprime un paradoxe"
+       ],
+       [
+        "Allitération / assonance",
+        "Répétition de consonnes / de voyelles",
+        "Effet sonore, suggestion"
+       ]
+      ],
+      "cap": "Les figures à connaître en Seconde."
+     },
+     {
+      "t": "h",
+      "x": "Trois poètes, trois enjeux"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Ronsard** (Renaissance) : célèbre l'amour et la fuite du temps ; thème du *carpe diem* (cueillir le moment présent).",
+       "**Du Bellay** : dans les *Regrets*, exprime la nostalgie de son pays depuis Rome, avec un ton à la fois lyrique et satirique.",
+       "**La Fontaine** : sous couvert d'animaux, fait la satire des hommes et de la société de cour."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne notez pas une figure sans dire **ce qu'elle produit**. « Il y a une métaphore » ne suffit pas : expliquez l'idée ou l'émotion qu'elle fait naître."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Alexandrin = 12 syllabes, césure à 6.",
+       "Le sonnet compte 14 vers : 4-4-3-3.",
+       "Une figure s'identifie, puis s'interprète."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Un alexandrin compte :",
+      "o": [
+       "8 syllabes",
+       "10 syllabes",
+       "12 syllabes",
+       "14 syllabes"
+      ],
+      "a": 2,
+      "e": "Alexandrin vient de douze syllabes."
+     },
+     {
+      "q": "Un sonnet se compose de :",
+      "o": [
+       "trois quatrains",
+       "deux quatrains et deux tercets",
+       "un quatrain et trois tercets",
+       "douze vers libres"
+      ],
+      "a": 1,
+      "e": "4-4-3-3 : quatorze vers."
+     },
+     {
+      "q": "« Cette obscure clarté » est un exemple d'",
+      "o": [
+       "anaphore",
+       "antithèse",
+       "oxymore",
+       "hyperbole"
+      ],
+      "a": 2,
+      "e": "Deux termes contradictoires accolés."
+     },
+     {
+      "q": "Le thème du carpe diem invite à :",
+      "o": [
+       "regretter le passé",
+       "jouir du moment présent",
+       "préparer l'avenir",
+       "oublier l'amour"
+      ],
+      "a": 1,
+      "e": "Carpe diem : cueille le jour."
+     },
+     {
+      "q": "Les fables de La Fontaine sont :",
+      "o": [
+       "en prose uniquement",
+       "en vers hétérométriques",
+       "en alexandrins strictement",
+       "en vers libres sans rimes"
+      ],
+      "a": 1,
+      "e": "Elles mêlent vers de longueurs différentes."
+     }
+    ],
+    "gloss": [
+     [
+      "Césure",
+      "Coupe au milieu d'un alexandrin, après la 6e syllabe."
+     ],
+     [
+      "Hémistiche",
+      "Moitié d'un alexandrin."
+     ],
+     [
+      "Enjambement",
+      "Phrase qui déborde du vers sur le suivant."
+     ],
+     [
+      "Quatrain",
+      "Strophe de quatre vers."
+     ],
+     [
+      "Carpe diem",
+      "Thème invitant à profiter de l'instant."
+     ],
+     [
+      "Élision",
+      "Chute du e muet devant une voyelle."
+     ]
+    ]
+   },
+   {
+    "id": "roman",
+    "title": "Le roman et le récit",
+    "time": 14,
+    "sum": "Analyser un récit : narrateur, point de vue, temps, personnages, et situer le roman de Prévost à Hugo et Balzac.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Le **roman** est un récit en prose, long et fictif, qui construit des personnages et un monde. Pour l'analyser, on interroge **qui raconte**, **ce que sait le narrateur**, **quand** et **comment**."
+     },
+     {
+      "t": "fig",
+      "type": "timeline",
+      "cap": "Le roman en France, des Lumières au XIXe siècle.",
+      "events": [
+       {
+        "y": 1731,
+        "t": "Manon Lescaut (Prévost)"
+       },
+       {
+        "y": 1782,
+        "t": "Les Liaisons dangereuses (Laclos)"
+       },
+       {
+        "y": 1831,
+        "t": "Notre-Dame de Paris (Hugo)"
+       },
+       {
+        "y": 1835,
+        "t": "Le Père Goriot (Balzac)"
+       },
+       {
+        "y": 1862,
+        "t": "Les Misérables (Hugo)"
+       }
+      ],
+      "periods": [
+       {
+        "a": 1715,
+        "b": 1789,
+        "t": "Lumières"
+       },
+       {
+        "a": 1800,
+        "b": 1850,
+        "t": "Romantisme"
+       },
+       {
+        "a": 1850,
+        "b": 1890,
+        "t": "Réalisme"
+       }
+      ],
+      "from": 1720,
+      "to": 1870
+     },
+     {
+      "t": "h",
+      "x": "Le narrateur et le point de vue"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Point de vue (focalisation)",
+       "Ce que sait le narrateur",
+       "Effet"
+      ],
+      "rows": [
+       [
+        "Zéro (omniscient)",
+        "Plus que les personnages : pensées, passé, avenir",
+        "Autorité, vue d'ensemble"
+       ],
+       [
+        "Interne",
+        "Ce que sait un personnage",
+        "Empathie, subjectivité"
+       ],
+       [
+        "Externe",
+        "Moins que les personnages : gestes, paroles",
+        "Mystère, objectivité apparente"
+       ]
+      ],
+      "cap": "Les trois focalisations."
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Narrateur interne** : il est un personnage et dit « je ».",
+       "**Narrateur externe** : il n'apparaît pas dans l'histoire, récit à la troisième personne."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Le temps du récit"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Passé simple** : actions principales, premier plan.",
+       "**Imparfait** : description, habitudes, arrière-plan.",
+       "**Présent de narration** : rend la scène vivante.",
+       "**Ellipse, sommaire, scène, pause** : les rythmes du récit, selon que le temps du récit est plus court, égal ou plus long que celui de l'histoire."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Les personnages"
+     },
+     {
+      "t": "p",
+      "x": "Un personnage se construit par son **portrait** (physique, moral), ses **actions** et ses **paroles**. Il peut être un héros, un type social ou un anti-héros. Chez Balzac, le personnage reflète un milieu ; chez Prévost, la passion en fait un héros malheureux ; chez Hugo, il incarne souvent un combat moral."
+     },
+     {
+      "t": "tip",
+      "title": "Analyser un extrait de roman",
+      "x": [
+       "Situez l'extrait dans l'œuvre.",
+       "Identifiez narrateur et point de vue.",
+       "Relevez le temps dominant et le rythme.",
+       "Étudiez les personnages et leurs relations.",
+       "Dégagez l'effet produit : réalisme, émotion, critique sociale."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Identifier la focalisation",
+      "q": "Dans « Il vit la porte s'ouvrir, sans comprendre qui entrait. », quel point de vue ?",
+      "s": [
+       "Le narrateur ne rapporte que ce que perçoit le personnage (« il vit », « sans comprendre »).",
+       "C'est une focalisation **interne** : le lecteur partage l'ignorance du personnage."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne confondez pas **narrateur** et **auteur**, ni **focalisation** (ce que l'on voit) et **narrateur** (qui parle)."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Trois focalisations : zéro, interne, externe.",
+       "Passé simple = premier plan ; imparfait = arrière-plan.",
+       "Le personnage se lit par portrait, actes, paroles."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La focalisation interne montre :",
+      "o": [
+       "tout ce que sait le narrateur omniscient",
+       "ce que sait ou perçoit un personnage",
+       "seulement les gestes extérieurs",
+       "l'avis de l'auteur"
+      ],
+      "a": 1,
+      "e": "Le point de vue est celui d'un personnage."
+     },
+     {
+      "q": "L'imparfait sert surtout à :",
+      "o": [
+       "l'action principale",
+       "la description et l'arrière-plan",
+       "l'avenir",
+       "la morale"
+      ],
+      "a": 1,
+      "e": "L'imparfait installe le décor et les habitudes."
+     },
+     {
+      "q": "Un narrateur qui dit « je » et participe à l'histoire est :",
+      "o": [
+       "externe",
+       "omniscient",
+       "interne",
+       "absent"
+      ],
+      "a": 2,
+      "e": "Il est personnage de l'histoire."
+     },
+     {
+      "q": "Manon Lescaut est de :",
+      "o": [
+       "Balzac",
+       "Hugo",
+       "Prévost",
+       "Zola"
+      ],
+      "a": 2,
+      "e": "L'abbé Prévost, 1731."
+     },
+     {
+      "q": "Une pause dans le récit correspond à :",
+      "o": [
+       "une scène dialoguée",
+       "une description qui arrête l'action",
+       "une ellipse",
+       "un sommaire"
+      ],
+      "a": 1,
+      "e": "Le temps du récit continue alors que l'histoire est suspendue."
+     }
+    ],
+    "gloss": [
+     [
+      "Focalisation",
+      "Point de vue adopté pour raconter."
+     ],
+     [
+      "Omniscient",
+      "Narrateur qui sait tout."
+     ],
+     [
+      "Ellipse",
+      "Passage de temps sous silence."
+     ],
+     [
+      "Portrait",
+      "Description physique et morale d'un personnage."
+     ],
+     [
+      "Anti-héros",
+      "Héros sans qualités héroïques traditionnelles."
+     ]
+    ]
+   },
+   {
+    "id": "theatre",
+    "title": "Le théâtre du XVIIe au XXIe siècle",
+    "time": 14,
+    "sum": "Comprendre le texte théâtral, comparer comédie, tragédie et drame romantique, et savoir lire une scène.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Le théâtre est fait pour être **joué**. Le texte comprend les **répliques** et les **didascalies** (indications de jeu, de décor, de ton)."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Genre",
+       "Époque",
+       "Personnages",
+       "But",
+       "Exemples"
+      ],
+      "rows": [
+       [
+        "Comédie",
+        "XVIIe, Molière",
+        "Bourgeois, valets, vice ridicule",
+        "Corriger les mœurs en riant",
+        "L'Avare, Le Tartuffe"
+       ],
+       [
+        "Tragédie",
+        "XVIIe, Racine",
+        "Rois, héros, passion fatale",
+        "Susciter terreur et pitié",
+        "Phèdre, Andromaque"
+       ],
+       [
+        "Drame romantique",
+        "XIXe, Hugo",
+        "Mélange de grotesque et de sublime",
+        "Peindre le réel total",
+        "Hernani, Ruy Blas"
+       ]
+      ],
+      "cap": "Trois grands genres théâtraux."
+     },
+     {
+      "t": "h",
+      "x": "Les règles classiques"
+     },
+     {
+      "t": "p",
+      "x": "Au XVIIe siècle, les classiques respectent : **unité de temps** (24 heures), **de lieu**, **d'action**, **bienséance** (rien de choquant) et **vraisemblance**. Les romantiques rejettent ces règles, surtout l'unité de lieu et de temps, au nom de la liberté."
+     },
+     {
+      "t": "h",
+      "x": "Le comique et le tragique"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Comique de gestes, de mots, de situation, de caractère, de répétition**.",
+       "**Tragique** : la fatalité, la faute, le dilemme, la mort.",
+       "**Pathétique** : l'émotion devant la souffrance."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "La double énonciation"
+     },
+     {
+      "t": "p",
+      "x": "Au théâtre, les personnages se parlent, mais s'adressent aussi **au public** : c'est la **double énonciation**. L'**aparté** (que les autres personnages n'entendent pas), le **monologue** et la **tirade** en sont des formes."
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Lire une scène de théâtre.",
+      "rows": [
+       [
+        {
+         "t": "Situer la scène dans la pièce",
+         "c": 0
+        },
+        {
+         "t": "Repérer les personnages en présence",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Étudier didascalies et répliques",
+         "c": 2
+        },
+        {
+         "t": "Relever comique, tragique ou pathétique",
+         "c": 3
+        }
+       ],
+       [
+        {
+         "t": "Penser la mise en scène",
+         "c": 4
+        }
+       ]
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Étudier une scène",
+      "x": [
+       "Quel est l'enjeu de la scène ?",
+       "Qui parle, qui écoute, qui ne sait pas ?",
+       "Quelles émotions la scène provoque-t-elle ?",
+       "Comment la mettre en scène (voix, gestes, espace) ?"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Comique ou tragique ?",
+      "q": "Un vieil avare découvre qu'on lui a volé sa cassette et accuse le public. Quel registre ?",
+      "s": [
+       "Les cris, les exagérations, la colère contre la salle relèvent du comique de caractère et de mots.",
+       "Registre **comique**, avec des accents pathétiques qui amplifient la peinture du vice (cette scène est un modèle de monologue)."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne confondez pas **mise en scène** (choix du metteur en scène) et **texte** : les didascalies appartiennent bien au texte de l'auteur."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Comédie : corriger en riant ; tragédie : terreur et pitié ; drame : mélange.",
+       "Règles classiques : trois unités, bienséance, vraisemblance.",
+       "Double énonciation : personnages et public."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Le drame romantique mêle :",
+      "o": [
+       "comique et tragique",
+       "seulement le tragique",
+       "poésie lyrique uniquement",
+       "les trois unités"
+      ],
+      "a": 0,
+      "e": "Hugo prône le mélange du grotesque et du sublime."
+     },
+     {
+      "q": "Les didascalies sont :",
+      "o": [
+       "les répliques",
+       "les indications de jeu et de décor",
+       "les actes",
+       "les monologues"
+      ],
+      "a": 1,
+      "e": "Ce sont les indications données par l'auteur."
+     },
+     {
+      "q": "Une réplique que les autres personnages n'entendent pas est :",
+      "o": [
+       "une tirade",
+       "un aparté",
+       "un monologue",
+       "une stichomythie"
+      ],
+      "a": 1,
+      "e": "L'aparté s'adresse au public."
+     },
+     {
+      "q": "L'unité de temps classique correspond à :",
+      "o": [
+       "un mois",
+       "un siècle",
+       "vingt-quatre heures",
+       "une saison"
+      ],
+      "a": 2,
+      "e": "Action limitée à une journée."
+     },
+     {
+      "q": "Molière écrit surtout :",
+      "o": [
+       "des tragédies",
+       "des comédies",
+       "des drames romantiques",
+       "des romans"
+      ],
+      "a": 1,
+      "e": "Comédies de mœurs et de caractère."
+     }
+    ],
+    "gloss": [
+     [
+      "Didascalie",
+      "Indication de jeu, de décor ou de ton."
+     ],
+     [
+      "Aparté",
+      "Parole adressée au public, inaudible pour les autres personnages."
+     ],
+     [
+      "Tirade",
+      "Longue réplique."
+     ],
+     [
+      "Bienséance",
+      "Règle qui interdit de choquer le public."
+     ],
+     [
+      "Quiproquo",
+      "Malentendu comique."
+     ]
+    ]
+   },
+   {
+    "id": "litterature-idees",
+    "title": "La littérature d'idées du XVIe au XVIIIe siècle",
+    "time": 14,
+    "sum": "Reconnaître une argumentation directe ou indirecte, situer l'humanisme et les Lumières.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "La littérature d'idées cherche à **convaincre** (par la raison) ou à **persuader** (par les émotions). Elle prend des formes variées : essai, lettre, conte, dialogue, discours."
+     },
+     {
+      "t": "fig",
+      "type": "timeline",
+      "cap": "De l'humanisme aux Lumières.",
+      "events": [
+       {
+        "y": 1532,
+        "t": "Pantagruel (Rabelais)"
+       },
+       {
+        "y": 1580,
+        "t": "Essais (Montaigne)"
+       },
+       {
+        "y": 1721,
+        "t": "Lettres persanes (Montesquieu)"
+       },
+       {
+        "y": 1751,
+        "t": "Encyclopédie (Diderot, d'Alembert)"
+       },
+       {
+        "y": 1759,
+        "t": "Candide (Voltaire)"
+       }
+      ],
+      "periods": [
+       {
+        "a": 1500,
+        "b": 1600,
+        "t": "Humanisme"
+       },
+       {
+        "a": 1715,
+        "b": 1789,
+        "t": "Lumières"
+       }
+      ],
+      "from": 1500,
+      "to": 1800
+     },
+     {
+      "t": "h",
+      "x": "L'humanisme"
+     },
+     {
+      "t": "p",
+      "x": "À la Renaissance, les humanistes redécouvrent l'Antiquité et placent l'être humain au centre. **Rabelais** défend une éducation ouverte et critique les abus par le rire. **Montaigne** (*Essais*) refuse l'accumulation de savoirs : il veut « une tête bien faite » plutôt que « bien pleine » (formule célèbre), et fait de l'expérience et du jugement la base de l'éducation."
+     },
+     {
+      "t": "h",
+      "x": "Les Lumières"
+     },
+     {
+      "t": "p",
+      "x": "Au XVIIIe siècle, les philosophes combattent l'intolérance, l'arbitraire et l'esclavage au nom de la raison, de la liberté et de l'égalité. **Montesquieu** étudie les lois et les mœurs ; **Voltaire** attaque le fanatisme ; **Diderot** dirige l'*Encyclopédie* pour diffuser les savoirs."
+     },
+     {
+      "t": "table",
+      "head": [
+       "",
+       "Argumentation directe",
+       "Argumentation indirecte"
+      ],
+      "rows": [
+       [
+        "Principe",
+        "La thèse est énoncée clairement",
+        "La thèse se lit à travers une fiction"
+       ],
+       [
+        "Formes",
+        "Essai, discours, article",
+        "Conte, fable, lettre fictive, utopie"
+       ],
+       [
+        "Procédés",
+        "Thèse, arguments, exemples",
+        "Ironie, regard étranger, satire, allégorie"
+       ],
+       [
+        "Exemple",
+        "Essais de Montaigne",
+        "Lettres persanes, Candide"
+       ]
+      ],
+      "cap": "Deux manières de défendre une idée."
+     },
+     {
+      "t": "h",
+      "x": "Les procédés de l'argumentation"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Thèse** : l'idée défendue ; **antithèse** : l'idée réfutée.",
+       "**Arguments** et **exemples** pour soutenir la thèse.",
+       "**Connecteurs logiques** : car, donc, mais, en effet, pourtant.",
+       "**Ironie** : dire autrement ce que l'on pense, pour critiquer.",
+       "**Registres** : polémique, satirique, didactique."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Direct ou indirect ?",
+      "q": "Dans un récit, un étranger visite Paris et s'étonne d'usages absurdes. Quel type d'argumentation ?",
+      "s": [
+       "L'auteur ne dit pas sa thèse ; il passe par un personnage fictif au regard naïf.",
+       "L'argumentation est **indirecte** : l'ironie et le décalage invitent le lecteur à juger les usages."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Repérer la thèse",
+      "x": [
+       "Cherchez la phrase qui exprime l'opinion.",
+       "Notez les arguments et leurs liens logiques.",
+       "Identifiez la cible et l'ironie éventuelle.",
+       "Concluez sur l'effet voulu : convaincre ou persuader."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "L'ironie ne dit pas ce que pense l'auteur : lisez **à l'envers** et appuyez-vous sur des indices (exagération, contexte)."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Convaincre = raison ; persuader = émotions.",
+       "Argumentation directe ou indirecte selon la forme.",
+       "Humanisme : éducation, jugement ; Lumières : raison, liberté, tolérance."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Convaincre signifie :",
+      "o": [
+       "toucher les émotions",
+       "s'adresser à la raison",
+       "imposer",
+       "amuser"
+      ],
+      "a": 1,
+      "e": "On convainc par des arguments."
+     },
+     {
+      "q": "Candide relève d'une argumentation :",
+      "o": [
+       "directe",
+       "indirecte",
+       "poétique",
+       "juridique"
+      ],
+      "a": 1,
+      "e": "Le conte philosophique critique par le récit."
+     },
+     {
+      "q": "L'Encyclopédie est dirigée par :",
+      "o": [
+       "Rabelais",
+       "Montaigne",
+       "Diderot et d'Alembert",
+       "Voltaire seul"
+      ],
+      "a": 2,
+      "e": "Entreprise des Lumières."
+     },
+     {
+      "q": "Montaigne privilégie :",
+      "o": [
+       "la mémorisation",
+       "le jugement et l'expérience",
+       "la discipline",
+       "l'obéissance"
+      ],
+      "a": 1,
+      "e": "Une tête bien faite."
+     },
+     {
+      "q": "Les Lettres persanes utilisent :",
+      "o": [
+       "le regard d'étrangers sur la France",
+       "un journal intime",
+       "une épopée",
+       "un traité"
+      ],
+      "a": 0,
+      "e": "Procédé du regard étranger."
+     }
+    ],
+    "gloss": [
+     [
+      "Thèse",
+      "Opinion défendue."
+     ],
+     [
+      "Ironie",
+      "Dire le contraire de sa pensée."
+     ],
+     [
+      "Humanisme",
+      "Mouvement de la Renaissance qui valorise l'homme."
+     ],
+     [
+      "Lumières",
+      "Mouvement du XVIIIe siècle fondé sur la raison."
+     ],
+     [
+      "Persuader",
+      "Agir sur les émotions."
+     ]
+    ]
+   },
+   {
+    "id": "langue",
+    "title": "La langue : phrase, temps, lexique",
+    "time": 14,
+    "sum": "Analyser la phrase simple et complexe, comprendre les valeurs des temps et enrichir le lexique.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "La **phrase** commence par une majuscule et finit par un point. Elle s'organise autour d'un ou plusieurs **verbes conjugués**."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Type de phrase",
+       "Rôle",
+       "Exemple"
+      ],
+      "rows": [
+       [
+        "Simple",
+        "Un seul verbe conjugué",
+        "Le vent souffle."
+       ],
+       [
+        "Complexe",
+        "Plusieurs verbes conjugués (propositions)",
+        "Le vent souffle quand la nuit tombe."
+       ]
+      ],
+      "cap": "Phrase simple et phrase complexe."
+     },
+     {
+      "t": "h",
+      "x": "Les propositions"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Indépendante** : peut exister seule.",
+       "**Principale** : elle contient une subordonnée.",
+       "**Subordonnée** : dépend d'une autre, introduite par un mot subordonnant.",
+       "**Coordonnées** : reliées par mais, ou, et, donc, or, ni, car.",
+       "**Juxtaposées** : séparées par une ponctuation."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Subordonnée",
+       "Introduite par",
+       "Fonction"
+      ],
+      "rows": [
+       [
+        "Relative",
+        "qui, que, dont, où",
+        "complément de l'antécédent"
+       ],
+       [
+        "Conjonctive complétive",
+        "que",
+        "COD, sujet…"
+       ],
+       [
+        "Conjonctive circonstancielle",
+        "quand, parce que, si, bien que",
+        "complément circonstanciel (temps, cause, condition, concession)"
+       ],
+       [
+        "Interrogative indirecte",
+        "si, qui, ce que",
+        "COD d'un verbe de parole ou de pensée"
+       ]
+      ],
+      "cap": "Les subordonnées."
+     },
+     {
+      "t": "ex",
+      "title": "Analyser une phrase",
+      "q": "Analyser : « Il pleure parce qu'il a perdu son ami. »",
+      "s": [
+       "Deux verbes conjugués : « pleure » et « a perdu ». Phrase complexe.",
+       "Principale : « Il pleure ». Subordonnée conjonctive circonstancielle de **cause**, introduite par « parce que », complément circonstanciel du verbe pleure."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Les valeurs des temps"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Temps",
+       "Valeurs principales"
+      ],
+      "rows": [
+       [
+        "Présent",
+        "Moment présent, habitude, vérité générale, narration"
+       ],
+       [
+        "Imparfait",
+        "Description, durée, habitude passée"
+       ],
+       [
+        "Passé simple",
+        "Action achevée, premier plan du récit"
+       ],
+       [
+        "Passé composé",
+        "Action accomplie liée au présent"
+       ],
+       [
+        "Plus-que-parfait",
+        "Action antérieure à un passé"
+       ],
+       [
+        "Futur",
+        "Action à venir, ordre, probabilité"
+       ],
+       [
+        "Conditionnel",
+        "Hypothèse, politesse, futur dans le passé"
+       ]
+      ],
+      "cap": "Les valeurs des temps de l'indicatif."
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Démarche d'analyse d'une phrase complexe.",
+      "rows": [
+       [
+        {
+         "t": "Compter les verbes conjugués",
+         "c": 0
+        },
+        {
+         "t": "Isoler les propositions",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Repérer le mot subordonnant",
+         "c": 2
+        },
+        {
+         "t": "Nommer la nature et la fonction",
+         "c": 3
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Le lexique"
+     },
+     {
+      "t": "p",
+      "x": "Pour enrichir son vocabulaire, on étudie les **familles de mots** (radical, préfixe, suffixe), les **synonymes** et les **champs lexicaux** (ensemble de mots d'un même thème). La **dénotation** est le sens objectif ; la **connotation**, le sens suggéré."
+     },
+     {
+      "t": "warn",
+      "x": "Ne confondez pas **proposition relative** (qui qualifie un nom) et **conjonctive** (qui complète un verbe ou précise une circonstance). Et rappelez-vous : « que » n'est pas toujours une conjonction."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Un verbe conjugué = une proposition.",
+       "Subordonnée : nature + fonction.",
+       "Imparfait = arrière-plan ; passé simple = premier plan."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Combien de propositions : « Je pense qu'il viendra, mais il tarde. » ?",
+      "o": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "a": 2,
+      "e": "Pense, viendra, tarde : trois verbes conjugués."
+     },
+     {
+      "q": "« Parce que » introduit une subordonnée de :",
+      "o": [
+       "temps",
+       "but",
+       "cause",
+       "condition"
+      ],
+      "a": 2,
+      "e": "Parce que marque la cause."
+     },
+     {
+      "q": "L'imparfait exprime surtout :",
+      "o": [
+       "l'action ponctuelle",
+       "la description ou l'habitude",
+       "l'avenir",
+       "l'ordre"
+      ],
+      "a": 1,
+      "e": "Valeur durative."
+     },
+     {
+      "q": "Un champ lexical est :",
+      "o": [
+       "un ensemble de synonymes",
+       "un ensemble de mots d'un même thème",
+       "un type de rime",
+       "un registre"
+      ],
+      "a": 1,
+      "e": "Il révèle un thème du texte."
+     },
+     {
+      "q": "La connotation est :",
+      "o": [
+       "le sens suggéré",
+       "la définition du dictionnaire",
+       "un temps verbal",
+       "une rime"
+      ],
+      "a": 0,
+      "e": "Elle ajoute des valeurs implicites."
+     }
+    ],
+    "gloss": [
+     [
+      "Proposition",
+      "Groupe organisé autour d'un verbe conjugué."
+     ],
+     [
+      "Subordonnée",
+      "Proposition dépendant d'une autre."
+     ],
+     [
+      "Connotation",
+      "Sens implicite d'un mot."
+     ],
+     [
+      "Champ lexical",
+      "Mots liés à un même thème."
+     ],
+     [
+      "Antécédent",
+      "Nom que reprend un pronom relatif."
+     ]
+    ]
+   },
+   {
+    "id": "methodes",
+    "title": "Méthodes : commentaire, argumentation, écriture, oral",
+    "time": 16,
+    "sum": "S'initier au commentaire guidé, construire un paragraphe argumenté, réussir l'écriture d'invention et préparer l'oral.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "En Seconde, on s'exerce aux gestes de l'épreuve de Première : **lire**, **analyser**, **argumenter**, **écrire** et **parler**."
+     },
+     {
+      "t": "h",
+      "x": "Le commentaire guidé et l'analyse de texte"
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Les étapes d'un commentaire.",
+      "rows": [
+       [
+        {
+         "t": "Lire deux fois, noter les impressions",
+         "c": 0
+        },
+        {
+         "t": "Dégager le projet de lecture",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Relever procédés et citations courtes",
+         "c": 2
+        },
+        {
+         "t": "Classer en axes",
+         "c": 3
+        }
+       ],
+       [
+        {
+         "t": "Rédiger : intro, développement, conclusion",
+         "c": 4
+        }
+       ]
+      ]
+     },
+     {
+      "t": "steps",
+      "x": [
+       "Lire et repérer genre, registre, énonciation.",
+       "Formuler un **projet de lecture** : une question à laquelle l'analyse répond.",
+       "Constituer deux axes avec des **procédés** relevés.",
+       "Rédiger chaque paragraphe : idée, citation courte, analyse, effet."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Le paragraphe argumentatif (méthode PEEL)"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**P**oint : l'idée en une phrase.",
+       "**E**xemple : un fait ou une citation courte.",
+       "**E**xplication : le lien avec l'idée.",
+       "**L**ien : retour au sujet ou transition."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Un paragraphe argumenté",
+      "q": "Sujet : « La fable est-elle utile pour éduquer ? » Rédiger un paragraphe.",
+      "s": [
+       "Point : la fable éduque par le plaisir. Exemple : chez La Fontaine, le corbeau flatté perd son fromage. Explication : le lecteur retient la leçon car elle est vécue dans une histoire. Lien : l'éducation passe donc par l'imagination.",
+       "Paragraphe : « La fable éduque d'abord en divertissant. Dans « Le Corbeau et le Renard », la flatterie coûte son repas au corbeau : le lecteur comprend la leçon parce qu'il rit de l'erreur. Ainsi l'imagination rend la morale mémorable. »"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "L'écriture d'invention"
+     },
+     {
+      "t": "tip",
+      "title": "Réussir une écriture d'invention",
+      "x": [
+       "Lisez la consigne : forme, personnage, ton, longueur.",
+       "Listez les caractéristiques du texte source à imiter.",
+       "Écrivez un brouillon en gardant la cohérence temporelle.",
+       "Relisez : orthographe, accords, registre."
+      ]
+     },
+     {
+      "t": "p",
+      "x": "Exemple de consigne : rédiger le **monologue intérieur** d'un valet qui découvre un secret. Employez la première personne, des phrases courtes ou inachevées, des questions, des exclamations, le présent."
+     },
+     {
+      "t": "h",
+      "x": "L'oral de Seconde"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Lire à voix haute** avec expressivité (pauses, intonation).",
+       "**Présenter** une œuvre : résumé, intérêt, avis argumenté.",
+       "**Dialoguer** avec l'examinateur : écouter, reformuler."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Évitez la **paraphrase** (répéter le texte avec d'autres mots) et la **liste de procédés** sans interprétation : chaque relevé doit déboucher sur un effet."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Projet de lecture = une question guide.",
+       "Paragraphe : idée, exemple, explication, lien.",
+       "Écriture d'invention : respecter la consigne et le registre."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Un projet de lecture est :",
+      "o": [
+       "un résumé du texte",
+       "une question guidant l'analyse",
+       "la liste des procédés",
+       "la biographie de l'auteur"
+      ],
+      "a": 1,
+      "e": "Il donne une orientation à l'étude."
+     },
+     {
+      "q": "Dans PEEL, le premier E désigne :",
+      "o": [
+       "Émotion",
+       "Exemple",
+       "Évaluation",
+       "Énoncé"
+      ],
+      "a": 1,
+      "e": "Point, Exemple, Explication, Lien."
+     },
+     {
+      "q": "La paraphrase est :",
+      "o": [
+       "souhaitable",
+       "à éviter",
+       "obligatoire",
+       "réservée à l'oral"
+      ],
+      "a": 1,
+      "e": "Elle répète sans analyser."
+     },
+     {
+      "q": "Un monologue intérieur s'écrit à :",
+      "o": [
+       "la deuxième personne",
+       "la troisième personne",
+       "la première personne",
+       "l'impératif"
+      ],
+      "a": 2,
+      "e": "Il exprime les pensées du personnage."
+     },
+     {
+      "q": "À l'oral, on doit aussi :",
+      "o": [
+       "lire sans intonation",
+       "écouter et reformuler",
+       "éviter les questions",
+       "réciter par cœur"
+      ],
+      "a": 1,
+      "e": "Le dialogue fait partie de l'évaluation."
+     }
+    ],
+    "gloss": [
+     [
+      "Projet de lecture",
+      "Question qui oriente l'analyse d'un texte."
+     ],
+     [
+      "Axe",
+      "Grande idée qui regroupe des observations."
+     ],
+     [
+      "Paraphrase",
+      "Reformulation sans analyse."
+     ],
+     [
+      "Monologue intérieur",
+      "Pensées d'un personnage sans interlocuteur."
+     ],
+     [
+      "Transition",
+      "Phrase qui relie deux parties."
+     ]
+    ]
+   }
+  ]
+ },
+ "francais-1ere": {
+  "note": "Chapitres rédigés d'après le programme officiel de français de première générale (Éduscol, programme limitatif des œuvres) et recoupés avec les sources citées.",
+  "sources": [
+   [
+    "Éduscol — Programmes du lycée général et technologique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale — lycée",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Bulletin officiel — épreuves anticipées de français",
+    "https://www.education.gouv.fr/bo/2024/Hebdo30/MENE2418442N"
+   ],
+   [
+    "Digischool — œuvres au programme du bac de français 2027",
+    "https://www.digischool.fr/articles/lycee/oeuvres-programme-bac-francais-2027/"
+   ]
+  ],
+  "chapters": [
+   {
+    "id": "programme-eaf",
+    "title": "Le programme de Première et l'épreuve anticipée",
+    "time": 12,
+    "sum": "Connaître les quatre objets d'étude, les œuvres au programme et le déroulement de l'EAF écrite et orale.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "En Première, vous étudiez **quatre objets d'étude**, un par genre. Pour chacun, le professeur choisit **une œuvre intégrale** dans une liste nationale limitative, accompagnée d'un **parcours associé** (un fil de lecture qui prolonge l'œuvre)."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Objet d'étude",
+       "Siècles",
+       "Œuvres possibles (programme de la session 2027)"
+      ],
+      "rows": [
+       [
+        "Le roman et le récit",
+        "Moyen Âge – XXIe",
+        "Chrétien de Troyes, *Le Chevalier de la charrette* ; Zola, *Pot-Bouille* ; Simone Schwarz-Bart, *Pluie et vent sur Télumée Miracle*"
+       ],
+       [
+        "La poésie",
+        "XIXe – XXIe",
+        "Rimbaud, *Cahier de Douai* ; Ponge, *La rage de l'expression* ; Hélène Dorion, *Mes forêts*"
+       ],
+       [
+        "La littérature d'idées",
+        "XVIe – XVIIIe",
+        "La Boétie, *Discours de la servitude volontaire* ; Fontenelle, *Entretiens sur la pluralité des mondes* ; Graffigny, *Lettres d'une Péruvienne*"
+       ],
+       [
+        "Le théâtre",
+        "XVIIe – XXIe",
+        "Corneille, *Le Menteur* ; Musset, *On ne badine pas avec l'amour* ; Sarraute, *Pour un oui ou pour un non*"
+       ]
+      ],
+      "cap": "Liste de la voie générale selon les sources consultées. Elle est renouvelée tous les ans : vérifiez celle de votre année sur Éduscol."
+     },
+     {
+      "t": "warn",
+      "x": "La liste des œuvres **change régulièrement**. Fiez-vous à celle publiée par le ministère pour votre session et à ce que votre professeur a choisi dans chaque objet d'étude."
+     },
+     {
+      "t": "h",
+      "x": "L'épreuve écrite (4 heures)"
+     },
+     {
+      "t": "p",
+      "x": "Le candidat choisit **un sujet parmi trois** : deux sujets de commentaire (un texte poétique ou en prose) ou une **dissertation** sur une œuvre et son parcours associé. En voie technologique, on trouve la **contraction de texte suivie d'un essai**."
+     },
+     {
+      "t": "h",
+      "x": "L'épreuve orale (20 minutes, après 30 minutes de préparation)"
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Déroulement de l'oral de français.",
+      "rows": [
+       [
+        {
+         "t": "Lecture à voix haute",
+         "c": 0
+        },
+        {
+         "t": "Explication linéaire (environ 8 min)",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Question de grammaire",
+         "c": 2
+        },
+        {
+         "t": "Présentation de l'œuvre choisie",
+         "c": 3
+        }
+       ],
+       [
+        {
+         "t": "Entretien (environ 10 min)",
+         "c": 4
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "La première partie porte sur un texte du descriptif des lectures (lecture, explication linéaire et question de grammaire). La seconde est un entretien à partir de l'œuvre intégrale choisie par le candidat. Vérifiez le barème exact de l'année auprès de votre établissement."
+     },
+     {
+      "t": "tip",
+      "title": "Organiser son année",
+      "x": [
+       "Pour chaque œuvre, rédigez une fiche : auteur, contexte, structure, thèmes.",
+       "Apprenez 3 à 5 citations courtes par axe.",
+       "Entraînez-vous à l'explication linéaire d'au moins 20 textes.",
+       "Alternez commentaires et dissertations chronométrés."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "Quatre objets d'étude, quatre œuvres, des parcours associés.",
+       "Écrit : commentaire ou dissertation, 4 heures.",
+       "Oral : explication linéaire, grammaire, entretien."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Combien d'œuvres intégrales étudie-t-on en Première (voie générale) ?",
+      "o": [
+       "Deux",
+       "Trois",
+       "Quatre",
+       "Six"
+      ],
+      "a": 2,
+      "e": "Une par objet d'étude."
+     },
+     {
+      "q": "Le parcours associé est :",
+      "o": [
+       "un voyage scolaire",
+       "un fil de lecture prolongeant l'œuvre",
+       "un examen",
+       "un résumé"
+      ],
+      "a": 1,
+      "e": "Il oriente la lecture."
+     },
+     {
+      "q": "L'écrit dure :",
+      "o": [
+       "2 h",
+       "3 h",
+       "4 h",
+       "6 h"
+      ],
+      "a": 2,
+      "e": "Quatre heures."
+     },
+     {
+      "q": "Avant l'oral, la préparation dure :",
+      "o": [
+       "10 min",
+       "30 min",
+       "1 h",
+       "2 h"
+      ],
+      "a": 1,
+      "e": "Trente minutes."
+     },
+     {
+      "q": "La contraction suivie d'un essai concerne :",
+      "o": [
+       "la voie générale",
+       "la voie technologique",
+       "les deux",
+       "aucune"
+      ],
+      "a": 1,
+      "e": "C'est le sujet propre à la voie technologique."
+     }
+    ],
+    "gloss": [
+     [
+      "Objet d'étude",
+      "Grande catégorie du programme (poésie, théâtre…)."
+     ],
+     [
+      "Parcours associé",
+      "Fil de lecture lié à une œuvre."
+     ],
+     [
+      "Descriptif",
+      "Liste des textes étudiés et présentés à l'oral."
+     ],
+     [
+      "Explication linéaire",
+      "Étude d'un texte en suivant son déroulement."
+     ],
+     [
+      "Dissertation",
+      "Réflexion argumentée sur une question littéraire."
+     ]
+    ]
+   },
+   {
+    "id": "poesie-xix",
+    "title": "La poésie du XIXe au XXIe siècle",
+    "time": 16,
+    "sum": "Distinguer romantisme, Parnasse, symbolisme et surréalisme, et lire un poème moderne.",
+    "blocks": [
+     {
+      "t": "fig",
+      "type": "timeline",
+      "cap": "Les mouvements poétiques du XIXe au XXIe siècle.",
+      "events": [
+       {
+        "y": 1820,
+        "t": "Méditations (Lamartine)"
+       },
+       {
+        "y": 1856,
+        "t": "Contemplations (Hugo)"
+       },
+       {
+        "y": 1857,
+        "t": "Les Fleurs du mal (Baudelaire)"
+       },
+       {
+        "y": 1873,
+        "t": "Une saison en enfer (Rimbaud)"
+       },
+       {
+        "y": 1924,
+        "t": "Manifeste du surréalisme"
+       }
+      ],
+      "periods": [
+       {
+        "a": 1820,
+        "b": 1850,
+        "t": "Romantisme"
+       },
+       {
+        "a": 1850,
+        "b": 1880,
+        "t": "Parnasse, symbolisme"
+       },
+       {
+        "a": 1920,
+        "b": 1950,
+        "t": "Surréalisme"
+       }
+      ],
+      "from": 1815,
+      "to": 1960
+     },
+     {
+      "t": "table",
+      "head": [
+       "Mouvement",
+       "Idée directrice",
+       "Auteurs",
+       "Procédés typiques"
+      ],
+      "rows": [
+       [
+        "Romantisme",
+        "Exprimer le moi, la nature, l'amour, la mélancolie",
+        "Lamartine, Hugo, Musset",
+        "Lyrisme, nature personnifiée, apostrophes"
+       ],
+       [
+        "Parnasse",
+        "L'art pour l'art, forme parfaite, impassibilité",
+        "Leconte de Lisle, Heredia",
+        "Précision, descriptions plastiques"
+       ],
+       [
+        "Symbolisme",
+        "Suggérer plus que dire, la musique d'abord",
+        "Baudelaire, Verlaine, Rimbaud, Mallarmé",
+        "Symboles, synesthésies, musicalité"
+       ],
+       [
+        "Surréalisme",
+        "Libérer l'imagination, l'inconscient, le rêve",
+        "Breton, Éluard, Desnos",
+        "Images insolites, écriture automatique"
+       ]
+      ],
+      "cap": "Les mouvements poétiques."
+     },
+     {
+      "t": "h",
+      "x": "Le romantisme : le moi et la nature"
+     },
+     {
+      "t": "p",
+      "x": "Les romantiques libèrent le vers et placent la sensibilité au centre. **Lamartine** chante le temps qui passe, **Hugo** mêle lyrisme intime et engagement, **Musset** parle de l'amour et de la douleur."
+     },
+     {
+      "t": "h",
+      "x": "Baudelaire et la modernité"
+     },
+     {
+      "t": "p",
+      "x": "Dans *Les Fleurs du mal* (1857), Baudelaire peint le **spleen** (ennui, angoisse) et l'**idéal**. Il invente la poésie de la grande ville. Ses poèmes alternent classicisme formel (sonnet, alexandrin) et audace des images, avec l'idée de **correspondances** entre sens et mondes."
+     },
+     {
+      "t": "h",
+      "x": "Rimbaud, Verlaine et la révolte"
+     },
+     {
+      "t": "p",
+      "x": "Rimbaud écrit adolescent. Il refuse les conventions, joue avec la forme et l'ironie, et se veut « voyant ». Verlaine privilégie la musique des vers impairs et la nuance. Ces poètes ouvrent la voie à la poésie moderne."
+     },
+     {
+      "t": "h",
+      "x": "Le surréalisme et la poésie contemporaine"
+     },
+     {
+      "t": "p",
+      "x": "Après la Première Guerre mondiale, les surréalistes (Breton, Éluard, Desnos) explorent l'inconscient et refusent la logique. La poésie du XXe et du XXIe siècle explore le vers libre, le poème en prose, la nature, l'intime, la matière des mots (Ponge, Dorion…)."
+     },
+     {
+      "t": "ex",
+      "title": "Lecture d'un poème : méthode",
+      "q": "Comment aborder un sonnet romantique ou symboliste ?",
+      "s": [
+       "1. Titre, forme (sonnet ?), versification.",
+       "2. Thèmes : le moi, la nature, la ville ?",
+       "3. Images et sonorités ; évolution du poème (strophe par strophe).",
+       "4. Interprétation : ce que le poème fait ressentir ou penser."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Analyser un poème",
+      "x": [
+       "Repérez la forme et le rythme.",
+       "Notez les champs lexicaux.",
+       "Étudiez images et sonorités.",
+       "Observez la progression et la chute.",
+       "Reliez à un mouvement et à un projet de lecture."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "N'attribuez pas un mouvement par réflexe : justifiez par des **caractéristiques** précises (thème, ton, forme)."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Romantisme : moi et sensibilité ; Parnasse : forme ; symbolisme : suggestion ; surréalisme : inconscient.",
+       "Baudelaire = spleen et idéal.",
+       "Le vers libre et le poème en prose marquent la modernité."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Baudelaire publie Les Fleurs du mal en :",
+      "o": [
+       "1820",
+       "1857",
+       "1873",
+       "1924"
+      ],
+      "a": 1,
+      "e": "1857, année du procès."
+     },
+     {
+      "q": "Le spleen désigne :",
+      "o": [
+       "la joie",
+       "un mal-être mélancolique",
+       "la colère",
+       "l'espoir"
+      ],
+      "a": 1,
+      "e": "Ennui profond."
+     },
+     {
+      "q": "Le Parnasse prône :",
+      "o": [
+       "l'écriture automatique",
+       "l'art pour l'art",
+       "l'engagement",
+       "le moi"
+      ],
+      "a": 1,
+      "e": "Souci de la forme parfaite."
+     },
+     {
+      "q": "Le surréalisme est lié à :",
+      "o": [
+       "l'inconscient et au rêve",
+       "au classicisme",
+       "à la fable",
+       "au roman policier"
+      ],
+      "a": 0,
+      "e": "Influence de Freud."
+     },
+     {
+      "q": "Le poème en prose est :",
+      "o": [
+       "écrit en vers",
+       "un poème sans vers ni rimes",
+       "un sonnet",
+       "une ballade"
+      ],
+      "a": 1,
+      "e": "Poésie en prose, illustrée par Baudelaire et Rimbaud."
+     }
+    ],
+    "gloss": [
+     [
+      "Spleen",
+      "Mélancolie profonde."
+     ],
+     [
+      "Synesthésie",
+      "Mélange de perceptions de sens différents."
+     ],
+     [
+      "Vers libre",
+      "Vers sans règle de mètre ni de rime."
+     ],
+     [
+      "Écriture automatique",
+      "Écriture spontanée sans contrôle de la raison."
+     ],
+     [
+      "Correspondances",
+      "Rapports secrets entre sensations et idées."
+     ]
+    ]
+   },
+   {
+    "id": "roman-xix",
+    "title": "Le roman : réalisme, naturalisme et XXe siècle",
+    "time": 16,
+    "sum": "Comprendre le roman réaliste et naturaliste et ses procédés, et repérer les évolutions du XXe siècle.",
+    "blocks": [
+     {
+      "t": "fig",
+      "type": "timeline",
+      "cap": "Le roman du XIXe au XXe siècle.",
+      "events": [
+       {
+        "y": 1835,
+        "t": "Le Père Goriot (Balzac)"
+       },
+       {
+        "y": 1857,
+        "t": "Madame Bovary (Flaubert)"
+       },
+       {
+        "y": 1880,
+        "t": "Les Soirées de Médan (Zola et autres)"
+       },
+       {
+        "y": 1913,
+        "t": "À la recherche du temps perdu (Proust)"
+       },
+       {
+        "y": 1947,
+        "t": "La Peste (Camus)"
+       },
+       {
+        "y": 1957,
+        "t": "La Modification (Butor)"
+       }
+      ],
+      "periods": [
+       {
+        "a": 1830,
+        "b": 1860,
+        "t": "Réalisme"
+       },
+       {
+        "a": 1865,
+        "b": 1890,
+        "t": "Naturalisme"
+       },
+       {
+        "a": 1950,
+        "b": 1970,
+        "t": "Nouveau Roman"
+       }
+      ],
+      "from": 1830,
+      "to": 1970
+     },
+     {
+      "t": "h",
+      "x": "Le réalisme"
+     },
+     {
+      "t": "p",
+      "x": "Le roman **réaliste** veut représenter la société telle qu'elle est. **Balzac** construit *La Comédie humaine*, qui peint tous les milieux. **Flaubert** pratique l'impersonnalité et la précision du style, par exemple dans *Madame Bovary*, où l'ironie dénonce les illusions romanesques."
+     },
+     {
+      "t": "h",
+      "x": "Le naturalisme"
+     },
+     {
+      "t": "p",
+      "x": "**Zola** applique à la littérature la démarche scientifique : documentation, hérédité et milieu déterminent les personnages, comme dans *Les Rougon-Macquart*. **Maupassant** excelle dans la nouvelle et la peinture sociale."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Procédé",
+       "Définition",
+       "Effet"
+      ],
+      "rows": [
+       [
+        "Description",
+        "Portrait d'un lieu ou d'un personnage",
+        "Effet de réel, symbolique du milieu"
+       ],
+       [
+        "Discours indirect libre",
+        "Pensées d'un personnage dans le récit sans verbe introducteur",
+        "Fusion des voix, ironie"
+       ],
+       [
+        "Focalisation",
+        "Choix du point de vue",
+        "Implication du lecteur"
+       ],
+       [
+        "Documentation",
+        "Enquête préalable sur un milieu",
+        "Crédibilité, ancrage social"
+       ]
+      ],
+      "cap": "Procédés romanesques."
+     },
+     {
+      "t": "h",
+      "x": "Les évolutions du XXe siècle"
+     },
+     {
+      "t": "p",
+      "x": "Au XXe siècle, le roman explore l'intériorité (Proust), l'absurde et l'engagement (Camus, Sartre), puis remet en cause les conventions (Nouveau Roman : Butor, Robbe-Grillet). Il s'ouvre à la voix de nouvelles littératures francophones."
+     },
+     {
+      "t": "ex",
+      "title": "Du détail au sens",
+      "q": "Dans un extrait qui décrit une pension de famille vieillie, comment lire la description ?",
+      "s": [
+       "Relever champs lexicaux : usure, saleté, pauvreté.",
+       "Interpréter : le lieu reflète les personnages et le milieu social.",
+       "Conclure : la description est à la fois « effet de réel » et critique."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Réalisme ne veut pas dire « neutre » : le romancier **choisit** ce qu'il montre. Ne confondez pas non plus réalisme et naturalisme : ce dernier insiste sur le déterminisme."
+     },
+     {
+      "t": "tip",
+      "title": "Commenter un extrait de roman",
+      "x": [
+       "Situez l'extrait dans l'œuvre.",
+       "Repérez narrateur, point de vue, temps.",
+       "Relevez les procédés de description.",
+       "Dégagez la portée sociale ou morale.",
+       "Rédigez deux axes précis."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "Réalisme : représenter le réel (Balzac, Flaubert).",
+       "Naturalisme : science, hérédité, milieu (Zola).",
+       "XXe siècle : intériorité, absurde, Nouveau Roman."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La Comédie humaine est de :",
+      "o": [
+       "Zola",
+       "Balzac",
+       "Flaubert",
+       "Hugo"
+      ],
+      "a": 1,
+      "e": "Vaste cycle romanesque de Balzac."
+     },
+     {
+      "q": "Le naturalisme est marqué par :",
+      "o": [
+       "l'hérédité et le milieu",
+       "le surnaturel",
+       "l'ironie amoureuse",
+       "l'écriture automatique"
+      ],
+      "a": 0,
+      "e": "Zola s'inspire de la science."
+     },
+     {
+      "q": "Le discours indirect libre :",
+      "o": [
+       "cite entre guillemets",
+       "mêle voix du narrateur et du personnage",
+       "est un monologue au théâtre",
+       "est une forme poétique"
+      ],
+      "a": 1,
+      "e": "Pas de verbe introducteur."
+     },
+     {
+      "q": "Madame Bovary est un roman de :",
+      "o": [
+       "Maupassant",
+       "Flaubert",
+       "Camus",
+       "Proust"
+      ],
+      "a": 1,
+      "e": "Flaubert, 1857."
+     },
+     {
+      "q": "Le Nouveau Roman remet en cause :",
+      "o": [
+       "l'intrigue et le personnage traditionnels",
+       "la prose",
+       "la narration",
+       "le papier"
+      ],
+      "a": 0,
+      "e": "Il renouvelle les conventions du roman."
+     }
+    ],
+    "gloss": [
+     [
+      "Réalisme",
+      "Mouvement qui veut peindre le réel."
+     ],
+     [
+      "Naturalisme",
+      "Réalisme à visée scientifique."
+     ],
+     [
+      "Effet de réel",
+      "Détails qui donnent une impression de vérité."
+     ],
+     [
+      "Déterminisme",
+      "Idée que milieu et hérédité déterminent les actes."
+     ],
+     [
+      "Discours indirect libre",
+      "Paroles ou pensées sans verbe introducteur."
+     ]
+    ]
+   },
+   {
+    "id": "theatre-xvii-xxi",
+    "title": "Le théâtre du XVIIe au XXIe siècle",
+    "time": 15,
+    "sum": "Distinguer classicisme, théâtre des Lumières, romantisme et théâtre de l'absurde.",
+    "blocks": [
+     {
+      "t": "fig",
+      "type": "timeline",
+      "cap": "Le théâtre en France.",
+      "events": [
+       {
+        "y": 1637,
+        "t": "Le Cid (Corneille)"
+       },
+       {
+        "y": 1668,
+        "t": "L'Avare (Molière)"
+       },
+       {
+        "y": 1677,
+        "t": "Phèdre (Racine)"
+       },
+       {
+        "y": 1784,
+        "t": "Le Mariage de Figaro (Beaumarchais)"
+       },
+       {
+        "y": 1830,
+        "t": "Hernani (Hugo)"
+       },
+       {
+        "y": 1834,
+        "t": "On ne badine pas avec l'amour (Musset)"
+       },
+       {
+        "y": 1953,
+        "t": "En attendant Godot (Beckett)"
+       }
+      ],
+      "periods": [
+       {
+        "a": 1630,
+        "b": 1715,
+        "t": "Classicisme"
+       },
+       {
+        "a": 1715,
+        "b": 1789,
+        "t": "Lumières"
+       },
+       {
+        "a": 1830,
+        "b": 1850,
+        "t": "Romantisme"
+       },
+       {
+        "a": 1950,
+        "b": 1970,
+        "t": "Absurde"
+       }
+      ],
+      "from": 1630,
+      "to": 1970
+     },
+     {
+      "t": "table",
+      "head": [
+       "Période",
+       "Caractères",
+       "Auteurs"
+      ],
+      "rows": [
+       [
+        "Classicisme",
+        "Trois unités, bienséance, morale",
+        "Corneille, Molière, Racine"
+       ],
+       [
+        "Lumières",
+        "Satire sociale, critique des privilèges",
+        "Marivaux, Beaumarchais"
+       ],
+       [
+        "Romantisme",
+        "Liberté, mélange des genres, passion",
+        "Hugo, Musset"
+       ],
+       [
+        "Absurde",
+        "Dialogue vide, langage en crise",
+        "Ionesco, Beckett"
+       ],
+       [
+        "Contemporain",
+        "Jeux avec la scène, voix nouvelles",
+        "Sarraute, Koltès"
+       ]
+      ],
+      "cap": "Évolution du théâtre."
+     },
+     {
+      "t": "h",
+      "x": "Le classicisme"
+     },
+     {
+      "t": "p",
+      "x": "**Corneille** met en scène l'héroïsme et le dilemme. **Racine** peint la passion fatale. **Molière** corrige les mœurs en riant ; le comique de caractère, la farce et la comédie-ballet s'y mêlent."
+     },
+     {
+      "t": "h",
+      "x": "Beaumarchais et le théâtre des Lumières"
+     },
+     {
+      "t": "p",
+      "x": "Dans *Le Mariage de Figaro*, le valet Figaro défie son maître, le comte Almaviva. La pièce critique les privilèges de la noblesse avec esprit, ironie et rythme."
+     },
+     {
+      "t": "h",
+      "x": "Le romantisme : Hugo et Musset"
+     },
+     {
+      "t": "p",
+      "x": "Hugo, dans la préface de *Cromwell*, réclame le mélange du grotesque et du sublime. Musset, dans *On ne badine pas avec l'amour*, mêle fantaisie, cruauté amoureuse et dénouement tragique."
+     },
+     {
+      "t": "h",
+      "x": "Le théâtre du XXe siècle"
+     },
+     {
+      "t": "p",
+      "x": "Le **théâtre de l'absurde** (Ionesco, Beckett) met en scène des personnages sans destin clair, des dialogues qui tournent à vide, et des situations dérisoires. Il pose la question du sens. Le théâtre contemporain, comme celui de Nathalie Sarraute, explore le sous-texte et la violence des mots."
+     },
+     {
+      "t": "ex",
+      "title": "Reconnaître une période",
+      "q": "Une pièce montre un valet plus intelligent que son maître et critique les privilèges. Quelle période ?",
+      "s": [
+       "Valet rusé : tradition comique.",
+       "Critique sociale, esprit : XVIIIe siècle.",
+       "Réponse : théâtre des **Lumières** (Beaumarchais)."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Expliquer un extrait de théâtre",
+      "x": [
+       "Situer la scène (acte, enjeu).",
+       "Étudier la dynamique des répliques (rythme, stichomythie).",
+       "Relever les registres et les procédés.",
+       "Penser la représentation.",
+       "Conclure sur le sens de la scène."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne commentez pas la scène comme un récit : le théâtre se joue. Parlez de **ton**, de **gestes**, de **silences**."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Classicisme : règles ; Lumières : critique ; romantisme : liberté ; absurde : sens en question.",
+       "Un extrait se lit aussi comme une scène à jouer.",
+       "Le comique de caractère vise un vice."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Le Mariage de Figaro est de :",
+      "o": [
+       "Molière",
+       "Beaumarchais",
+       "Racine",
+       "Musset"
+      ],
+      "a": 1,
+      "e": "Beaumarchais, 1784."
+     },
+     {
+      "q": "Le mélange du grotesque et du sublime est réclamé par :",
+      "o": [
+       "Hugo",
+       "Corneille",
+       "Beckett",
+       "Marivaux"
+      ],
+      "a": 0,
+      "e": "C'est la thèse de la préface de Cromwell."
+     },
+     {
+      "q": "Le théâtre de l'absurde met en scène :",
+      "o": [
+       "des héros classiques",
+       "des dialogues qui tournent à vide",
+       "des tragédies antiques",
+       "des comédies de mœurs"
+      ],
+      "a": 1,
+      "e": "Le sens se dérobe."
+     },
+     {
+      "q": "En attendant Godot est de :",
+      "o": [
+       "Ionesco",
+       "Beckett",
+       "Sarraute",
+       "Sartre"
+      ],
+      "a": 1,
+      "e": "Beckett, 1953."
+     },
+     {
+      "q": "La stichomythie est :",
+      "o": [
+       "un monologue",
+       "un échange de répliques courtes",
+       "une tirade",
+       "un aparté"
+      ],
+      "a": 1,
+      "e": "Répliques rapides d'un vers chacune."
+     }
+    ],
+    "gloss": [
+     [
+      "Stichomythie",
+      "Dialogue de répliques brèves et symétriques."
+     ],
+     [
+      "Absurde",
+      "Absence de sens apparent."
+     ],
+     [
+      "Farce",
+      "Comique grossier et gestuel."
+     ],
+     [
+      "Dilemme",
+      "Choix entre deux obligations."
+     ],
+     [
+      "Sous-texte",
+      "Ce qui se joue sous les mots."
+     ]
+    ]
+   },
+   {
+    "id": "idees-lumieres",
+    "title": "La littérature d'idées : Lumières et progrès",
+    "time": 15,
+    "sum": "Étudier Montesquieu, Voltaire, Diderot et la réflexion sur le progrès, et analyser une argumentation.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Au XVIIIe siècle, les écrivains écrivent pour **agir sur l'opinion**. Ils emploient le conte, la lettre, le dialogue, le dictionnaire, l'essai."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Auteur",
+       "Œuvre",
+       "Cible",
+       "Moyen"
+      ],
+      "rows": [
+       [
+        "Montesquieu",
+        "Lettres persanes, De l'esprit des lois",
+        "Despotisme, intolérance",
+        "Regard étranger, ironie"
+       ],
+       [
+        "Voltaire",
+        "Candide, Traité sur la tolérance",
+        "Fanatisme, optimisme naïf",
+        "Conte, ironie, satire"
+       ],
+       [
+        "Diderot",
+        "Encyclopédie, Supplément au voyage de Bougainville",
+        "Préjugés, morale conventionnelle",
+        "Dialogue, article, fiction"
+       ],
+       [
+        "Rousseau",
+        "Discours, Du contrat social",
+        "Inégalité, injustice",
+        "Discours, philosophie politique"
+       ]
+      ],
+      "cap": "Quatre grands écrivains des Lumières."
+     },
+     {
+      "t": "h",
+      "x": "La réflexion sur le progrès"
+     },
+     {
+      "t": "p",
+      "x": "Les Lumières croient au progrès par la **raison**, l'éducation et la science. Mais certains auteurs doutent : Rousseau s'interroge sur la corruption des mœurs, Voltaire se moque des illusions, Diderot réfléchit sur la liberté et la morale."
+     },
+     {
+      "t": "h",
+      "x": "Rhétorique de l'argumentation"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Thèse** et **antithèse**, **concession**, **réfutation**.",
+       "**Connecteurs** : en effet, pourtant, donc.",
+       "**Ironie, euphémisme, litote, hyperbole.**",
+       "**Exemple, analogie, argument d'autorité.**"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Repérer l'ironie",
+      "q": "Dans un texte, un personnage affirme que tout est « pour le mieux » juste après un désastre.",
+      "s": [
+       "Le contraste entre l'affirmation et la situation crée un écart.",
+       "C'est de l'**ironie** : l'auteur critique l'optimisme aveugle."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Analyser un texte argumentatif",
+      "x": [
+       "Identifiez la thèse.",
+       "Relevez les arguments et leur enchaînement.",
+       "Repérez les procédés de persuasion.",
+       "Précisez la cible et l'effet visé.",
+       "Replacez le texte dans son contexte."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "diagram",
+      "cap": "Les Lumières : cartes de notions.",
+      "w": 560,
+      "h": 240,
+      "shapes": [
+       {
+        "k": "box",
+        "x": 210,
+        "y": 10,
+        "w": 140,
+        "h": 40,
+        "t": "Raison",
+        "b": true
+       },
+       {
+        "k": "box",
+        "x": 10,
+        "y": 110,
+        "w": 130,
+        "h": 40,
+        "t": "Tolérance"
+       },
+       {
+        "k": "box",
+        "x": 215,
+        "y": 110,
+        "w": 130,
+        "h": 40,
+        "t": "Liberté"
+       },
+       {
+        "k": "box",
+        "x": 420,
+        "y": 110,
+        "w": 130,
+        "h": 40,
+        "t": "Progrès"
+       },
+       {
+        "k": "arrow",
+        "x1": 260,
+        "y1": 50,
+        "x2": 90,
+        "y2": 108
+       },
+       {
+        "k": "arrow",
+        "x1": 280,
+        "y1": 50,
+        "x2": 280,
+        "y2": 108
+       },
+       {
+        "k": "arrow",
+        "x1": 300,
+        "y1": 50,
+        "x2": 470,
+        "y2": 108
+       },
+       {
+        "k": "box",
+        "x": 210,
+        "y": 190,
+        "w": 140,
+        "h": 40,
+        "t": "Critique de l'arbitraire"
+       },
+       {
+        "k": "arrow",
+        "x1": 90,
+        "y1": 152,
+        "x2": 230,
+        "y2": 188
+       },
+       {
+        "k": "arrow",
+        "x1": 470,
+        "y1": 152,
+        "x2": 330,
+        "y2": 188
+       }
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne confondez pas **la pensée de l'auteur** et les propos d'un personnage ironique. Cherchez les indices de décalage."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Les Lumières : raison, liberté, tolérance, progrès.",
+       "Argumentation indirecte (conte, lettre) et directe (essai).",
+       "Le progrès est célébré mais aussi questionné."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Candide est un :",
+      "o": [
+       "roman policier",
+       "conte philosophique",
+       "traité",
+       "poème"
+      ],
+      "a": 1,
+      "e": "Voltaire critique l'optimisme."
+     },
+     {
+      "q": "Les Lettres persanes reposent sur :",
+      "o": [
+       "un regard étranger",
+       "un journal de voyage réel",
+       "un dialogue des morts",
+       "une autobiographie"
+      ],
+      "a": 0,
+      "e": "Deux Persans découvrent la France."
+     },
+     {
+      "q": "L'ironie consiste à :",
+      "o": [
+       "dire le contraire de sa pensée",
+       "répéter",
+       "exagérer toujours",
+       "citer"
+      ],
+      "a": 0,
+      "e": "Elle suppose un décalage."
+     },
+     {
+      "q": "L'Encyclopédie visait à :",
+      "o": [
+       "divertir",
+       "diffuser les savoirs",
+       "glorifier le roi",
+       "juger les auteurs"
+      ],
+      "a": 1,
+      "e": "Faire progresser les connaissances."
+     },
+     {
+      "q": "Le progrès selon Rousseau est :",
+      "o": [
+       "toujours positif",
+       "discuté et ambivalent",
+       "sans importance",
+       "interdit"
+      ],
+      "a": 1,
+      "e": "Il redoute la corruption des mœurs."
+     }
+    ],
+    "gloss": [
+     [
+      "Lumières",
+      "Mouvement du XVIIIe siècle fondé sur la raison."
+     ],
+     [
+      "Litote",
+      "Dire peu pour suggérer beaucoup."
+     ],
+     [
+      "Réfutation",
+      "Démontrer qu'une thèse est fausse."
+     ],
+     [
+      "Concession",
+      "Admettre un point de l'adversaire."
+     ],
+     [
+      "Despotisme",
+      "Pouvoir arbitraire d'un seul."
+     ]
+    ]
+   },
+   {
+    "id": "langue-figures",
+    "title": "Grammaire, syntaxe et figures de style",
+    "time": 16,
+    "sum": "Répondre à la question de grammaire et mobiliser les figures de style avec précision.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "À l'oral, la **question de grammaire** porte sur un point du texte (nature, fonction, proposition, subordination). Il faut répondre avec le **bon vocabulaire** et **justifier**."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Notion",
+       "Question type",
+       "Réponse type"
+      ],
+      "rows": [
+       [
+        "Nature d'un mot",
+        "Quelle est la nature de « que » ?",
+        "Pronom relatif / conjonction de subordination, selon son rôle"
+       ],
+       [
+        "Fonction",
+        "Quelle est la fonction du groupe ?",
+        "Sujet, COD, COI, complément circonstanciel, attribut…"
+       ],
+       [
+        "Proposition",
+        "Analysez la proposition.",
+        "Principale, subordonnée relative, conjonctive…"
+       ],
+       [
+        "Modalité",
+        "Quelle est la modalité ?",
+        "Déclarative, interrogative, impérative, exclamative"
+       ]
+      ],
+      "cap": "Questions de grammaire fréquentes."
+     },
+     {
+      "t": "ex",
+      "title": "Répondre à une question",
+      "q": "Dans « Il sait que la nuit tombe », analysez « que la nuit tombe ».",
+      "s": [
+       "Verbe : « sait » ; que introduit une proposition qui complète ce verbe.",
+       "C'est une proposition subordonnée conjonctive **complétive**, COD du verbe « sait »."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Syntaxe et rythme"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Phrase longue** : rythme ample, progression.",
+       "**Phrase courte** : rupture, vivacité.",
+       "**Inversion, ellipse, anaphore** : mise en valeur.",
+       "**Ponctuation expressive** : exclamation, points de suspension."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Figures de style essentielles"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Famille",
+       "Figures",
+       "Effet"
+      ],
+      "rows": [
+       [
+        "Analogie",
+        "comparaison, métaphore, personnification, allégorie",
+        "Image, rapprochement"
+       ],
+       [
+        "Opposition",
+        "antithèse, oxymore, paradoxe",
+        "Contraste, tension"
+       ],
+       [
+        "Insistance",
+        "hyperbole, anaphore, gradation, accumulation",
+        "Force, intensité"
+       ],
+       [
+        "Atténuation",
+        "litote, euphémisme",
+        "Retenue, délicatesse"
+       ],
+       [
+        "Substitution",
+        "métonymie, synecdoque",
+        "Condenser, rapprocher"
+       ],
+       [
+        "Ironie",
+        "antiphrase, ironie",
+        "Critique oblique"
+       ]
+      ],
+      "cap": "Familles de figures."
+     },
+     {
+      "t": "tip",
+      "title": "Citer et interpréter une figure",
+      "x": [
+       "Citez le passage exact (court).",
+       "Nommez la figure.",
+       "Expliquez son sens dans le contexte.",
+       "Dégagez l'effet sur le lecteur."
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "cycle",
+      "cap": "Cycle de l'analyse d'un procédé.",
+      "items": [
+       "Observer",
+       "Nommer",
+       "Interpréter",
+       "Relier au sens du texte"
+      ],
+      "center": "Procédé"
+     },
+     {
+      "t": "warn",
+      "x": "Évitez la confusion **métaphore / comparaison** : sans outil de comparaison, c'est une métaphore. Une personnification n'est pas un simple vocabulaire humain : elle prête des actions humaines à un non-humain."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Nature, fonction, proposition : trois niveaux d'analyse.",
+       "Chaque figure a un effet à expliquer.",
+       "Le rythme de la phrase est un procédé."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "« Il sait que la nuit tombe » : la subordonnée est :",
+      "o": [
+       "relative",
+       "complétive",
+       "circonstancielle de cause",
+       "interrogative"
+      ],
+      "a": 1,
+      "e": "Elle complète le verbe savoir."
+     },
+     {
+      "q": "Une litote :",
+      "o": [
+       "exagère",
+       "dit moins pour suggérer plus",
+       "oppose",
+       "répète"
+      ],
+      "a": 1,
+      "e": "Ex. : « Ce n'est pas mauvais »."
+     },
+     {
+      "q": "Une gradation est une figure :",
+      "o": [
+       "d'atténuation",
+       "d'insistance",
+       "d'analogie",
+       "de substitution"
+      ],
+      "a": 1,
+      "e": "Elle augmente ou diminue progressivement."
+     },
+     {
+      "q": "La modalité « Quelle horreur ! » est :",
+      "o": [
+       "interrogative",
+       "impérative",
+       "exclamative",
+       "déclarative"
+      ],
+      "a": 2,
+      "e": "Marque l'exclamation."
+     },
+     {
+      "q": "Une métonymie remplace :",
+      "o": [
+       "un mot par un mot lié",
+       "un mot par son contraire",
+       "un mot par un son",
+       "un verbe par un nom"
+      ],
+      "a": 0,
+      "e": "Ex. : boire un verre."
+     }
+    ],
+    "gloss": [
+     [
+      "Modalité",
+      "Type de phrase selon l'intention."
+     ],
+     [
+      "Gradation",
+      "Ordre croissant ou décroissant."
+     ],
+     [
+      "Métonymie",
+      "Remplacement par un terme lié."
+     ],
+     [
+      "Antiphrase",
+      "Dire le contraire de ce que l'on pense."
+     ],
+     [
+      "Complétive",
+      "Subordonnée qui complète un verbe."
+     ]
+    ]
+   },
+   {
+    "id": "commentaire",
+    "title": "Méthode : le commentaire",
+    "time": 18,
+    "sum": "Construire une introduction, deux axes et une conclusion de commentaire, avec un plan modèle.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Le **commentaire** est l'analyse organisée d'un texte à partir d'un **projet de lecture**. Il ne suit pas le texte ligne à ligne (ce serait l'explication linéaire) : il **regroupe** les observations en axes."
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Construire un commentaire.",
+      "rows": [
+       [
+        {
+         "t": "Lecture attentive, repérages",
+         "c": 0
+        },
+        {
+         "t": "Projet de lecture",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "2 à 3 axes",
+         "c": 2
+        },
+        {
+         "t": "Introduction rédigée",
+         "c": 3
+        }
+       ],
+       [
+        {
+         "t": "Développement",
+         "c": 4
+        },
+        {
+         "t": "Conclusion",
+         "c": 5
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "x": "L'introduction"
+     },
+     {
+      "t": "steps",
+      "x": [
+       "**Accroche** : une phrase qui situe l'époque ou le thème.",
+       "**Présentation** : auteur, œuvre, date, mouvement.",
+       "**Situation** de l'extrait dans l'œuvre.",
+       "**Caractérisation** : genre, registre, thème.",
+       "**Projet de lecture** sous forme de question.",
+       "**Annonce des axes**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Le développement"
+     },
+     {
+      "t": "p",
+      "x": "Chaque axe devient une partie composée de **paragraphes** : idée, citation, procédé, interprétation. Les axes progressent du plus évident au plus profond."
+     },
+     {
+      "t": "ex",
+      "title": "Un plan modèle",
+      "q": "Commentaire du poème « Spleen » de Baudelaire (« Quand le ciel bas et lourd… »).",
+      "s": [
+       "Projet : comment le poème transforme-t-il un paysage en prison intérieure ?",
+       "Axe 1 : un paysage oppressant (comparaison du couvercle, ciel bas, allitérations).",
+       "Axe 2 : l'enfermement de l'âme (personnification de l'Espoir, images de prison).",
+       "Axe 3 : la défaite finale de l'espoir (registre tragique, chute).",
+       "Conclusion : le spleen est montré comme un enfermement, ouvrant sur la modernité poétique."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "La conclusion"
+     },
+     {
+      "t": "p",
+      "x": "Elle **répond** à la question posée, **résume** le parcours et propose une **ouverture** (autre œuvre, autre époque)."
+     },
+     {
+      "t": "tip",
+      "title": "Rédiger un paragraphe de commentaire",
+      "x": [
+       "Phrase d'idée (axe).",
+       "Citation courte entre guillemets.",
+       "Nom du procédé.",
+       "Interprétation : effet et sens.",
+       "Phrase de transition."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Évitez le résumé, la paraphrase, la liste de procédés et le plan « fond / forme » : choisissez des axes qui mêlent les deux."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Projet de lecture + 2 à 3 axes.",
+       "Citer, nommer, interpréter.",
+       "Conclure par une réponse et une ouverture."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Le commentaire se distingue de l'explication linéaire par :",
+      "o": [
+       "son plan en axes",
+       "son absence de citations",
+       "sa brièveté",
+       "son registre"
+      ],
+      "a": 0,
+      "e": "Le commentaire regroupe, l'explication suit."
+     },
+     {
+      "q": "Le projet de lecture est :",
+      "o": [
+       "un titre",
+       "une question qui guide",
+       "un résumé",
+       "une citation"
+      ],
+      "a": 1,
+      "e": "Il orient l'analyse."
+     },
+     {
+      "q": "L'ouverture de la conclusion :",
+      "o": [
+       "répète l'introduction",
+       "propose un prolongement",
+       "résume le texte",
+       "est inutile"
+      ],
+      "a": 1,
+      "e": "Elle élargit la perspective."
+     },
+     {
+      "q": "Chaque paragraphe contient :",
+      "o": [
+       "un procédé interprété",
+       "uniquement des citations",
+       "un résumé",
+       "des questions"
+      ],
+      "a": 0,
+      "e": "On analyse l'effet."
+     },
+     {
+      "q": "Le plan « fond puis forme » est :",
+      "o": [
+       "recommandé",
+       "déconseillé",
+       "obligatoire",
+       "réservé à l'oral"
+      ],
+      "a": 1,
+      "e": "Les axes doivent mêler sens et procédés."
+     }
+    ],
+    "gloss": [
+     [
+      "Commentaire",
+      "Analyse organisée en axes d'un texte."
+     ],
+     [
+      "Axe",
+      "Idée directrice d'une partie."
+     ],
+     [
+      "Ouverture",
+      "Élargissement final."
+     ],
+     [
+      "Problématique",
+      "Question centrale d'un devoir."
+     ],
+     [
+      "Citation",
+      "Courte reprise de mots du texte."
+     ]
+    ]
+   },
+   {
+    "id": "dissertation-oral",
+    "title": "Méthode : dissertation et oral",
+    "time": 18,
+    "sum": "Problématiser un sujet, construire un plan en trois parties, et préparer l'explication linéaire et l'entretien.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "La **dissertation littéraire** porte sur une œuvre et son parcours. Elle répond à une question en **trois temps** appuyés sur l'œuvre."
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "La dissertation en six étapes.",
+      "rows": [
+       [
+        {
+         "t": "Analyser les termes du sujet",
+         "c": 0
+        },
+        {
+         "t": "Problématiser",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Chercher arguments et exemples",
+         "c": 2
+        },
+        {
+         "t": "Construire le plan",
+         "c": 3
+        }
+       ],
+       [
+        {
+         "t": "Rédiger intro et développement",
+         "c": 4
+        },
+        {
+         "t": "Conclure",
+         "c": 5
+        }
+       ]
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Problématiser",
+      "x": [
+       "Souligner les mots clés.",
+       "Reformuler la question.",
+       "Mettre à jour la tension : oui/non/oui mais.",
+       "Formuler la problématique.",
+       "Choisir un plan dialectique ou progressif."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Plan type de dissertation",
+      "q": "« Le roman doit-il seulement divertir ? »",
+      "s": [
+       "Problématique : le roman peut-il se limiter au plaisir ou doit-il aussi faire connaître et transformer ?",
+       "I. Le plaisir de lire : intrigue, évasion, suspense.",
+       "II. Le roman, outil de connaissance : réalisme, psychologie, société.",
+       "III. Le roman engagé : dénoncer et agir (Hugo, Zola).",
+       "Conclusion : le divertissement est une porte d'entrée vers la connaissance."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Exemples et références"
+     },
+     {
+      "t": "p",
+      "x": "Chaque idée s'appuie sur un **exemple précis** de l'œuvre étudiée, puis sur d'autres lectures. Un exemple se **présente, se cite, s'analyse**."
+     },
+     {
+      "t": "h",
+      "x": "L'explication linéaire à l'oral"
+     },
+     {
+      "t": "steps",
+      "x": [
+       "**Lecture** expressive.",
+       "**Introduction** : auteur, œuvre, situation, projet de lecture, mouvements du texte.",
+       "**Étude linéaire** : suivre le texte, procédé par procédé.",
+       "**Conclusion** : bilan et ouverture."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "La question de grammaire et l'entretien"
+     },
+     {
+      "t": "list",
+      "x": [
+       "Répondre avec précision, en justifiant par le texte.",
+       "Pour l'entretien : présenter l'œuvre, expliquer son choix, argumenter son avis.",
+       "Garder une posture ouverte : écouter, reformuler, nuancer."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Évitez de plaquer un plan appris par cœur : le plan doit répondre **à la question posée**."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Problématiser = révéler la tension du sujet.",
+       "Plan en trois parties, exemples précis.",
+       "Oral : lecture, explication linéaire, grammaire, entretien."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Une problématique est :",
+      "o": [
+       "une réponse",
+       "une question centrale née de la tension du sujet",
+       "un plan",
+       "une citation"
+      ],
+      "a": 1,
+      "e": "Elle structure la dissertation."
+     },
+     {
+      "q": "Combien de grandes parties pour la dissertation ?",
+      "o": [
+       "Une",
+       "Deux ou trois",
+       "Cinq",
+       "Dix"
+      ],
+      "a": 1,
+      "e": "Généralement trois."
+     },
+     {
+      "q": "Un exemple doit être :",
+      "o": [
+       "vague",
+       "précis et analysé",
+       "long",
+       "inventé"
+      ],
+      "a": 1,
+      "e": "Il est cité et commenté."
+     },
+     {
+      "q": "L'explication linéaire suit :",
+      "o": [
+       "un plan thématique",
+       "le déroulement du texte",
+       "un axe unique",
+       "un résumé"
+      ],
+      "a": 1,
+      "e": "Elle progresse mouvement par mouvement."
+     },
+     {
+      "q": "L'entretien porte sur :",
+      "o": [
+       "la grammaire",
+       "l'œuvre choisie par le candidat",
+       "un texte inconnu",
+       "la biographie"
+      ],
+      "a": 1,
+      "e": "Présentation et dialogue autour de l'œuvre."
+     }
+    ],
+    "gloss": [
+     [
+      "Problématique",
+      "Question centrale du devoir."
+     ],
+     [
+      "Plan dialectique",
+      "Thèse, antithèse, synthèse."
+     ],
+     [
+      "Mouvement",
+      "Partie cohérente d'un texte."
+     ],
+     [
+      "Entretien",
+      "Dialogue avec l'examinateur."
+     ],
+     [
+      "Parcours associé",
+      "Fil de lecture lié à l'œuvre."
+     ]
+    ]
+   }
+  ]
+ },
+ "philo-Tle": {
+  "note": "Chapitres rédigés d'après le programme officiel de philosophie de la classe terminale générale (BOEN, Éduscol) et recoupés avec les sources citées.",
+  "sources": [
+   [
+    "Programme de philosophie en terminale générale (education.gouv.fr)",
+    "https://cache.media.education.gouv.fr/file/CSP/86/8/Tle_Philosophie_Commun_Voie_G_VDEF_1125868.pdf"
+   ],
+   [
+    "Éduscol — philosophie",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale",
+    "https://www.education.gouv.fr/"
+   ]
+  ],
+  "chapters": [
+   {
+    "id": "methode-notions",
+    "title": "Le programme et l'art de la dissertation",
+    "time": 16,
+    "sum": "Comprendre l'organisation du programme et analyser un sujet de dissertation.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "La philosophie en Terminale est un apprentissage de la **réflexion rigoureuse**. On ne cherche pas à donner son opinion, mais à **problématiser** une question, à **argumenter** et à s'appuyer sur des **auteurs**."
+     },
+     {
+      "t": "fig",
+      "type": "diagram",
+      "cap": "Les grands domaines du programme et leurs notions.",
+      "w": 620,
+      "h": 300,
+      "shapes": [
+       {
+        "k": "box",
+        "x": 240,
+        "y": 10,
+        "w": 140,
+        "h": 40,
+        "t": "Philosophie",
+        "b": true
+       },
+       {
+        "k": "box",
+        "x": 5,
+        "y": 110,
+        "w": 116,
+        "h": 100,
+        "t": "Le sujet : conscience, inconscient, désir, autrui"
+       },
+       {
+        "k": "box",
+        "x": 127,
+        "y": 110,
+        "w": 116,
+        "h": 100,
+        "t": "La culture : langage, art, technique, histoire"
+       },
+       {
+        "k": "box",
+        "x": 249,
+        "y": 110,
+        "w": 116,
+        "h": 100,
+        "t": "Raison et réel : science, vivant, vérité"
+       },
+       {
+        "k": "box",
+        "x": 371,
+        "y": 110,
+        "w": 116,
+        "h": 100,
+        "t": "Politique : justice, droit, État"
+       },
+       {
+        "k": "box",
+        "x": 493,
+        "y": 110,
+        "w": 116,
+        "h": 100,
+        "t": "Morale : devoir, bonheur, liberté"
+       },
+       {
+        "k": "arrow",
+        "x1": 290,
+        "y1": 50,
+        "x2": 63,
+        "y2": 108
+       },
+       {
+        "k": "arrow",
+        "x1": 300,
+        "y1": 50,
+        "x2": 185,
+        "y2": 108
+       },
+       {
+        "k": "arrow",
+        "x1": 310,
+        "y1": 50,
+        "x2": 307,
+        "y2": 108
+       },
+       {
+        "k": "arrow",
+        "x1": 320,
+        "y1": 50,
+        "x2": 429,
+        "y2": 108
+       },
+       {
+        "k": "arrow",
+        "x1": 330,
+        "y1": 50,
+        "x2": 551,
+        "y2": 108
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "x": "Le programme officiel de Terminale générale compte **dix-sept notions** : l'art, le bonheur, la conscience, le devoir, l'État, l'inconscient, la justice, le langage, la liberté, la nature, la raison, la religion, la science, la technique, le temps, le travail, la vérité. Dans ce cours, elles sont regroupées par thèmes. Des **repères** (absolu/relatif, croire/savoir, légal/légitime, en fait/en droit…) aident à distinguer les concepts."
+     },
+     {
+      "t": "h",
+      "x": "Les deux exercices du baccalauréat"
+     },
+     {
+      "t": "p",
+      "x": "Le candidat choisit en 4 heures : **une dissertation** (deux sujets au choix) ou **l'explication d'un texte**."
+     },
+     {
+      "t": "h",
+      "x": "Analyser un sujet"
+     },
+     {
+      "t": "tip",
+      "title": "Analyser un sujet de dissertation",
+      "x": [
+       "Repérer les **termes clés** et les définir (sens courant, sens philosophique).",
+       "Identifier la **forme** de la question : « peut-on… ? », « est-ce… ? », « doit-on… ? ».",
+       "Chercher les **présupposés** : ce que la question tient pour acquis.",
+       "Dégager la **tension** : deux réponses opposées possibles.",
+       "Formuler la **problématique**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Analyser un sujet",
+      "q": "« Peut-on désirer sans souffrir ? »",
+      "s": [
+       "Termes : désirer (tendre vers ce qui manque), souffrir (éprouver la douleur).",
+       "Présupposé : le désir est lié au manque, donc à la douleur.",
+       "Tension : si le désir naît d'un manque, il fait souffrir ; mais le désir peut aussi être joie et puissance.",
+       "Problématique : le désir est-il fatalement manque, ou peut-il être source de plénitude ?"
+      ]
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "De la lecture du sujet à la rédaction.",
+      "rows": [
+       [
+        {
+         "t": "Termes clés",
+         "c": 0
+        },
+        {
+         "t": "Présupposés",
+         "c": 1
+        },
+        {
+         "t": "Problématique",
+         "c": 2
+        }
+       ],
+       [
+        {
+         "t": "Plan en 3 parties",
+         "c": 3
+        },
+        {
+         "t": "Introduction",
+         "c": 4
+        },
+        {
+         "t": "Développement",
+         "c": 5
+        }
+       ],
+       [
+        {
+         "t": "Conclusion",
+         "c": 6
+        }
+       ]
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne récitez pas un cours sur la notion : la dissertation répond **à la question posée**. Évitez aussi la simple opinion (« je pense que… ») sans argument."
+     },
+     {
+      "t": "key",
+      "x": [
+       "17 notions, regroupées en grands thèmes.",
+       "Analyser un sujet : termes, présupposés, tension, problématique.",
+       "Un auteur sert un argument, il ne se récite pas."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Une problématique est :",
+      "o": [
+       "une réponse",
+       "une question issue d'une tension",
+       "un plan",
+       "une citation"
+      ],
+      "a": 1,
+      "e": "Elle structure tout le devoir."
+     },
+     {
+      "q": "Les présupposés d'un sujet sont :",
+      "o": [
+       "des mots difficiles",
+       "ce que la question tient pour acquis",
+       "des exemples",
+       "la conclusion"
+      ],
+      "a": 1,
+      "e": "On doit les interroger."
+     },
+     {
+      "q": "Combien de notions compte le programme de Terminale générale ?",
+      "o": [
+       "10",
+       "17",
+       "25",
+       "40"
+      ],
+      "a": 1,
+      "e": "Dix-sept notions."
+     },
+     {
+      "q": "Le candidat au bac de philosophie choisit :",
+      "o": [
+       "un seul sujet imposé",
+       "une dissertation ou un texte",
+       "trois exercices",
+       "un oral seulement"
+      ],
+      "a": 1,
+      "e": "Dissertation (2 sujets) ou explication."
+     },
+     {
+      "q": "La dissertation attend :",
+      "o": [
+       "une opinion libre",
+       "une argumentation appuyée sur des références",
+       "un résumé du cours",
+       "une récitation"
+      ],
+      "a": 1,
+      "e": "Elle est rigoureuse et référencée."
+     }
+    ],
+    "gloss": [
+     [
+      "Notion",
+      "Concept central du programme."
+     ],
+     [
+      "Repère",
+      "Distinction conceptuelle (ex. légal/légitime)."
+     ],
+     [
+      "Problématiser",
+      "Transformer un sujet en question à enjeu."
+     ],
+     [
+      "Présupposé",
+      "Idée admise implicitement."
+     ],
+     [
+      "Tension",
+      "Opposition entre deux thèses plausibles."
+     ]
+    ]
+   },
+   {
+    "id": "sujet",
+    "title": "Le sujet : conscience, inconscient, autrui, désir",
+    "time": 18,
+    "sum": "Comprendre la conscience (Descartes), l'inconscient (Freud), autrui (Sartre, Levinas) et le désir (Platon, Spinoza).",
+    "blocks": [
+     {
+      "t": "fig",
+      "type": "timeline",
+      "cap": "Quelques repères sur le sujet.",
+      "events": [
+       {
+        "y": -380,
+        "t": "Platon, Banquet"
+       },
+       {
+        "y": 1641,
+        "t": "Descartes, Méditations"
+       },
+       {
+        "y": 1677,
+        "t": "Spinoza, Éthique"
+       },
+       {
+        "y": 1900,
+        "t": "Freud, L'Interprétation du rêve"
+       },
+       {
+        "y": 1943,
+        "t": "Sartre, L'Être et le néant"
+       }
+      ],
+      "periods": [
+       {
+        "a": -400,
+        "b": -300,
+        "t": "Antiquité"
+       },
+       {
+        "a": 1600,
+        "b": 1700,
+        "t": "Âge classique"
+       },
+       {
+        "a": 1900,
+        "b": 1950,
+        "t": "XXe siècle"
+       }
+      ],
+      "from": -450,
+      "to": 1960
+     },
+     {
+      "t": "h",
+      "x": "La conscience"
+     },
+     {
+      "t": "def",
+      "title": "Conscience",
+      "x": "Capacité de se rapporter à soi et au monde, de savoir que l'on pense, perçoit ou agit. On distingue la conscience **spontanée** (immédiate) et la conscience **réfléchie** (qui revient sur elle-même) et la conscience **morale** (jugement du bien et du mal)."
+     },
+     {
+      "t": "p",
+      "x": "Pour **Descartes**, le doute méthodique mène à une première certitude : même si tout peut être trompeur, l'existence de la pensée qui doute est indubitable. Le « cogito » fonde la connaissance sur la conscience de soi. Mais ma conscience est-elle transparente à elle-même ?"
+     },
+     {
+      "t": "h",
+      "x": "L'inconscient"
+     },
+     {
+      "t": "p",
+      "x": "**Freud** soutient que la vie psychique est en grande partie inconsciente : les désirs refoulés se manifestent par les rêves, les lapsus, les actes manqués et les symptômes. Il distingue le **ça** (pulsions), le **moi** et le **surmoi** (interdits intériorisés). Le sujet n'est « pas maître dans sa propre maison » : la conscience est limitée."
+     },
+     {
+      "t": "h",
+      "x": "Autrui"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Sartre** : le regard d'autrui me fait exister comme objet, à travers la honte ; autrui est un médiateur indispensable entre moi et moi-même, mais aussi une menace pour ma liberté.",
+       "**Levinas** : le visage d'autrui m'oblige : il appelle à la responsabilité avant tout calcul."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Le désir"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Auteur",
+       "Thèse sur le désir",
+       "Conséquence"
+      ],
+      "rows": [
+       [
+        "Platon (Banquet)",
+        "Le désir est manque : on désire ce qu'on n'a pas",
+        "Le désir mène à l'élévation vers le beau et le vrai"
+       ],
+       [
+        "Spinoza (Éthique)",
+        "Le désir est l'essence même de l'homme, effort pour persévérer dans l'être",
+        "La joie est l'augmentation de la puissance d'agir"
+       ],
+       [
+        "Épicure",
+        "Distinguer désirs naturels nécessaires et vains",
+        "Limiter le désir pour vivre sans trouble"
+       ]
+      ],
+      "cap": "Trois conceptions du désir."
+     },
+     {
+      "t": "ex",
+      "title": "Plan pour : « Est-il possible de se connaître soi-même ? »",
+      "q": "Proposer un plan.",
+      "s": [
+       "I. Oui : par la conscience et l'introspection (Descartes).",
+       "II. Non : l'inconscient (Freud) et le regard des autres (Sartre) montrent les limites.",
+       "III. La connaissance de soi est un travail indirect, à travers l'action, l'analyse et autrui."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne réduisez pas l'inconscient à ce que l'on a oublié : pour Freud il s'agit d'un **refoulé** actif, qui agit sans que le sujet le sache."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Conscience : fondement (Descartes) mais limitée (Freud).",
+       "Autrui est condition et menace (Sartre), appel moral (Levinas).",
+       "Désir : manque (Platon) ou puissance (Spinoza)."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Le cogito est :",
+      "o": [
+       "un doute sans fin",
+       "la certitude d'exister en pensant",
+       "un lapsus",
+       "un désir"
+      ],
+      "a": 1,
+      "e": "Première certitude cartésienne."
+     },
+     {
+      "q": "Pour Freud, le surmoi représente :",
+      "o": [
+       "les pulsions",
+       "les interdits intériorisés",
+       "la raison pure",
+       "la conscience réfléchie"
+      ],
+      "a": 1,
+      "e": "Moi, ça, surmoi."
+     },
+     {
+      "q": "Pour Spinoza, le désir est :",
+      "o": [
+       "un manque",
+       "l'essence de l'homme",
+       "une illusion",
+       "un péché"
+      ],
+      "a": 1,
+      "e": "Effort pour persévérer dans l'être."
+     },
+     {
+      "q": "Selon Sartre, le regard d'autrui provoque :",
+      "o": [
+       "la honte",
+       "la joie pure",
+       "l'oubli",
+       "le sommeil"
+      ],
+      "a": 0,
+      "e": "Je me découvre objet pour autrui."
+     },
+     {
+      "q": "Pour Platon, désirer c'est :",
+      "o": [
+       "posséder",
+       "manquer de quelque chose",
+       "oublier",
+       "connaître"
+      ],
+      "a": 1,
+      "e": "Le Banquet le formule ainsi."
+     }
+    ],
+    "gloss": [
+     [
+      "Cogito",
+      "Certitude de l'existence de la pensée (Descartes)."
+     ],
+     [
+      "Refoulement",
+      "Maintien d'un désir hors de la conscience."
+     ],
+     [
+      "Introspection",
+      "Observation de soi."
+     ],
+     [
+      "Pulsion",
+      "Poussée psychique inconsciente."
+     ],
+     [
+      "Autrui",
+      "L'autre, un autre sujet."
+     ]
+    ]
+   },
+   {
+    "id": "culture",
+    "title": "La culture : langage, art, technique, histoire",
+    "time": 18,
+    "sum": "Comprendre le rôle du langage, de l'art, de la technique et de l'histoire dans la culture humaine.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Culture",
+      "x": "Ensemble des savoirs, des pratiques et des valeurs que les humains acquièrent et transmettent ; elle s'oppose à la **nature** (ce qui est donné), mais la prolonge."
+     },
+     {
+      "t": "h",
+      "x": "Le langage"
+     },
+     {
+      "t": "p",
+      "x": "**Saussure** distingue la *langue* (système social de signes) et la *parole* (usage individuel). Un signe lie un **signifiant** (forme sonore) et un **signifié** (concept), de manière arbitraire. **Wittgenstein** s'interroge sur les limites du langage et sur les « jeux de langage » qui dépendent des usages. Le langage est à la fois **outil de communication** et **condition de la pensée**."
+     },
+     {
+      "t": "h",
+      "x": "L'art"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Kant** : le jugement de goût est subjectif mais prétend à l'universel ; le beau plaît sans concept ni intérêt.",
+       "**Hegel** : l'art est une manifestation sensible de l'Esprit, donc un mode de connaissance de la vérité."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "La technique"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Auteur",
+       "Idée",
+       "Question posée"
+      ],
+      "rows": [
+       [
+        "Simondon",
+        "Les objets techniques ont un mode d'existence propre ; il faut les comprendre pour ne pas les subir",
+        "L'aliénation vient de l'ignorance de la technique"
+       ],
+       [
+        "Heidegger",
+        "La technique moderne réduit la nature à un stock à exploiter",
+        "Comment ne pas tout traiter en ressource ?"
+       ],
+       [
+        "Jonas",
+        "Responsabilité envers les générations futures",
+        "Que devons-nous nous interdire de faire ?"
+       ]
+      ],
+      "cap": "Penser la technique."
+     },
+     {
+      "t": "h",
+      "x": "L'histoire"
+     },
+     {
+      "t": "p",
+      "x": "Pour **Hegel**, l'histoire a un sens : le progrès de la conscience de la liberté, qui passe par des conflits (la « ruse de la raison »). **Arendt** rappelle que l'histoire est aussi le lieu de l'événement imprévisible et de l'action libre, et qu'elle appelle des jugements, non des lois."
+     },
+     {
+      "t": "fig",
+      "type": "cycle",
+      "cap": "La culture, entre nature et humanité.",
+      "items": [
+       "Nature",
+       "Technique",
+       "Langage",
+       "Art",
+       "Histoire"
+      ],
+      "center": "Culture"
+     },
+     {
+      "t": "ex",
+      "title": "Plan pour : « La technique libère-t-elle l'homme ? »",
+      "q": "Proposer un plan.",
+      "s": [
+       "I. Oui : elle réduit les contraintes naturelles et allège le travail.",
+       "II. Non : elle crée des dépendances et peut aliéner (Heidegger).",
+       "III. Elle libère si elle est comprise (Simondon) et orientée par la responsabilité (Jonas)."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne dites pas que la technique est « neutre » sans argument : discutez de ses fins, de ses usages et de ses effets sur la société."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Culture = ce que l'homme ajoute à la nature.",
+       "Le langage structure la pensée (Saussure).",
+       "Technique ambivalente ; histoire = sens et événement."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Le signe linguistique unit :",
+      "o": [
+       "signifiant et signifié",
+       "langue et parole",
+       "sujet et objet",
+       "corps et esprit"
+      ],
+      "a": 0,
+      "e": "Définition saussurienne."
+     },
+     {
+      "q": "Pour Kant, le beau :",
+      "o": [
+       "plaît universellement sans concept",
+       "est utile",
+       "est une opinion",
+       "dépend du marché"
+      ],
+      "a": 0,
+      "e": "Jugement de goût."
+     },
+     {
+      "q": "La responsabilité envers les générations futures est centrale chez :",
+      "o": [
+       "Jonas",
+       "Hegel",
+       "Saussure",
+       "Kant"
+      ],
+      "a": 0,
+      "e": "Le principe responsabilité."
+     },
+     {
+      "q": "L'histoire a un sens progressif chez :",
+      "o": [
+       "Hegel",
+       "Wittgenstein",
+       "Heidegger",
+       "Simondon"
+      ],
+      "a": 0,
+      "e": "Progrès de la liberté."
+     },
+     {
+      "q": "Culture s'oppose à :",
+      "o": [
+       "nature",
+       "art",
+       "langage",
+       "histoire"
+      ],
+      "a": 0,
+      "e": "Le donné contre l'acquis."
+     }
+    ],
+    "gloss": [
+     [
+      "Arbitraire du signe",
+      "Lien non naturel entre mot et chose."
+     ],
+     [
+      "Aliénation",
+      "Dépossession de soi."
+     ],
+     [
+      "Jugement de goût",
+      "Jugement esthétique."
+     ],
+     [
+      "Technique",
+      "Ensemble de procédés pour agir sur la nature."
+     ],
+     [
+      "Esprit (Hegel)",
+      "Réalité spirituelle qui se manifeste dans l'histoire."
+     ]
+    ]
+   },
+   {
+    "id": "raison-reel",
+    "title": "La raison et le réel",
+    "time": 18,
+    "sum": "Comprendre démonstration, interprétation, vivant, matière et esprit, science et vérité.",
+    "blocks": [
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Trois manières de connaître le réel.",
+      "rows": [
+       [
+        {
+         "t": "Démontrer (raison, logique)",
+         "c": 0
+        },
+        {
+         "t": "Interpréter (perspectives)",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Expérimenter (science, réfutation)",
+         "c": 2
+        },
+        {
+         "t": "Vérité : horizon commun",
+         "c": 3
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "x": "La démonstration"
+     },
+     {
+      "t": "p",
+      "x": "**Aristote** fonde la logique : le syllogisme tire une conclusion de prémisses (tous les hommes sont mortels ; Socrate est un homme ; donc Socrate est mortel). **Descartes** veut des raisonnements par des « chaînes de raisons » évidentes, sur le modèle des mathématiques."
+     },
+     {
+      "t": "h",
+      "x": "L'interprétation"
+     },
+     {
+      "t": "p",
+      "x": "**Nietzsche** soutient qu'il n'y a pas de faits purs mais des interprétations : chaque regard est une perspective. Le **perspectivisme** n'est pas un relativisme absolu, mais invite à multiplier les points de vue."
+     },
+     {
+      "t": "h",
+      "x": "Le vivant"
+     },
+     {
+      "t": "p",
+      "x": "**Bergson** oppose l'intelligence, qui découpe, et l'intuition, qui saisit la durée. Le vivant est élan créateur, et non simple mécanisme. La biologie moderne éclaire le vivant sans en épuiser le sens."
+     },
+     {
+      "t": "h",
+      "x": "La matière et l'esprit"
+     },
+     {
+      "t": "p",
+      "x": "Dualisme (Descartes) : esprit et corps sont deux substances. Monisme (Spinoza) : corps et esprit sont deux aspects d'une même réalité. Matérialisme : tout est matière. Les sciences cognitives réactivent la question."
+     },
+     {
+      "t": "h",
+      "x": "Science et vérité"
+     },
+     {
+      "t": "p",
+      "x": "**Popper** propose la **falsifiabilité** : une théorie est scientifique si elle peut être réfutée par l'expérience. La vérité peut être vue comme **correspondance** avec le réel, **cohérence** logique ou **utilité**. **Platon**, dans l'allégorie de la caverne, rapproche la vérité d'un accès à la lumière de la raison, au-delà des apparences."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Notion",
+       "Question",
+       "Auteur à mobiliser"
+      ],
+      "rows": [
+       [
+        "Démonstration",
+        "Comment prouver ?",
+        "Aristote, Descartes"
+       ],
+       [
+        "Interprétation",
+        "Y a-t-il des faits sans interprétation ?",
+        "Nietzsche"
+       ],
+       [
+        "Vivant",
+        "Le vivant se réduit-il à un mécanisme ?",
+        "Bergson"
+       ],
+       [
+        "Science",
+        "Qu'est-ce qui rend une théorie scientifique ?",
+        "Popper"
+       ],
+       [
+        "Vérité",
+        "Peut-on connaître le vrai ?",
+        "Platon"
+       ]
+      ],
+      "cap": "Notions, questions, auteurs."
+     },
+     {
+      "t": "ex",
+      "title": "Exemple de falsifiabilité",
+      "q": "« Un jour, un événement imprévisible arrivera » est-elle scientifique selon Popper ?",
+      "s": [
+       "Aucune observation ne peut la contredire.",
+       "Elle n'est donc pas falsifiable : ce n'est pas une proposition scientifique, même si elle n'est pas absurde."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Plan pour : « Peut-on tout démontrer ? »",
+      "q": "Proposer un plan.",
+      "s": [
+       "I. Oui : la démonstration garantit la certitude (mathématiques).",
+       "II. Non : des principes premiers sont indémontrables (Aristote), et l'expérience demande interprétation.",
+       "III. Démontrer, interpréter et croire se complètent selon les domaines."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne confondez pas **vérité** (adéquation de la pensée au réel) et **certitude** (sentiment d'être sûr)."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Démonstration : logique et preuve.",
+       "Interprétation : plusieurs perspectives.",
+       "Falsifiabilité : critère de la science (Popper)."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Un syllogisme comporte :",
+      "o": [
+       "deux prémisses et une conclusion",
+       "une seule idée",
+       "un exemple seul",
+       "une question"
+      ],
+      "a": 0,
+      "e": "Structure logique d'Aristote."
+     },
+     {
+      "q": "Selon Popper, une théorie scientifique est :",
+      "o": [
+       "vérifiée à jamais",
+       "falsifiable",
+       "populaire",
+       "inventée"
+      ],
+      "a": 1,
+      "e": "Elle doit pouvoir être réfutée."
+     },
+     {
+      "q": "Bergson oppose :",
+      "o": [
+       "intelligence et intuition",
+       "corps et âme",
+       "Dieu et monde",
+       "droit et justice"
+      ],
+      "a": 0,
+      "e": "Deux manières de connaître."
+     },
+     {
+      "q": "Le dualisme cartésien sépare :",
+      "o": [
+       "esprit et corps",
+       "homme et nature",
+       "vérité et erreur",
+       "passé et futur"
+      ],
+      "a": 0,
+      "e": "Deux substances."
+     },
+     {
+      "q": "La caverne de Platon illustre :",
+      "o": [
+       "l'accès au vrai à travers l'éducation",
+       "la technique",
+       "le droit",
+       "l'art"
+      ],
+      "a": 0,
+      "e": "Le passage de l'illusion à la connaissance."
+     }
+    ],
+    "gloss": [
+     [
+      "Syllogisme",
+      "Raisonnement à partir de deux prémisses."
+     ],
+     [
+      "Falsifiabilité",
+      "Possibilité d'être réfuté par l'expérience."
+     ],
+     [
+      "Perspectivisme",
+      "Toute connaissance dépend d'un point de vue."
+     ],
+     [
+      "Dualisme",
+      "Séparation de l'esprit et du corps."
+     ],
+     [
+      "Intuition",
+      "Saisie directe, sans raisonnement."
+     ]
+    ]
+   },
+   {
+    "id": "politique",
+    "title": "La politique : justice, droit, État, liberté",
+    "time": 18,
+    "sum": "Comprendre l'origine de l'État (Hobbes, Rousseau), le droit (Locke, Kant) et la justice (Aristote, Rawls), puis la liberté (Mill).",
+    "blocks": [
+     {
+      "t": "h",
+      "x": "L'État"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Auteur",
+       "État de nature",
+       "Contrat social"
+      ],
+      "rows": [
+       [
+        "Hobbes",
+        "Guerre de tous contre tous",
+        "On cède ses droits à un souverain fort pour la sécurité"
+       ],
+       [
+        "Locke",
+        "État de nature régi par la loi naturelle",
+        "Un pouvoir limité pour protéger la propriété et les droits"
+       ],
+       [
+        "Rousseau",
+        "Liberté naturelle, corrompue par la société",
+        "Les citoyens se donnent des lois : volonté générale"
+       ]
+      ],
+      "cap": "Trois théories du contrat social."
+     },
+     {
+      "t": "h",
+      "x": "Le droit"
+     },
+     {
+      "t": "p",
+      "x": "Le **droit positif** est l'ensemble des lois en vigueur ; le **droit naturel** désigne des droits fondés sur la nature humaine. Pour **Kant**, le droit organise la coexistence des libertés selon une loi universelle ; il peut contraindre. On distingue le **légal** (conforme à la loi) du **légitime** (conforme à la justice)."
+     },
+     {
+      "t": "h",
+      "x": "La justice"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Aristote** : justice **distributive** (donner à chacun selon son mérite ou sa part) et **corrective** (réparer).",
+       "**Rawls** : une société juste choisit ses principes derrière un « voile d'ignorance » ; elle garantit l'égale liberté et n'accepte les inégalités que si elles profitent aux plus défavorisés."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "La liberté"
+     },
+     {
+      "t": "p",
+      "x": "**Mill**, dans *De la liberté*, soutient que l'État ne peut limiter ma liberté que pour empêcher de nuire à autrui (principe de non-nuisance). Il défend la liberté d'expression comme condition du progrès de la vérité."
+     },
+     {
+      "t": "fig",
+      "type": "diagram",
+      "cap": "Du contrat social aux libertés.",
+      "w": 560,
+      "h": 200,
+      "shapes": [
+       {
+        "k": "box",
+        "x": 20,
+        "y": 10,
+        "w": 140,
+        "h": 40,
+        "t": "État de nature"
+       },
+       {
+        "k": "box",
+        "x": 210,
+        "y": 10,
+        "w": 140,
+        "h": 40,
+        "t": "Contrat social"
+       },
+       {
+        "k": "box",
+        "x": 400,
+        "y": 10,
+        "w": 140,
+        "h": 40,
+        "t": "État, lois"
+       },
+       {
+        "k": "arrow",
+        "x1": 160,
+        "y1": 30,
+        "x2": 208,
+        "y2": 30
+       },
+       {
+        "k": "arrow",
+        "x1": 350,
+        "y1": 30,
+        "x2": 398,
+        "y2": 30
+       },
+       {
+        "k": "box",
+        "x": 20,
+        "y": 130,
+        "w": 150,
+        "h": 50,
+        "t": "Droit : légal ou légitime ?"
+       },
+       {
+        "k": "box",
+        "x": 210,
+        "y": 130,
+        "w": 140,
+        "h": 50,
+        "t": "Justice : égalité, mérite"
+       },
+       {
+        "k": "box",
+        "x": 390,
+        "y": 130,
+        "w": 150,
+        "h": 50,
+        "t": "Liberté : limite de nuire"
+       },
+       {
+        "k": "arrow",
+        "x1": 470,
+        "y1": 52,
+        "x2": 470,
+        "y2": 128
+       },
+       {
+        "k": "arrow",
+        "x1": 280,
+        "y1": 52,
+        "x2": 280,
+        "y2": 128
+       },
+       {
+        "k": "arrow",
+        "x1": 120,
+        "y1": 52,
+        "x2": 100,
+        "y2": 128
+       }
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Plan pour : « Peut-on être juste sans respecter la loi ? »",
+      "q": "Proposer un plan.",
+      "s": [
+       "I. Non : la loi assure l'ordre commun et l'égalité devant elle (Hobbes, Rousseau).",
+       "II. Oui : une loi injuste peut être contestée au nom du légitime (Antigone, désobéissance civile).",
+       "III. La justice suppose de réformer la loi par le débat démocratique."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne confondez pas **légal** et **légitime**, ni **État** (institutions) et **gouvernement** (équipe au pouvoir)."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Contrat social : Hobbes, Locke, Rousseau.",
+       "Légal ≠ légitime.",
+       "Mill : liberté limitée seulement par le tort causé à autrui."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Selon Hobbes, l'état de nature est :",
+      "o": [
+       "paisible",
+       "une guerre de tous contre tous",
+       "parfait",
+       "juste"
+      ],
+      "a": 1,
+      "e": "D'où l'État souverain."
+     },
+     {
+      "q": "Pour Rousseau, les lois expriment :",
+      "o": [
+       "la volonté générale",
+       "la force",
+       "la tradition",
+       "l'argent"
+      ],
+      "a": 0,
+      "e": "Le peuple se donne ses lois."
+     },
+     {
+      "q": "Le voile d'ignorance est un concept de :",
+      "o": [
+       "Rawls",
+       "Kant",
+       "Locke",
+       "Mill"
+      ],
+      "a": 0,
+      "e": "Procédure pour choisir des principes justes."
+     },
+     {
+      "q": "Légitime signifie :",
+      "o": [
+       "conforme à la loi",
+       "conforme à la justice",
+       "puissant",
+       "ancien"
+      ],
+      "a": 1,
+      "e": "Distinct de légal."
+     },
+     {
+      "q": "Selon Mill, on peut limiter ma liberté pour :",
+      "o": [
+       "me protéger de moi-même",
+       "empêcher de nuire à autrui",
+       "uniformiser",
+       "taxer"
+      ],
+      "a": 1,
+      "e": "Principe de non-nuisance."
+     }
+    ],
+    "gloss": [
+     [
+      "Contrat social",
+      "Accord fondant la société politique."
+     ],
+     [
+      "Droit positif",
+      "Lois en vigueur."
+     ],
+     [
+      "Légitime",
+      "Conforme à la justice."
+     ],
+     [
+      "Justice distributive",
+      "Répartition selon un critère."
+     ],
+     [
+      "Désobéissance civile",
+      "Refus public et non violent d'une loi."
+     ]
+    ]
+   },
+   {
+    "id": "morale",
+    "title": "La morale : devoir, bonheur, liberté, vérité",
+    "time": 18,
+    "sum": "Comprendre le devoir (Kant), le bonheur (Épicure, Aristote), la liberté (Sartre) et la vérité (Platon, Popper).",
+    "blocks": [
+     {
+      "t": "h",
+      "x": "Le devoir"
+     },
+     {
+      "t": "p",
+      "x": "**Kant** fonde la morale sur le devoir et non sur les inclinations. L'**impératif catégorique** commande sans condition : agir selon une maxime que l'on puisse vouloir comme loi universelle, et traiter l'humanité comme une fin, jamais seulement comme un moyen. Une action est morale quand elle est faite **par devoir**, non seulement conforme au devoir."
+     },
+     {
+      "t": "h",
+      "x": "Le bonheur"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Auteur",
+       "Idée du bonheur",
+       "Moyen"
+      ],
+      "rows": [
+       [
+        "Épicure",
+        "Absence de trouble et de douleur",
+        "Modérer ses désirs, cultiver l'amitié"
+       ],
+       [
+        "Aristote",
+        "Vie conforme à la vertu, activité de l'âme",
+        "Pratiquer les vertus, vivre en cité"
+       ],
+       [
+        "Kant",
+        "Satisfaction de nos inclinations, mais insuffisante pour la morale",
+        "Se rendre digne d'être heureux"
+       ]
+      ],
+      "cap": "Conceptions du bonheur."
+     },
+     {
+      "t": "h",
+      "x": "La liberté"
+     },
+     {
+      "t": "p",
+      "x": "Pour **Sartre**, « l'existence précède l'essence » : l'homme n'a pas de nature donnée, il se définit par ses choix. La liberté est condamnation : chacun est responsable de ce qu'il fait ; invoquer des excuses est de la **mauvaise foi**. Pour **Spinoza**, au contraire, la liberté est connaissance des causes qui nous déterminent."
+     },
+     {
+      "t": "h",
+      "x": "La vérité"
+     },
+     {
+      "t": "p",
+      "x": "**Platon** oppose le monde sensible des apparences et le monde intelligible des Idées. **Popper** fait de la vérité un idéal régulateur : nous la cherchons en testant et en réfutant nos théories."
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Dilemme moral : une méthode de réflexion.",
+      "rows": [
+       [
+        {
+         "t": "Décrire la situation",
+         "c": 0
+        },
+        {
+         "t": "Identifier les valeurs en conflit",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Tester l'universalisation",
+         "c": 2
+        },
+        {
+         "t": "Évaluer les conséquences",
+         "c": 3
+        }
+       ],
+       [
+        {
+         "t": "Justifier une décision",
+         "c": 4
+        }
+       ]
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Plan pour : « Le bonheur est-il le but de la vie ? »",
+      "q": "Proposer un plan.",
+      "s": [
+       "I. Oui : tous les hommes cherchent le bonheur (Aristote).",
+       "II. Non : le devoir peut exiger de renoncer au bonheur (Kant).",
+       "III. Le bonheur comme conséquence d'une vie vertueuse, libre et lucide."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Exemple d'application de l'impératif",
+      "q": "Mentir pour se tirer d'affaire est-il moral selon Kant ?",
+      "s": [
+       "Maxime : « je mens quand cela m'arrange ».",
+       "Si tout le monde mentait, la confiance disparaîtrait et le mensonge perdrait tout effet : la maxime ne peut devenir loi universelle.",
+       "Le mensonge est donc contraire au devoir."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne dites pas que Kant « interdit le bonheur » : il refuse qu'il soit le fondement de la morale."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Devoir : impératif catégorique (Kant).",
+       "Bonheur : plaisir modéré (Épicure) ou vertu (Aristote).",
+       "Liberté : choix et responsabilité (Sartre)."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "L'impératif catégorique est :",
+      "o": [
+       "conditionnel",
+       "inconditionnel",
+       "utile",
+       "facultatif"
+      ],
+      "a": 1,
+      "e": "Il commande sans condition."
+     },
+     {
+      "q": "Selon Épicure, le bonheur est :",
+      "o": [
+       "la richesse",
+       "l'absence de trouble",
+       "la gloire",
+       "le pouvoir"
+      ],
+      "a": 1,
+      "e": "Ataraxie."
+     },
+     {
+      "q": "Sartre dit que l'existence précède :",
+      "o": [
+       "la liberté",
+       "l'essence",
+       "le temps",
+       "la loi"
+      ],
+      "a": 1,
+      "e": "Pas de nature humaine donnée."
+     },
+     {
+      "q": "Selon Aristote, le bonheur suppose :",
+      "o": [
+       "la vertu",
+       "le hasard",
+       "le silence",
+       "la solitude"
+      ],
+      "a": 0,
+      "e": "Vie vertueuse."
+     },
+     {
+      "q": "Popper envisage la vérité comme :",
+      "o": [
+       "acquise une fois pour toutes",
+       "idéal régulateur",
+       "illusion",
+       "opinion"
+      ],
+      "a": 1,
+      "e": "On s'en approche en réfutant."
+     }
+    ],
+    "gloss": [
+     [
+      "Impératif catégorique",
+      "Commandement moral universel (Kant)."
+     ],
+     [
+      "Mauvaise foi",
+      "Se mentir pour fuir sa responsabilité (Sartre)."
+     ],
+     [
+      "Vertu",
+      "Disposition à bien agir."
+     ],
+     [
+      "Ataraxie",
+      "Absence de trouble de l'âme."
+     ],
+     [
+      "Maxime",
+      "Principe subjectif d'action."
+     ]
+    ]
+   },
+   {
+    "id": "explication-texte",
+    "title": "Méthode : l'explication de texte",
+    "time": 18,
+    "sum": "Dégager thèse, enjeu, structure et arguments d'un texte et rédiger une explication.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "L'**explication de texte** consiste à **comprendre et faire comprendre** un passage de philosophie : sa thèse, la manière dont l'auteur la démontre et son enjeu. Elle n'est ni un résumé ni un commentaire libre."
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Étapes de l'explication.",
+      "rows": [
+       [
+        {
+         "t": "Lire 2 fois, repérer les mots clés",
+         "c": 0
+        },
+        {
+         "t": "Dégager la thèse",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Découper les moments",
+         "c": 2
+        },
+        {
+         "t": "Identifier arguments et exemples",
+         "c": 3
+        }
+       ],
+       [
+        {
+         "t": "Rédiger intro, étude, conclusion",
+         "c": 4
+        }
+       ]
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Rédiger l'explication",
+      "x": [
+       "**Introduction** : présenter l'auteur et l'œuvre, le thème, la question, la thèse, la structure.",
+       "**Développement** : suivre le texte, expliquer les concepts et les liens logiques.",
+       "**Conclusion** : bilan et discussion, portée du texte.",
+       "Vérifier : chaque idée appuyée sur le texte ; vocabulaire précis."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Exemple de travail sur un passage de Descartes (paraphrase)"
+     },
+     {
+      "t": "p",
+      "x": "Texte (résumé) : Descartes montre que l'on peut douter de tout ce qui vient des sens ; il y a pourtant une chose que le doute ne peut atteindre : le fait que je pense. Question : sur quoi fonder une connaissance certaine ? Thèse : la pensée est la première certitude. Structure : (1) le doute radical ; (2) la rencontre d'une vérité inébranlable ; (3) la fondation du savoir."
+     },
+     {
+      "t": "ex",
+      "title": "Rédiger l'introduction",
+      "q": "Texte de Descartes sur le cogito.",
+      "s": [
+       "Accroche : peut-on douter de tout ?",
+       "Auteur/œuvre : Descartes, Méditations métaphysiques.",
+       "Thème, question : fondement de la connaissance.",
+       "Thèse : le doute aboutit à la certitude que je pense.",
+       "Plan : doute, découverte, fondement."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "À faire",
+       "À éviter"
+      ],
+      "rows": [
+       [
+        "Expliquer le texte avec ses propres mots",
+        "Paraphraser ligne à ligne"
+       ],
+       [
+        "Dégager le fil logique",
+        "Plaquer un cours appris"
+       ],
+       [
+        "Définir les concepts",
+        "Faire le résumé de l'œuvre"
+       ],
+       [
+        "Évaluer la portée",
+        "Donner une opinion sans argument"
+       ]
+      ],
+      "cap": "Bonnes et mauvaises pratiques."
+     },
+     {
+      "t": "warn",
+      "x": "Ne récitez pas tout ce que vous savez sur l'auteur : ne gardez que ce qui **éclaire le texte**."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Thèse, structure, arguments : les trois piliers.",
+       "Définir les concepts importants.",
+       "Conclure sur la portée et les limites."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "L'explication de texte est :",
+      "o": [
+       "un résumé",
+       "un travail de compréhension et d'analyse",
+       "une dissertation",
+       "une opinion"
+      ],
+      "a": 1,
+      "e": "Elle suit la logique du texte."
+     },
+     {
+      "q": "La thèse est :",
+      "o": [
+       "l'exemple",
+       "l'idée défendue",
+       "un synonyme",
+       "la date"
+      ],
+      "a": 1,
+      "e": "Le fil directeur."
+     },
+     {
+      "q": "Il faut surtout éviter :",
+      "o": [
+       "de définir",
+       "de paraphraser",
+       "d'identifier la structure",
+       "de conclure"
+      ],
+      "a": 1,
+      "e": "La paraphrase n'explique rien."
+     },
+     {
+      "q": "Dans l'introduction on présente :",
+      "o": [
+       "la thèse et la structure",
+       "seulement l'auteur",
+       "un résumé de l'œuvre",
+       "la conclusion"
+      ],
+      "a": 0,
+      "e": "Question, thèse, plan."
+     },
+     {
+      "q": "Le « mouvement » d'un texte est :",
+      "o": [
+       "une partie logique",
+       "un mot",
+       "une figure",
+       "un exemple"
+      ],
+      "a": 0,
+      "e": "Chaque mouvement avance l'argument."
+     }
+    ],
+    "gloss": [
+     [
+      "Thèse",
+      "Idée principale défendue."
+     ],
+     [
+      "Enjeu",
+      "Ce qui est en jeu dans la question."
+     ],
+     [
+      "Mouvement",
+      "Étape du raisonnement."
+     ],
+     [
+      "Concept",
+      "Idée générale et précise."
+     ],
+     [
+      "Paraphrase",
+      "Reformulation sans analyse."
+     ]
+    ]
+   },
+   {
+    "id": "dissertation-modele",
+    "title": "Méthode : construire et rédiger la dissertation",
+    "time": 18,
+    "sum": "Passer de la problématique au plan détaillé, rédiger l'introduction et la conclusion.",
+    "blocks": [
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Structure de la dissertation.",
+      "rows": [
+       [
+        {
+         "t": "Introduction : amorce, définition, problème, plan",
+         "c": 0
+        }
+       ],
+       [
+        {
+         "t": "I. Première réponse",
+         "c": 1
+        },
+        {
+         "t": "II. Objection, limite",
+         "c": 2
+        },
+        {
+         "t": "III. Dépassement",
+         "c": 3
+        }
+       ],
+       [
+        {
+         "t": "Conclusion : bilan et ouverture",
+         "c": 4
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "x": "L'introduction"
+     },
+     {
+      "t": "steps",
+      "x": [
+       "**Amorce** : une situation ou un paradoxe qui amène la question.",
+       "**Définition** des termes et reformulation du sujet.",
+       "**Problème** : tension entre deux réponses.",
+       "**Annonce du plan**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Le développement"
+     },
+     {
+      "t": "p",
+      "x": "Chaque partie suit un schéma : **thèse** (idée), **argument** (raisonnement), **référence** (auteur), **exemple**, **transition**. Les parties progressent : la dernière dépasse l'opposition initiale."
+     },
+     {
+      "t": "ex",
+      "title": "Plan détaillé : « Le langage est-il un obstacle à la vérité ? »",
+      "q": "Construire un plan.",
+      "s": [
+       "Problématique : les mots trahissent-ils le réel ou nous permettent-ils de l'atteindre ?",
+       "I. Oui : les mots sont imprécis, ambigus, manipulables (rhétorique, sophistes).",
+       "II. Mais penser suppose des mots : sans langage, pas de vérité exprimée (Saussure, Platon).",
+       "III. Le langage est à la fois limite et condition : la rigueur des définitions réduit l'obstacle.",
+       "Conclusion : le langage est médiation nécessaire, à utiliser avec rigueur."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "La conclusion"
+     },
+     {
+      "t": "p",
+      "x": "Elle **répond** à la question de manière nette, résume le trajet et ouvre sur un prolongement sans introduire de nouvelle thèse."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Type de plan",
+       "Description",
+       "Quand l'utiliser"
+      ],
+      "rows": [
+       [
+        "Dialectique",
+        "Oui / Non / dépassement",
+        "Question fermée « Peut-on… ? »"
+       ],
+       [
+        "Progressif",
+        "Notion → conditions → portée",
+        "Question ouverte « Qu'est-ce que… ? »"
+       ],
+       [
+        "Analytique",
+        "Examiner chaque terme du sujet",
+        "Sujets à deux concepts"
+       ]
+      ],
+      "cap": "Choisir son plan."
+     },
+     {
+      "t": "tip",
+      "title": "Gérer les 4 heures",
+      "x": [
+       "30 min : analyse du sujet et problématique.",
+       "45 min : plan détaillé et choix des exemples.",
+       "2 h 15 : rédaction.",
+       "15 min : relecture."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne rédigez pas trois mini-dissertations isolées : relier les parties par des **transitions logiques**."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Introduction : amorce, définition, problème, plan.",
+       "Chaque partie : idée, argument, référence, exemple.",
+       "Conclusion : réponse nette et ouverture."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "L'amorce sert à :",
+      "o": [
+       "résumer",
+       "introduire le sujet",
+       "conclure",
+       "citer"
+      ],
+      "a": 1,
+      "e": "Elle amène la question."
+     },
+     {
+      "q": "Un plan dialectique est :",
+      "o": [
+       "oui / non / dépassement",
+       "définition seule",
+       "liste d'auteurs",
+       "chronologique"
+      ],
+      "a": 0,
+      "e": "Mouvement dialectique."
+     },
+     {
+      "q": "La conclusion doit :",
+      "o": [
+       "introduire une nouvelle thèse",
+       "répondre et ouvrir",
+       "répéter l'introduction",
+       "citer un auteur seulement"
+      ],
+      "a": 1,
+      "e": "Bilan, réponse et ouverture."
+     },
+     {
+      "q": "Les transitions servent à :",
+      "o": [
+       "allonger",
+       "relier logiquement les parties",
+       "décorer",
+       "résumer"
+      ],
+      "a": 1,
+      "e": "Elles montrent la progression."
+     },
+     {
+      "q": "Il faut prévoir le temps pour :",
+      "o": [
+       "relire",
+       "dormir",
+       "dessiner",
+       "traduire"
+      ],
+      "a": 0,
+      "e": "Relecture finale."
+     }
+    ],
+    "gloss": [
+     [
+      "Amorce",
+      "Début de l'introduction."
+     ],
+     [
+      "Dépassement",
+      "Solution qui concilie les thèses."
+     ],
+     [
+      "Transition",
+      "Phrase reliant deux parties."
+     ],
+     [
+      "Sophiste",
+      "Philosophe de la rhétorique (Grèce antique)."
+     ],
+     [
+      "Plan dialectique",
+      "Plan en thèse, antithèse, synthèse."
+     ]
+    ]
+   }
+  ]
+ },
+ "emc-2nde": {
+  "note": "Chapitres rédigés d'après le programme officiel d'enseignement moral et civique de seconde (Éduscol / BOEN) et recoupés avec les sources citées.",
+  "sources": [
+   [
+    "Éduscol — enseignement moral et civique",
+    "https://eduscol.education.fr/"
+   ],
+   [
+    "Ministère de l'Éducation nationale",
+    "https://www.education.gouv.fr/"
+   ],
+   [
+    "Légifrance — textes de loi",
+    "https://www.legifrance.gouv.fr/"
+   ],
+   [
+    "Vie-publique.fr",
+    "https://www.vie-publique.fr/"
+   ]
+  ],
+  "chapters": [
+   {
+    "id": "citoyennete",
+    "title": "Citoyenneté et valeurs de la République",
+    "time": 12,
+    "sum": "Comprendre ce qu'est un citoyen, les valeurs de la République et leur histoire.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Citoyen",
+      "x": "Membre d'une communauté politique, titulaire de **droits** (civils, politiques, sociaux) et de **devoirs** (respect des lois, impôt, défense…). En France, la citoyenneté est liée à la nationalité, mais s'exerce aussi par l'engagement."
+     },
+     {
+      "t": "p",
+      "x": "La **République** française est « indivisible, laïque, démocratique et sociale » (article 1 de la Constitution de 1958). Sa devise est **Liberté, Égalité, Fraternité**."
+     },
+     {
+      "t": "fig",
+      "type": "timeline",
+      "cap": "Repères sur les droits et la citoyenneté.",
+      "events": [
+       {
+        "y": 1789,
+        "t": "Déclaration des droits de l'homme et du citoyen"
+       },
+       {
+        "y": 1848,
+        "t": "Suffrage universel masculin"
+       },
+       {
+        "y": 1905,
+        "t": "Séparation des Églises et de l'État"
+       },
+       {
+        "y": 1944,
+        "t": "Droit de vote des femmes"
+       },
+       {
+        "y": 1948,
+        "t": "Déclaration universelle des droits de l'homme"
+       },
+       {
+        "y": 1974,
+        "t": "Majorité à 18 ans"
+       }
+      ],
+      "periods": [
+       {
+        "a": 1789,
+        "b": 1870,
+        "t": "Naissance de la citoyenneté"
+       },
+       {
+        "a": 1870,
+        "b": 1958,
+        "t": "IIIe et IVe Républiques"
+       },
+       {
+        "a": 1958,
+        "b": 2000,
+        "t": "Ve République"
+       }
+      ],
+      "from": 1780,
+      "to": 2000
+     },
+     {
+      "t": "table",
+      "head": [
+       "Valeur",
+       "Sens",
+       "Traduction concrète"
+      ],
+      "rows": [
+       [
+        "Liberté",
+        "Pouvoir d'agir dans la limite des droits d'autrui",
+        "Libertés d'expression, d'opinion, de circulation"
+       ],
+       [
+        "Égalité",
+        "Mêmes droits pour tous, sans distinction",
+        "Égalité devant la loi, devant l'impôt, l'école"
+       ],
+       [
+        "Fraternité",
+        "Solidarité entre citoyens",
+        "Sécurité sociale, engagement, entraide"
+       ],
+       [
+        "Laïcité",
+        "Neutralité de l'État, liberté de conscience",
+        "Loi de 1905, école laïque"
+       ]
+      ],
+      "cap": "Les valeurs de la République."
+     },
+     {
+      "t": "h",
+      "x": "Droits et devoirs"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Droits** : liberté d'expression, droit de vote, droit à l'éducation, droit à la santé.",
+       "**Devoirs** : respecter la loi, payer l'impôt, participer à la défense, respecter autrui, voter (même s'il n'est pas obligatoire)."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Droit ou devoir ?",
+      "q": "Classer : voter, payer l'impôt, s'exprimer librement, respecter la loi.",
+      "s": [
+       "Droits : voter, s'exprimer librement.",
+       "Devoirs : payer l'impôt, respecter la loi.",
+       "Le vote est un droit civique ; c'est aussi un devoir moral pour le bon fonctionnement de la démocratie."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne confondez pas **nationalité** (lien juridique à un État) et **citoyenneté** (participation à la vie politique). Un étranger résidant peut avoir certains droits sociaux sans droit de vote national."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Citoyen = droits + devoirs.",
+       "Devise : Liberté, Égalité, Fraternité.",
+       "La citoyenneté s'est élargie : suffrage universel, femmes, majorité à 18 ans."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La devise de la République est :",
+      "o": [
+       "Liberté, Égalité, Fraternité",
+       "Travail, Famille, Patrie",
+       "Unité, Paix, Justice",
+       "Honneur et Patrie"
+      ],
+      "a": 0,
+      "e": "Inscrite dans la Constitution."
+     },
+     {
+      "q": "Les femmes obtiennent le droit de vote en France en :",
+      "o": [
+       "1789",
+       "1848",
+       "1944",
+       "1974"
+      ],
+      "a": 2,
+      "e": "Ordonnance de 1944, premier vote en 1945."
+     },
+     {
+      "q": "La Déclaration de 1789 proclame :",
+      "o": [
+       "des droits universels",
+       "la Ve République",
+       "la laïcité",
+       "les impôts"
+      ],
+      "a": 0,
+      "e": "Droits de l'homme et du citoyen."
+     },
+     {
+      "q": "La nationalité est :",
+      "o": [
+       "le lien juridique à un État",
+       "un droit de vote seulement",
+       "une religion",
+       "un statut scolaire"
+      ],
+      "a": 0,
+      "e": "Elle diffère de la citoyenneté."
+     },
+     {
+      "q": "Le vote est en France :",
+      "o": [
+       "obligatoire",
+       "un droit non obligatoire",
+       "interdit avant 18 ans sans exception",
+       "réservé aux élus"
+      ],
+      "a": 1,
+      "e": "Il n'est pas obligatoire."
+     }
+    ],
+    "gloss": [
+     [
+      "Citoyen",
+      "Membre d'une communauté politique."
+     ],
+     [
+      "République",
+      "Régime où le pouvoir vient du peuple et non d'un monarque héréditaire."
+     ],
+     [
+      "Suffrage universel",
+      "Droit de vote étendu à tous les citoyens."
+     ],
+     [
+      "Fraternité",
+      "Solidarité entre citoyens."
+     ],
+     [
+      "Devise",
+      "Formule résumant les principes d'un État."
+     ]
+    ]
+   },
+   {
+    "id": "libertes",
+    "title": "Libertés, droits et limites",
+    "time": 14,
+    "sum": "Comprendre les libertés fondamentales, leur protection et leurs limites : expression, sécurité, vie privée.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "La liberté est la valeur centrale de la République. L'article 4 de la Déclaration de 1789 la définit : elle consiste à pouvoir faire tout ce qui ne nuit pas à autrui. La loi fixe ses **limites**."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Liberté",
+       "Texte de référence",
+       "Limites"
+      ],
+      "rows": [
+       [
+        "Liberté d'expression",
+        "Art. 11 de la Déclaration de 1789, loi de 1881",
+        "Injure, diffamation, provocation à la haine, négationnisme"
+       ],
+       [
+        "Liberté de conscience et de culte",
+        "Art. 10 de 1789, loi de 1905",
+        "Ordre public"
+       ],
+       [
+        "Liberté de réunion et d'association",
+        "Loi de 1901",
+        "Respect des lois, ordre public"
+       ],
+       [
+        "Liberté d'aller et venir",
+        "Constitution, traités",
+        "Mesures de sécurité justifiées"
+       ],
+       [
+        "Respect de la vie privée",
+        "Code civil, RGPD",
+        "Intérêt public, consentement"
+       ]
+      ],
+      "cap": "Quelques libertés fondamentales."
+     },
+     {
+      "t": "h",
+      "x": "Liberté et sécurité"
+     },
+     {
+      "t": "p",
+      "x": "Dans un État de droit, la **sécurité** est un droit, mais elle ne doit pas supprimer les libertés. Les restrictions doivent être **prévues par la loi**, **nécessaires** et **proportionnées**, sous le contrôle d'un juge."
+     },
+     {
+      "t": "fig",
+      "type": "diagram",
+      "cap": "Un équilibre entre libertés et protection.",
+      "w": 560,
+      "h": 240,
+      "shapes": [
+       {
+        "k": "box",
+        "x": 20,
+        "y": 90,
+        "w": 150,
+        "h": 50,
+        "t": "Libertés individuelles"
+       },
+       {
+        "k": "box",
+        "x": 390,
+        "y": 90,
+        "w": 150,
+        "h": 50,
+        "t": "Sécurité, ordre public"
+       },
+       {
+        "k": "box",
+        "x": 205,
+        "y": 10,
+        "w": 150,
+        "h": 50,
+        "t": "Loi et juge : proportionnalité",
+        "b": true
+       },
+       {
+        "k": "arrow",
+        "x1": 260,
+        "y1": 60,
+        "x2": 110,
+        "y2": 88
+       },
+       {
+        "k": "arrow",
+        "x1": 300,
+        "y1": 60,
+        "x2": 450,
+        "y2": 88
+       },
+       {
+        "k": "box",
+        "x": 205,
+        "y": 170,
+        "w": 150,
+        "h": 50,
+        "t": "État de droit"
+       },
+       {
+        "k": "arrow",
+        "x1": 170,
+        "y1": 125,
+        "x2": 240,
+        "y2": 168
+       },
+       {
+        "k": "arrow",
+        "x1": 390,
+        "y1": 125,
+        "x2": 320,
+        "y2": 168
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Les instances de protection"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Conseil constitutionnel** : vérifie la conformité des lois à la Constitution.",
+       "**Défenseur des droits** : autorité indépendante qui veille au respect des droits.",
+       "**Juges** (administratif, judiciaire) : sanctionnent les atteintes aux libertés.",
+       "**Cour européenne des droits de l'homme** (Strasbourg) : applique la Convention de 1950.",
+       "**CNIL** : protège les données personnelles."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Liberté d'expression : où est la limite ?",
+      "q": "Un élève publie en ligne un message qui insulte un camarade en raison de son origine. Est-ce permis ?",
+      "s": [
+       "Principe : l'expression est libre.",
+       "Limite : l'injure raciste et la provocation à la haine sont punies par la loi (loi de 1881, loi de 1972).",
+       "Le message est un délit et peut aussi entraîner une sanction scolaire."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne dites pas que la liberté d'expression est « absolue » : elle est large mais encadrée. La critique d'une idée est permise ; l'attaque d'une personne en raison de ses origines ne l'est pas."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Liberté = faire ce qui ne nuit pas à autrui.",
+       "Les limites sont fixées par la loi, jamais par l'arbitraire.",
+       "Plusieurs institutions protègent les libertés."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La liberté d'expression est consacrée par :",
+      "o": [
+       "l'article 11 de 1789",
+       "l'article 1 de 1958 uniquement",
+       "la loi de 1905",
+       "le code de la route"
+      ],
+      "a": 0,
+      "e": "Article 11 : libre communication des pensées."
+     },
+     {
+      "q": "La CNIL protège :",
+      "o": [
+       "les données personnelles",
+       "les routes",
+       "les monuments",
+       "les armes"
+      ],
+      "a": 0,
+      "e": "Informatique et libertés."
+     },
+     {
+      "q": "Une restriction de liberté doit être :",
+      "o": [
+       "arbitraire",
+       "prévue par la loi et proportionnée",
+       "secrète",
+       "décidée par un seul"
+      ],
+      "a": 1,
+      "e": "Légalité, nécessité, proportionnalité."
+     },
+     {
+      "q": "La Cour européenne des droits de l'homme siège à :",
+      "o": [
+       "Paris",
+       "Bruxelles",
+       "Strasbourg",
+       "Genève"
+      ],
+      "a": 2,
+      "e": "Cour du Conseil de l'Europe."
+     },
+     {
+      "q": "Une insulte raciste est :",
+      "o": [
+       "libre",
+       "un délit",
+       "un devoir",
+       "un droit"
+      ],
+      "a": 1,
+      "e": "Elle est punie par la loi."
+     }
+    ],
+    "gloss": [
+     [
+      "État de droit",
+      "État soumis à des règles de droit."
+     ],
+     [
+      "Diffamation",
+      "Allégation qui porte atteinte à l'honneur."
+     ],
+     [
+      "Proportionnalité",
+      "Restriction adaptée au but poursuivi."
+     ],
+     [
+      "Ordre public",
+      "Ensemble des conditions de sécurité et de tranquillité."
+     ],
+     [
+      "CNIL",
+      "Autorité qui protège les données personnelles."
+     ]
+    ]
+   },
+   {
+    "id": "institutions",
+    "title": "Les institutions de la Ve République",
+    "time": 14,
+    "sum": "Connaître le rôle du président, du gouvernement, du Parlement, des juges et le principe de séparation des pouvoirs.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "La **Constitution de 1958** organise la Ve République, régime à la fois présidentiel et parlementaire. La **séparation des pouvoirs** (Montesquieu) répartit les fonctions pour éviter les abus."
+     },
+     {
+      "t": "fig",
+      "type": "diagram",
+      "cap": "Séparation des pouvoirs en France.",
+      "w": 620,
+      "h": 300,
+      "shapes": [
+       {
+        "k": "box",
+        "x": 240,
+        "y": 10,
+        "w": 140,
+        "h": 40,
+        "t": "Citoyens (souveraineté)",
+        "b": true
+       },
+       {
+        "k": "box",
+        "x": 20,
+        "y": 120,
+        "w": 170,
+        "h": 80,
+        "t": "Exécutif : Président, Premier ministre, gouvernement"
+       },
+       {
+        "k": "box",
+        "x": 225,
+        "y": 120,
+        "w": 170,
+        "h": 80,
+        "t": "Législatif : Assemblée nationale, Sénat"
+       },
+       {
+        "k": "box",
+        "x": 430,
+        "y": 120,
+        "w": 170,
+        "h": 80,
+        "t": "Judiciaire : juges, tribunaux"
+       },
+       {
+        "k": "arrow",
+        "x1": 280,
+        "y1": 50,
+        "x2": 100,
+        "y2": 118
+       },
+       {
+        "k": "arrow",
+        "x1": 310,
+        "y1": 50,
+        "x2": 310,
+        "y2": 118
+       },
+       {
+        "k": "arrow",
+        "x1": 340,
+        "y1": 50,
+        "x2": 510,
+        "y2": 118
+       },
+       {
+        "k": "box",
+        "x": 225,
+        "y": 230,
+        "w": 170,
+        "h": 40,
+        "t": "Conseil constitutionnel : contrôle"
+       },
+       {
+        "k": "arrow",
+        "x1": 310,
+        "y1": 230,
+        "x2": 310,
+        "y2": 202
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Institution",
+       "Rôle",
+       "Composition / élection"
+      ],
+      "rows": [
+       [
+        "Président de la République",
+        "Chef de l'État, nomme le Premier ministre, garant des institutions",
+        "Élu au suffrage universel direct pour 5 ans (deux mandats consécutifs maximum)"
+       ],
+       [
+        "Gouvernement",
+        "Détermine et conduit la politique de la nation",
+        "Premier ministre et ministres"
+       ],
+       [
+        "Assemblée nationale",
+        "Vote la loi, contrôle le gouvernement",
+        "577 députés élus pour 5 ans"
+       ],
+       [
+        "Sénat",
+        "Vote la loi, représente les collectivités territoriales",
+        "348 sénateurs élus pour 6 ans au suffrage indirect"
+       ],
+       [
+        "Conseil constitutionnel",
+        "Contrôle la conformité des lois à la Constitution",
+        "9 membres, mandat de 9 ans"
+       ]
+      ],
+      "cap": "Les institutions principales."
+     },
+     {
+      "t": "h",
+      "x": "Comment une loi est votée"
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Parcours d'une loi.",
+      "rows": [
+       [
+        {
+         "t": "Projet ou proposition de loi",
+         "c": 0
+        },
+        {
+         "t": "Examen par les deux assemblées",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Adoption d'un texte identique",
+         "c": 2
+        },
+        {
+         "t": "Promulgation par le Président",
+         "c": 3
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "Si l'accord n'est pas trouvé, une commission mixte paritaire cherche un compromis ; à défaut, l'Assemblée nationale a le dernier mot. Le Conseil constitutionnel peut être saisi avant la promulgation."
+     },
+     {
+      "t": "ex",
+      "title": "Qui fait quoi ?",
+      "q": "Qui nomme le Premier ministre ? Qui vote le budget ?",
+      "s": [
+       "Le Président de la République nomme le Premier ministre.",
+       "Le Parlement (Assemblée et Sénat) vote le budget.",
+       "Le Conseil constitutionnel contrôle la conformité des lois à la Constitution."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Le Président et le Premier ministre n'ont pas le même rôle : l'un est chef de l'État, l'autre dirige le gouvernement. Ne confondez pas **Assemblée nationale** et **Parlement** (qui comprend aussi le Sénat)."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Séparation des pouvoirs : exécutif, législatif, judiciaire.",
+       "Président élu pour 5 ans au suffrage universel direct.",
+       "La loi est votée par le Parlement, vérifiée par le Conseil constitutionnel si saisi."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Le Président de la République est élu pour :",
+      "o": [
+       "4 ans",
+       "5 ans",
+       "6 ans",
+       "7 ans"
+      ],
+      "a": 1,
+      "e": "Quinquennat depuis 2002."
+     },
+     {
+      "q": "Combien de députés ?",
+      "o": [
+       "348",
+       "500",
+       "577",
+       "600"
+      ],
+      "a": 2,
+      "e": "577 députés."
+     },
+     {
+      "q": "La séparation des pouvoirs est théorisée par :",
+      "o": [
+       "Montesquieu",
+       "Rousseau",
+       "Voltaire",
+       "Hobbes"
+      ],
+      "a": 0,
+      "e": "De l'esprit des lois."
+     },
+     {
+      "q": "Les sénateurs sont élus :",
+      "o": [
+       "directement par tous les citoyens",
+       "par des grands électeurs",
+       "par le Président",
+       "par tirage au sort"
+      ],
+      "a": 1,
+      "e": "Suffrage indirect."
+     },
+     {
+      "q": "Le Conseil constitutionnel vérifie :",
+      "o": [
+       "la conformité des lois à la Constitution",
+       "les élections lycéennes",
+       "les impôts",
+       "le code de la route"
+      ],
+      "a": 0,
+      "e": "Contrôle de constitutionnalité."
+     }
+    ],
+    "gloss": [
+     [
+      "Exécutif",
+      "Pouvoir qui applique les lois."
+     ],
+     [
+      "Législatif",
+      "Pouvoir qui vote les lois."
+     ],
+     [
+      "Judiciaire",
+      "Pouvoir qui juge."
+     ],
+     [
+      "Promulgation",
+      "Acte qui rend une loi applicable."
+     ],
+     [
+      "Suffrage direct",
+      "Les citoyens élisent eux-mêmes."
+     ]
+    ]
+   },
+   {
+    "id": "democratie",
+    "title": "La démocratie : élire, participer, débattre",
+    "time": 14,
+    "sum": "Comprendre le fonctionnement de la démocratie représentative, les élections et la participation citoyenne.",
+    "blocks": [
+     {
+      "t": "def",
+      "title": "Démocratie",
+      "x": "Régime où la souveraineté appartient au peuple. Elle peut être **directe** (les citoyens décident), **représentative** (ils élisent des représentants) ou **participative** (consultation, débats citoyens)."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Élection",
+       "Qui vote ?",
+       "Durée du mandat"
+      ],
+      "rows": [
+       [
+        "Présidentielle",
+        "Tous les électeurs",
+        "5 ans"
+       ],
+       [
+        "Législatives",
+        "Tous les électeurs",
+        "5 ans"
+       ],
+       [
+        "Municipales",
+        "Tous les électeurs",
+        "6 ans"
+       ],
+       [
+        "Européennes",
+        "Tous les électeurs",
+        "5 ans"
+       ],
+       [
+        "Référendum",
+        "Tous les électeurs",
+        "Décision ponctuelle"
+       ]
+      ],
+      "cap": "Les grands scrutins."
+     },
+     {
+      "t": "h",
+      "x": "Voter"
+     },
+     {
+      "t": "p",
+      "x": "Pour voter, il faut avoir **18 ans**, la **nationalité française** (ou européenne pour les municipales et européennes), être **inscrit sur les listes électorales** et jouir de ses droits civiques. Le vote est **secret**, **libre**, **égal** et **universel**."
+     },
+     {
+      "t": "fig",
+      "type": "cycle",
+      "cap": "Le cycle de la vie démocratique.",
+      "items": [
+       "Débat public",
+       "Vote",
+       "Gouvernement",
+       "Contrôle et critique"
+      ],
+      "center": "Démocratie"
+     },
+     {
+      "t": "h",
+      "x": "Le débat et l'esprit critique"
+     },
+     {
+      "t": "list",
+      "x": [
+       "Un débat respecte la **parole des autres**.",
+       "Il repose sur des **arguments** et des **faits**.",
+       "Il accepte le **désaccord** et la possibilité de changer d'avis."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Pourquoi l'abstention pose-t-elle problème ?",
+      "q": "Dans une commune, 70 % d'abstention aux municipales.",
+      "s": [
+       "Les élus représentent une minorité des électeurs.",
+       "Les décisions manquent de légitimité perçue.",
+       "Mais l'abstention peut traduire un manque de confiance : la démocratie doit aussi inventer d'autres formes de participation."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Ne confondez pas **démocratie** et **majorité absolue** : la démocratie suppose aussi la protection des **droits des minorités**."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Souveraineté du peuple.",
+       "Vote universel, secret, libre.",
+       "La démocratie vit du débat et de la participation."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Dans une démocratie représentative :",
+      "o": [
+       "le peuple élit des représentants",
+       "un seul décide",
+       "tout est tiré au sort",
+       "les juges gouvernent"
+      ],
+      "a": 0,
+      "e": "Ex. : élections."
+     },
+     {
+      "q": "L'âge du droit de vote est :",
+      "o": [
+       "16 ans",
+       "18 ans",
+       "21 ans",
+       "25 ans"
+      ],
+      "a": 1,
+      "e": "Depuis 1974."
+     },
+     {
+      "q": "Le vote est :",
+      "o": [
+       "public",
+       "secret",
+       "payant",
+       "héréditaire"
+      ],
+      "a": 1,
+      "e": "L'isoloir garantit le secret."
+     },
+     {
+      "q": "Un référendum permet :",
+      "o": [
+       "à tous de décider sur une question",
+       "d'élire un maire",
+       "de juger",
+       "de nommer un ministre"
+      ],
+      "a": 0,
+      "e": "Consultation directe."
+     },
+     {
+      "q": "La démocratie protège aussi :",
+      "o": [
+       "les minorités",
+       "seulement la majorité",
+       "uniquement l'État",
+       "un parti"
+      ],
+      "a": 0,
+      "e": "Droits des minorités."
+     }
+    ],
+    "gloss": [
+     [
+      "Souveraineté",
+      "Pouvoir suprême, appartenant au peuple."
+     ],
+     [
+      "Abstention",
+      "Fait de ne pas voter."
+     ],
+     [
+      "Référendum",
+      "Vote sur une question précise."
+     ],
+     [
+      "Scrutin",
+      "Opération de vote."
+     ],
+     [
+      "Pluralisme",
+      "Existence de plusieurs opinions et partis."
+     ]
+    ]
+   },
+   {
+    "id": "egalite-laicite",
+    "title": "Égalité, discriminations et laïcité",
+    "time": 14,
+    "sum": "Comprendre l'égalité, lutter contre les discriminations et expliquer la laïcité.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "L'**égalité** est inscrite dans la Déclaration de 1789 : tous les citoyens sont égaux devant la loi. Elle n'est pas l'uniformité : elle suppose la **non-discrimination** et parfois des mesures de **compensation**."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Notion",
+       "Définition",
+       "Exemple"
+      ],
+      "rows": [
+       [
+        "Discrimination",
+        "Traitement défavorable fondé sur un critère interdit (origine, sexe, handicap, âge…)",
+        "Refuser un logement à cause du nom"
+       ],
+       [
+        "Racisme",
+        "Idéologie qui hiérarchise des groupes",
+        "Injures racistes, délit"
+       ],
+       [
+        "Sexisme",
+        "Inégalité fondée sur le sexe",
+        "Écarts de salaires"
+       ],
+       [
+        "Harcèlement",
+        "Comportements répétés qui nuisent à une personne",
+        "Moqueries en ligne"
+       ]
+      ],
+      "cap": "Quelques notions."
+     },
+     {
+      "t": "h",
+      "x": "Lutter contre les discriminations"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Loi** : plus de vingt critères de discrimination sont interdits par le Code pénal.",
+       "**Défenseur des droits** : peut être saisi gratuitement.",
+       "**Éducation** : prévention à l'école, journée de lutte contre le harcèlement."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "La laïcité"
+     },
+     {
+      "t": "p",
+      "x": "La **loi de 1905** sépare les Églises et l'État. La laïcité garantit la **liberté de conscience** et le libre exercice des cultes, tout en imposant la **neutralité** de l'État. À l'école publique, la loi de 2004 interdit les signes religieux ostensibles pour les élèves ; les agents du service public sont tenus à la neutralité."
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Principes de la laïcité.",
+      "rows": [
+       [
+        {
+         "t": "Liberté de conscience",
+         "c": 0
+        },
+        {
+         "t": "Neutralité de l'État",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Égalité de tous les citoyens",
+         "c": 2
+        },
+        {
+         "t": "Cohabitation pacifique",
+         "c": 3
+        }
+       ]
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Laïcité à l'école",
+      "q": "Un élève peut-il exprimer librement son opinion religieuse en cours ?",
+      "s": [
+       "La liberté d'expression existe, mais elle respecte les règles de l'école.",
+       "Les élèves ne portent pas de signe ostensible (loi de 2004), les enseignements sont neutres.",
+       "La laïcité protège la liberté de croire ou de ne pas croire."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "La laïcité n'est pas l'**interdiction des religions** : elle protège chacun, croyant ou non, et impose la neutralité à l'**État**, pas aux citoyens dans l'espace public."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Égalité = non-discrimination.",
+       "Laïcité = liberté de conscience + neutralité de l'État.",
+       "Le harcèlement est puni par la loi."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La loi qui sépare Églises et État date de :",
+      "o": [
+       "1789",
+       "1881",
+       "1905",
+       "1958"
+      ],
+      "a": 2,
+      "e": "Loi du 9 décembre 1905."
+     },
+     {
+      "q": "Une discrimination est :",
+      "o": [
+       "un traitement défavorable interdit",
+       "une punition légale",
+       "un conseil",
+       "une aide sociale"
+      ],
+      "a": 0,
+      "e": "Elle repose sur un critère illégitime."
+     },
+     {
+      "q": "La laïcité garantit :",
+      "o": [
+       "la liberté de conscience",
+       "la suppression des cultes",
+       "une religion d'État",
+       "l'interdiction de croire"
+      ],
+      "a": 0,
+      "e": "Croire ou ne pas croire."
+     },
+     {
+      "q": "La loi de 2004 concerne :",
+      "o": [
+       "les signes religieux à l'école",
+       "le droit de vote",
+       "les impôts",
+       "les partis"
+      ],
+      "a": 0,
+      "e": "Signes ostensibles interdits à l'école publique."
+     },
+     {
+      "q": "Le harcèlement est :",
+      "o": [
+       "un jeu",
+       "un délit",
+       "un droit",
+       "un devoir"
+      ],
+      "a": 1,
+      "e": "Puni par le Code pénal."
+     }
+    ],
+    "gloss": [
+     [
+      "Discrimination",
+      "Traitement inégal et injuste."
+     ],
+     [
+      "Laïcité",
+      "Neutralité de l'État et liberté de conscience."
+     ],
+     [
+      "Neutralité",
+      "Absence de parti pris religieux ou politique de l'État."
+     ],
+     [
+      "Harcèlement",
+      "Agissements répétés visant à nuire."
+     ],
+     [
+      "Ostensible",
+      "Visible, manifeste."
+     ]
+    ]
+   },
+   {
+    "id": "medias-numerique",
+    "title": "Médias, information et numérique",
+    "time": 14,
+    "sum": "Évaluer la fiabilité d'une information, comprendre les risques du numérique et protéger sa vie privée.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Chaque jour, nous recevons des informations de sources variées. La liberté de la presse est protégée par la loi de **1881**, mais la **vérification** est une responsabilité de chacun."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Type de contenu",
+       "Définition",
+       "Exemple"
+      ],
+      "rows": [
+       [
+        "Information",
+        "Fait vérifié, sourcé",
+        "Reportage"
+       ],
+       [
+        "Opinion",
+        "Point de vue personnel",
+        "Éditorial"
+       ],
+       [
+        "Rumeur",
+        "Information non vérifiée qui circule",
+        "Message en chaîne"
+       ],
+       [
+        "Désinformation",
+        "Information fausse diffusée pour nuire",
+        "Faux document"
+       ],
+       [
+        "Théorie du complot",
+        "Explication causale simpliste d'événements par une conspiration",
+        "Fausses causes d'attentats"
+       ]
+      ],
+      "cap": "Distinguer les contenus."
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Vérifier une information en cinq gestes.",
+      "rows": [
+       [
+        {
+         "t": "Qui parle ? Source identifiée ?",
+         "c": 0
+        },
+        {
+         "t": "Quelle date et quel contexte ?",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Croiser avec d'autres sources",
+         "c": 2
+        },
+        {
+         "t": "Chercher l'image d'origine",
+         "c": 3
+        }
+       ],
+       [
+        {
+         "t": "Décider : partager ou non",
+         "c": 4
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Les risques du numérique"
+     },
+     {
+      "t": "list",
+      "x": [
+       "**Cyberharcèlement** : puni par la loi.",
+       "**Bulle de filtres** : les algorithmes enferment dans nos goûts.",
+       "**Données personnelles** : protégées par la loi Informatique et Libertés et le RGPD.",
+       "**Droit à l'image** et **droit à l'oubli**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Un message viral",
+      "q": "Un message affirme : « Les lycéens perdront un an d'étude » sans source.",
+      "s": [
+       "Source : absente.",
+       "Date : inconnue ; contexte : inexistant.",
+       "Recherche : aucun média fiable ne le relaie.",
+       "Conclusion : probable rumeur, ne pas partager."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Réagir face à une fausse information",
+      "x": [
+       "Ne pas partager par réflexe.",
+       "Signaler sur la plateforme.",
+       "Vérifier avec un site de vérification (fact-checking).",
+       "Informer calmement l'auteur du partage."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Une information virale n'est **pas fiable** parce qu'elle est partagée par beaucoup ; le nombre de partages ne prouve rien."
+     },
+     {
+      "t": "key",
+      "x": [
+       "Vérifier avant de partager.",
+       "Distinguer information, opinion, rumeur.",
+       "Protéger ses données et respecter celles des autres."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La loi qui protège la liberté de la presse date de :",
+      "o": [
+       "1789",
+       "1881",
+       "1905",
+       "1958"
+      ],
+      "a": 1,
+      "e": "Loi du 29 juillet 1881."
+     },
+     {
+      "q": "Une bulle de filtres est :",
+      "o": [
+       "un enfermement algorithmique",
+       "un virus",
+       "un forum",
+       "un logiciel"
+      ],
+      "a": 0,
+      "e": "Contenus choisis par les algorithmes."
+     },
+     {
+      "q": "Pour vérifier une information, on doit :",
+      "o": [
+       "la partager aussitôt",
+       "croiser les sources",
+       "se fier au nombre de likes",
+       "la copier"
+      ],
+      "a": 1,
+      "e": "Recoupement."
+     },
+     {
+      "q": "Le RGPD protège :",
+      "o": [
+       "les données personnelles",
+       "les brevets",
+       "les routes",
+       "les marques"
+      ],
+      "a": 0,
+      "e": "Règlement européen."
+     },
+     {
+      "q": "Le cyberharcèlement est :",
+      "o": [
+       "toléré",
+       "puni par la loi",
+       "un jeu",
+       "un droit"
+      ],
+      "a": 1,
+      "e": "Délit."
+     }
+    ],
+    "gloss": [
+     [
+      "Désinformation",
+      "Information volontairement fausse."
+     ],
+     [
+      "Fact-checking",
+      "Vérification des faits."
+     ],
+     [
+      "Algorithme",
+      "Suite d'instructions qui classe les contenus."
+     ],
+     [
+      "Droit à l'image",
+      "Droit de contrôler l'usage de son image."
+     ],
+     [
+      "Rumeur",
+      "Information non vérifiée."
+     ]
+    ]
+   },
+   {
+    "id": "engagement",
+    "title": "Engagement, parcours citoyen et débat argumenté",
+    "time": 14,
+    "sum": "S'engager dans la vie lycéenne, comprendre l'engagement associatif et construire une argumentation.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Être citoyen, c'est aussi **agir**. Au lycée, plusieurs instances permettent de s'exprimer et de s'engager."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Instance",
+       "Rôle"
+      ],
+      "rows": [
+       [
+        "Délégués de classe",
+        "Représentent la classe, portent ses demandes au conseil de classe"
+       ],
+       [
+        "Conseil de la vie lycéenne (CVL)",
+        "Instance composée pour moitié de lycéens élus, consultée sur la vie du lycée"
+       ],
+       [
+        "Conseil d'administration",
+        "Instance de décision de l'établissement avec des élèves représentés"
+       ],
+       [
+        "Maison des lycéens (MDL)",
+        "Association qui organise des projets culturels"
+       ]
+      ],
+      "cap": "Les instances de la vie lycéenne."
+     },
+     {
+      "t": "h",
+      "x": "L'engagement associatif"
+     },
+     {
+      "t": "p",
+      "x": "La loi de **1901** permet à des personnes de créer une **association** librement. S'engager comme bénévole, dans le service civique ou dans une action de solidarité développe des compétences civiques."
+     },
+     {
+      "t": "fig",
+      "type": "flow",
+      "cap": "Mener un projet collectif.",
+      "rows": [
+       [
+        {
+         "t": "Identifier un besoin",
+         "c": 0
+        },
+        {
+         "t": "Fixer un objectif",
+         "c": 1
+        }
+       ],
+       [
+        {
+         "t": "Planifier et répartir les rôles",
+         "c": 2
+        },
+        {
+         "t": "Agir",
+         "c": 3
+        }
+       ],
+       [
+        {
+         "t": "Évaluer et valoriser",
+         "c": 4
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "x": "Argumenter dans un débat"
+     },
+     {
+      "t": "steps",
+      "x": [
+       "Comprendre la question et définir les termes.",
+       "Choisir une position et ses **arguments**.",
+       "Illustrer par des **faits** ou des **textes**.",
+       "Écouter les contre-arguments et **répondre**.",
+       "Conclure en reformulant."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Débat : « Faut-il limiter la liberté d'expression sur les réseaux sociaux ? »",
+      "q": "Préparer deux arguments pour et deux contre.",
+      "s": [
+       "Pour : protéger contre la haine et le harcèlement ; la loi prévoit déjà des limites (loi de 1881).",
+       "Contre : risque de censure, la liberté est fondatrice de la démocratie (article 11 de 1789).",
+       "Nuance : le vrai débat porte sur qui décide des limites (juge, plateforme) et avec quelles garanties."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Dans un débat, **on discute des idées, pas des personnes**. Évitez l'attaque personnelle et la généralisation."
+     },
+     {
+      "t": "key",
+      "x": [
+       "S'engager : délégué, CVL, associations.",
+       "Un débat repose sur des arguments, des faits, de l'écoute.",
+       "Un projet collectif suit des étapes claires."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La loi qui encadre les associations date de :",
+      "o": [
+       "1789",
+       "1881",
+       "1901",
+       "1958"
+      ],
+      "a": 2,
+      "e": "Loi du 1er juillet 1901."
+     },
+     {
+      "q": "Le CVL est :",
+      "o": [
+       "une instance de la vie lycéenne",
+       "un examen",
+       "un sport",
+       "un règlement"
+      ],
+      "a": 0,
+      "e": "Le conseil de la vie lycéenne."
+     },
+     {
+      "q": "Un bon débat repose sur :",
+      "o": [
+       "la force de la voix",
+       "des arguments et de l'écoute",
+       "la rapidité",
+       "le nombre"
+      ],
+      "a": 1,
+      "e": "Argumenter et écouter."
+     },
+     {
+      "q": "Le délégué de classe :",
+      "o": [
+       "représente ses camarades",
+       "punit",
+       "note",
+       "décide seul"
+      ],
+      "a": 0,
+      "e": "Il porte leurs demandes."
+     },
+     {
+      "q": "Le service civique est :",
+      "o": [
+       "un engagement volontaire d'intérêt général",
+       "un impôt",
+       "un cours",
+       "une sanction"
+      ],
+      "a": 0,
+      "e": "Missions d'intérêt général."
+     }
+    ],
+    "gloss": [
+     [
+      "Association",
+      "Groupement de personnes pour un but commun non lucratif."
+     ],
+     [
+      "Bénévolat",
+      "Engagement volontaire non rémunéré."
+     ],
+     [
+      "Argument",
+      "Raison qui soutient une idée."
+     ],
+     [
+      "Délégué",
+      "Élève élu pour représenter une classe."
+     ],
+     [
+      "Engagement",
+      "Action volontaire au service d'autrui ou d'une cause."
+     ]
+    ]
+   }
+  ]
+ }
+}

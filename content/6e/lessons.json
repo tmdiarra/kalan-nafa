@@ -1,0 +1,305 @@
+[
+ {
+  "id": "6e.fractions-lecon",
+  "skill": "6e.ma.fractions",
+  "title": "Fractions : partager en parts égales",
+  "minutes": 10,
+  "summary": "Une fraction a/b compte a parts d’un tout partagé en b parts égales.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour écrire une fraction, on partage le tout en parts **égales**. Le dénominateur dit en combien de parts on partage. Le numérateur dit combien de parts on prend."
+   },
+   {
+    "kind": "example",
+    "title": "Exemple",
+    "text": "Une tablette de chocolat est coupée en 8 carrés égaux. On en mange 3 : on a mangé 3/8 de la tablette."
+   },
+   {
+    "kind": "memo",
+    "title": "À retenir",
+    "text": "Deux fractions peuvent s’écrire différemment et valoir la même chose : 1/2 = 2/4 = 4/8."
+   }
+  ]
+ },
+ {
+  "id": "6e.priorites-lecon",
+  "skill": "6e.ma.priorites",
+  "title": "Priorités opératoires",
+  "minutes": 8,
+  "summary": "La multiplication et la division passent avant l’addition et la soustraction.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Dans un calcul sans parenthèses, on effectue d’abord les multiplications et les divisions, de gauche à droite. On effectue ensuite les additions et les soustractions."
+   },
+   {
+    "kind": "example",
+    "title": "Exemple",
+    "text": "3 + 4 × 5 = 3 + 20 = 23. Avec des parenthèses : (3 + 4) × 5 = 7 × 5 = 35."
+   }
+  ]
+ },
+ {
+  "id": "6e.perimetres-lecon",
+  "skill": "6e.ma.perimetres",
+  "title": "Périmètre d’une figure",
+  "minutes": 8,
+  "summary": "Le périmètre est la longueur du tour d’une figure.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Le périmètre d’un polygone est la somme des longueurs de ses côtés. Pour un rectangle de longueur L et de largeur l : P = 2 × (L + l). Pour un carré de côté c : P = 4 × c."
+   }
+  ]
+ },
+ {
+  "id": "6e.aires-lecon",
+  "skill": "6e.ma.aires",
+  "title": "Aires usuelles",
+  "minutes": 10,
+  "summary": "Rectangle : L × l. Triangle : base × hauteur ÷ 2.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "L’aire mesure la surface d’une figure. Rectangle : A = L × l. Triangle : A = base × hauteur ÷ 2. L’aire s’exprime en unités carrées (cm², m²)."
+   }
+  ]
+ },
+ {
+  "id": "6e.etats-matiere-lecon",
+  "skill": "6e.pc.etats-matiere",
+  "title": "Les changements d’état",
+  "minutes": 8,
+  "summary": "Fusion, solidification, vaporisation, condensation.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Un corps peut être solide, liquide ou gazeux. Le passage du solide au liquide est la **fusion**. Le passage du liquide au solide est la **solidification**. Le passage du liquide au gaz est la **vaporisation**. Le passage du gaz au liquide est la **condensation**."
+   }
+  ]
+ },
+ {
+  "id": "6e.nombres-entiers-lecon",
+  "skill": "6e.ma.nombres-entiers",
+  "title": "Les grands nombres",
+  "minutes": 8,
+  "summary": "On lit un grand nombre par tranches de trois chiffres.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Un nombre entier se lit par tranches : unités, milliers, millions, milliards. Dans 3 482 105, il y a 3 millions, 482 milliers et 105 unités."
+   },
+   {
+    "kind": "memo",
+    "title": "À retenir",
+    "text": "Pour comparer deux entiers, on compare d’abord le nombre de chiffres, puis les chiffres de gauche à droite."
+   }
+  ]
+ },
+ {
+  "id": "6e.decimaux-lecon",
+  "skill": "6e.ma.decimaux",
+  "title": "Les nombres décimaux",
+  "minutes": 8,
+  "summary": "Après la virgule : dixièmes, centièmes, millièmes.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Dans 4,372 : 4 unités, 3 dixièmes, 7 centièmes et 2 millièmes. Un décimal peut aussi s’écrire comme une somme : 4 + 3/10 + 7/100 + 2/1000."
+   },
+   {
+    "kind": "memo",
+    "title": "À retenir",
+    "text": "Pour comparer deux décimaux, on compare les parties entières, puis les dixièmes, les centièmes, etc. 2,5 = 2,50 et 2,5 > 2,35."
+   }
+  ]
+ },
+ {
+  "id": "6e.addition-soustraction-lecon",
+  "skill": "6e.ma.addition-soustraction",
+  "title": "Additionner et soustraire des décimaux",
+  "minutes": 8,
+  "summary": "On aligne les virgules.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour additionner ou soustraire des décimaux, on écrit les nombres en colonnes en alignant les virgules, puis on calcule comme pour des entiers."
+   },
+   {
+    "kind": "example",
+    "title": "Exemple",
+    "text": "12,5 + 3,75 = 12,50 + 3,75 = 16,25."
+   }
+  ]
+ },
+ {
+  "id": "6e.fractions-decimales-lecon",
+  "skill": "6e.ma.fractions-decimales",
+  "title": "Fractions décimales",
+  "minutes": 8,
+  "summary": "Une fraction décimale a pour dénominateur 10, 100, 1 000…",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Une fraction décimale a un dénominateur égal à 10, 100 ou 1 000. Elle s’écrit simplement avec une virgule : 7/10 = 0,7 ; 25/100 = 0,25 ; 3/1 000 = 0,003."
+   }
+  ]
+ },
+ {
+  "id": "6e.multiplication-lecon",
+  "skill": "6e.ma.multiplication",
+  "title": "Multiplier des décimaux",
+  "minutes": 8,
+  "summary": "On multiplie comme des entiers, puis on place la virgule.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour multiplier 2,5 par 4, on calcule 25 × 4 = 100 et on place la virgule : 2,5 × 4 = 10. Multiplier par 10, 100, 1 000 déplace la virgule vers la droite."
+   }
+  ]
+ },
+ {
+  "id": "6e.division-euclidienne-lecon",
+  "skill": "6e.ma.division-euclidienne",
+  "title": "Division euclidienne",
+  "minutes": 8,
+  "summary": "dividende = diviseur × quotient + reste, avec reste < diviseur.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Diviser 47 par 5 : 47 = 5 × 9 + 2. Le quotient est 9 et le reste est 2. Un nombre est divisible par 2 s’il se termine par 0, 2, 4, 6 ou 8 ; par 5 s’il se termine par 0 ou 5 ; par 3 si la somme de ses chiffres est dans la table de 3 ; par 9 si cette somme est dans la table de 9."
+   }
+  ]
+ },
+ {
+  "id": "6e.division-decimale-lecon",
+  "skill": "6e.ma.division-decimale",
+  "title": "Division décimale",
+  "minutes": 8,
+  "summary": "On continue la division après la virgule.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Quand le reste n’est pas nul, on peut poursuivre la division en ajoutant des zéros après la virgule. 7 ÷ 4 = 1,75 car 4 × 1,75 = 7."
+   }
+  ]
+ },
+ {
+  "id": "6e.proportionnalite-lecon",
+  "skill": "6e.ma.proportionnalite",
+  "title": "Proportionnalité",
+  "minutes": 8,
+  "summary": "Deux grandeurs sont proportionnelles si on passe de l’une à l’autre en multipliant par un même nombre.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Si 3 stylos coûtent 4,50 €, un stylo coûte 4,50 ÷ 3 = 1,50 €. Ce nombre est le coefficient de proportionnalité. Alors 7 stylos coûtent 7 × 1,50 = 10,50 €."
+   }
+  ]
+ },
+ {
+  "id": "6e.pourcentages-lecon",
+  "skill": "6e.ma.pourcentages",
+  "title": "Pourcentages simples",
+  "minutes": 8,
+  "summary": "10 % = un dixième, 25 % = un quart, 50 % = une moitié.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Prendre 50 % d’une quantité, c’est la diviser par 2. Prendre 25 %, c’est la diviser par 4. Prendre 10 %, c’est la diviser par 10."
+   }
+  ]
+ },
+ {
+  "id": "6e.durees-lecon",
+  "skill": "6e.ma.durees",
+  "title": "Durées",
+  "minutes": 8,
+  "summary": "1 h = 60 min ; 1 min = 60 s.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour convertir, on utilise 1 h = 60 min et 1 min = 60 s. 2 h 15 min = 2 × 60 + 15 = 135 min. Pour calculer une durée, on compte de l’heure de début à l’heure de fin."
+   }
+  ]
+ },
+ {
+  "id": "6e.angles-lecon",
+  "skill": "6e.ma.angles",
+  "title": "Les angles",
+  "minutes": 8,
+  "summary": "Droit : 90°. Aigu : moins de 90°. Obtus : entre 90° et 180°.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "On mesure un angle en degrés avec un rapporteur. Un angle droit mesure 90°, un angle plat 180°. Un angle aigu mesure moins de 90°, un angle obtus mesure entre 90° et 180°."
+   }
+  ]
+ },
+ {
+  "id": "6e.droites-lecon",
+  "skill": "6e.ma.droites",
+  "title": "Parallèles et perpendiculaires",
+  "minutes": 8,
+  "summary": "Perpendiculaires : elles se coupent à angle droit.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Deux droites perpendiculaires se coupent en formant un angle droit. Deux droites parallèles ne se coupent jamais et gardent toujours le même écart. Pour les tracer, on utilise l’équerre et la règle."
+   }
+  ]
+ },
+ {
+  "id": "6e.figures-planes-lecon",
+  "skill": "6e.ma.figures-planes",
+  "title": "Figures usuelles",
+  "minutes": 8,
+  "summary": "Le carré a quatre côtés égaux et quatre angles droits.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Le rectangle a quatre angles droits. Le carré a quatre angles droits et quatre côtés égaux. Le losange a quatre côtés égaux. Un triangle équilatéral a trois côtés égaux."
+   }
+  ]
+ },
+ {
+  "id": "6e.symetrie-axiale-lecon",
+  "skill": "6e.ma.symetrie-axiale",
+  "title": "Symétrie axiale",
+  "minutes": 8,
+  "summary": "Le symétrique d’un point se trouve de l’autre côté de l’axe, à la même distance.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Dans une symétrie axiale, la figure et son symétrique se superposent par pliage le long de l’axe. Le segment qui joint un point à son symétrique est perpendiculaire à l’axe."
+   }
+  ]
+ },
+ {
+  "id": "6e.solides-lecon",
+  "skill": "6e.ma.solides",
+  "title": "Solides usuels",
+  "minutes": 8,
+  "summary": "Cube : 6 faces, 12 arêtes, 8 sommets.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Un pavé droit et un cube ont 6 faces, 12 arêtes et 8 sommets. Le volume d’un pavé droit se calcule avec V = longueur × largeur × hauteur."
+   }
+  ]
+ },
+ {
+  "id": "6e.algorithmique-lecon",
+  "skill": "6e.ma.algorithmique",
+  "title": "Boucles et conditions",
+  "minutes": 8,
+  "summary": "Une boucle répète des instructions.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Un algorithme est une suite d’instructions. « Répéter 4 fois : avancer de 10 pas » fait avancer de 4 × 10 = 40 pas. Une condition (« si… alors… ») permet de choisir quelles instructions exécuter."
+   }
+  ]
+ }
+]

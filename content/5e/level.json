@@ -1,0 +1,90 @@
+{
+ "id": "5e",
+ "label": "5e",
+ "cycle": 4,
+ "ages": "12–13 ans",
+ "mode": "plan",
+ "theme": "ado",
+ "locale": "fr",
+ "audio": true,
+ "subjects": [
+  {
+   "id": "fr",
+   "name": "Français",
+   "color": "#2563eb",
+   "light": "#dbeafe",
+   "icon": "📘",
+   "coeff": 3,
+   "targetMin": 55,
+   "weekendMin": 40
+  },
+  {
+   "id": "ma",
+   "name": "Mathématiques",
+   "color": "#dc2626",
+   "light": "#fee2e2",
+   "icon": "📐",
+   "coeff": 3,
+   "targetMin": 55,
+   "weekendMin": 40
+  },
+  {
+   "id": "ph",
+   "name": "Physique",
+   "color": "#7c3aed",
+   "light": "#ede9fe",
+   "icon": "⚡",
+   "coeff": 1.5,
+   "targetMin": 40,
+   "weekendMin": 25
+  },
+  {
+   "id": "ch",
+   "name": "Chimie",
+   "color": "#059669",
+   "light": "#d1fae5",
+   "icon": "🧪",
+   "coeff": 1.5,
+   "targetMin": 40,
+   "weekendMin": 25
+  }
+ ],
+ "transversal": {
+  "id": "qz",
+  "name": "Quiz Transversal",
+  "color": "#d97706",
+  "light": "#fef3c7",
+  "icon": "🎯",
+  "coeff": 1,
+  "targetMin": 20,
+  "weekendMin": 20
+ },
+ "activities": [
+  "typed",
+  "choice",
+  "dictation",
+  "open"
+ ],
+ "tools": [
+  "journal",
+  "dictation"
+ ],
+ "scoring": {
+  "scale": 20,
+  "exerciseWeight": 0.6,
+  "quizWeight": 0.4,
+  "levelWeights": [
+   1,
+   2,
+   3
+  ]
+ },
+ "parent": {
+  "view": "pin-report",
+  "pin": true
+ },
+ "engine": {
+  "lapseDays": 2
+ },
+ "status": "review"
+}

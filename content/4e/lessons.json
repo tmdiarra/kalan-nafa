@@ -1,0 +1,208 @@
+[
+ {
+  "id": "4e.relatifs-addition-lecon",
+  "skill": "4e.ma.relatifs-addition",
+  "title": "Additionner des nombres relatifs",
+  "minutes": 10,
+  "summary": "Même signe : on additionne les distances. Signes différents : on les soustrait.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour deux nombres de même signe, on additionne leurs distances à zéro et on garde le signe. Pour deux nombres de signes différents, on soustrait la plus petite distance de la plus grande et on garde le signe du nombre le plus éloigné de zéro."
+   },
+   {
+    "kind": "example",
+    "title": "Exemple",
+    "text": "(−3) + (−5) = −8. Et (−7) + 4 = −3."
+   }
+  ]
+ },
+ {
+  "id": "4e.pythagore-lecon",
+  "skill": "4e.ma.pythagore",
+  "title": "Le théorème de Pythagore",
+  "minutes": 10,
+  "summary": "Dans un triangle rectangle, le carré de l’hypoténuse est égal à la somme des carrés des deux autres côtés.",
+  "blocks": [
+   {
+    "kind": "definition",
+    "title": "Énoncé",
+    "text": "Si ABC est rectangle en A, alors BC² = AB² + AC². BC est l’hypoténuse, le côté opposé à l’angle droit."
+   },
+   {
+    "kind": "example",
+    "title": "Exemple",
+    "text": "AB = 9 cm et AC = 12 cm : BC² = 81 + 144 = 225, donc BC = 15 cm."
+   }
+  ]
+ },
+ {
+  "id": "4e.relatifs-multiplication-lecon",
+  "skill": "4e.ma.relatifs-multiplication",
+  "title": "Multiplier et diviser des relatifs",
+  "minutes": 8,
+  "summary": "Même signe : résultat positif. Signes différents : résultat négatif.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "On multiplie les distances à zéro puis on applique la règle des signes : (−4) × (−6) = 24 ; (−4) × 6 = −24. Pour la division, c’est la même règle."
+   }
+  ]
+ },
+ {
+  "id": "4e.fractions-operations-lecon",
+  "skill": "4e.ma.fractions-operations",
+  "title": "Opérations sur les fractions",
+  "minutes": 8,
+  "summary": "Pour additionner, on met au même dénominateur.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "1/3 + 1/6 = 2/6 + 1/6 = 3/6 = 1/2. Pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux : 2/3 × 3/4 = 6/12 = 1/2."
+   }
+  ]
+ },
+ {
+  "id": "4e.puissances-lecon",
+  "skill": "4e.ma.puissances",
+  "title": "Puissances",
+  "minutes": 8,
+  "summary": "a^n est le produit de n facteurs égaux à a.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "2⁴ = 2 × 2 × 2 × 2 = 16. 10³ = 1 000. Un nombre à la puissance 0 vaut 1 ; à la puissance 1, il est égal à lui-même."
+   }
+  ]
+ },
+ {
+  "id": "4e.expressions-litterales-lecon",
+  "skill": "4e.ma.expressions-litterales",
+  "title": "Expressions littérales",
+  "minutes": 8,
+  "summary": "Une expression littérale contient des lettres qui représentent des nombres.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Réduire 3x + 5x, c’est écrire (3 + 5)x = 8x. Pour tester une égalité, on remplace la lettre par un nombre."
+   }
+  ]
+ },
+ {
+  "id": "4e.developper-lecon",
+  "skill": "4e.ma.developper",
+  "title": "Développer et factoriser",
+  "minutes": 8,
+  "summary": "k(a + b) = ka + kb.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Développer 3(x + 4) donne 3x + 12. Factoriser 3x + 12 donne 3(x + 4) : on cherche le facteur commun."
+   }
+  ]
+ },
+ {
+  "id": "4e.equations-lecon",
+  "skill": "4e.ma.equations",
+  "title": "Équations du premier degré",
+  "minutes": 8,
+  "summary": "On garde l’égalité en faisant la même opération des deux côtés.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour résoudre 3x + 5 = 20, on soustrait 5 : 3x = 15, puis on divise par 3 : x = 5. On vérifie en remplaçant x dans l’équation."
+   }
+  ]
+ },
+ {
+  "id": "4e.proportionnalite-lecon",
+  "skill": "4e.ma.proportionnalite",
+  "title": "Proportionnalité, pourcentages, échelles",
+  "minutes": 8,
+  "summary": "Un pourcentage est une proportion sur 100.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Prendre 20 % de 150, c’est calculer 150 × 20 ÷ 100 = 30. Une échelle de 1/50 000 signifie que 1 cm sur la carte représente 50 000 cm, soit 500 m, sur le terrain."
+   }
+  ]
+ },
+ {
+  "id": "4e.triangles-lecon",
+  "skill": "4e.ma.triangles",
+  "title": "Triangles",
+  "minutes": 8,
+  "summary": "La somme des angles d’un triangle vaut 180°.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Dans un triangle, la somme des trois angles vaut 180°. L’inégalité triangulaire dit que chaque côté est plus court que la somme des deux autres."
+   }
+  ]
+ },
+ {
+  "id": "4e.cosinus-lecon",
+  "skill": "4e.ma.cosinus",
+  "title": "Le cosinus",
+  "minutes": 8,
+  "summary": "cos = côté adjacent ÷ hypoténuse.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Dans un triangle rectangle, le cosinus d’un angle aigu est le quotient du côté adjacent à cet angle par l’hypoténuse. Le cosinus d’un angle aigu est compris entre 0 et 1."
+   }
+  ]
+ },
+ {
+  "id": "4e.parallelogrammes-lecon",
+  "skill": "4e.ma.parallelogrammes",
+  "title": "Parallélogrammes",
+  "minutes": 8,
+  "summary": "Un parallélogramme a ses côtés opposés parallèles et égaux.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Dans un parallélogramme, les côtés opposés sont parallèles et de même longueur, et les diagonales se coupent en leur milieu."
+   }
+  ]
+ },
+ {
+  "id": "4e.prismes-pyramides-lecon",
+  "skill": "4e.ma.prismes-pyramides",
+  "title": "Volumes",
+  "minutes": 8,
+  "summary": "Prisme : aire de la base × hauteur. Pyramide : un tiers de aire de la base × hauteur.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Le volume d’un prisme ou d’un cylindre est aire de la base × hauteur. Celui d’une pyramide ou d’un cône est un tiers de aire de la base × hauteur."
+   }
+  ]
+ },
+ {
+  "id": "4e.statistiques-lecon",
+  "skill": "4e.ma.statistiques",
+  "title": "Statistiques",
+  "minutes": 8,
+  "summary": "Moyenne : somme ÷ nombre de valeurs. Médiane : valeur du milieu.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour la médiane, on range les valeurs dans l’ordre croissant. Avec un nombre impair de valeurs, c’est celle du milieu. L’étendue est la différence entre la plus grande et la plus petite valeur."
+   }
+  ]
+ },
+ {
+  "id": "4e.probabilites-lecon",
+  "skill": "4e.ma.probabilites",
+  "title": "Probabilités",
+  "minutes": 8,
+  "summary": "Probabilité = cas favorables ÷ cas possibles.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Si toutes les issues sont équiprobables, la probabilité d’un événement est le nombre d’issues qui le réalisent divisé par le nombre total d’issues. Elle est comprise entre 0 et 1."
+   }
+  ]
+ }
+]

@@ -1,0 +1,79 @@
+[build]
+  command = "python3 build.py"
+  publish = "dist"
+
+# Security & Cache headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Content-Type = "application/javascript; charset=utf-8"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Content-Type = "text/css; charset=utf-8"
+
+# Pretty URL trailing slash redirects for level modules
+[[redirects]]
+  from = "/cp"
+  to = "/cp/"
+  status = 301
+
+[[redirects]]
+  from = "/ce1"
+  to = "/ce1/"
+  status = 301
+
+[[redirects]]
+  from = "/ce2"
+  to = "/ce2/"
+  status = 301
+
+[[redirects]]
+  from = "/cm1"
+  to = "/cm1/"
+  status = 301
+
+[[redirects]]
+  from = "/cm2"
+  to = "/cm2/"
+  status = 301
+
+[[redirects]]
+  from = "/6e"
+  to = "/6e/"
+  status = 301
+
+[[redirects]]
+  from = "/5e"
+  to = "/5e/"
+  status = 301
+
+[[redirects]]
+  from = "/4e"
+  to = "/4e/"
+  status = 301
+
+[[redirects]]
+  from = "/3e"
+  to = "/3e/"
+  status = 301
+
+[[redirects]]
+  from = "/lycee"
+  to = "/lycee/"
+  status = 301
+
+[[redirects]]
+  from = "/famille"
+  to = "/famille/"
+  status = 301
+

@@ -1,0 +1,62 @@
+{
+ "id": "cp",
+ "label": "CP",
+ "cycle": 2,
+ "ages": "6–7 ans",
+ "mode": "quests",
+ "theme": "explorer",
+ "locale": "fr",
+ "audio": true,
+ "subjects": [
+  {
+   "id": "fr",
+   "name": "Français",
+   "color": "#D6336C"
+  },
+  {
+   "id": "ma",
+   "name": "Mathématiques",
+   "color": "#2C6BD8"
+  },
+  {
+   "id": "qm",
+   "name": "Questionner le monde",
+   "color": "#2E9E5B"
+  },
+  {
+   "id": "em",
+   "name": "Enseignement moral et civique",
+   "color": "#E8710A"
+  },
+  {
+   "id": "en",
+   "name": "Anglais",
+   "color": "#7B3FC4"
+  },
+  {
+   "id": "ar",
+   "name": "Arts, musique et EPS",
+   "color": "#B8860B"
+  }
+ ],
+ "activities": [
+  "choice",
+  "fill",
+  "order",
+  "match",
+  "trace",
+  "say",
+  "numline",
+  "clock",
+  "pay",
+  "arrows"
+ ],
+ "scoring": {
+  "scale": "stars"
+ },
+ "parent": {
+  "view": "pin-report",
+  "pin": true
+ },
+ "status": "review"
+}

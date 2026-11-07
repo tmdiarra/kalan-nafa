@@ -1,0 +1,13 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844}});const p=await ctx.newPage();p.setDefaultTimeout(4000);const errs=[];p.on('pageerror',e=>errs.push('PE '+e.message));
+ const st=async l=>console.log(l,JSON.stringify(await p.evaluate(()=>[APP.view,KID,S.cfg.name])));
+ await p.goto('file://dist/test.html');await p.waitForTimeout(900);
+ await p.click('[data-next]');await p.fill('#nm','Amadou');await p.click('[data-next]');await p.click('[data-skip]');await p.waitForTimeout(400);
+ await p.click('[data-who]');await p.click('[data-addtoggle]');await p.fill('#k_new','Léa');await p.click('[data-kadd]');await p.waitForTimeout(500);
+ await p.click('[data-next]');await p.click('[data-next]');await p.click('[data-skip]');await p.waitForTimeout(400);
+ await p.click('[data-parent]');for(const d of ['2','2','2','2','2','2','2','2'])await p.click('[data-k="'+d+'"]');await p.waitForTimeout(400);
+ await p.click('[data-pt="kids"]');await p.selectOption('#k_dev','k2');await p.screenshot({path:'shots/y_kids2.png'});
+ await p.click('[data-exit]');await p.waitForTimeout(400);await st('exit parent');
+ await p.reload();await p.waitForTimeout(900);await st('reload pinned');
+ await p.evaluate(()=>localStorage.removeItem(LSD));await p.reload();await p.waitForTimeout(900);await st('reload unpinned');await p.screenshot({path:'shots/y_who2.png'});
+ console.log(errs);await b.close();})();

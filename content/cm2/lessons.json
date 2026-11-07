@@ -1,0 +1,386 @@
+[
+ {
+  "id": "cm2.d01-ma",
+  "skill": "cm2.ma.grands-nombres",
+  "title": "Les grands nombres jusqu'au milliard",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Le tableau de numération</h3>\n<p>Un grand nombre se lit par <b>classes</b> de trois chiffres, en partant de la droite. On laisse un petit espace entre les classes.</p>\n<div class=\"scroll\"><table class=\"tbl num\"><thead><tr><th colspan=\"3\">milliards</th><th colspan=\"3\">millions</th><th colspan=\"3\">milliers</th><th colspan=\"3\">unités</th></tr><tr><th>c</th><th>d</th><th>u</th><th>c</th><th>d</th><th>u</th><th>c</th><th>d</th><th>u</th><th>c</th><th>d</th><th>u</th></tr></thead><tbody><tr><td></td><td></td><td>3</td><td>2</td><td>4</td><td>5</td><td>3</td><td>0</td><td>8</td><td>9</td><td>7</td><td>0</td></tr></tbody></table></div>\n<p>Ce nombre s'écrit <b>3 245 308 970</b> et se lit « trois milliards deux cent quarante-cinq millions trois cent huit mille neuf cent soixante-dix ».</p>\n<h3>Chiffre ou nombre ?</h3>\n<ul><li>Dans 3 245 308 970, le <b>chiffre</b> des millions est 5 et le <b>nombre</b> de millions est 3 245.</li>\n<li>La <b>valeur</b> du chiffre 8 (unités de milliers) est 8 000.</li></ul>\n<h3>Décomposer</h3>\n<div class=\"def\">245 308 = 2 × 100 000 + 4 × 10 000 + 5 × 1 000 + 3 × 100 + 8 = 245 × 1 000 + 308</div>\n<div class=\"tip\">1 milliard = 1 000 millions = 1 000 000 000 : <b>neuf zéros</b>. « Vingt » et « cent » prennent un s s'ils sont multipliés et non suivis d'un autre nombre : quatre-vingts, deux cents, mais deux cent trois. « Mille » ne prend jamais de s. « Million » et « milliard » en prennent un au pluriel.</div>"
+   }
+  ],
+  "legacy": {
+   "day": 1,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d01-fr",
+  "skill": "cm2.fr.conte-et-recit",
+  "title": "Le conte et le récit d'aventure",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Le schéma narratif</h3>\n<p>Presque tous les récits suivent cinq étapes :</p>\n<ol><li><b>La situation initiale</b> : qui ? où ? quand ? (tout va bien ou presque).</li>\n<li><b>L'élément perturbateur</b> : un événement vient tout changer.</li>\n<li><b>Les péripéties</b> : le héros affronte des épreuves, rencontre des aides et des adversaires.</li>\n<li><b>Le dénouement</b> : le problème est résolu (ou non).</li>\n<li><b>La situation finale</b> : ce qui a changé à la fin.</li></ol>\n<h3>Le conte merveilleux</h3>\n<p>Il commence souvent par « <i>Il était une fois…</i> » et finit par une formule (« ils vécurent heureux… »). On y trouve des <b>personnages-types</b> : le héros ou l'héroïne, un adjuvant (qui aide : fée, animal magique), un opposant (qui gêne : ogre, sorcière, géant), des objets magiques et le nombre 3 (trois épreuves, trois vœux).</p>\n<h3>Le récit d'aventure</h3>\n<p>Le héros part en voyage ou en mission, affronte un danger (tempête, désert, forêt), cherche un trésor ou un mystère. L'action va vite et les verbes sont nombreux.</p>\n<div class=\"tip\">Pour repérer l'élément perturbateur, cherche les mots « un jour », « soudain », « un matin » : ils annoncent souvent le changement.</div>"
+   }
+  ],
+  "legacy": {
+   "day": 1,
+   "subject": "f"
+  }
+ },
+ {
+  "id": "cm2.d02-ma",
+  "skill": "cm2.ma.comparer-et-arrondir",
+  "title": "Comparer, ranger, encadrer, arrondir",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Comparer deux nombres</h3>\n<ul><li>Le nombre qui a le plus de chiffres est le plus grand (si le premier chiffre n'est pas zéro).</li>\n<li>S'ils ont autant de chiffres, on compare de la <b>gauche vers la droite</b>, chiffre par chiffre.</li>\n<li>Signes : &lt; (plus petit que), &gt; (plus grand que), = (égal à). Le signe « ouvre sa bouche » vers le plus grand.</li></ul>\n<h3>Ranger</h3>\n<p><b>Ordre croissant</b> : du plus petit au plus grand. <b>Ordre décroissant</b> : du plus grand au plus petit.</p>\n<h3>Encadrer et arrondir</h3>\n<div class=\"def\">Encadrer 4 763 à la dizaine : 4 760 &lt; 4 763 &lt; 4 770.<br>Arrondir 4 763 à la dizaine : 4 760 (chiffre suivant 3, on garde).<br>Arrondir 4 763 au millier : 5 000 (chiffre suivant 7 ≥ 5, on augmente).</div>\n<div class=\"tip\">Règle de l'arrondi : si le chiffre suivant est 5, 6, 7, 8 ou 9, on prend la valeur supérieure. S'il est 0, 1, 2, 3 ou 4, on prend la valeur inférieure.</div>"
+   }
+  ],
+  "legacy": {
+   "day": 2,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d02-fr",
+  "skill": "cm2.fr.present-futur-imperatif",
+  "title": "Présent, futur et impératif",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Les trois groupes de verbes</h3>\n<ul><li><b>1<sup>er</sup> groupe</b> : infinitif en -er (chanter), sauf aller.</li><li><b>2<sup>e</sup> groupe</b> : infinitif en -ir, avec « nous finissons » (finir, grandir).</li><li><b>3<sup>e</sup> groupe</b> : tous les autres (aller, prendre, faire, dire, voir, venir, partir…).</li></ul>\n<h3>Le présent</h3>\n<div class=\"scroll\"><table class=\"tbl\"><thead><tr><th></th><th>chanter</th><th>finir</th><th>être</th><th>avoir</th><th>aller</th></tr></thead><tbody>\n<tr><td>je</td><td>chante</td><td>finis</td><td>suis</td><td>ai</td><td>vais</td></tr>\n<tr><td>tu</td><td>chantes</td><td>finis</td><td>es</td><td>as</td><td>vas</td></tr>\n<tr><td>il / elle</td><td>chante</td><td>finit</td><td>est</td><td>a</td><td>va</td></tr>\n<tr><td>nous</td><td>chantons</td><td>finissons</td><td>sommes</td><td>avons</td><td>allons</td></tr>\n<tr><td>vous</td><td>chantez</td><td>finissez</td><td>êtes</td><td>avez</td><td>allez</td></tr>\n<tr><td>ils / elles</td><td>chantent</td><td>finissent</td><td>sont</td><td>ont</td><td>vont</td></tr></tbody></table></div>\n<h3>Le futur</h3>\n<p>On part de l'infinitif et on ajoute : <b>-ai, -as, -a, -ons, -ez, -ont</b> (je chanterai, tu finiras). Radicaux irréguliers : être → je <b>ser</b>ai ; avoir → j'<b>aur</b>ai ; aller → j'<b>ir</b>ai ; faire → je <b>fer</b>ai ; voir → je <b>verr</b>ai ; venir → je <b>viendr</b>ai.</p>\n<h3>L'impératif</h3>\n<p>Il donne un ordre, sans sujet. 3 personnes : tu, nous, vous. <b>Chante</b> ! (sans s pour les verbes en -er) — <b>Chantons</b> ! — <b>Chantez</b> ! Mais : <b>Finis</b>, <b>Prends</b>, <b>Va</b> (le s reste avec -ir et le 3<sup>e</sup> groupe, sauf va).</p>"
+   }
+  ],
+  "legacy": {
+   "day": 2,
+   "subject": "f"
+  }
+ },
+ {
+  "id": "cm2.d03-ma",
+  "skill": "cm2.ma.addition-soustraction",
+  "title": "Addition et soustraction posées",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Poser une addition</h3>\n<p>On aligne les chiffres <b>de même rang</b> (unités sous unités, dizaines sous dizaines…). On calcule de droite à gauche et on n'oublie pas les retenues.</p>\n<div class=\"def\">48 765 + 9 358 = 58 123</div>\n<h3>Poser une soustraction</h3>\n<p>On écrit le plus grand nombre en haut. Si un chiffre du haut est plus petit que celui du bas, on utilise la <b>retenue</b> : on ajoute 10 en haut et 1 en bas à gauche (technique de la même différence).</p>\n<div class=\"def\">70 004 − 38 659 = 31 345</div>\n<h3>Vérifier</h3>\n<ul><li>Par l'<b>opération inverse</b> : si a − b = c, alors c + b = a.</li>\n<li>Par un <b>ordre de grandeur</b> : 48 765 + 9 358 est proche de 49 000 + 9 000 = 58 000.</li></ul>\n<div class=\"tip\">Avant de poser, demande-toi : « Quel résultat environ ? ». Si ton résultat est très loin, cherche l'erreur.</div>"
+   }
+  ],
+  "legacy": {
+   "day": 3,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d03-fr",
+  "skill": "cm2.fr.imparfait-passe-simple",
+  "title": "L'imparfait et le passé simple",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Les temps du récit</h3>\n<p>Dans un récit au passé, deux temps travaillent ensemble :</p>\n<div class=\"def\"><b>L'imparfait</b> décrit le décor, l'ambiance, les habitudes (c'est l'arrière-plan).<br><b>Le passé simple</b> raconte les actions rapides qui font avancer l'histoire (c'est le premier plan).</div>\n<p>Exemple : « Il <b>faisait</b> nuit et le vent <b>soufflait</b>. Soudain, une ombre <b>apparut</b>. »</p>\n<h3>L'imparfait : -ais, -ais, -ait, -ions, -iez, -aient</h3>\n<p>On part du radical de « nous » au présent : nous mangeons → je mangeais ; nous finissons → je finissais. Exception : être → j'<b>ét</b>ais.</p>\n<h3>Le passé simple (3<sup>e</sup> personne)</h3>\n<div class=\"scroll\"><table class=\"tbl\"><thead><tr><th>infinitif</th><th>il / elle</th><th>ils / elles</th></tr></thead><tbody>\n<tr><td>chanter</td><td>chanta</td><td>chantèrent</td></tr>\n<tr><td>finir</td><td>finit</td><td>finirent</td></tr>\n<tr><td>prendre</td><td>prit</td><td>prirent</td></tr>\n<tr><td>être</td><td>fut</td><td>furent</td></tr>\n<tr><td>avoir</td><td>eut</td><td>eurent</td></tr>\n<tr><td>aller</td><td>alla</td><td>allèrent</td></tr>\n<tr><td>venir</td><td>vint</td><td>vinrent</td></tr>\n<tr><td>faire / dire / voir</td><td>fit / dit / vit</td><td>firent / dirent / virent</td></tr></tbody></table></div>"
+   }
+  ],
+  "legacy": {
+   "day": 3,
+   "subject": "f"
+  }
+ },
+ {
+  "id": "cm2.d04-ma",
+  "skill": "cm2.ma.multiplication",
+  "title": "La multiplication posée",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Multiplier par 10, 100, 1 000</h3>\n<p>Chaque chiffre est décalé vers la gauche : on ajoute 1, 2 ou 3 zéros. 72 × 1 000 = 72 000 ; 340 × 20 = 34 × 10 × 2 × 10 = 6 800.</p>\n<h3>Multiplication posée</h3>\n<p>On multiplie par le chiffre des unités, puis on met un 0 (ou deux) avant de multiplier par les dizaines (ou les centaines), puis on additionne.</p>\n<div class=\"def\">428 × 36 : 428 × 6 = 2 568 ; 428 × 30 = 12 840 ; 2 568 + 12 840 = <b>15 408</b></div>\n<h3>Astuces de calcul mental</h3>\n<ul><li>× 5 : multiplie par 10 puis divise par 2. × 25 : 25 × 4 = 100.</li><li>× 9 : multiplie par 10 puis enlève le nombre.</li><li>Les <b>tables de multiplication</b> doivent être sues par cœur.</li></ul>\n<div class=\"tip\">Ordre de grandeur : 428 × 36 est proche de 400 × 40 = 16 000. Ton résultat doit être de cet ordre.</div>"
+   }
+  ],
+  "legacy": {
+   "day": 4,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d04-fr",
+  "skill": "cm2.fr.passe-compose-et-accord",
+  "title": "Passé composé, plus-que-parfait et accord avec être",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Le passé composé</h3>\n<p>Il se forme avec l'<b>auxiliaire avoir ou être au présent</b> + le <b>participe passé</b>. Il raconte un fait terminé : « Hier, nous avons fini le chapitre. »</p>\n<h3>Quand utiliser être ?</h3>\n<ul><li>Avec <b>aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir</b>.</li><li>Avec <b>tous les verbes pronominaux</b> : je me suis levé(e).</li></ul>\n<h3>L'accord du participe passé avec être</h3>\n<div class=\"def\">Avec <b>être</b>, le participe passé s'accorde avec le <b>sujet</b> : Paul est parti. Léa est part<b>ie</b>. Ils sont part<b>is</b>. Elles sont part<b>ies</b>.<br>Avec <b>avoir</b>, il ne s'accorde pas avec le sujet : Elles ont chanté.</div>\n<h3>Le plus-que-parfait</h3>\n<p>Auxiliaire à l'<b>imparfait</b> + participe passé : il <b>avait</b> fini, elle <b>était</b> partie. Il exprime une action <b>antérieure</b> à une autre action passée : « Quand je suis arrivé, le train était déjà parti. »</p>"
+   }
+  ],
+  "legacy": {
+   "day": 4,
+   "subject": "f"
+  }
+ },
+ {
+  "id": "cm2.d05-ma",
+  "skill": "cm2.ma.division-euclidienne",
+  "title": "La division euclidienne",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Le principe</h3>\n<p>Diviser 487 par 6, c'est chercher combien de fois 6 « rentre » dans 487.</p>\n<div class=\"def\">487 = 6 × 81 + 1 &nbsp;|&nbsp; dividende = diviseur × quotient + reste &nbsp;|&nbsp; reste &lt; diviseur</div>\n<p>Le <b>quotient</b> est 81 et le <b>reste</b> est 1. Si le reste est 0, on dit que 487 est un multiple de 6 (ce n'est pas le cas ici).</p>\n<h3>Poser la division</h3>\n<ol><li>Je prends les premiers chiffres du dividende pour obtenir un nombre au moins égal au diviseur.</li><li>Je cherche le chiffre du quotient, je multiplie, je soustrais.</li><li>J'abaisse le chiffre suivant et je recommence.</li></ol>\n<div class=\"def\">1 253 ÷ 24 : 24 × 52 = 1 248 ; reste 5. Donc 1 253 = 24 × 52 + 5.</div>\n<h3>Dans les problèmes</h3>\n<p>Partage : « Combien dans chaque part ? » Groupement : « Combien de groupes ? » Quand il y a un reste, on se demande s'il faut <b>un groupe de plus</b> (par exemple pour les bus).</p>"
+   }
+  ],
+  "legacy": {
+   "day": 5,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d05-fr",
+  "skill": "cm2.fr.phrase-et-ponctuation",
+  "title": "La phrase : simple, complexe, ponctuation",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Qu'est-ce qu'une phrase ?</h3>\n<p>Une phrase commence par une majuscule, se termine par un point (. ? ! …) et a du sens.</p>\n<ul><li><b>Déclarative</b> : elle raconte (.) — <b>interrogative</b> : elle pose une question (?) — <b>exclamative</b> : elle exprime une émotion (!) — <b>injonctive</b> : elle donne un ordre (. ou !).</li>\n<li>Forme <b>affirmative</b> ou <b>négative</b> (ne… pas, ne… jamais).</li></ul>\n<h3>Phrase simple ou complexe ?</h3>\n<p>On compte les <b>verbes conjugués</b>. Chaque verbe conjugué est le noyau d'une <b>proposition</b>.</p>\n<div class=\"def\"><b>Phrase simple</b> : une seule proposition (« Le renard court. »).<br><b>Phrase complexe</b> : au moins deux propositions.</div>\n<h3>Comment relier les propositions ?</h3>\n<ul><li><b>Juxtaposition</b> : une virgule, un point-virgule ou deux-points (« Il pleut, nous restons. »).</li><li><b>Coordination</b> : mais, ou, et, donc, or, ni, car (« Il court mais il tombe. »).</li><li><b>Subordination</b> : que, qui, quand, parce que… (« Elle dit que le géant dort. »).</li></ul>"
+   }
+  ],
+  "legacy": {
+   "day": 5,
+   "subject": "f"
+  }
+ },
+ {
+  "id": "cm2.d06-ma",
+  "skill": "cm2.ma.multiples-et-diviseurs",
+  "title": "Multiples, diviseurs et critères de divisibilité",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Multiples et diviseurs</h3>\n<p>Les <b>multiples</b> de 8 sont les résultats de la table de 8 : 0, 8, 16, 24, 32… Si 24 est un multiple de 8, alors 8 est un <b>diviseur</b> de 24 (la division tombe juste, sans reste).</p>\n<p>Diviseurs de 24 : 1 ; 2 ; 3 ; 4 ; 6 ; 8 ; 12 ; 24. On les trouve par paires : 1 × 24, 2 × 12, 3 × 8, 4 × 6.</p>\n<h3>Critères de divisibilité</h3>\n<div class=\"def\">par 2 : le chiffre des unités est pair (0, 2, 4, 6, 8)<br>par 5 : il se termine par 0 ou 5<br>par 10 : il se termine par 0<br>par 3 : la somme des chiffres est dans la table de 3<br>par 9 : la somme des chiffres est dans la table de 9<br>par 4 : les deux derniers chiffres forment un multiple de 4</div>\n<div class=\"tip\">Exemple : 4 572 → 4 + 5 + 7 + 2 = 18. 18 est dans les tables de 3 et de 9, donc 4 572 est divisible par 3 et par 9. Il est aussi pair, et 72 est un multiple de 4.</div>"
+   }
+  ],
+  "legacy": {
+   "day": 6,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d06-fr",
+  "skill": "cm2.fr.fonctions",
+  "title": "Les fonctions : sujet, COD, COI, attribut, compléments",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Le sujet</h3>\n<p>Pour le trouver : « <b>Qui est-ce qui</b> + verbe ? » ou « Qu'est-ce qui + verbe ? ». Dans « Le géant dort », qui est-ce qui dort ? Le géant.</p>\n<h3>Le COD (complément d'objet direct)</h3>\n<p>Il complète le verbe <b>sans préposition</b> : « Lerato garde <b>ses chèvres</b>. » (Elle garde quoi ?)</p>\n<h3>Le COI (complément d'objet indirect)</h3>\n<p>Il complète le verbe <b>avec une préposition</b> (à, de) : « Le géant parle <b>à Lerato</b>. » (Il parle à qui ?)</p>\n<h3>L'attribut du sujet</h3>\n<p>Il suit un verbe d'état (<b>être, sembler, paraître, devenir, rester</b>) et dit comment est le sujet : « Le géant est <b>triste</b>. »</p>\n<h3>Les compléments circonstanciels (CC)</h3>\n<p>Ils donnent des précisions : <b>où</b> (lieu), <b>quand</b> (temps), <b>comment</b> (manière), <b>pourquoi</b> (cause). On peut les déplacer ou les supprimer.</p>\n<div class=\"def\">« Chaque matin, Lerato mène ses chèvres dans la vallée. » : Chaque matin = CC de temps ; Lerato = sujet ; ses chèvres = COD ; dans la vallée = CC de lieu.</div>"
+   }
+  ],
+  "legacy": {
+   "day": 6,
+   "subject": "f"
+  }
+ },
+ {
+  "id": "cm2.d08-ma",
+  "skill": "cm2.ma.fractions-sens",
+  "title": "Les fractions : le sens",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Qu'est-ce qu'une fraction ?</h3>\n<p>Une fraction a/b représente <b>a parts égales</b> d'une unité partagée en <b>b parts égales</b>. Le nombre du bas est le <b>dénominateur</b> (en combien de parts on partage), celui du haut est le <b>numérateur</b> (combien de parts on prend).</p>\n[[bar:3/4]]<p class=\"cap\">3/4 : l'unité est partagée en 4 parts égales, on en prend 3.</p>\n[[bar:5/8]]<p class=\"cap\">5/8 : 5 parts sur 8.</p>\n<h3>Fraction d'une quantité</h3>\n<div class=\"def\">3/4 de 20 : 20 ÷ 4 = 5 (une part), puis 5 × 3 = 15.</div>\n<p>On divise par le dénominateur, puis on multiplie par le numérateur.</p>\n<h3>Fractions plus grandes que 1</h3>\n<p>5/4 signifie 5 parts d'un quart : c'est 1 entier et 1/4.</p>\n[[bar:5/4]]"
+   }
+  ],
+  "legacy": {
+   "day": 8,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d08-fr",
+  "skill": "cm2.fr.accords",
+  "title": "Les accords dans le groupe nominal et sujet-verbe",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Le groupe nominal (GN)</h3>\n<p>Dans un GN, le déterminant et l'adjectif s'accordent en <b>genre</b> (masculin / féminin) et en <b>nombre</b> (singulier / pluriel) avec le <b>nom</b> : <i>les petites chèvres blanches</i>.</p>\n<h3>Le féminin</h3>\n<p>On ajoute souvent un <b>e</b> (grand → grande). Parfois on double la consonne (bon → bonne), ou la terminaison change (heureux → heureuse, gentil → gentille).</p>\n<h3>Le pluriel</h3>\n<div class=\"def\">En général : + <b>s</b> (un chat → des chats).<br>-eau, -au → + <b>x</b> (un bateau → des bateaux) ; -eu → + x (un jeu → des jeux).<br>-al → -<b>aux</b> (un cheval → des chevaux) ; -ail → -aux (un travail → des travaux).<br>Les noms en -s, -x, -z ne changent pas (un pays → des pays).</div>\n<h3>L'accord du verbe avec son sujet</h3>\n<p>Le verbe s'accorde avec le <b>sujet</b>, même s'il est loin du verbe. Pour trouver le sujet : « Qui est-ce qui ? ».</p>\n<ul><li>« Les enfants de la voisine <b>jouent</b>. » (sujet : les enfants)</li><li>« Le chien et le chat <b>dorment</b>. » (deux sujets : pluriel)</li><li>« Les chèvres qui <b>courent</b> dans le pré sont blanches. » (qui remplace les chèvres)</li></ul>"
+   }
+  ],
+  "legacy": {
+   "day": 8,
+   "subject": "f"
+  }
+ },
+ {
+  "id": "cm2.d09-ma",
+  "skill": "cm2.ma.fractions-droite-graduee",
+  "title": "Fractions : droite graduée, comparaison, fractions égales",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Sur la droite graduée</h3>\n<p>Entre 0 et 1, on partage l'unité en autant de parts que le dénominateur. Ici, on a partagé chaque unité en 4 : le point rouge est à 7 graduations de 0, c'est donc 7/4.</p>\n[[fline:3,4,7]]\n<h3>Comparer</h3>\n<ul><li>Même dénominateur : la plus grande fraction a le plus grand numérateur (3/7 &lt; 5/7).</li>\n<li>Même numérateur : la plus grande fraction a le plus petit dénominateur (4/5 &gt; 4/9, car des cinquièmes sont plus grands que des neuvièmes).</li>\n<li>On compare aussi à 1 : une fraction est plus grande que 1 si le numérateur est plus grand que le dénominateur.</li></ul>\n<h3>Fractions égales</h3>\n<div class=\"def\">1/2 = 2/4 = 3/6 = 4/8 : on multiplie (ou divise) le numérateur et le dénominateur par le même nombre.</div>\n<h3>Entier + fraction</h3>\n<p>7/4 = 4/4 + 3/4 = 1 + 3/4. Et 2 + 3/8 = 16/8 + 3/8 = 19/8.</p>"
+   }
+  ],
+  "legacy": {
+   "day": 9,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d09-fr",
+  "skill": "cm2.fr.homophones",
+  "title": "Les homophones grammaticaux",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Des mots qui se prononcent pareil</h3>\n<p>Pour ne pas se tromper, on <b>remplace</b> par un autre mot.</p>\n<div class=\"scroll\"><table class=\"tbl\"><thead><tr><th>mot</th><th>astuce</th><th>exemple</th></tr></thead><tbody>\n<tr><td>a / à</td><td>a = avait ; à = préposition</td><td>Léa a un chien. Elle joue à la balle.</td></tr>\n<tr><td>et / est</td><td>est = était</td><td>Paul et Léa. Il est grand.</td></tr>\n<tr><td>on / ont</td><td>ont = avaient ; on = il</td><td>On joue. Ils ont fini.</td></tr>\n<tr><td>son / sont</td><td>sont = étaient ; son = mon</td><td>Son ami. Ils sont là.</td></tr>\n<tr><td>ou / où</td><td>ou = ou bien ; où = lieu</td><td>Thé ou café ? Où vas-tu ?</td></tr>\n<tr><td>ce / se</td><td>se = me, te (se lever)</td><td>Ce livre. Il se lève.</td></tr>\n<tr><td>ces / ses</td><td>ses = mes ; ces = ceux-ci</td><td>Ces élèves. Il range ses livres.</td></tr>\n<tr><td>c'est / s'est</td><td>s'est = s'était</td><td>C'est beau. Elle s'est levée.</td></tr>\n<tr><td>la / là / l'a</td><td>l'a = l'avait ; là = ici</td><td>Il l'a vue. Elle est là.</td></tr></tbody></table></div>"
+   }
+  ],
+  "legacy": {
+   "day": 9,
+   "subject": "f"
+  }
+ },
+ {
+  "id": "cm2.d10-ma",
+  "skill": "cm2.ma.fractions-decimales",
+  "title": "Fractions décimales et nombres à virgule",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Fractions décimales</h3>\n<p>Une fraction décimale a pour dénominateur 10, 100, 1 000…</p>\n<div class=\"def\">3/10 = 0,3 (3 dixièmes) &nbsp;|&nbsp; 25/100 = 0,25 (25 centièmes) &nbsp;|&nbsp; 3 + 6/10 = 3,6</div>\n<p>Dans un nombre à virgule, on lit : <b>dixièmes</b> (1<sup>er</sup> chiffre après la virgule), <b>centièmes</b> (2<sup>e</sup>), <b>millièmes</b> (3<sup>e</sup>).</p>\n<h3>Passer d'une fraction à un décimal</h3>\n<p>On cherche une fraction égale qui a 10 ou 100 au dénominateur.</p>\n<div class=\"def\">1/2 = 5/10 = 0,5 &nbsp;|&nbsp; 1/4 = 25/100 = 0,25 &nbsp;|&nbsp; 3/4 = 75/100 = 0,75 &nbsp;|&nbsp; 1/5 = 2/10 = 0,2</div>\n<h3>Comparer des nombres à virgule</h3>\n<p>On compare d'abord la partie entière, puis les dixièmes, les centièmes… 0,5 = 0,50 est plus grand que 0,45.</p>"
+   }
+  ],
+  "legacy": {
+   "day": 10,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d10-fr",
+  "skill": "cm2.fr.lexique",
+  "title": "Le lexique : champs lexicaux, synonymes, familles de mots",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Le champ lexical</h3>\n<p>C'est l'ensemble des mots d'un même thème : <i>mer</i> → vague, bateau, plage, marin, naviguer.</p>\n<h3>Synonymes et contraires</h3>\n<ul><li><b>Synonymes</b> : mots de sens proche (grand / immense ; peur / frayeur).</li><li><b>Contraires</b> (antonymes) : courageux / lâche ; apparaître / disparaître.</li></ul>\n<h3>Polysémie</h3>\n<p>Un mot peut avoir <b>plusieurs sens</b> : une <i>feuille</i> d'arbre, une <i>feuille</i> de papier ; une <i>carte</i> au trésor, une <i>carte</i> de jeu.</p>\n<h3>Niveaux de langue</h3>\n<div class=\"def\">familier : bagnole, bouquin, rigoler — courant : voiture, livre, rire — soutenu : automobile, ouvrage, s'esclaffer</div>\n<h3>Formation des mots</h3>\n<ul><li><b>Famille de mots</b> (même radical) : terre, terrain, atterrir, souterrain, terrestre.</li><li><b>Préfixes</b> (avant le radical) : re- (de nouveau : refaire), dé- (contraire : défaire), in-/im- (contraire : impossible).</li><li><b>Suffixes</b> (après le radical) : -eur (chanteur), -ment (lentement), -tion (action).</li></ul>"
+   }
+  ],
+  "legacy": {
+   "day": 10,
+   "subject": "f"
+  }
+ },
+ {
+  "id": "cm2.d11-ma",
+  "skill": "cm2.ma.perimetres-et-longueurs",
+  "title": "Périmètres et unités de longueur",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Le périmètre</h3>\n<p>Le <b>périmètre</b> d'une figure est la <b>longueur de son contour</b>.</p>\n<div class=\"def\">Polygone : somme de tous les côtés.<br>Carré de côté c : P = 4 × c.<br>Rectangle de longueur L et de largeur l : P = 2 × (L + l).</div>\n[[grid:5,3]]<p class=\"cap\">Rectangle de 5 sur 3 : P = 2 × (5 + 3) = 16.</p>\n<h3>Unités de longueur</h3>\n<div class=\"scroll\"><table class=\"tbl num\"><thead><tr><th>km</th><th>hm</th><th>dam</th><th>m</th><th>dm</th><th>cm</th><th>mm</th></tr></thead><tbody><tr><td></td><td></td><td></td><td>1</td><td>0</td><td>0</td><td></td></tr></tbody></table></div>\n<p>On passe d'une unité à la suivante en multipliant ou en divisant par 10. 1 m = 100 cm ; 1 km = 1 000 m ; 1 cm = 10 mm.</p>\n<div class=\"tip\">Pour calculer un périmètre, convertis d'abord toutes les longueurs dans la même unité.</div>"
+   }
+  ],
+  "legacy": {
+   "day": 11,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d11-fr",
+  "skill": "cm2.fr.lire-pour-comprendre",
+  "title": "Lire pour comprendre : explicite et implicite",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Explicite ou implicite ?</h3>\n<p>Une information est <b>explicite</b> quand elle est écrite dans le texte. Elle est <b>implicite</b> quand il faut la <b>deviner</b> avec des indices : c'est une <b>inférence</b>.</p>\n<div class=\"def\">« Il rentra, ôta son manteau trempé et tendit les mains vers le feu. » → Implicite : il pleut ou il fait froid dehors.</div>\n<h3>Les mots qui remplacent d'autres mots</h3>\n<p>Pour ne pas répéter, l'auteur utilise des pronoms (il, elle, la, celui-ci) ou d'autres noms (la fillette, l'enfant). Il faut retrouver ce qu'ils remplacent.</p>\n<h3>Les connecteurs</h3>\n<p><b>temps</b> : d'abord, puis, ensuite, soudain, enfin — <b>cause</b> : parce que, car — <b>conséquence</b> : donc, alors — <b>opposition</b> : mais, pourtant.</p>\n<h3>Ma méthode</h3>\n<ol><li>Je lis le titre et je fais une hypothèse.</li><li>Je lis tout le texte une première fois.</li><li>Je lis les questions, puis je relis.</li><li>Je <b>justifie</b> avec une phrase du texte.</li></ol>\n<div class=\"lesson-sub\"><b>Texte étudié : « La clé rouillée »</b><br><i>Tom trouva au fond du jardin une clé rouillée. Il la nettoya avec soin, puis il courut vers le vieux hangar. Ses mains tremblaient un peu. La porte grinça, mais elle s'ouvrit. Tom retint son souffle : devant lui, sous une toile d'araignée, brillait un vélo rouge. C'était le vélo dont son grand-père lui parlait toujours.</i></div>"
+   }
+  ],
+  "legacy": {
+   "day": 11,
+   "subject": "f"
+  }
+ },
+ {
+  "id": "cm2.d12-ma",
+  "skill": "cm2.ma.aires",
+  "title": "Aires",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>L'aire</h3>\n<p>L'<b>aire</b> mesure la <b>surface</b> d'une figure. On compte combien de carrés unités elle contient.</p>\n[[grid:5,3]]<p class=\"cap\">5 × 3 = 15 carrés : l'aire est 15 unités d'aire.</p>\n<div class=\"def\">Rectangle : A = L × l<br>Carré : A = c × c<br>Triangle : A = (base × hauteur) ÷ 2</div>\n[[tri:6,4]]<p class=\"cap\">Un triangle est la moitié d'un rectangle : (6 × 4) ÷ 2 = 12.</p>\n<h3>Unités d'aire</h3>\n<p>cm², m², km². 1 m² = 10 000 cm². Un hectare (ha) = 10 000 m².</p>\n<div class=\"tip\">Ne mélange pas : le périmètre se mesure en cm, m… ; l'aire se mesure en cm², m²…. Deux figures de même périmètre n'ont pas toujours la même aire.</div>"
+   }
+  ],
+  "legacy": {
+   "day": 12,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d12-fr",
+  "skill": "cm2.fr.ecrire-un-recit",
+  "title": "Écrire un récit : planifier, rédiger, réviser",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>1. Planifier</h3>\n<p>Avant d'écrire, je réponds : <b>qui</b> est le héros ? <b>où</b> et <b>quand</b> ? Quel est <b>le problème</b> ? Quelles sont <b>les épreuves</b> ? Comment l'histoire <b>finit</b>-elle ? Je remplis un plan en cinq étapes (le schéma narratif).</p>\n<h3>2. Écrire le premier jet</h3>\n<ul><li>Imparfait pour décrire, passé simple pour les actions.</li><li>Connecteurs : un jour, soudain, ensuite, enfin…</li><li>Dialogues : un tiret ou des guillemets, des verbes de parole (dit-il, répondit-elle, s'écria-t-il).</li></ul>\n<h3>3. Réviser avec la grille</h3>\n<div class=\"def\">□ L'histoire est claire du début à la fin.<br>□ Les temps du récit sont bien employés.<br>□ J'ai accordé les verbes avec leur sujet.<br>□ J'ai accordé les noms et les adjectifs.<br>□ Chaque phrase commence par une majuscule et finit par un point.<br>□ J'ai vérifié les mots difficiles.</div>\n<h3>4. Réécrire</h3>\n<p>Je recopie proprement ma version corrigée. Un auteur relit toujours son texte au moins deux fois.</p>"
+   }
+  ],
+  "legacy": {
+   "day": 12,
+   "subject": "f"
+  }
+ },
+ {
+  "id": "cm2.d13-ma",
+  "skill": "cm2.ma.resolution-de-problemes",
+  "title": "Résolution de problèmes",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>La méthode en 6 étapes</h3>\n<ol><li><b>Lire</b> deux fois et souligner les données utiles.</li>\n<li><b>Dessiner</b> un schéma ou un tableau.</li>\n<li><b>Prévoir</b> : combien de calculs ? lesquels ?</li>\n<li><b>Estimer</b> le résultat avec des nombres ronds.</li>\n<li><b>Calculer</b> proprement, étape par étape.</li>\n<li><b>Vérifier</b> (le résultat est-il vraisemblable ?) puis écrire une <b>phrase réponse</b>.</li></ol>\n<h3>Problèmes à plusieurs étapes</h3>\n<p>Certaines questions cachent une question intermédiaire. Exemple : « Il paie avec 100 rands, combien lui rend-on ? » demande d'abord de calculer le prix total.</p>\n<h3>Défis de type Kangourou</h3>\n<p>Ce sont des problèmes de logique : on essaie, on organise dans un tableau, on élimine les réponses impossibles.</p>\n<div class=\"tip\">Une bonne réponse ressemble à : « Thabo se fait rendre 32 rands. » (avec l'unité et une phrase).</div>"
+   }
+  ],
+  "legacy": {
+   "day": 13,
+   "subject": "m"
+  }
+ },
+ {
+  "id": "cm2.d13-fr",
+  "skill": "cm2.fr.conditionnel-et-oral",
+  "title": "Le conditionnel et l'oral",
+  "blocks": [
+   {
+    "kind": "html",
+    "title": "Cours",
+    "text": "<h3>Le conditionnel présent</h3>\n<p>Il se forme avec le <b>radical du futur</b> + les terminaisons de l'<b>imparfait</b> : -ais, -ais, -ait, -ions, -iez, -aient.</p>\n<div class=\"def\">chanter : je chanterais, tu chanterais, il chanterait, nous chanterions, vous chanteriez, ils chanteraient<br>être : je serais ; avoir : j'aurais ; aller : j'irais ; faire : je ferais ; pouvoir : je pourrais ; vouloir : je voudrais</div>\n<p>Il exprime un <b>souhait</b>, une <b>demande polie</b> (« Je voudrais… »), ou une <b>hypothèse</b> : « <b>Si</b> j'avais une carte, je trouverais le trésor » (si + imparfait → conditionnel).</p>\n<h3>Parler à l'oral</h3>\n<ul><li><b>Lire à voix haute</b> : je respecte la ponctuation, je fais des pauses, je fais les liaisons, je change de ton pour les dialogues.</li><li><b>Raconter une histoire</b> : j'utilise mon plan, je varie la voix, je regarde mon auditoire.</li><li><b>Écouter</b> : je ne coupe pas la parole, je peux <b>reformuler</b> (« Si j'ai bien compris… »).</li></ul>"
+   }
+  ],
+  "legacy": {
+   "day": 13,
+   "subject": "f"
+  }
+ }
+]

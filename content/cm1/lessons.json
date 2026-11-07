@@ -1,0 +1,176 @@
+[
+ {
+  "id": "cm1.decimaux-lecon",
+  "skill": "cm1.ma.decimaux",
+  "title": "Les nombres décimaux",
+  "minutes": 10,
+  "summary": "Un nombre décimal a une partie entière et une partie décimale.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Dans 3,25 : 3 est la partie entière, 25 la partie décimale. Le premier chiffre après la virgule compte les dixièmes, le deuxième les centièmes."
+   },
+   {
+    "kind": "example",
+    "title": "Exemple",
+    "text": "3,25 = 3 unités + 2 dixièmes + 5 centièmes. On a aussi 1/4 = 0,25."
+   }
+  ]
+ },
+ {
+  "id": "cm1.division-euclidienne-lecon",
+  "skill": "cm1.ma.division-euclidienne",
+  "title": "Division euclidienne",
+  "minutes": 8,
+  "summary": "dividende = diviseur × quotient + reste, avec reste < diviseur.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Diviser 47 par 5 : 47 = 5 × 9 + 2. Le quotient est 9 et le reste est 2. Le reste est toujours plus petit que le diviseur."
+   }
+  ]
+ },
+ {
+  "id": "cm1.nombres-million-lecon",
+  "skill": "cm1.ma.nombres-million",
+  "title": "Les nombres jusqu’au million",
+  "minutes": 8,
+  "summary": "On lit par tranches de trois chiffres.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Dans 482 105 : 482 milliers et 105 unités. Un million s’écrit 1 000 000 (1 suivi de six zéros)."
+   }
+  ]
+ },
+ {
+  "id": "cm1.addition-soustraction-lecon",
+  "skill": "cm1.ma.addition-soustraction",
+  "title": "Additionner et soustraire des entiers",
+  "minutes": 8,
+  "summary": "On aligne les chiffres et on gère les retenues.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour vérifier une soustraction a − b = c, on peut calculer c + b : on doit retrouver a. Pour contrôler, on arrondit les nombres."
+   }
+  ]
+ },
+ {
+  "id": "cm1.multiplication-lecon",
+  "skill": "cm1.ma.multiplication",
+  "title": "Multiplication posée",
+  "minutes": 8,
+  "summary": "On multiplie par chaque chiffre du multiplicateur, puis on additionne.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "48 × 23 = 48 × 3 + 48 × 20 = 144 + 960 = 1 104."
+   }
+  ]
+ },
+ {
+  "id": "cm1.fractions-lecon",
+  "skill": "cm1.ma.fractions",
+  "title": "Fractions",
+  "minutes": 8,
+  "summary": "Une fraction partage un tout en parts égales.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Dans 3/5, le dénominateur 5 indique le nombre de parts égales et le numérateur 3 le nombre de parts prises. Une fraction supérieure à 1 a un numérateur plus grand que son dénominateur."
+   }
+  ]
+ },
+ {
+  "id": "cm1.proportionnalite-lecon",
+  "skill": "cm1.ma.proportionnalite",
+  "title": "Proportionnalité",
+  "minutes": 8,
+  "summary": "On passe d’une ligne à l’autre en multipliant par un même nombre.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Si 4 stylos coûtent 6 €, 8 stylos coûtent 12 € (le double). Pour 1 stylo : 6 ÷ 4 = 1,50 €."
+   }
+  ]
+ },
+ {
+  "id": "cm1.longueurs-masses-lecon",
+  "skill": "cm1.ma.longueurs-masses",
+  "title": "Mesures et conversions",
+  "minutes": 8,
+  "summary": "Chaque unité vaut 10 fois la suivante.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "1 km = 1 000 m ; 1 m = 100 cm ; 1 kg = 1 000 g ; 1 L = 1 000 mL. Pour convertir, on multiplie ou on divise par 10, 100 ou 1 000."
+   }
+  ]
+ },
+ {
+  "id": "cm1.durees-lecon",
+  "skill": "cm1.ma.durees",
+  "title": "Durées",
+  "minutes": 8,
+  "summary": "1 h = 60 min ; 1 min = 60 s.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour calculer une durée, on compte d’abord jusqu’à l’heure pleine, puis on ajoute les heures et les minutes restantes."
+   }
+  ]
+ },
+ {
+  "id": "cm1.angles-lecon",
+  "skill": "cm1.ma.angles",
+  "title": "Les angles",
+  "minutes": 8,
+  "summary": "Droit : 90°. Aigu : moins de 90°. Obtus : plus de 90°.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "On compare les angles avec un gabarit ou on les mesure au rapporteur. Un angle droit mesure 90°. Un angle aigu est plus petit qu’un angle droit, un angle obtus est plus grand."
+   }
+  ]
+ },
+ {
+  "id": "cm1.droites-figures-lecon",
+  "skill": "cm1.ma.droites-figures",
+  "title": "Droites et figures",
+  "minutes": 8,
+  "summary": "Perpendiculaires : angle droit. Parallèles : même écart.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Deux droites perpendiculaires forment un angle droit. Deux droites parallèles ne se coupent jamais. Le losange a quatre côtés égaux ; le carré est à la fois un rectangle et un losange."
+   }
+  ]
+ },
+ {
+  "id": "cm1.symetrie-lecon",
+  "skill": "cm1.ma.symetrie",
+  "title": "Symétrie axiale",
+  "minutes": 8,
+  "summary": "Pliage le long de l’axe : les deux parties se superposent.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Le symétrique d’un point par rapport à une droite est à la même distance de la droite, de l’autre côté, sur la perpendiculaire à l’axe."
+   }
+  ]
+ },
+ {
+  "id": "cm1.solides-lecon",
+  "skill": "cm1.ma.solides",
+  "title": "Solides",
+  "minutes": 8,
+  "summary": "Cube et pavé droit : 6 faces, 12 arêtes, 8 sommets.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Un patron est une figure plane qui, pliée, forme un solide. Le cube a 6 faces carrées ; le pavé droit a 6 faces rectangulaires."
+   }
+  ]
+ }
+]

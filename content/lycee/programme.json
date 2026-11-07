@@ -1,0 +1,4180 @@
+{
+ "blocks": [
+  {
+   "id": "maths-2nde",
+   "subject": "maths",
+   "subjectName": "Mathématiques",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "A",
+   "title": "Mathématiques – Seconde",
+   "exigences": "Horaire de 4 h hebdomadaires. Le programme consolide le calcul numérique et littéral, introduit les fonctions de référence, la géométrie repérée et vectorielle, les statistiques et les probabilités, avec une pratique régulière de l'algorithmique en Python et d'automatismes (calcul mental, pourcentages, proportionnalité, évaluation d'ordres de grandeur).",
+   "competences": [
+    "Chercher : analyser un problème, expérimenter, émettre une conjecture.",
+    "Modéliser : traduire une situation en langage mathématique.",
+    "Représenter : graphiques, tableaux de variations, schémas.",
+    "Calculer : mener un calcul algébrique ou numérique, de tête ou à la calculatrice.",
+    "Raisonner : déduire, justifier, démontrer, utiliser un contre-exemple.",
+    "Communiquer : rédiger une solution claire, utiliser le vocabulaire ensembliste et logique."
+   ],
+   "contenus": [
+    "Nombres et calculs : ensembles N, Z, D, Q, R ; intervalles ; valeur absolue ; puissances ; racines carrées ; identités remarquables ; équations et inéquations du premier degré.",
+    "Fonctions : notion de fonction, courbe, variations, extremums ; fonctions carré, inverse, racine carrée, cube ; fonctions affines ; fonctions polynômes du second degré (forme canonique abordée).",
+    "Géométrie : repérage, distance, milieu, vecteurs, colinéarité, équations de droites, géométrie plane.",
+    "Statistiques et probabilités : moyenne, médiane, quartiles, écart-type ; fréquences ; probabilités sur un univers fini ; échantillonnage et fluctuation.",
+    "Algorithmique : variables, boucles, instructions conditionnelles, fonctions Python."
+   ],
+   "illustration": "Situation de modélisation : une entreprise de transport facture un trajet 4 € de prise en charge plus 1,20 € par kilomètre. La fonction affine f(x)=1,2x+4 modélise le prix. L'élève trace la droite, détermine graphiquement le prix pour 15 km (22 €), compare avec un concurrent g(x)=1,5x+1 et résout 1,2x+4=1,5x+1 pour trouver le point d'égalité (x=10 km). On y travaille représentation, modélisation, résolution algébrique et interprétation.",
+   "approfondir": "Ouvertures possibles : lien entre fonction du second degré et trajectoire parabolique en physique ; introduction à la preuve par l'absurde (irrationalité de √2) ; programmation de la méthode de dichotomie pour résoudre f(x)=0 ; simulation de lancers de dés pour illustrer la loi des grands nombres.",
+   "exercices": [
+    {
+     "q": "Soit f(x)=x²−4x+1. Écrire f sous forme canonique et en déduire son minimum.",
+     "a": "f(x)=(x−2)²−3. Le carré étant positif ou nul, f(x)≥−3 avec égalité en x=2 : minimum −3 atteint en x=2."
+    },
+    {
+     "q": "Dans un repère, A(1;2) et B(4;6). Calculer les coordonnées du vecteur AB, la distance AB et le milieu de [AB].",
+     "a": "AB=(3;4) ; AB=√(9+16)=5 ; milieu (2,5;4)."
+    },
+    {
+     "q": "Un prix augmente de 20 % puis baisse de 20 %. Quelle est la variation globale ?",
+     "a": "Coefficient 1,2×0,8=0,96 : baisse globale de 4 %."
+    },
+    {
+     "q": "Écrire en Python une fonction moyenne(L) qui renvoie la moyenne d'une liste de nombres.",
+     "a": "def moyenne(L): s=0\n for x in L: s=s+x\n return s/len(L)"
+    }
+   ],
+   "examen": {
+    "title": "Devoir commun de mathématiques – seconde – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Automatismes (sans calculatrice)",
+      "5",
+      "10 questions courtes : pourcentages, fractions, puissances, lecture graphique, développer-factoriser"
+     ],
+     [
+      "Exercice 1 – Fonctions",
+      "5",
+      "Étude d'une fonction affine et d'un second degré, tableau de variations, inéquation"
+     ],
+     [
+      "Exercice 2 – Géométrie repérée",
+      "5",
+      "Vecteurs, colinéarité, équation de droite, nature d'un triangle"
+     ],
+     [
+      "Exercice 3 – Probabilités/statistiques et algorithmique",
+      "5",
+      "Tableau d'effectifs, médiane, quartiles, probabilité, compléter un script Python"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Automatismes et calcul",
+      "/5",
+      "0–1.5 : automatismes et calcul non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Modélisation et choix de méthode",
+      "/5",
+      "0–1.5 : modélisation et choix de méthode non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Rigueur du raisonnement et justification",
+      "/5",
+      "0–1.5 : rigueur du raisonnement et justification non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Qualité de la rédaction et de la communication",
+      "/3",
+      "0–0.9 : qualité de la rédaction et de la communication non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Algorithmique et usage des outils",
+      "/2",
+      "0–0.6 : algorithmique et usage des outils non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "maths-1ere",
+   "subject": "maths",
+   "subjectName": "Mathématiques",
+   "level": "1ere",
+   "levelName": "Première",
+   "part": "A",
+   "title": "Mathématiques – Première",
+   "exigences": "Spécialité mathématiques : 4 h hebdomadaires (ou enseignement scientifique pour les élèves ne conservant pas la spécialité). Le programme développe l'analyse (dérivation), les suites, le second degré, le produit scalaire, les probabilités conditionnelles et variables aléatoires, avec une forte composante algorithmique.",
+   "competences": [
+    "Utiliser le calcul différentiel pour étudier une fonction.",
+    "Modéliser des phénomènes discrets par des suites.",
+    "Mobiliser le produit scalaire et la géométrie repérée.",
+    "Calculer et interpréter des probabilités conditionnelles.",
+    "Programmer en Python des algorithmes de seuil, de calcul de termes, de simulation.",
+    "Démontrer et rédiger avec rigueur (récurrence, disjonction de cas)."
+   ],
+   "contenus": [
+    "Second degré : discriminant, factorisation, signe, résolution d'inéquations.",
+    "Dérivation : nombre dérivé, tangente, dérivées usuelles, produit, quotient, composée avec (ax+b), variations et extremums.",
+    "Fonction exponentielle : définition par f'=f, f(0)=1, propriétés algébriques, variations.",
+    "Suites : arithmétiques, géométriques, sens de variation, modes de génération, algorithmes de seuil.",
+    "Trigonométrie : cercle trigonométrique, radian, fonctions cosinus et sinus.",
+    "Géométrie : produit scalaire, orthogonalité, équations de cercles.",
+    "Probabilités : probabilité conditionnelle, arbres, formule des probabilités totales, indépendance, variable aléatoire, espérance, variance, loi binomiale."
+   ],
+   "illustration": "Étude de f(x)=x³−3x²+2. On calcule f'(x)=3x²−6x=3x(x−2). Le signe de f' donne : f croissante sur ]−∞;0], décroissante sur [0;2], croissante sur [2;+∞[. Maximum local f(0)=2, minimum local f(2)=−2. L'équation de la tangente en x=1 est y=f'(1)(x−1)+f(1)=−3(x−1)+0, soit y=−3x+3. L'élève relie tableau de variations, graphique et lecture géométrique de la dérivée.",
+   "approfondir": "Prolongements : méthode de Newton pour approcher une racine (algorithme Python) ; modélisation de la croissance d'un capital par suite géométrique et comparaison avec l'exponentielle ; paradoxe du faux positif (théorème de Bayes) ; lien entre produit scalaire et travail d'une force en physique.",
+   "exercices": [
+    {
+     "q": "Résoudre 2x²−x−6=0.",
+     "a": "Δ=1+48=49 ; x=(1±7)/4 ; solutions x=2 et x=−3/2."
+    },
+    {
+     "q": "Une suite (u_n) est arithmétique, u_0=3 et de raison 2. Calculer u_10 et la somme S=u_0+…+u_10.",
+     "a": "u_10=3+20=23 ; S=11×(3+23)/2=143."
+    },
+    {
+     "q": "Une maladie touche 2 % d'une population. Un test est positif pour 95 % des malades et pour 3 % des non-malades. Quelle est la probabilité d'être malade sachant que le test est positif ?",
+     "a": "P(M∩T)=0,02×0,95=0,019 ; P(T)=0,019+0,98×0,03=0,0484 ; P(M|T)=0,019/0,0484≈0,39. Un test positif ne signifie malade que dans environ 39 % des cas, d'où l'intérêt de l'interprétation par arbre."
+    },
+    {
+     "q": "Écrire un algorithme Python qui renvoie le plus petit entier n tel que 1000×1,02^n ≥ 1500.",
+     "a": "def seuil(): n=0; u=1000\n while u<1500: u=u*1.02; n=n+1\n return n  (résultat : n=21)"
+    }
+   ],
+   "examen": {
+    "title": "Épreuve commune de spécialité mathématiques – première – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1 – Second degré et dérivation",
+      "6",
+      "Étude complète d'une fonction polynôme, tangente, optimisation"
+     ],
+     [
+      "Exercice 2 – Suites",
+      "5",
+      "Suite définie par récurrence, suite auxiliaire géométrique, seuil en Python"
+     ],
+     [
+      "Exercice 3 – Probabilités",
+      "5",
+      "Arbre pondéré, probabilités totales, variable aléatoire, espérance"
+     ],
+     [
+      "Exercice 4 – Géométrie et trigonométrie",
+      "4",
+      "Produit scalaire, angle, équation de cercle"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Maîtrise des techniques de calcul",
+      "/5",
+      "0–1.5 : maîtrise des techniques de calcul non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Modélisation et stratégie",
+      "/5",
+      "0–1.5 : modélisation et stratégie non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Raisonnement et justification",
+      "/5",
+      "0–1.5 : raisonnement et justification non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Algorithmique et Python",
+      "/3",
+      "0–0.9 : algorithmique et python non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Rédaction et présentation",
+      "/2",
+      "0–0.6 : rédaction et présentation non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "maths-Tle",
+   "subject": "maths",
+   "subjectName": "Mathématiques",
+   "level": "Tle",
+   "levelName": "Terminale",
+   "part": "A",
+   "title": "Mathématiques – Terminale",
+   "exigences": "Spécialité mathématiques : 6 h hebdomadaires ; options mathématiques expertes (3 h) ou complémentaires (3 h). Épreuve écrite terminale de 4 h, coefficient élevé, deux ou trois exercices et un volet d'automatismes.",
+   "competences": [
+    "Étudier une fonction exponentielle ou logarithme.",
+    "Raisonner par récurrence et par limite.",
+    "Calculer des intégrales, des primitives et des aires.",
+    "Manier les vecteurs, droites et plans de l'espace.",
+    "Utiliser la loi binomiale et la concentration.",
+    "Argumenter, démontrer et communiquer à l'écrit comme à l'oral."
+   ],
+   "contenus": [
+    "Limites de suites et de fonctions, théorème des gendarmes, croissances comparées, asymptotes.",
+    "Continuité, théorème des valeurs intermédiaires, convexité, points d'inflexion.",
+    "Fonction logarithme népérien, exponentielle, fonctions composées.",
+    "Primitives, équations différentielles y'=ay+b, intégrale et aire, valeur moyenne.",
+    "Géométrie dans l'espace : droites et plans, représentations paramétriques, produit scalaire dans l'espace, orthogonalité.",
+    "Combinatoire et dénombrement ; probabilités : loi binomiale, espérance, variance, loi des grands nombres, sommes de variables aléatoires.",
+    "Suites : récurrence, suites monotones bornées, limites."
+   ],
+   "illustration": "Étude de f(x)=x·e^(−x) sur [0;+∞[. f'(x)=(1−x)e^(−x), maximum en x=1 valant 1/e≈0,368. Par croissances comparées, f(x)→0 quand x→+∞, d'où l'axe des abscisses comme asymptote horizontale. Une primitive est F(x)=−(x+1)e^(−x), ce qui permet de calculer l'aire sous la courbe : ∫₀¹ f = 1−2/e ≈ 0,264.",
+   "approfondir": "Prolongements : concentration de la loi binomiale et inégalité de Bienaymé-Tchebychev ; modélisation d'un refroidissement (équation différentielle) ; nombres complexes et géométrie plane (expertes) ; liens avec la cryptographie RSA (arithmétique) ; simulation d'une marche aléatoire en Python.",
+   "exercices": [
+    {
+     "q": "Calculer I=∫₀¹ x e^x dx.",
+     "a": "Intégration par parties : I=[(x−1)e^x]₀¹ = 0−(−1) = 1."
+    },
+    {
+     "q": "X suit la loi binomiale B(10 ; 0,3). Calculer P(X=2).",
+     "a": "P=C(10,2)×0,3²×0,7⁸=45×0,09×0,05765≈0,2335."
+    },
+    {
+     "q": "Soit u_(n+1)=0,5u_n+3, u_0=1. Montrer que v_n=u_n−6 est géométrique et déterminer la limite de u_n.",
+     "a": "v_(n+1)=0,5u_n+3−6=0,5(u_n−6)=0,5v_n : géométrique de raison 0,5, v_0=−5. u_n=6−5×0,5^n → 6."
+    },
+    {
+     "q": "Dans l'espace, A(1;0;2), B(3;1;0), C(0;2;1). Calculer le produit scalaire AB·AC et en déduire l'angle BAC.",
+     "a": "AB=(2;1;−2), AC=(−1;2;−1) ; AB·AC=−2+2+2=2 ; |AB|=3, |AC|=√6 ; cos θ=2/(3√6)≈0,272 ; θ≈74°."
+    }
+   ],
+   "examen": {
+    "title": "Baccalauréat blanc – mathématiques – durée : 4 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1 – Fonctions (exponentielle/logarithme)",
+      "6",
+      "Limites, dérivée, TVI, convexité, aire"
+     ],
+     [
+      "Exercice 2 – Suites",
+      "5",
+      "Récurrence, limite, algorithme de seuil"
+     ],
+     [
+      "Exercice 3 – Géométrie dans l'espace",
+      "5",
+      "Repérage, plans, distances, orthogonalité"
+     ],
+     [
+      "Exercice 4 – Probabilités",
+      "4",
+      "Loi binomiale, probabilités conditionnelles, espérance"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Calcul et techniques d'analyse",
+      "/5",
+      "0–1.5 : calcul et techniques d'analyse non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Modélisation et stratégie",
+      "/4",
+      "0–1.2 : modélisation et stratégie non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Démonstration et rigueur",
+      "/5",
+      "0–1.5 : démonstration et rigueur non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Géométrie et probabilités",
+      "/4",
+      "0–1.2 : géométrie et probabilités non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Rédaction, soin et présentation",
+      "/2",
+      "0–0.6 : rédaction, soin et présentation non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "physique-2nde",
+   "subject": "physique",
+   "subjectName": "Physique",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "B",
+   "title": "Physique – Seconde",
+   "exigences": "Physique-chimie : 3 h hebdomadaires dont des séances de travaux pratiques en demi-groupe. Les parties physiques portent sur le mouvement et les forces, l'énergie électrique, les signaux (sonores, lumineux) et la lumière.",
+   "competences": [
+    "S'approprier : extraire et organiser l'information d'un énoncé ou d'un document.",
+    "Analyser/raisonner : formuler une hypothèse, proposer une stratégie de résolution, modéliser.",
+    "Réaliser : mettre en œuvre un protocole, effectuer un calcul avec les bons chiffres significatifs.",
+    "Valider : vérifier la cohérence, estimer une incertitude, discuter de l'ordre de grandeur.",
+    "Communiquer : présenter une démarche et un résultat avec un vocabulaire scientifique précis."
+   ],
+   "contenus": [
+    "Description d'un mouvement : référentiel, trajectoire, vecteur vitesse, vitesse moyenne.",
+    "Interactions : action mécanique, force, poids, principe d'inertie, représentation vectorielle.",
+    "Énergie : énergie cinétique, puissance, énergie électrique, loi d'Ohm, loi des nœuds et des mailles, conducteurs ohmiques.",
+    "Signaux : signal sonore (période, fréquence, intensité), vitesse du son, signaux lumineux, lois de Snell-Descartes, spectres.",
+    "Capteurs et mesures : incertitudes de mesure, chiffres significatifs, traitement par tableur."
+   ],
+   "illustration": "Mesure de la vitesse du son : deux microphones espacés de 1,00 m sont reliés à une carte d'acquisition. Le décalage Δt=2,94 ms donne v=d/Δt≈340 m/s. L'élève compare avec la valeur de référence (340 m/s à 15 °C) et discute les sources d'incertitude (précision de la distance, résolution temporelle).",
+   "approfondir": "Pour aller plus loin : sonar et échographie (temps de vol), effet Doppler, calcul de la puissance d'un radiateur par mesure de tension et de courant, lien entre énergie cinétique et sécurité routière (distance de freinage proportionnelle à v²).",
+   "exercices": [
+    {
+     "q": "Une voiture de 1200 kg roule à 90 km/h. Calculer son énergie cinétique.",
+     "a": "v=25 m/s ; Ec=½×1200×25²=375 000 J."
+    },
+    {
+     "q": "Un rayon lumineux passe de l'air (n=1,00) au verre (n=1,50) avec un angle d'incidence de 30°. Calculer l'angle de réfraction.",
+     "a": "sin r=sin 30°/1,5=0,333 ; r≈19,5°."
+    },
+    {
+     "q": "Un conducteur ohmique de 220 Ω est soumis à 12 V. Calculer l'intensité et la puissance.",
+     "a": "I=12/220≈54,5 mA ; P=U×I≈0,65 W."
+    },
+    {
+     "q": "Un sonar émet un signal ultrasonore qui revient au bout de 0,40 s dans l'eau (v=1500 m/s). Déterminer la profondeur.",
+     "a": "Distance aller-retour 600 m ; profondeur 300 m."
+    }
+   ],
+   "examen": {
+    "title": "Devoir surveillé de physique – seconde – durée : 1 h 30",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1 – Mouvement et forces",
+      "6",
+      "Graphes position-temps, forces sur un mobile, principe d'inertie"
+     ],
+     [
+      "Exercice 2 – Électricité",
+      "5",
+      "Loi d'Ohm, circuit série/dérivation, puissance"
+     ],
+     [
+      "Exercice 3 – Ondes sonores",
+      "5",
+      "Période, fréquence, vitesse de propagation"
+     ],
+     [
+      "Exercice 4 – Réfraction",
+      "4",
+      "Loi de Snell-Descartes, tracé du rayon"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "S'approprier l'information",
+      "/4",
+      "0–1.2 : s'approprier l'information non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyser et raisonner",
+      "/5",
+      "0–1.5 : analyser et raisonner non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Réaliser : calculs, unités, chiffres significatifs",
+      "/5",
+      "0–1.5 : réaliser : calculs, unités, chiffres significatifs non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Valider et discuter",
+      "/3",
+      "0–0.9 : valider et discuter non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Communiquer",
+      "/3",
+      "0–0.9 : communiquer non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "physique-1ere",
+   "subject": "physique",
+   "subjectName": "Physique",
+   "level": "1ere",
+   "levelName": "Première",
+   "part": "B",
+   "title": "Physique – Première",
+   "exigences": "Spécialité physique-chimie : 4 h hebdomadaires (dont environ 2 h de travaux pratiques). Mobilisation de capacités numériques (Python, tableur, simulation), pratique de l'incertitude de mesure et rédaction structurée de comptes rendus.",
+   "competences": [
+    "S'approprier : extraire et organiser l'information d'un énoncé ou d'un document.",
+    "Analyser/raisonner : formuler une hypothèse, proposer une stratégie de résolution, modéliser.",
+    "Réaliser : mettre en œuvre un protocole, effectuer un calcul avec les bons chiffres significatifs.",
+    "Valider : vérifier la cohérence, estimer une incertitude, discuter de l'ordre de grandeur.",
+    "Communiquer : présenter une démarche et un résultat avec un vocabulaire scientifique précis."
+   ],
+   "contenus": [
+    "Mouvement et interactions : interactions fondamentales, champ gravitationnel et électrique, lois de Coulomb et de Newton pour la gravitation, mouvement d'un projectile.",
+    "Énergie : énergie cinétique, énergie potentielle de pesanteur, énergie mécanique, travail d'une force, théorème de l'énergie cinétique, conservation de l'énergie mécanique.",
+    "Conversions : puissance électrique, effet Joule, rendement, énergie d'une transformation chimique.",
+    "Ondes et signaux : ondes mécaniques progressives, ondes électromagnétiques, spectre de la lumière, lentilles minces convergentes, relation de conjugaison, grandissement.",
+    "Circuits électriques : lois de Kirchhoff, caractéristiques de dipôles, capteurs."
+   ],
+   "illustration": "Chute libre d'un objet de 2,0 kg lâché de 20 m. Sans frottements, l'énergie mécanique se conserve : mgh=½mv² donc v=√(2gh)=√(2×9,81×20)≈19,8 m/s. L'élève trace l'évolution de l'énergie cinétique et potentielle en fonction du temps (script Python), puis discute l'effet de la résistance de l'air qui diminue la vitesse finale.",
+   "approfondir": "Prolongements : mouvement des satellites géostationnaires (période 24 h, altitude ≈ 35 800 km) ; lunette astronomique à deux lentilles ; analyse de vidéos de basket pour tester un modèle parabolique ; effet Joule et pertes dans le transport d'électricité haute tension.",
+   "exercices": [
+    {
+     "q": "Une lentille convergente de distance focale 10 cm donne l'image d'un objet situé à 30 cm devant elle. Déterminer la position de l'image et le grandissement.",
+     "a": "1/OA'=1/10−1/30=2/30, donc OA'=15 cm ; γ=OA'/OA=15/(−30)=−0,5 : image réelle, renversée, deux fois plus petite."
+    },
+    {
+     "q": "Une balle de 0,20 kg est lancée verticalement à 12 m/s. Quelle hauteur maximale atteint-elle (sans frottement) ?",
+     "a": "½mv²=mgh, h=v²/(2g)=144/19,62≈7,3 m."
+    },
+    {
+     "q": "Deux charges q1=2,0 µC et q2=−3,0 µC sont distantes de 10 cm. Calculer la valeur de la force électrique.",
+     "a": "F=k|q1q2|/d²=9,0×10⁹×6,0×10⁻¹²/10⁻²=5,4 N, attractive."
+    },
+    {
+     "q": "Une onde sonore de fréquence 440 Hz se propage à 340 m/s. Quelle est sa longueur d'onde ?",
+     "a": "λ=v/f=340/440≈0,77 m."
+    }
+   ],
+   "examen": {
+    "title": "Devoir commun de spécialité – physique – première – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1 – Mouvement et énergie",
+      "7",
+      "Travail, énergie mécanique, vitesse en bas d'une pente, frottements"
+     ],
+     [
+      "Exercice 2 – Lentille et lunette",
+      "5",
+      "Relation de conjugaison, tracé, grandissement"
+     ],
+     [
+      "Exercice 3 – Champs et forces",
+      "4",
+      "Loi de Coulomb et de gravitation, comparaison d'ordres de grandeur"
+     ],
+     [
+      "Exercice 4 – Capacité numérique",
+      "4",
+      "Compléter un script Python de simulation et interpréter un graphe"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "S'approprier",
+      "/3",
+      "0–0.9 : s'approprier non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyser et modéliser",
+      "/5",
+      "0–1.5 : analyser et modéliser non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Réaliser (calculs, unités, Python)",
+      "/5",
+      "0–1.5 : réaliser (calculs, unités, python) non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Valider et incertitudes",
+      "/4",
+      "0–1.2 : valider et incertitudes non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Communiquer",
+      "/3",
+      "0–0.9 : communiquer non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "physique-Tle",
+   "subject": "physique",
+   "subjectName": "Physique",
+   "level": "Tle",
+   "levelName": "Terminale",
+   "part": "B",
+   "title": "Physique – Terminale",
+   "exigences": "Spécialité physique-chimie : 6 h hebdomadaires. Épreuve écrite de 3 h 30 (trois exercices) et évaluation des capacités expérimentales. Pratique experte de la modélisation, du formalisme vectoriel et de l'analyse de documents scientifiques.",
+   "competences": [
+    "S'approprier : extraire et organiser l'information d'un énoncé ou d'un document.",
+    "Analyser/raisonner : formuler une hypothèse, proposer une stratégie de résolution, modéliser.",
+    "Réaliser : mettre en œuvre un protocole, effectuer un calcul avec les bons chiffres significatifs.",
+    "Valider : vérifier la cohérence, estimer une incertitude, discuter de l'ordre de grandeur.",
+    "Communiquer : présenter une démarche et un résultat avec un vocabulaire scientifique précis.",
+    "Exploiter un protocole expérimental et évaluer l'incertitude-type."
+   ],
+   "contenus": [
+    "Mouvement et interactions : lois de Newton, mouvement dans un champ de pesanteur uniforme, mouvement dans un champ électrique uniforme, mouvement des satellites et planètes (lois de Kepler), mouvement dans un fluide, poussée d'Archimède.",
+    "Énergie : premier principe de la thermodynamique, capacités thermiques, flux thermique, résistance thermique, bilans radiatifs, effet de serre.",
+    "Ondes et signaux : diffraction, interférences, effet Doppler, lunette, lentilles, modèle corpusculaire de la lumière, effet photoélectrique, niveaux d'énergie, laser.",
+    "Dipôles RC et RL : charge et décharge d'un condensateur, constante de temps, bobine.",
+    "Numérique : traitement de signaux, simulation, régression."
+   ],
+   "illustration": "Particule dans un champ électrique : un proton accéléré depuis le repos sous une tension U=1000 V acquiert une énergie cinétique eU. Sa vitesse est v=√(2eU/m)=√(2×1,6×10⁻¹⁹×1000/1,67×10⁻²⁷)≈4,4×10⁵ m/s. L'élève relie le théorème de l'énergie cinétique, le champ uniforme E=U/d et le principe du cyclotron.",
+   "approfondir": "Prolongements : effet Doppler appliqué à la mesure de la vitesse d'une galaxie ; charge d'un condensateur et constante de temps τ=RC ; bilan radiatif de la Terre (température d'équilibre ≈ 255 K sans effet de serre) ; principe du GPS (corrections relativistes) ; capteurs CCD et photovoltaïque.",
+   "exercices": [
+    {
+     "q": "Le sodium a un travail d'extraction de 2,28 eV. Une lumière de longueur d'onde 400 nm l'éclaire. Calculer l'énergie cinétique maximale des électrons éjectés.",
+     "a": "E=hc/λ=1240 eV·nm/400 nm=3,10 eV ; Ec,max=3,10−2,28≈0,82 eV."
+    },
+    {
+     "q": "Un condensateur de 100 µF se charge à travers R=10 kΩ sous 5,0 V. Calculer τ et la tension à t=τ.",
+     "a": "τ=RC=1,0 s ; uC(τ)=5(1−e^(−1))≈3,16 V."
+    },
+    {
+     "q": "Un satellite de la Terre a une orbite circulaire de rayon r. Établir l'expression de sa vitesse et sa période.",
+     "a": "Newton : GMm/r²=mv²/r, donc v=√(GM/r) ; T=2πr/v=2π√(r³/GM) (3ᵉ loi de Kepler)."
+    },
+    {
+     "q": "Un système reçoit W=200 J et cède Q=50 J à l'extérieur. Calculer la variation d'énergie interne.",
+     "a": "ΔU=W+Q=200−50=150 J."
+    }
+   ],
+   "examen": {
+    "title": "Baccalauréat blanc – physique (extrait) – durée : 3 h 30 (physique-chimie) dont 2 h indicatives pour la physique",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1 – Mouvement dans un champ",
+      "6",
+      "Équations horaires, trajectoire, énergie, vitesse à la sortie"
+     ],
+     [
+      "Exercice 2 – Ondes et lumière",
+      "5",
+      "Diffraction, interférences, effet photoélectrique"
+     ],
+     [
+      "Exercice 3 – Énergie thermique",
+      "4",
+      "Bilan thermique, capacité thermique, résistance thermique"
+     ],
+     [
+      "Question de synthèse / document",
+      "5",
+      "Rédiger une réponse argumentée à partir de 2 documents"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "S'approprier et extraire",
+      "/3",
+      "0–0.9 : s'approprier et extraire non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyser et formaliser",
+      "/5",
+      "0–1.5 : analyser et formaliser non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Réaliser : calculs, unités, incertitudes",
+      "/5",
+      "0–1.5 : réaliser : calculs, unités, incertitudes non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Valider et esprit critique",
+      "/4",
+      "0–1.2 : valider et esprit critique non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Communiquer à l'écrit",
+      "/3",
+      "0–0.9 : communiquer à l'écrit non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "chimie-2nde",
+   "subject": "chimie",
+   "subjectName": "Chimie",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "C",
+   "title": "Chimie – Seconde",
+   "exigences": "Intégrée à l'horaire de 3 h de physique-chimie. Le programme développe la notion de quantité de matière, la modélisation des transformations et les premiers dosages par spectrophotométrie.",
+   "competences": [
+    "S'approprier : extraire et organiser l'information d'un énoncé ou d'un document.",
+    "Analyser/raisonner : formuler une hypothèse, proposer une stratégie de résolution, modéliser.",
+    "Réaliser : mettre en œuvre un protocole, effectuer un calcul avec les bons chiffres significatifs.",
+    "Valider : vérifier la cohérence, estimer une incertitude, discuter de l'ordre de grandeur.",
+    "Communiquer : présenter une démarche et un résultat avec un vocabulaire scientifique précis."
+   ],
+   "contenus": [
+    "Constitution de la matière : atome, ion, molécule, noyau, cortège électronique, classification périodique, règles de l'octet.",
+    "Quantité de matière : masse molaire, mole, concentration molaire et massique, dissolution, dilution.",
+    "Transformations : changement d'état, transformation chimique, réactif limitant, équation de réaction, conservation des éléments et de la charge.",
+    "Analyse : chromatographie, spectres d'absorption, loi de Beer-Lambert (qualitative puis quantitative).",
+    "Solutions : solubilité, solutions saturées."
+   ],
+   "illustration": "Préparation d'une solution : pour obtenir 250 mL de solution de NaCl à 0,400 mol/L, on pèse m=C×V×M=0,400×0,250×58,5=5,85 g de sel que l'on dissout dans une fiole jaugée. Cette situation travaille les compétences de réalisation (pesée, dissolution, ajustement du trait de jauge) et de validation (vérification par mesure de conductivité).",
+   "approfondir": "Prolongements : comparaison de médicaments génériques par chromatographie sur couche mince ; lien entre structure électronique et position dans le tableau périodique ; analyse d'un colorant alimentaire par spectrophotométrie.",
+   "exercices": [
+    {
+     "q": "Calculer la quantité de matière dans 5,85 g de NaCl (M=58,5 g/mol) et la concentration si le volume vaut 250 mL.",
+     "a": "n=5,85/58,5=0,100 mol ; C=0,100/0,250=0,400 mol/L."
+    },
+    {
+     "q": "On dilue 10,0 mL d'une solution à 1,0 mol/L pour obtenir 100,0 mL. Quel est le facteur de dilution et la nouvelle concentration ?",
+     "a": "F=100/10=10 ; C'=0,10 mol/L."
+    },
+    {
+     "q": "Ajuster : Al + H⁺ → Al³⁺ + H₂.",
+     "a": "2 Al + 6 H⁺ → 2 Al³⁺ + 3 H₂."
+    },
+    {
+     "q": "L'ion sodium Na⁺ a 10 électrons. Combien Na possède-t-il d'électrons et quelle est sa position dans la classification ?",
+     "a": "Na : 11 électrons (Z=11), configuration 1s²2s²2p⁶3s¹, 1ʳᵉ colonne, 3ᵉ période."
+    }
+   ],
+   "examen": {
+    "title": "Devoir surveillé de chimie – seconde – durée : 1 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1 – Quantité de matière",
+      "6",
+      "Masse molaire, mole, concentration, dilution"
+     ],
+     [
+      "Exercice 2 – Transformation chimique",
+      "6",
+      "Équation, tableau d'avancement, réactif limitant"
+     ],
+     [
+      "Exercice 3 – Spectrophotométrie",
+      "5",
+      "Courbe d'étalonnage, loi de Beer-Lambert"
+     ],
+     [
+      "Question de cours",
+      "3",
+      "Structure de l'atome, tableau périodique"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Quantité de matière et calculs",
+      "/6",
+      "0–1.8 : quantité de matière et calculs non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Écriture d'équations",
+      "/4",
+      "0–1.2 : écriture d'équations non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyse de documents",
+      "/4",
+      "0–1.2 : analyse de documents non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Rigueur des unités et chiffres significatifs",
+      "/3",
+      "0–0.9 : rigueur des unités et chiffres significatifs non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Communication scientifique",
+      "/3",
+      "0–0.9 : communication scientifique non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "chimie-1ere",
+   "subject": "chimie",
+   "subjectName": "Chimie",
+   "level": "1ere",
+   "levelName": "Première",
+   "part": "C",
+   "title": "Chimie – Première",
+   "exigences": "Intégrée à la spécialité (4 h). Étude de l'oxydoréduction, des dosages par titrage, de la chimie organique et de l'énergie des transformations. Pratique d'une démarche de suivi cinétique et de tableaux d'avancement.",
+   "competences": [
+    "S'approprier : extraire et organiser l'information d'un énoncé ou d'un document.",
+    "Analyser/raisonner : formuler une hypothèse, proposer une stratégie de résolution, modéliser.",
+    "Réaliser : mettre en œuvre un protocole, effectuer un calcul avec les bons chiffres significatifs.",
+    "Valider : vérifier la cohérence, estimer une incertitude, discuter de l'ordre de grandeur.",
+    "Communiquer : présenter une démarche et un résultat avec un vocabulaire scientifique précis."
+   ],
+   "contenus": [
+    "Suivi de transformations : tableau d'avancement, avancement maximal, taux d'avancement.",
+    "Oxydoréduction : couples ox/red, demi-équations, réaction d'oxydoréduction, pile.",
+    "Titrage : équivalence, titrage colorimétrique ou conductimétrique, titrage redox.",
+    "Chimie organique : alcanes, alcools, aldéhydes, cétones, acides carboxyliques, nomenclature, isomérie.",
+    "Énergie : énergie de combustion, bilan énergétique, pouvoir calorifique.",
+    "Structure des entités : schémas de Lewis, polarité, forces intermoléculaires, solvants."
+   ],
+   "illustration": "Titrage du vinaigre : 20,0 mL de vinaigre dilué dix fois sont titrés par une solution de soude à 0,10 mol/L. Le volume équivalent est Ve=12,0 mL. À l'équivalence nacide=nbase, donc C=0,10×12,0/20,0=0,060 mol/L dans la solution diluée, soit 0,60 mol/L dans le vinaigre commercial. Avec M=60 g/mol, cela correspond à 36 g/L, soit environ 3,6 % en masse (6° d'acidité pour un vinaigre à 6 % ; la comparaison avec l'étiquette fait l'objet de la discussion critique de l'élève).",
+   "approfondir": "Prolongements : piles à combustible et hydrogène vert ; polymères biosourcés et plastiques ; titrage conductimétrique d'un sérum physiologique ; énergie spécifique des carburants (essence ≈ 44 MJ/kg).",
+   "exercices": [
+    {
+     "q": "Équilibrer l'oxydoréduction entre MnO₄⁻ et Fe²⁺ en milieu acide.",
+     "a": "MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O."
+    },
+    {
+     "q": "Combustion du propane : écrire l'équation et calculer la masse de CO₂ émise par 1,0 kg de propane (M=44,1 g/mol ; CO₂ 44,0 g/mol).",
+     "a": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O ; n(C₃H₈)=1000/44,1=22,7 mol ; n(CO₂)=68,0 mol ; m≈3,0 kg."
+    },
+    {
+     "q": "Nommer CH₃–CH(OH)–CH₂–CH₃ et indiquer sa classe.",
+     "a": "Butan-2-ol, alcool secondaire."
+    },
+    {
+     "q": "Dans un titrage, 20,0 mL d'une solution d'acide sont neutralisés par 15,0 mL de soude à 0,20 mol/L. Calculer la concentration de l'acide (monoacide).",
+     "a": "C=0,20×15,0/20,0=0,15 mol/L."
+    }
+   ],
+   "examen": {
+    "title": "Devoir commun de spécialité – chimie – première – durée : 1 h 30",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1 – Oxydoréduction et pile",
+      "6",
+      "Couples, demi-équations, schéma de la pile, force électromotrice"
+     ],
+     [
+      "Exercice 2 – Titrage",
+      "6",
+      "Protocole, courbe, exploitation de l'équivalence"
+     ],
+     [
+      "Exercice 3 – Chimie organique",
+      "5",
+      "Nomenclature, isomères, transformation d'un alcool"
+     ],
+     [
+      "Exercice 4 – Énergie",
+      "3",
+      "Bilan énergétique d'une combustion"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Équations et bilans de matière",
+      "/5",
+      "0–1.5 : équations et bilans de matière non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Compréhension du protocole et du titrage",
+      "/5",
+      "0–1.5 : compréhension du protocole et du titrage non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Exploitation et calculs",
+      "/5",
+      "0–1.5 : exploitation et calculs non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Esprit critique",
+      "/3",
+      "0–0.9 : esprit critique non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Communication",
+      "/2",
+      "0–0.6 : communication non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "chimie-Tle",
+   "subject": "chimie",
+   "subjectName": "Chimie",
+   "level": "Tle",
+   "levelName": "Terminale",
+   "part": "C",
+   "title": "Chimie – Terminale",
+   "exigences": "Intégrée à la spécialité (6 h). Épreuve écrite et épreuve pratique ; approfondissement de la cinétique, des équilibres, des dosages, de la synthèse organique et de l'analyse spectrale (IR, RMN).",
+   "competences": [
+    "S'approprier : extraire et organiser l'information d'un énoncé ou d'un document.",
+    "Analyser/raisonner : formuler une hypothèse, proposer une stratégie de résolution, modéliser.",
+    "Réaliser : mettre en œuvre un protocole, effectuer un calcul avec les bons chiffres significatifs.",
+    "Valider : vérifier la cohérence, estimer une incertitude, discuter de l'ordre de grandeur.",
+    "Communiquer : présenter une démarche et un résultat avec un vocabulaire scientifique précis.",
+    "Choisir un protocole de synthèse et optimiser un rendement."
+   ],
+   "contenus": [
+    "Évolution temporelle : vitesse de réaction, temps de demi-réaction, ordre 1, catalyse.",
+    "Équilibres chimiques : quotient de réaction, constante d'équilibre, sens d'évolution, acides et bases, pKa, pH, diagrammes de prédominance.",
+    "Dosages : titrages pH-métriques, solutions tampons, indicateurs colorés.",
+    "Synthèse organique : groupes caractéristiques, mécanismes simples, stratégie de synthèse, rendement, extraction, purification, chromatographie.",
+    "Analyse spectrale : spectroscopies infrarouge et RMN du proton.",
+    "Pile et électrolyse : approche quantitative de la charge Q=It, masse déposée."
+   ],
+   "illustration": "Estérification : on mélange 0,50 mol d'acide éthanoïque et 0,50 mol d'éthanol avec un catalyseur acide. La constante d'équilibre K=4. À l'équilibre, K=x²/(0,5−x)², soit x/(0,5−x)=2 et x=1/3 mol. Le rendement est de 67 %. L'élève discute comment déplacer l'équilibre (excès d'un réactif, élimination de l'eau) et propose un montage à reflux avec Dean-Stark.",
+   "approfondir": "Prolongements : cinétique enzymatique ; accumulateurs lithium-ion ; chimie verte et économie d'atomes ; analyse RMN d'un médicament (paracétamol) ; synthèse de l'aspirine en TP.",
+   "exercices": [
+    {
+     "q": "La décomposition d'un composé est d'ordre 1 avec k=0,020 min⁻¹. Calculer son temps de demi-réaction et la concentration restante après 60 min pour C₀=0,50 mol/L.",
+     "a": "t1/2=ln2/k=34,7 min ; C=0,50 e^(−1,2)=0,50×0,301≈0,15 mol/L."
+    },
+    {
+     "q": "Calculer le pH d'une solution d'acide chlorhydrique à 0,010 mol/L, puis celui d'une solution d'acide éthanoïque à 0,10 mol/L (pKa=4,76).",
+     "a": "HCl, acide fort : pH=2,0. Acide faible : pH≈½(pKa−log C)=½(4,76+1)=2,88."
+    },
+    {
+     "q": "Un courant de 2,0 A circule 30 min dans une électrolyse déposant du cuivre (Cu²⁺ + 2e⁻ → Cu). Calculer la masse déposée (M=63,5 g/mol ; F=96 500 C/mol).",
+     "a": "Q=2,0×1800=3600 C ; n(e⁻)=0,0373 mol ; n(Cu)=0,0187 mol ; m≈1,18 g."
+    },
+    {
+     "q": "Un spectre IR présente une bande large à 3300 cm⁻¹ et une bande fine à 1710 cm⁻¹. Que peut-on en déduire ?",
+     "a": "Présence d'un groupe O–H (alcool/acide) et d'un groupe C=O ; compatible avec un acide carboxylique."
+    }
+   ],
+   "examen": {
+    "title": "Baccalauréat blanc – chimie (extrait) – durée : 3 h 30 (physique-chimie) dont environ 1 h 30 en chimie",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1 – Cinétique et équilibre",
+      "6",
+      "Vitesse, demi-réaction, quotient de réaction"
+     ],
+     [
+      "Exercice 2 – Titrage pH-métrique",
+      "5",
+      "Courbe, volume équivalent, pKa, choix d'un indicateur"
+     ],
+     [
+      "Exercice 3 – Synthèse organique",
+      "5",
+      "Protocole, rendement, spectres IR/RMN"
+     ],
+     [
+      "Question de synthèse",
+      "4",
+      "Argumentation à partir d'un document sur une pile ou un plastique"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Modélisation des équilibres",
+      "/5",
+      "0–1.5 : modélisation des équilibres non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Maîtrise des dosages",
+      "/4",
+      "0–1.2 : maîtrise des dosages non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Raisonnement en synthèse",
+      "/5",
+      "0–1.5 : raisonnement en synthèse non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyse de spectres/documents",
+      "/3",
+      "0–0.9 : analyse de spectres/documents non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Rédaction scientifique",
+      "/3",
+      "0–0.9 : rédaction scientifique non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "svt-2nde",
+   "subject": "svt",
+   "subjectName": "SVT",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "D",
+   "title": "SVT – Seconde",
+   "exigences": "Enseignement commun de 1 h 30 hebdomadaires. Trois thèmes : la Terre, la vie et l'organisation du vivant ; les enjeux contemporains de la planète ; corps humain et santé.",
+   "competences": [
+    "Pratiquer des démarches scientifiques : observer, formuler une hypothèse, expérimenter.",
+    "Concevoir, créer, réaliser : protocoles, modèles, schémas.",
+    "Utiliser des outils et mobiliser des méthodes : logiciels, tableurs, microscope.",
+    "Pratiquer des langages : schémas fonctionnels, graphiques, argumentation.",
+    "Adopter un comportement éthique et responsable : santé, environnement."
+   ],
+   "contenus": [
+    "Organisation fonctionnelle du vivant : cellule, ADN, métabolisme, photosynthèse, respiration, biodiversité.",
+    "Biodiversité et évolution : diversité des espèces, sélection naturelle, parentés.",
+    "Écosystèmes : chaînes alimentaires, services écosystémiques, agrosystèmes, impact humain.",
+    "Corps humain et santé : microbiote, immunité, vaccination, variation génétique et santé.",
+    "Géologie : structure du globe, tectonique, climat passé et présent."
+   ],
+   "illustration": "Étude d'un agrosystème : les élèves comparent un champ cultivé en monoculture et une prairie naturelle sur leur biodiversité (comptage de pitfalls), le bilan en carbone et les intrants. La conclusion s'appuie sur des données chiffrées et amène à discuter de pratiques durables (rotations, haies).",
+   "approfondir": "Prolongements : séquençage du génome et métagénomique du microbiote ; mesure de la photosynthèse avec un capteur de dioxygène ; modélisation de la dynamique d'une population avec un tableur (modèle logistique).",
+   "exercices": [
+    {
+     "q": "Expliquer pourquoi la photosynthèse constitue la base des chaînes alimentaires.",
+     "a": "Les producteurs chlorophylliens transforment l'énergie lumineuse et le CO₂ en matière organique (6CO₂+6H₂O→C₆H₁₂O₆+6O₂), qui nourrit les consommateurs."
+    },
+    {
+     "q": "À partir d'un tableau montrant la diminution de 30 % des insectes pollinisateurs, discuter de ses conséquences sur un verger.",
+     "a": "Pollinisation réduite, baisse de la fructification, effets sur les rendements et sur la chaîne trophique ; propositions : réduire les pesticides, installer des haies."
+    },
+    {
+     "q": "Pourquoi la vaccination protège-t-elle une population ?",
+     "a": "Elle induit une mémoire immunitaire spécifique et, si la couverture est élevée, limite la circulation de l'agent infectieux (immunité collective)."
+    }
+   ],
+   "examen": {
+    "title": "Évaluation de SVT – seconde – durée : 1 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1 – Cellule et métabolisme",
+      "6",
+      "Schéma légendé, interprétation d'une expérience de photosynthèse"
+     ],
+     [
+      "Exercice 2 – Écosystème",
+      "7",
+      "Analyse de données de biodiversité, argumentation"
+     ],
+     [
+      "Exercice 3 – Santé",
+      "7",
+      "Analyse d'une courbe de réponse immunitaire"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Extraction et traitement de l'information",
+      "/5",
+      "0–1.5 : extraction et traitement de l'information non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Raisonnement scientifique",
+      "/6",
+      "0–1.8 : raisonnement scientifique non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Qualité des schémas et langage scientifique",
+      "/4",
+      "0–1.2 : qualité des schémas et langage scientifique non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Esprit critique et responsabilité",
+      "/5",
+      "0–1.5 : esprit critique et responsabilité non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "svt-1ere",
+   "subject": "svt",
+   "subjectName": "SVT",
+   "level": "1ere",
+   "levelName": "Première",
+   "part": "D",
+   "title": "SVT – Première",
+   "exigences": "Spécialité SVT : 4 h hebdomadaires. Approche expérimentale, modélisation numérique, exploitation de bases de données et de logiciels de visualisation.",
+   "competences": [
+    "Pratiquer des démarches scientifiques : observer, formuler une hypothèse, expérimenter.",
+    "Concevoir, créer, réaliser : protocoles, modèles, schémas.",
+    "Utiliser des outils et mobiliser des méthodes : logiciels, tableurs, microscope.",
+    "Pratiquer des langages : schémas fonctionnels, graphiques, argumentation.",
+    "Adopter un comportement éthique et responsable : santé, environnement."
+   ],
+   "contenus": [
+    "Transmission, variation et expression du patrimoine génétique : réplication, mitose, mutations, expression des gènes, épigénétique.",
+    "Dynamique interne de la Terre : tectonique des plaques, magmatisme, séismes, risques.",
+    "Écosystèmes et services : cycles biogéochimiques, productivité, perturbations.",
+    "Variation génétique et santé : cancers, génétique humaine.",
+    "Procréation et sexualité : régulation hormonale, contraception."
+   ],
+   "illustration": "Étude de la mutation du gène CFTR : à partir de séquences nucléotidiques et d'un logiciel de comparaison, les élèves identifient la mutation ΔF508, en déduisent la protéine modifiée et expliquent l'apparition de la mucoviscidose.",
+   "approfondir": "Prolongements : CRISPR-Cas9 et éthique de l'édition génomique ; modélisation de la tectonique par le logiciel Tectoglob3D ; bilan carbone d'un écosystème forestier.",
+   "exercices": [
+    {
+     "q": "Une mutation substitue un nucléotide A par G dans un codon. Quelles sont les conséquences possibles ?",
+     "a": "Mutation silencieuse, faux-sens ou non-sens selon le code génétique ; effet variable sur la structure et la fonction de la protéine."
+    },
+    {
+     "q": "Décrire le mécanisme de la réplication semi-conservative.",
+     "a": "Séparation des brins par l'hélicase, ADN polymérase complétant chaque brin selon la complémentarité des bases ; chaque molécule fille contient un brin parental."
+    },
+    {
+     "q": "Analyser un hypsogramme et expliquer la distribution bimodale des altitudes terrestres.",
+     "a": "Deux populations de croûte : continentale (granitique, épaisse, ≈ +0,8 km) et océanique (basaltique, dense, ≈ −4 km) liées à l'isostasie."
+    }
+   ],
+   "examen": {
+    "title": "Évaluation commune de spécialité SVT – première – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Partie 1 – Mobilisation des connaissances",
+      "4",
+      "Réplication, expression génétique"
+     ],
+     [
+      "Partie 2 – Exercice 1",
+      "8",
+      "Analyse de séquences et de documents génétiques"
+     ],
+     [
+      "Partie 3 – Exercice 2",
+      "8",
+      "Dynamique interne de la Terre : géodynamique"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Mobilisation des connaissances",
+      "/5",
+      "0–1.5 : mobilisation des connaissances non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyse et raisonnement",
+      "/6",
+      "0–1.8 : analyse et raisonnement non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Pratique expérimentale/numérique",
+      "/4",
+      "0–1.2 : pratique expérimentale/numérique non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Communication scientifique",
+      "/3",
+      "0–0.9 : communication scientifique non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Esprit critique",
+      "/2",
+      "0–0.6 : esprit critique non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "svt-Tle",
+   "subject": "svt",
+   "subjectName": "SVT",
+   "level": "Tle",
+   "levelName": "Terminale",
+   "part": "D",
+   "title": "SVT – Terminale",
+   "exigences": "Spécialité SVT : 6 h hebdomadaires. Épreuve écrite de 3 h 30 (partie 1 de restitution des connaissances sur 8 points, partie 2 sur 12 points) ou épreuve pratique de 1 h sur 20 points. Les thèmes du programme sont : génétique et évolution ; passé géologique de la planète ; de la plante sauvage à la plante domestiquée ; climats de la Terre ; comportement, mouvement et système nerveux ; contraction musculaire et énergie ; comportements et stress.",
+   "competences": [
+    "Pratiquer des démarches scientifiques : observer, formuler une hypothèse, expérimenter.",
+    "Concevoir, créer, réaliser : protocoles, modèles, schémas.",
+    "Utiliser des outils et mobiliser des méthodes : logiciels, tableurs, microscope.",
+    "Pratiquer des langages : schémas fonctionnels, graphiques, argumentation.",
+    "Adopter un comportement éthique et responsable : santé, environnement."
+   ],
+   "contenus": [
+    "Génétique et évolution : origine du génotype, brassage génétique, dérive, sélection, spéciation, transferts horizontaux.",
+    "Passé géologique : chronologie relative et absolue, radiochronologie, traceurs, extinctions.",
+    "Plante domestiquée : organisation fonctionnelle, photosynthèse, reproduction, sélection.",
+    "Climats : variations passées, effet de serre, conséquences du réchauffement, actions possibles.",
+    "Système nerveux : réflexe, cerveau et mouvement, plasticité, neurotransmission.",
+    "Contraction musculaire et métabolisme énergétique.",
+    "Stress : réponses neuroendocrines, adaptation."
+   ],
+   "illustration": "Datation radiochronologique : le rapport ⁸⁷Rb/⁸⁷Sr d'une roche permet de calculer l'âge. Pour un isotope de demi-vie T=49 Ga, le nombre de noyaux fils N_f=N_0(1−e^(−λt)) ; l'élève calcule l'âge d'un granite à partir d'une droite isochrone, ce qui lie SVT et mathématiques.",
+   "approfondir": "Prolongements : reconstitution des paléoclimats par δ¹⁸O des carottes de glace ; sélection assistée par marqueurs en agronomie ; neurosciences du stress et santé mentale ; application de l'IA à la détection d'espèces.",
+   "exercices": [
+    {
+     "q": "Expliquer comment la méiose assure le brassage génétique.",
+     "a": "Brassage interchromosomique (répartition indépendante des chromosomes) et intrachromosomique (crossing-over), conduisant à des gamètes génétiquement variés."
+    },
+    {
+     "q": "Un échantillon contient 12,5 % de l'isotope initial d'un élément de demi-vie 5 Ma. Quel est son âge ?",
+     "a": "12,5 % = 1/8 = (1/2)³, donc t=3×5=15 Ma."
+    },
+    {
+     "q": "Décrire un arc réflexe myotatique.",
+     "a": "Récepteur (fuseau neuromusculaire) → neurone sensitif → moelle épinière → motoneurone → muscle (contraction) ; réponse rapide indépendante du cerveau."
+    },
+    {
+     "q": "Quels sont les effets attendus d'un doublement du CO₂ atmosphérique sur la photosynthèse des plantes en C3 ?",
+     "a": "Augmentation initiale du taux de photosynthèse mais limitée par l'eau, les nutriments et la température."
+    }
+   ],
+   "examen": {
+    "title": "Baccalauréat blanc – SVT – durée : 3 h 30",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Partie 1 – Restitution organisée de connaissances",
+      "8",
+      "Ex. : « Le brassage génétique et la diversité des individus »"
+     ],
+     [
+      "Partie 2 – Exercice 1",
+      "6",
+      "Climats : analyse de documents (δ¹⁸O, CO₂)"
+     ],
+     [
+      "Partie 2 – Exercice 2",
+      "6",
+      "Système nerveux ou muscle : analyse expérimentale"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Restitution organisée des connaissances",
+      "/8",
+      "0–2.4 : restitution organisée des connaissances non maîtrisé(e), erreurs majeures",
+      "2.4–4.4 : maîtrise partielle, nombreuses imprécisions",
+      "4.4–6.4 : maîtrise satisfaisante, quelques erreurs",
+      "6.4–8 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyse et mise en relation de documents",
+      "/6",
+      "0–1.8 : analyse et mise en relation de documents non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Qualité de la démarche scientifique",
+      "/3",
+      "0–0.9 : qualité de la démarche scientifique non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Schémas et langage",
+      "/3",
+      "0–0.9 : schémas et langage non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "ensci-1ere",
+   "subject": "ensci",
+   "subjectName": "Enseignement scientifique",
+   "level": "1ere",
+   "levelName": "Première",
+   "part": "D",
+   "title": "Enseignement scientifique – Première",
+   "exigences": "Tronc commun : 2 h hebdomadaires. Thèmes : science, climat et société ; le Soleil, notre source d'énergie ; la Terre, un astre singulier ; son histoire.",
+   "competences": [
+    "Pratiquer des démarches scientifiques : observer, formuler une hypothèse, expérimenter.",
+    "Concevoir, créer, réaliser : protocoles, modèles, schémas.",
+    "Utiliser des outils et mobiliser des méthodes : logiciels, tableurs, microscope.",
+    "Pratiquer des langages : schémas fonctionnels, graphiques, argumentation.",
+    "Adopter un comportement éthique et responsable : santé, environnement."
+   ],
+   "contenus": [
+    "Une longue histoire de la matière : atomes, éléments, radioactivité.",
+    "Le Soleil, notre source d'énergie : fusion, rayonnement, bilan radiatif.",
+    "La Terre, un astre singulier : atmosphère, océans, orbite.",
+    "Son histoire : âge, évolution, radiochronologie.",
+    "Climat : forçages, rétroactions, scénarios du GIEC."
+   ],
+   "illustration": "Bilan radiatif : la constante solaire est de 1361 W/m². Moyennée sur la sphère et corrigée de l'albédo (≈ 0,30), l'énergie absorbée est de 1361×(1−0,3)/4≈238 W/m², d'où la température d'équilibre ≈ 255 K, inférieure aux 288 K observés à cause de l'effet de serre.",
+   "approfondir": "Prolongements : épistémologie (réfutabilité, preuve scientifique), lecture critique d'un rapport du GIEC, modélisation du réchauffement avec un tableur.",
+   "exercices": [
+    {
+     "q": "Calculer la puissance solaire moyenne reçue par m² de surface terrestre.",
+     "a": "1361/4≈340 W/m²."
+    },
+    {
+     "q": "Expliquer pourquoi la fonte des glaces amplifie le réchauffement.",
+     "a": "Rétroaction positive : albédo diminue, absorption accrue, réchauffement supplémentaire."
+    },
+    {
+     "q": "Distinguer opinion, hypothèse et théorie scientifique.",
+     "a": "Une théorie est un ensemble d'hypothèses validées et réfutables par l'expérience, contrairement à l'opinion."
+    }
+   ],
+   "examen": {
+    "title": "Évaluation commune – enseignement scientifique – durée : 1 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1",
+      "8",
+      "Exploitation de documents sur le climat"
+     ],
+     [
+      "Exercice 2",
+      "8",
+      "Bilan énergétique du Soleil et de la Terre"
+     ],
+     [
+      "Question d'argumentation",
+      "4",
+      "Débat scientifique et société"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Connaissances",
+      "/5",
+      "0–1.5 : connaissances non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyse de documents",
+      "/6",
+      "0–1.8 : analyse de documents non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Raisonnement quantitatif",
+      "/5",
+      "0–1.5 : raisonnement quantitatif non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Argumentation",
+      "/4",
+      "0–1.2 : argumentation non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "ensci-Tle",
+   "subject": "ensci",
+   "subjectName": "Enseignement scientifique",
+   "level": "Tle",
+   "levelName": "Terminale",
+   "part": "D",
+   "title": "Enseignement scientifique – Terminale",
+   "exigences": "Tronc commun : 2 h hebdomadaires. Thèmes : science, numérique et société ; santé ; énergie ; climat ; intelligence artificielle ; progrès et risques.",
+   "competences": [
+    "Pratiquer des démarches scientifiques : observer, formuler une hypothèse, expérimenter.",
+    "Concevoir, créer, réaliser : protocoles, modèles, schémas.",
+    "Utiliser des outils et mobiliser des méthodes : logiciels, tableurs, microscope.",
+    "Pratiquer des langages : schémas fonctionnels, graphiques, argumentation.",
+    "Adopter un comportement éthique et responsable : santé, environnement."
+   ],
+   "contenus": [
+    "Algorithmes et IA : apprentissage automatique, biais, vie privée.",
+    "Santé et vaccination, résistances aux antibiotiques.",
+    "Énergies : renouvelables, nucléaire, stockage, sobriété.",
+    "Climat et transition écologique.",
+    "Rapports entre science et société, controverses."
+   ],
+   "illustration": "Étude de cas : un algorithme d'aide au diagnostic entraîné sur un jeu de données déséquilibré donne de bons résultats globaux mais de mauvais résultats sur un sous-groupe. Les élèves discutent du biais d'échantillon, de la responsabilité et de la transparence des modèles.",
+   "approfondir": "Prolongements : bilan carbone d'un centre de données ; coût énergétique de l'entraînement des modèles ; mix électrique français et rôle du nucléaire.",
+   "exercices": [
+    {
+     "q": "Calculer l'énergie en kWh consommée par un serveur de 500 W fonctionnant 24 h.",
+     "a": "E=0,5 kW×24 h=12 kWh."
+    },
+    {
+     "q": "Expliquer ce qu'est un biais algorithmique.",
+     "a": "Un écart systématique dans les résultats d'un algorithme dû aux données d'entraînement ou à sa conception."
+    },
+    {
+     "q": "Pourquoi le rendement d'une éolienne ne peut-il pas dépasser 59 % ?",
+     "a": "Limite de Betz : une partie de l'énergie cinétique du vent doit rester dans le flux d'air."
+    }
+   ],
+   "examen": {
+    "title": "Évaluation – enseignement scientifique terminale – durée : 1 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1",
+      "7",
+      "Énergie et mix électrique"
+     ],
+     [
+      "Exercice 2",
+      "7",
+      "Numérique et IA"
+     ],
+     [
+      "Question de synthèse",
+      "6",
+      "Santé, vaccination, société"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Connaissances",
+      "/5",
+      "0–1.5 : connaissances non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Exploitation de données",
+      "/6",
+      "0–1.8 : exploitation de données non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Esprit critique",
+      "/5",
+      "0–1.5 : esprit critique non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Communication",
+      "/4",
+      "0–1.2 : communication non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "francais-2nde",
+   "subject": "francais",
+   "subjectName": "Français",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "E",
+   "title": "Français – Seconde",
+   "exigences": "Quatre objets d'étude : poésie du Moyen Âge au XVIIIe siècle, roman et récit du XVIIIe au XXIe siècle, théâtre du XVIIe au XXIe siècle, littérature d'idées du XVIe au XVIIIe siècle. Lecture d'œuvres intégrales, de lectures cursives et d'un parcours associé à chaque œuvre. Initiation au commentaire et à l'argumentation.",
+   "competences": [
+    "Lire : comprendre, analyser et interpréter des textes littéraires.",
+    "Écrire : commentaire, dissertation, écriture d'invention, argumentation.",
+    "S'exprimer à l'oral : présenter, expliquer, argumenter.",
+    "Maîtriser la langue : syntaxe, grammaire, lexique, orthographe.",
+    "Cultiver sa sensibilité : lecture personnelle, mémorisation, réception des œuvres."
+   ],
+   "contenus": [
+    "Poésie : du lyrisme médiéval à Ronsard, Du Bellay, La Fontaine, les formes (sonnet, ballade), figures de style, versification.",
+    "Roman : narrateur, point de vue, temps du récit, personnages, de l'abbé Prévost à Hugo ou Balzac ; romans contemporains.",
+    "Théâtre : comédie classique de Molière, tragédie de Racine, drame romantique, comique et tragique ; lecture et mise en scène.",
+    "Littérature d'idées : humanisme (Montaigne, Rabelais), Lumières (Montesquieu, Voltaire, Diderot), argumentation directe et indirecte.",
+    "Langue : analyse de la phrase simple et complexe, valeurs des temps, registres, lexique."
+   ],
+   "illustration": "Explication linéaire d'un extrait de L'Avare de Molière (acte I, scène 4 ou acte IV, scène 7) : repérer les registres comique et pathétique, étudier le monologue d'Harpagon (apostrophes, exclamations, hyperboles), conclure sur la peinture d'un vice. L'élève apprend à construire un projet de lecture et à relever des procédés précis à commenter.",
+   "approfondir": "Pour approfondir : comparaison entre une fable de La Fontaine et son modèle ésopique ; étude de la lettre persane 24 de Montesquieu comme exemple d'argumentation indirecte ; exercice de réécriture d'une scène de théâtre en récit.",
+   "exercices": [
+    {
+     "q": "Identifier la figure de style dans « Cette obscure clarté qui tombe des étoiles » (Corneille).",
+     "a": "Oxymore : association de deux termes contradictoires (« obscure » / « clarté »)."
+    },
+    {
+     "q": "Transformer la phrase simple en phrase complexe : « La tempête a détruit la ville. »",
+     "a": "« La tempête, qui s'était levée dans la nuit, a détruit la ville dès l'aube. » (proposition subordonnée relative)."
+    },
+    {
+     "q": "Écriture d'invention : rédiger en 15 lignes le monologue intérieur d'un valet qui vient de découvrir un secret.",
+     "a": "Critères : premier personne, registre adapté, lexique des émotions, structure, procédés (questions, ellipses) ; production de 15 lignes."
+    },
+    {
+     "q": "Question sur un corpus : en quoi Montaigne propose-t-il une vision humaniste de l'éducation ?",
+     "a": "Éducation tournée vers le jugement plutôt que l'accumulation, valorisation de l'expérience, ouverture au monde (Essais, I, 26)."
+    }
+   ],
+   "examen": {
+    "title": "Devoir commun de français – seconde – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Commentaire guidé ou analyse d'un texte",
+      "8",
+      "Texte poétique ou narratif ; questions guidées (4 à 5)"
+     ],
+     [
+      "Question de grammaire",
+      "4",
+      "Analyse de propositions, valeurs de temps"
+     ],
+     [
+      "Écriture",
+      "8",
+      "Écriture d'invention ou argumentation brève (40 lignes)"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Compréhension et interprétation du texte",
+      "/6",
+      "0–1.8 : compréhension et interprétation du texte non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Construction et cohérence de la réponse",
+      "/5",
+      "0–1.5 : construction et cohérence de la réponse non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Maîtrise de la langue",
+      "/4",
+      "0–1.2 : maîtrise de la langue non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Culture littéraire et références",
+      "/3",
+      "0–0.9 : culture littéraire et références non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Présentation",
+      "/2",
+      "0–0.6 : présentation non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "francais-1ere",
+   "subject": "francais",
+   "subjectName": "Français",
+   "level": "1ere",
+   "levelName": "Première",
+   "part": "E",
+   "title": "Français – Première",
+   "exigences": "4 h hebdomadaires. Programme limitatif avec quatre œuvres (une par objet d'étude) et parcours associés. L'épreuve anticipée de fin de première (coefficient 5 à l'écrit et 5 à l'oral) évalue le commentaire ou la dissertation (4 h) et l'oral (explication linéaire, question de grammaire, présentation d'une œuvre) en 20 minutes avec 30 minutes de préparation.",
+   "competences": [
+    "Lire : comprendre, analyser et interpréter des textes littéraires.",
+    "Écrire : commentaire, dissertation, écriture d'invention, argumentation.",
+    "S'exprimer à l'oral : présenter, expliquer, argumenter.",
+    "Maîtriser la langue : syntaxe, grammaire, lexique, orthographe.",
+    "Cultiver sa sensibilité : lecture personnelle, mémorisation, réception des œuvres."
+   ],
+   "contenus": [
+    "Poésie du XIXe au XXIe siècle : romantisme (Hugo, Lamartine), Parnasse, symbolisme (Baudelaire, Verlaine, Rimbaud), surréalisme, poésie contemporaine.",
+    "Roman et récit : Balzac, Flaubert, Zola, Maupassant, roman du XXe siècle ; réalisme, naturalisme.",
+    "Théâtre : XVIIe siècle, classique ; Beaumarchais, Musset, Hugo, Ionesco, Beckett, théâtre contemporain.",
+    "Littérature d'idées : Lumières ; Montesquieu, Voltaire, Diderot ; réflexion sur le progrès.",
+    "Méthodes : commentaire de texte (introduction, axes, conclusion) ; dissertation sur œuvre (problématisation, plan, exemples) ; explication linéaire à l'oral ; question de grammaire."
+   ],
+   "illustration": "Commentaire du poème « Spleen » de Baudelaire (« Quand le ciel bas et lourd pèse comme un couvercle ») : axes proposés – (1) un paysage oppressant, (2) l'enfermement de l'âme, (3) la défaite de l'espoir. L'élève relève la comparaison initiale, la personnification de l'Espoir, l'allitération en [p] et [r], le rythme des alexandrins et le passage au registre tragique.",
+   "approfondir": "Pour aller plus loin : étude de la réception de Madame Bovary au procès de 1857 ; comparaison de l'évolution de l'alexandrin chez Hugo et Rimbaud ; mise en voix d'un extrait du Mariage de Figaro ; débat sur le rôle de la littérature d'idées aujourd'hui.",
+   "exercices": [
+    {
+     "q": "Rédiger l'introduction d'un commentaire sur un extrait du Père Goriot (portrait de la pension Vauquer).",
+     "a": "Accroche, présentation de l'auteur et de l'œuvre, situation de l'extrait, annonce du projet de lecture et des deux axes (description du réalisme matériel / reflet social et moral)."
+    },
+    {
+     "q": "Question de grammaire : analyser la subordonnée dans « Il pleure parce qu'il a perdu son ami ».",
+     "a": "Proposition subordonnée conjonctive circonstancielle de cause, introduite par « parce que », complément circonstanciel du verbe « pleure »."
+    },
+    {
+     "q": "Dissertation : « Le roman doit-il seulement divertir ? » Proposer une problématique et un plan.",
+     "a": "Problématique : le roman doit-il se limiter au plaisir ou peut-il connaître et transformer le lecteur ? Plan : (I) le plaisir de lire (intrigue, évasion), (II) le roman, outil de connaissance (réalisme, psychologie), (III) le roman engagé (Hugo, Zola)."
+    },
+    {
+     "q": "Expliquer linéairement les premiers vers de « Le dormeur du val » de Rimbaud.",
+     "a": "Étude du cadre idyllique (nature personnifiée), puis rupture avec l'ouverture finale « deux trous rouges au côté droit » ; ironie dénonciatrice de la guerre."
+    }
+   ],
+   "examen": {
+    "title": "Bac blanc de français – première (épreuve écrite) – durée : 4 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Sujet 1 – Commentaire",
+      "20",
+      "Texte poétique ou romanesque du programme (objet d'étude annoncé)"
+     ],
+     [
+      "Sujet 2 – Dissertation",
+      "20",
+      "Question sur une des trois œuvres au programme et son parcours"
+     ],
+     [
+      "Oral blanc",
+      "20",
+      "20 minutes : explication linéaire (12 points), question de grammaire (2 points), présentation et entretien sur l'œuvre choisie (6 points)"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Compréhension et interprétation",
+      "/6",
+      "0–1.8 : compréhension et interprétation non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Pertinence et variété des analyses (procédés)",
+      "/5",
+      "0–1.5 : pertinence et variété des analyses (procédés) non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Construction et argumentation",
+      "/4",
+      "0–1.2 : construction et argumentation non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Maîtrise de la langue",
+      "/3",
+      "0–0.9 : maîtrise de la langue non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Culture et références",
+      "/2",
+      "0–0.6 : culture et références non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "philo-Tle",
+   "subject": "philo",
+   "subjectName": "Philosophie",
+   "level": "Tle",
+   "levelName": "Terminale",
+   "part": "E",
+   "title": "Philosophie – Terminale",
+   "exigences": "Philosophie : 4 h hebdomadaires en voie générale. L'épreuve écrite de 4 h (dissertation sur un sujet parmi deux, ou explication de texte) compte pour le baccalauréat avec un coefficient élevé. Les notions du programme sont regroupées en thèmes : le sujet (la conscience, l'inconscient, le désir), la culture (l'art, le langage, la technique, l'histoire), la raison et le réel (la démonstration, l'interprétation, le vivant, la matière et l'esprit), la politique (la justice, le droit, l'État), la morale (le devoir, le bonheur, la liberté), la vérité.",
+   "competences": [
+    "Problématiser une question en identifiant ses tensions.",
+    "Mobiliser des connaissances philosophiques (auteurs, repères conceptuels).",
+    "Argumenter de manière rigoureuse, avec exemples pertinents.",
+    "Analyser un texte philosophique : thèse, arguments, enjeux.",
+    "Exprimer une pensée personnelle claire dans un langage précis."
+   ],
+   "contenus": [
+    "Le sujet : conscience (Descartes), inconscient (Freud), autrui (Sartre, Levinas), désir (Spinoza, Platon).",
+    "La culture : le langage (Wittgenstein, Saussure), l'art (Kant, Hegel), la technique (Simondon, Heidegger), l'histoire (Hegel, Arendt).",
+    "La raison et le réel : démonstration (Aristote, Descartes), interprétation (Nietzsche), le vivant (Bergson), la matière et l'esprit.",
+    "La politique : la justice (Rawls, Aristote), le droit (Locke, Kant), l'État (Hobbes, Rousseau), la liberté (Mill).",
+    "La morale : le devoir (Kant), le bonheur (Épicure, Aristote), la liberté (Sartre), la vérité (Platon, Popper)."
+   ],
+   "illustration": "Dissertation « Peut-on désirer sans souffrir ? ». Problématique : le désir est-il manque, donc souffrance, ou source de plénitude ? Plan : (I) Le désir comme manque (Platon, Banquet) ; (II) Le désir, puissance d'être (Spinoza) ; (III) Désirer sans souffrir : la sagesse épicurienne. L'élève illustre chaque partie d'exemples précis et conclut par un dépassement : le désir réfléchi.",
+   "approfondir": "Prolongements : comparaison entre Kant et Mill sur le fondement de la morale ; lecture complète des Méditations métaphysiques ; réflexion sur l'intelligence artificielle et la conscience ; épistémologie de la science (Popper, Kuhn).",
+   "exercices": [
+    {
+     "q": "Expliquer le passage de Descartes : « Je pense, donc je suis ».",
+     "a": "Le doute radical rencontre une vérité indubitable : même trompé, je dois exister pour être trompé. Cette certitude fonde la connaissance (Méditations, 2)."
+    },
+    {
+     "q": "Dissertation : « La technique libère-t-elle l'homme ? » Proposer un plan.",
+     "a": "I. La technique libère (réduction des contraintes naturelles). II. Elle aliène (dépendance, travail à la chaîne, Heidegger). III. Elle libère à condition d'être orientée par des fins réfléchies (Jonas, responsabilité)."
+    },
+    {
+     "q": "Définir et distinguer « justice » et « légalité ».",
+     "a": "La légalité est la conformité à la loi positive ; la justice est un idéal d'équité qui peut juger la loi elle-même (Antigone)."
+    },
+    {
+     "q": "Rédiger une conclusion de dissertation sur « Le langage est-il un obstacle à la vérité ? ».",
+     "a": "Rappeler la thèse finale : le langage est à la fois limite et condition de la vérité, car penser suppose des mots ; la rigueur du vocabulaire permet de réduire l'obstacle."
+    }
+   ],
+   "examen": {
+    "title": "Baccalauréat blanc – philosophie – durée : 4 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Sujet 1 – Dissertation",
+      "20",
+      "« La culture rend-elle l'homme plus humain ? »"
+     ],
+     [
+      "Sujet 2 – Dissertation",
+      "20",
+      "« Peut-on être juste sans respecter la loi ? »"
+     ],
+     [
+      "Sujet 3 – Explication de texte",
+      "20",
+      "Extrait de Rousseau, Discours sur l'origine de l'inégalité ou de Spinoza, Éthique"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Problématisation et compréhension du sujet",
+      "/5",
+      "0–1.5 : problématisation et compréhension du sujet non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Connaissances philosophiques",
+      "/5",
+      "0–1.5 : connaissances philosophiques non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Argumentation et progression",
+      "/5",
+      "0–1.5 : argumentation et progression non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Exemples et réflexion personnelle",
+      "/3",
+      "0–0.9 : exemples et réflexion personnelle non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Expression et soin",
+      "/2",
+      "0–0.6 : expression et soin non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "anglais-2nde",
+   "subject": "anglais",
+   "subjectName": "Anglais",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "F",
+   "title": "Anglais – Seconde",
+   "exigences": "LVA : 3 h environ (enveloppe de 5 h 30 pour LVA et LVB). Niveau cible B1 solide avec premières incursions vers B2. Travail sur documents authentiques, culture du monde anglophone, préparation aux évaluations communes de première.",
+   "competences": [
+    "Comprendre l'oral : documents authentiques (reportages, discours, podcasts).",
+    "Comprendre l'écrit : articles, extraits littéraires, textes argumentatifs.",
+    "S'exprimer à l'oral en continu : présenter, décrire, argumenter.",
+    "Interagir à l'oral : réagir, relancer, négocier le sens.",
+    "S'exprimer à l'écrit : synthèse, essai argumentatif, lettre, récit."
+   ],
+   "contenus": [
+    "Thèmes : vie quotidienne et identité, voyages et migrations, jeunesse et société, sciences et innovations, environnement.",
+    "Grammaire : temps du passé (preterit, present perfect), modaux, conditionnel, voix passive, discours indirect.",
+    "Lexique : thématique, connecteurs logiques, expression de l'opinion.",
+    "Compétences méthodologiques : prise de notes, reformulation, argumentation structurée.",
+    "Culture : Royaume-Uni, États-Unis, Inde, Afrique anglophone ; lecture d'un roman court."
+   ],
+   "illustration": "Séquence « Migrations » : écoute du témoignage d'un jeune réfugié (2 minutes), lecture d'un article du Guardian, puis débat « Should countries open their borders? ». Production finale : un paragraphe argumentatif de 150 mots (thèse, deux arguments, exemple, conclusion).",
+   "approfondir": "Prolongements : discours célèbre (« I have a dream »), poésie de Maya Angelou, analyse d'une publicité, lecture de nouvelles africaines anglophones (Chinua Achebe, Ngũgĩ).",
+   "exercices": [
+    {
+     "q": "Reformuler au discours indirect : She said, \"I am tired.\"",
+     "a": "She said that she was tired."
+    },
+    {
+     "q": "Compléter avec le temps correct : By the time we arrived, the film ____ (already/start).",
+     "a": "had already started (past perfect)."
+    },
+    {
+     "q": "Rédiger 8 lignes pour répondre à : « Is social media good for teenagers? »",
+     "a": "Structure attendue : opinion claire, deux arguments (connexion sociale / risques pour l'attention), un exemple chiffré, conclusion nuancée ; connecteurs : however, therefore, on the one hand."
+    },
+    {
+     "q": "Traduire en anglais : « Si j'avais plus de temps, je voyagerais davantage. »",
+     "a": "If I had more time, I would travel more (second conditional)."
+    }
+   ],
+   "examen": {
+    "title": "Évaluation – anglais seconde – durée : 1 h 30",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Compréhension de l'oral",
+      "5",
+      "Document audio de 2 minutes, QCM + réponses courtes"
+     ],
+     [
+      "Compréhension de l'écrit",
+      "5",
+      "Article de 400 mots, questions"
+     ],
+     [
+      "Expression écrite",
+      "6",
+      "Essai de 150 mots"
+     ],
+     [
+      "Expression orale (passage séparé)",
+      "4",
+      "3 minutes de présentation + 2 minutes d'échange"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Compréhension",
+      "/5",
+      "0–1.5 : compréhension non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Correction grammaticale et lexicale",
+      "/5",
+      "0–1.5 : correction grammaticale et lexicale non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Cohérence et organisation",
+      "/4",
+      "0–1.2 : cohérence et organisation non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Richesse et aisance",
+      "/3",
+      "0–0.9 : richesse et aisance non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Prononciation et interaction",
+      "/3",
+      "0–0.9 : prononciation et interaction non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "anglais-1ere",
+   "subject": "anglais",
+   "subjectName": "Anglais",
+   "level": "1ere",
+   "levelName": "Première",
+   "part": "F",
+   "title": "Anglais – Première",
+   "exigences": "Enseignement commun (LVA/LVB 4 h 30 en première). Épreuve commune de contrôle continu (compréhension de l'écrit et expression écrite, parfois compréhension de l'oral) à la fin de première, puis oral en classe. Niveau B1+ en LVA, B1 en LVB.",
+   "competences": [
+    "Comprendre l'oral : documents authentiques (reportages, discours, podcasts).",
+    "Comprendre l'écrit : articles, extraits littéraires, textes argumentatifs.",
+    "S'exprimer à l'oral en continu : présenter, décrire, argumenter.",
+    "Interagir à l'oral : réagir, relancer, négocier le sens.",
+    "S'exprimer à l'écrit : synthèse, essai argumentatif, lettre, récit."
+   ],
+   "contenus": [
+    "Axes : identités et échanges ; espace privé et espace public ; art et pouvoir ; citoyenneté et mondes virtuels ; fictions et réalités ; innovations scientifiques et responsabilité (au moins six sur huit à traiter dans l'année).",
+    "Grammaire : structures complexes, subordonnées, formes en -ing, gérondif, hypothèses (3e conditionnel), propositions relatives.",
+    "Lexique : argumentation, médias, art, politique.",
+    "Outils : prise de parole structurée en 3 minutes ; synthèse de documents ; lettre formelle.",
+    "Culture : suffragettes, mouvement des droits civiques, Brexit, Commonwealth."
+   ],
+   "illustration": "Mini-projet « Public and private space » : les élèves comparent une photo de Banksy, un extrait d'Orwell (1984) et un article sur la vie privée en ligne. Ils rédigent une synthèse de 200 mots montrant comment la frontière entre sphère privée et publique est redéfinie, et en rendent compte à l'oral en trois minutes.",
+   "approfondir": "Prolongements : étude du discours d'Emmeline Pankhurst ; lecture d'un chapitre de Frankenstein ; préparation d'un portfolio de certification (Cambridge B2 First).",
+   "exercices": [
+    {
+     "q": "Écrire une synthèse de deux documents (texte + image) sur le thème « Privacy online ».",
+     "a": "Thèse commune des documents, comparaison, apports de chacun, ouverture. Longueur : 200 mots."
+    },
+    {
+     "q": "Transformer en phrase passive : « The council has approved the plan. »",
+     "a": "The plan has been approved by the council."
+    },
+    {
+     "q": "Compléter : If I ____ (know) about the strike, I would have taken the bus.",
+     "a": "had known (third conditional)."
+    },
+    {
+     "q": "Production orale : présenter en 3 minutes une œuvre d'art qui illustre le pouvoir.",
+     "a": "Structure : description, contexte, message, point de vue personnel ; connecteurs d'organisation."
+    }
+   ],
+   "examen": {
+    "title": "Épreuve commune de langue vivante A – première – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Compréhension de l'écrit",
+      "10",
+      "Un ou deux textes d'environ 600 mots + questions"
+     ],
+     [
+      "Expression écrite",
+      "10",
+      "Essai ou lettre de 200 mots"
+     ],
+     [
+      "Option : compréhension de l'oral",
+      "(10)",
+      "Document audio de 2 minutes, selon l'organisation de l'établissement"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Compréhension fine des documents",
+      "/6",
+      "0–1.8 : compréhension fine des documents non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Correction linguistique",
+      "/5",
+      "0–1.5 : correction linguistique non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Organisation et argumentation",
+      "/5",
+      "0–1.5 : organisation et argumentation non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Richesse lexicale",
+      "/2",
+      "0–0.6 : richesse lexicale non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Adéquation à la consigne",
+      "/2",
+      "0–0.6 : adéquation à la consigne non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "anglais-Tle",
+   "subject": "anglais",
+   "subjectName": "Anglais",
+   "level": "Tle",
+   "levelName": "Terminale",
+   "part": "F",
+   "title": "Anglais – Terminale",
+   "exigences": "Enseignement commun (LVA/LVB 4 h) et spécialité LLCER (6 h). Niveau visé B2 en LVA et B1 en LVB. Évaluation par contrôle continu ; la spécialité LLCER donne lieu à une épreuve terminale écrite de 3 h 30 et orale de 20 minutes. L'axe 6 est propre à l'aire anglophone (par exemple « Le Royaume-Uni et ses nations »).",
+   "competences": [
+    "Comprendre l'oral : documents authentiques (reportages, discours, podcasts).",
+    "Comprendre l'écrit : articles, extraits littéraires, textes argumentatifs.",
+    "S'exprimer à l'oral en continu : présenter, décrire, argumenter.",
+    "Interagir à l'oral : réagir, relancer, négocier le sens.",
+    "S'exprimer à l'écrit : synthèse, essai argumentatif, lettre, récit.",
+    "Analyser une œuvre intégrale et un parcours culturel (LLCER)."
+   ],
+   "contenus": [
+    "Axes de terminale : espace privé et espace public ; territoire et mémoire ; fictions et réalités ; enjeux et formes de la communication ; citoyenneté et mondes virtuels ; axe 6 propre à l'aire linguistique (cinq sur six à traiter).",
+    "Grammaire avancée : mise en relief, inversion, formes emphatiques, nuances modales.",
+    "Lexique : politique, médias, environnement, justice, intelligence artificielle.",
+    "Techniques : essai argumentatif de 300 mots, synthèse de documents, exposé de 5 minutes.",
+    "Culture : mémoire de l'esclavage et du colonialisme, mouvements civiques, littérature postcoloniale."
+   ],
+   "illustration": "Séquence « Territory and memory » : étude du monument Memorial to Enslaved Laborers de Charlottesville, d'un poème de Langston Hughes et d'un article sur la restitution d'objets du Bénin. Production : un essai argumentatif « Should museums return looted artefacts? », avec thèse, concession, contre-argument, exemple précis et conclusion.",
+   "approfondir": "Prolongements : œuvre intégrale (Things Fall Apart d'Achebe, 1984 d'Orwell ou The Great Gatsby) ; débats parlementaires britanniques ; préparation au Grand oral en anglais (section européenne) ; certification B2.",
+   "exercices": [
+    {
+     "q": "Écrire un essai de 250 mots : « Is artificial intelligence a threat to democracy? »",
+     "a": "Introduction (accroche, thèse), 2 arguments (désinformation, surveillance) + 1 contre-argument (outils de participation), conclusion. Connecteurs et exemples précis."
+    },
+    {
+     "q": "Reformuler avec une inversion : « I had never seen such a crowd. »",
+     "a": "Never had I seen such a crowd."
+    },
+    {
+     "q": "Compréhension de l'oral : lister trois idées principales d'un discours de 3 minutes sur le climat.",
+     "a": "Évaluation : repérer le thème, les arguments, la prise de position de l'orateur."
+    },
+    {
+     "q": "Interaction : jeu de rôle « face à un ministre, défendre l'interdiction des réseaux sociaux aux moins de 15 ans ».",
+     "a": "Évaluer la capacité à relancer, objecter et conclure poliment."
+    }
+   ],
+   "examen": {
+    "title": "Épreuve de langue vivante A – terminale (type contrôle continu) – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Compréhension de l'oral",
+      "6",
+      "Audio de 3 minutes, deux écoutes"
+     ],
+     [
+      "Compréhension de l'écrit",
+      "6",
+      "Deux textes comparés"
+     ],
+     [
+      "Expression écrite",
+      "8",
+      "Essai argumentatif de 300 mots"
+     ],
+     [
+      "Expression orale",
+      "(20 séparés)",
+      "Exposé de 5 minutes et interaction de 5 minutes"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Compréhension globale et détaillée",
+      "/5",
+      "0–1.5 : compréhension globale et détaillée non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Argumentation et organisation",
+      "/5",
+      "0–1.5 : argumentation et organisation non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Correction grammaticale",
+      "/4",
+      "0–1.2 : correction grammaticale non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Lexique et registre",
+      "/3",
+      "0–0.9 : lexique et registre non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Prononciation, fluidité, interaction",
+      "/3",
+      "0–0.9 : prononciation, fluidité, interaction non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "espagnol-2nde",
+   "subject": "espagnol",
+   "subjectName": "Espagnol",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "G",
+   "title": "Espagnol – Seconde",
+   "exigences": "LVB : environ 2 h 30 sur l'enveloppe de langues. Niveau cible A2+ à B1 en fin de seconde. Vocabulaire du quotidien, expression d'opinions simples, premiers textes culturels du monde hispanophone (Espagne, Amérique latine, Guinée équatoriale).",
+   "competences": [
+    "Comprendre l'oral : documents authentiques (reportages, discours, podcasts).",
+    "Comprendre l'écrit : articles, extraits littéraires, textes argumentatifs.",
+    "S'exprimer à l'oral en continu : présenter, décrire, argumenter.",
+    "Interagir à l'oral : réagir, relancer, négocier le sens.",
+    "S'exprimer à l'écrit : synthèse, essai argumentatif, lettre, récit."
+   ],
+   "contenus": [
+    "Grammaire : présent de l'indicatif, ser/estar, pretérito indefinido, imperfecto, futuro, condicional, subjonctif présent (introduction).",
+    "Lexique : famille, ville, voyages, loisirs, santé, école.",
+    "Culture : fêtes (Día de Muertos, Semana Santa), musique latino-américaine, gastronomie.",
+    "Pratiques : dialogues, jeux de rôle, courts textes de 80 mots.",
+    "Lecture : nouvelles courtes, poèmes d'Antonio Machado, de Gloria Fuertes."
+   ],
+   "illustration": "Séquence « Viajes » : une vidéo d'un blog de voyage au Pérou sert de support. Les élèves préparent un récit de leur voyage au passé (indefinido et imperfecto) et réalisent un dialogue à l'agence de voyages.",
+   "approfondir": "Prolongements : étude d'une chanson de Shakira sur l'identité, comparaison des variantes lexicales (Espagne / Mexique / Argentine), découverte du tango.",
+   "exercices": [
+    {
+     "q": "Conjuguer « hablar » au pretérito indefinido pour yo/tú/él.",
+     "a": "hablé, hablaste, habló."
+    },
+    {
+     "q": "Choisir ser ou estar : « Mi madre ____ médica » et « Ella ____ cansada ».",
+     "a": "es / está."
+    },
+    {
+     "q": "Rédiger 6 lignes pour présenter ta ville à un correspondant espagnol.",
+     "a": "Mentionner situation, monuments, activités, climat ; utiliser hay, se puede, es famosa por."
+    },
+    {
+     "q": "Traduire : « Hier, nous avons visité le musée. »",
+     "a": "Ayer visitamos el museo."
+    }
+   ],
+   "examen": {
+    "title": "Évaluation – espagnol seconde – durée : 1 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Comprensión oral",
+      "5",
+      "Audio de 1 min 30, QCM"
+     ],
+     [
+      "Comprensión escrita",
+      "5",
+      "Texte de 250 mots"
+     ],
+     [
+      "Expresión escrita",
+      "6",
+      "Texte de 100 mots : « Mis vacaciones »"
+     ],
+     [
+      "Expresión oral",
+      "4",
+      "2 minutes de présentation"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Compréhension",
+      "/5",
+      "0–1.5 : compréhension non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Correction grammaticale",
+      "/5",
+      "0–1.5 : correction grammaticale non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Lexique et richesse",
+      "/4",
+      "0–1.2 : lexique et richesse non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Cohérence",
+      "/3",
+      "0–0.9 : cohérence non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Prononciation et aisance",
+      "/3",
+      "0–0.9 : prononciation et aisance non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "espagnol-1ere",
+   "subject": "espagnol",
+   "subjectName": "Espagnol",
+   "level": "1ere",
+   "levelName": "Première",
+   "part": "G",
+   "title": "Espagnol – Première",
+   "exigences": "LVB/LVA : niveau A2+/B1 en LVB, B1+ en LVA. Épreuve commune à la fin de première (compréhension de l'écrit et expression écrite). La spécialité LLCER espagnol (4 h) introduit des œuvres littéraires et des analyses culturelles.",
+   "competences": [
+    "Comprendre l'oral : documents authentiques (reportages, discours, podcasts).",
+    "Comprendre l'écrit : articles, extraits littéraires, textes argumentatifs.",
+    "S'exprimer à l'oral en continu : présenter, décrire, argumenter.",
+    "Interagir à l'oral : réagir, relancer, négocier le sens.",
+    "S'exprimer à l'écrit : synthèse, essai argumentatif, lettre, récit."
+   ],
+   "contenus": [
+    "Axes : identités et échanges ; espace privé et espace public ; art et pouvoir ; citoyenneté et mondes virtuels ; fictions et réalités.",
+    "Grammaire : subjonctif présent et imparfait, impératif, conditionnel, concordance des temps, voix pasiva refleja.",
+    "Lexique : politique, société, migrations, mémoire historique, arts.",
+    "Culture : guerre civile espagnole, dictatures latino-américaines, mouvement des mères de la Plaza de Mayo, muralisme mexicain.",
+    "Pratiques : débat, synthèse, résumé oral."
+   ],
+   "illustration": "Étude du tableau Guernica de Picasso : description, contexte (bombardement de 1937), symboles (taureau, cheval, lumière), puis comparaison avec un extrait de reportage actuel sur une guerre. Production : texte de 150 mots à la première personne comme témoin du bombardement.",
+   "approfondir": "Prolongements : lecture d'un extrait de La casa de Bernarda Alba de García Lorca ; étude d'un film (Pan's Labyrinth) ; mémoire historique et loi espagnole de 2007.",
+   "exercices": [
+    {
+     "q": "Mettre au subjonctif : « Quiero que tú ____ (venir) mañana. »",
+     "a": "vengas."
+    },
+    {
+     "q": "Traduire : « Je voudrais que nous visitions Madrid ensemble. »",
+     "a": "Me gustaría que visitáramos Madrid juntos."
+    },
+    {
+     "q": "Rédiger 150 mots : « ¿Las redes sociales mejoran la comunicación? »",
+     "a": "Opinion, arguments pro/contra, exemple, conclusion ; connecteurs : sin embargo, por un lado, por otro lado."
+    },
+    {
+     "q": "Analyser un extrait de reportage sur le mouvement des Abuelas de Plaza de Mayo.",
+     "a": "Contexte, acteurs, enjeux, portée mémorielle ; reformulation en 8 lignes."
+    }
+   ],
+   "examen": {
+    "title": "Épreuve commune de langue vivante – première (espagnol) – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Compréhension de l'écrit",
+      "10",
+      "Texte de 500 à 600 mots, questions de compréhension et de reformulation"
+     ],
+     [
+      "Expression écrite",
+      "10",
+      "Production argumentative de 150 à 200 mots"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Compréhension fine",
+      "/6",
+      "0–1.8 : compréhension fine non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Correction linguistique",
+      "/5",
+      "0–1.5 : correction linguistique non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Argumentation",
+      "/5",
+      "0–1.5 : argumentation non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Richesse lexicale",
+      "/2",
+      "0–0.6 : richesse lexicale non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Adéquation à la consigne",
+      "/2",
+      "0–0.6 : adéquation à la consigne non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "espagnol-Tle",
+   "subject": "espagnol",
+   "subjectName": "Espagnol",
+   "level": "Tle",
+   "levelName": "Terminale",
+   "part": "G",
+   "title": "Espagnol – Terminale",
+   "exigences": "Niveau B2 en LVA et B1 en LVB. Spécialité LLCER (6 h) avec épreuve terminale écrite de 3 h 30 et orale de 20 minutes, ainsi que programme limitatif pour le Bachillerato. L'axe 6 est propre à l'aire hispanophone (par exemple « la richesse des métissages dans le monde hispanique »).",
+   "competences": [
+    "Comprendre l'oral : documents authentiques (reportages, discours, podcasts).",
+    "Comprendre l'écrit : articles, extraits littéraires, textes argumentatifs.",
+    "S'exprimer à l'oral en continu : présenter, décrire, argumenter.",
+    "Interagir à l'oral : réagir, relancer, négocier le sens.",
+    "S'exprimer à l'écrit : synthèse, essai argumentatif, lettre, récit.",
+    "Analyser une œuvre intégrale en langue étrangère."
+   ],
+   "contenus": [
+    "Axes : espace privé et espace public ; territoire et mémoire ; fictions et réalités ; enjeux et formes de la communication ; citoyenneté et mondes virtuels ; métissages dans le monde hispanique (cinq sur six).",
+    "Grammaire : subjonctif plus-que-parfait, expression de la probabilité, discours rapporté complexe.",
+    "Lexique : économie, environnement, migrations, droits de l'homme.",
+    "Culture : Conquista et rencontres de civilisations, indépendances américaines, boom latino-américain (García Márquez), mouvements indigènes.",
+    "Méthodes : commentaire dirigé, synthèse de documents, exposé de 5 minutes."
+   ],
+   "illustration": "Séquence « Mestizaje » : texte de Gabriel García Márquez (extrait de Cien años de soledad), peinture de Frida Kahlo et reportage sur les langues indigènes au Pérou. Les élèves rédigent une synthèse de 300 mots sur l'identité métisse et préparent un exposé de 5 minutes.",
+   "approfondir": "Prolongements : réalisme magique, poésie de Pablo Neruda, étude de la loi de mémoire démocratique en Espagne, certification DELE B2.",
+   "exercices": [
+    {
+     "q": "Rédiger une synthèse de 250 mots à partir de deux documents sur le thème « Territorio y memoria ».",
+     "a": "Introduction, mise en regard, thèse, conclusion ; vocabulaire de la mémoire, connecteurs de comparaison."
+    },
+    {
+     "q": "Conjuguer au subjonctif imparfait : « Si yo ____ (tener) más tiempo, viajaría. »",
+     "a": "tuviera."
+    },
+    {
+     "q": "Exposé oral : présenter en 5 minutes un auteur latino-américain.",
+     "a": "Biographie, œuvre, contexte, analyse d'un extrait, opinion personnelle."
+    },
+    {
+     "q": "Commentaire dirigé d'un poème de Neruda (« Puedo escribir los versos más tristes esta noche »).",
+     "a": "Thèmes : amour perdu, nuit, nostalgie ; procédés : anaphore, métaphore ; ton lyrique."
+    }
+   ],
+   "examen": {
+    "title": "Épreuve de langue vivante – terminale (espagnol) – durée : 2 h 30",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Compréhension de l'oral",
+      "6",
+      "Audio de 3 minutes"
+     ],
+     [
+      "Compréhension de l'écrit",
+      "6",
+      "Deux textes"
+     ],
+     [
+      "Expression écrite",
+      "8",
+      "Essai argumentatif de 300 mots"
+     ],
+     [
+      "Expression orale",
+      "(20 séparés)",
+      "Exposé et interaction (10 minutes)"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Compréhension",
+      "/5",
+      "0–1.5 : compréhension non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Argumentation et structure",
+      "/5",
+      "0–1.5 : argumentation et structure non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Correction linguistique",
+      "/4",
+      "0–1.2 : correction linguistique non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Richesse lexicale et registre",
+      "/3",
+      "0–0.9 : richesse lexicale et registre non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Aisance orale",
+      "/3",
+      "0–0.9 : aisance orale non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "histgeo-2nde",
+   "subject": "histgeo",
+   "subjectName": "Histoire-géographie",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "H",
+   "title": "Histoire-géographie – Seconde",
+   "exigences": "3 h hebdomadaires. Programme de l'Antiquité aux Lumières en histoire et de géographie des sociétés face aux risques, des mobilités et des mutations de l'espace productif. Apprentissage de l'analyse de documents et de la réalisation de croquis.",
+   "competences": [
+    "Se repérer dans le temps et l'espace.",
+    "Analyser et comprendre un document.",
+    "Raisonner, justifier une démarche et construire une argumentation.",
+    "Construire et rédiger une composition ou un croquis.",
+    "S'informer dans le monde numérique et développer l'esprit critique.",
+    "Coopérer et mutualiser."
+   ],
+   "contenus": [
+    "Histoire : citoyenneté à Athènes et à Rome ; Méditerranée médiévale ; Renaissance et humanisme ; Lumières et révolutions (américaine, française, haïtienne).",
+    "Géographie : sociétés face aux risques (séismes, inondations), l'Afrique australe : un espace en recomposition, mobilités et migrations, mutations des espaces productifs et ressources.",
+    "Méthodes : cartographie, croquis, textes de loi, iconographie, statistiques.",
+    "Repères : dates clés (1789, 1804, 1848), lieux (Méditerranée, Atlantique)."
+   ],
+   "illustration": "Étude de cas « Le Cap, ville exposée au risque d'inondation et de sécheresse » : à partir d'une carte, d'un graphique de précipitations et d'un article sur la crise de l'eau de 2018 (« Day Zero »), les élèves réalisent un croquis de synthèse sur les risques urbains et rédigent un paragraphe argumenté sur les politiques d'adaptation.",
+   "approfondir": "Prolongements : lien entre la Déclaration de 1789 et la Déclaration d'indépendance américaine ; comparaison des colonisations ; géographie de l'Afrique du Sud (Pretoria, Gauteng, Johannesburg) et de l'intégration régionale SADC.",
+   "exercices": [
+    {
+     "q": "Analyser un extrait de la Déclaration des droits de l'homme et du citoyen (art. 1 et 2).",
+     "a": "Principes d'égalité en droit, droits naturels (liberté, propriété, sûreté, résistance à l'oppression) ; portée universelle, mais limites (femmes, esclaves) ; influence des Lumières."
+    },
+    {
+     "q": "Rédiger un paragraphe de 10 lignes sur « Les migrations en Afrique australe ».",
+     "a": "Idée principale (attractivité de l'Afrique du Sud), exemples (travailleurs miniers du Mozambique, du Lesotho), conséquences (tensions, remises)."
+    },
+    {
+     "q": "Réaliser un plan de légende de croquis « Les risques naturels à l'échelle mondiale ».",
+     "a": "I. Aléas (séismes, cyclones). II. Vulnérabilités. III. Gestion des risques."
+    },
+    {
+     "q": "Citer trois conséquences de la découverte de l'Amérique pour l'Europe.",
+     "a": "Afflux de métaux précieux, échanges colombiens, traite et esclavage, essor du commerce atlantique."
+    }
+   ],
+   "examen": {
+    "title": "Devoir de histoire-géographie – seconde – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Histoire – analyse de document",
+      "8",
+      "Texte des Lumières ou gravure révolutionnaire"
+     ],
+     [
+      "Géographie – croquis",
+      "6",
+      "Croquis légendé sur un thème au programme"
+     ],
+     [
+      "Composition ou paragraphe argumenté",
+      "6",
+      "Sujet de synthèse"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Repères et connaissances",
+      "/5",
+      "0–1.5 : repères et connaissances non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyse du document",
+      "/5",
+      "0–1.5 : analyse du document non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Construction de la réponse",
+      "/4",
+      "0–1.2 : construction de la réponse non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Croquis : légende, lisibilité, cartographie",
+      "/4",
+      "0–1.2 : croquis : légende, lisibilité, cartographie non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Expression écrite",
+      "/2",
+      "0–0.6 : expression écrite non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "histgeo-1ere",
+   "subject": "histgeo",
+   "subjectName": "Histoire-géographie",
+   "level": "1ere",
+   "levelName": "Première",
+   "part": "H",
+   "title": "Histoire-géographie – Première",
+   "exigences": "3 h hebdomadaires. Histoire : croissance économique, démocraties, totalitarismes, guerres mondiales ; géographie : mondialisation et territoires, France et Europe. Épreuve commune ou évaluation de contrôle continu (analyse de document, composition, croquis).",
+   "competences": [
+    "Se repérer dans le temps et l'espace.",
+    "Analyser et comprendre un document.",
+    "Raisonner, justifier une démarche et construire une argumentation.",
+    "Construire et rédiger une composition ou un croquis.",
+    "S'informer dans le monde numérique et développer l'esprit critique.",
+    "Coopérer et mutualiser."
+   ],
+   "contenus": [
+    "Histoire : industrialisation et colonisation, Première Guerre mondiale, entre-deux-guerres, régimes totalitaires, Seconde Guerre mondiale, génocides, Résistances.",
+    "Géographie : espaces productifs en France, villes et mobilités, dynamiques des territoires ultramarins, Europe et UE.",
+    "Méthodes : composition de 2 h, étude critique de document, croquis au bac.",
+    "Repères : 1914, 1917, 1929, 1933, 1939, 1945."
+   ],
+   "illustration": "Composition « Les mutations économiques et sociales de la France de 1850 à 1914 ». Plan : (I) industrialisation et urbanisation ; (II) transformations des sociétés (ouvriers, paysans) ; (III) tensions politiques (affaire Dreyfus). Introduction avec accroche, définition, problématique, annonce du plan.",
+   "approfondir": "Prolongements : géopolitique des empires coloniaux et de la conférence de Berlin (1884-1885) ; mémoire de la Shoah ; analyse du plan Marshall ; étude comparée des guerres mondiales en Afrique (tirailleurs sénégalais).",
+   "exercices": [
+    {
+     "q": "Analyser une affiche de propagande de 1917.",
+     "a": "Identifier auteur, destinataire, message (mobilisation ou emprunt), procédés (symboles, couleurs), contexte."
+    },
+    {
+     "q": "Rédiger l'introduction de « Les régimes totalitaires dans l'entre-deux-guerres ».",
+     "a": "Contexte de crise, définition (parti unique, propagande, terreur), comparaison URSS/Allemagne/Italie, problématique."
+    },
+    {
+     "q": "Croquis : « La France, des territoires inégalement intégrés à la mondialisation ».",
+     "a": "Légende : espaces métropolitains, espaces périphériques, outre-mer, flux."
+    },
+    {
+     "q": "Étudier un tableau statistique sur l'industrie française entre 1850 et 1914.",
+     "a": "Calculer évolutions, interpréter, relier aux transformations."
+    }
+   ],
+   "examen": {
+    "title": "Évaluation commune d'histoire-géographie – première – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Histoire – composition",
+      "10",
+      "Sujet de synthèse"
+     ],
+     [
+      "Géographie – croquis",
+      "10",
+      "Croquis sur la France ou l'Europe"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Problématisation",
+      "/4",
+      "0–1.2 : problématisation non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Connaissances précises",
+      "/6",
+      "0–1.8 : connaissances précises non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Organisation et argumentation",
+      "/5",
+      "0–1.5 : organisation et argumentation non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Croquis (si applicable)",
+      "/3",
+      "0–0.9 : croquis (si applicable) non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Expression",
+      "/2",
+      "0–0.6 : expression non maîtrisé(e), erreurs majeures",
+      "0.6–1.1 : maîtrise partielle, nombreuses imprécisions",
+      "1.1–1.6 : maîtrise satisfaisante, quelques erreurs",
+      "1.6–2 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "histgeo-Tle",
+   "subject": "histgeo",
+   "subjectName": "Histoire-géographie",
+   "level": "Tle",
+   "levelName": "Terminale",
+   "part": "H",
+   "title": "Histoire-géographie – Terminale",
+   "exigences": "3 h hebdomadaires. Histoire : relations internationales depuis 1945, la Ve République, la mondialisation, mémoire. Géographie : mers et océans, dynamiques de la mondialisation, Afrique, Asie. Évaluation en contrôle continu avec composition, étude critique de document et croquis.",
+   "competences": [
+    "Se repérer dans le temps et l'espace.",
+    "Analyser et comprendre un document.",
+    "Raisonner, justifier une démarche et construire une argumentation.",
+    "Construire et rédiger une composition ou un croquis.",
+    "S'informer dans le monde numérique et développer l'esprit critique.",
+    "Coopérer et mutualiser."
+   ],
+   "contenus": [
+    "Histoire : la guerre froide, décolonisations, construction européenne, mondialisation, crise de 2008, la France de la Ve République.",
+    "Géographie : dynamiques territoriales, enjeux des océans, Afrique et mondialisation, intégration régionale (UA, CEDEAO, SADC).",
+    "Mémoire : génocides, justice transitionnelle, histoire du temps présent.",
+    "Méthodes : composition, croquis, étude critique, argumentation."
+   ],
+   "illustration": "Étude critique du discours de Nelson Mandela de 1994 : contexte de la transition démocratique, thèmes (réconciliation, nation arc-en-ciel), limites (inégalités persistantes). L'élève relie le document à la décolonisation et à la fin de l'apartheid.",
+   "approfondir": "Prolongements : Union africaine et Zone de libre-échange continentale africaine (ZLECAf) ; politique agricole commune ; rivalités dans l'Arctique ; analyse d'une carte des câbles sous-marins.",
+   "exercices": [
+    {
+     "q": "Rédiger l'introduction de « La guerre froide, une confrontation mondiale (1947-1991) ».",
+     "a": "Accroche (blocus de Berlin), définition, cadrage chronologique, problématique : en quoi la guerre froide est-elle un conflit global sans affrontement direct ?"
+    },
+    {
+     "q": "Étudier un tableau sur les échanges mondiaux de marchandises.",
+     "a": "Poids de l'Asie, rôle de la Chine, part de l'Afrique, effets de la conteneurisation."
+    },
+    {
+     "q": "Croquis : « Mers et océans, entre mondialisation et enjeux de souveraineté ».",
+     "a": "Légende : routes maritimes, détroits, ZEE, tensions."
+    },
+    {
+     "q": "Expliquer la construction européenne en trois étapes.",
+     "a": "CECA (1951), traité de Rome (1957), Maastricht (1992) – euro, élargissements."
+    }
+   ],
+   "examen": {
+    "title": "Bac blanc – histoire-géographie – durée : 4 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Composition",
+      "20",
+      "Sujet d'histoire ou de géographie"
+     ],
+     [
+      "Étude critique de document",
+      "20",
+      "Document d'époque"
+     ],
+     [
+      "Croquis",
+      "20",
+      "Croquis de géographie"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Pertinence du sujet traité",
+      "/5",
+      "0–1.5 : pertinence du sujet traité non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Qualité des connaissances",
+      "/5",
+      "0–1.5 : qualité des connaissances non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyse critique",
+      "/4",
+      "0–1.2 : analyse critique non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Cartographie",
+      "/3",
+      "0–0.9 : cartographie non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Expression",
+      "/3",
+      "0–0.9 : expression non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "emc-2nde",
+   "subject": "emc",
+   "subjectName": "EMC",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "H",
+   "title": "EMC",
+   "exigences": "18 h annuelles en seconde, première et terminale. Compétences civiques, discussion argumentée, esprit critique, éducation aux médias et à l'information.",
+   "competences": [
+    "Argumenter à partir de textes et de faits.",
+    "Débattre en respectant autrui.",
+    "Analyser des informations et vérifier leur fiabilité.",
+    "S'engager dans un projet collectif ou associatif.",
+    "Connaître les principes de la République (laïcité, égalité, fraternité)."
+   ],
+   "contenus": [
+    "Seconde : libertés et vie publique, fondements de la citoyenneté.",
+    "Première : pluralisme des croyances et laïcité, société et science.",
+    "Terminale : démocratie, justice, bioéthique, numérique.",
+    "Parcours citoyen : élections lycéennes, engagement associatif."
+   ],
+   "illustration": "Débat réglé « Faut-il limiter la liberté d'expression sur les réseaux sociaux ? ». Les élèves préparent des arguments pour et contre, s'appuient sur l'article 11 de la Déclaration de 1789 et sur des exemples de contenus haineux. Évaluation : qualité d'argumentation, respect de l'autre, usage de sources.",
+   "approfondir": "Prolongements : cas judiciaires (Charlie Hebdo), droit à l'oubli numérique, régulation des plateformes, droits de l'enfant.",
+   "exercices": [
+    {
+     "q": "Rédiger un argumentaire de 10 lignes sur la laïcité à l'école.",
+     "a": "Définition (neutralité de l'État, liberté de conscience), exemples (loi de 1905, 2004), enjeux."
+    },
+    {
+     "q": "Vérifier la fiabilité d'une information virale : méthode.",
+     "a": "Identifier la source, croiser les références, rechercher l'image d'origine, utiliser des outils de fact-checking."
+    },
+    {
+     "q": "Analyser une situation de harcèlement.",
+     "a": "Qualification juridique, conséquences, acteurs (victime, témoins, adultes), prévention."
+    }
+   ],
+   "examen": {
+    "title": "Évaluation EMC – durée : 1 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Étude de cas",
+      "10",
+      "Dilemme civique"
+     ],
+     [
+      "Argumentation écrite",
+      "10",
+      "Question de société"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Connaissances civiques",
+      "/5",
+      "0–1.5 : connaissances civiques non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Argumentation",
+      "/6",
+      "0–1.8 : argumentation non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Esprit critique",
+      "/5",
+      "0–1.5 : esprit critique non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Respect et engagement",
+      "/4",
+      "0–1.2 : respect et engagement non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "ses-2nde",
+   "subject": "ses",
+   "subjectName": "SES",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "I",
+   "title": "Sciences économiques et sociales – Seconde",
+   "exigences": "1 h 30 hebdomadaires. Initiation à l'économie (marché, production, ressources), à la sociologie (socialisation, lien social) et à la science politique.",
+   "competences": [
+    "Mobiliser les connaissances pour analyser une situation.",
+    "Lire, interpréter et calculer à partir de données statistiques.",
+    "Rédiger une argumentation structurée.",
+    "Distinguer faits, hypothèses et jugements de valeur.",
+    "Utiliser le vocabulaire économique, sociologique et politique."
+   ],
+   "contenus": [
+    "Comment un économiste raisonne : agents, rareté, coût d'opportunité.",
+    "Marché et prix : offre, demande, équilibre, élasticité.",
+    "Production, valeur ajoutée, PIB.",
+    "Socialisation, groupes, normes, déviance.",
+    "Pouvoir politique, démocratie."
+   ],
+   "illustration": "Étude du marché du blé : une mauvaise récolte réduit l'offre ; le prix d'équilibre augmente, la quantité échangée diminue. L'élève représente l'équilibre sur un graphique et calcule l'élasticité-prix.",
+   "approfondir": "Prolongements : économie comportementale, nudges, mesures du bien-être (IDH).",
+   "exercices": [
+    {
+     "q": "Calculer la valeur ajoutée : production 500, consommations intermédiaires 300.",
+     "a": "VA=500−300=200."
+    },
+    {
+     "q": "Un prix augmente de 10 % et la quantité demandée baisse de 5 %. Calculer l'élasticité-prix.",
+     "a": "−5/10=−0,5 (demande peu élastique)."
+    },
+    {
+     "q": "Définir la socialisation primaire et secondaire.",
+     "a": "Primaire : famille, enfance. Secondaire : école, pairs, travail."
+    }
+   ],
+   "examen": {
+    "title": "Évaluation SES – seconde – durée : 1 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1",
+      "6",
+      "Calculs de PIB et de VA"
+     ],
+     [
+      "Exercice 2",
+      "7",
+      "Marché : équilibre"
+     ],
+     [
+      "Exercice 3",
+      "7",
+      "Socialisation : document"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Notions",
+      "/5",
+      "0–1.5 : notions non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Calculs et données",
+      "/5",
+      "0–1.5 : calculs et données non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Argumentation",
+      "/6",
+      "0–1.8 : argumentation non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Vocabulaire",
+      "/4",
+      "0–1.2 : vocabulaire non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "ses-1ere",
+   "subject": "ses",
+   "subjectName": "SES",
+   "level": "1ere",
+   "levelName": "Première",
+   "part": "I",
+   "title": "Sciences économiques et sociales – Première",
+   "exigences": "Spécialité SES : 4 h hebdomadaires. Microéconomie, macroéconomie, sociologie, science politique, regards croisés.",
+   "competences": [
+    "Mobiliser les connaissances pour analyser une situation.",
+    "Lire, interpréter et calculer à partir de données statistiques.",
+    "Rédiger une argumentation structurée.",
+    "Distinguer faits, hypothèses et jugements de valeur.",
+    "Utiliser le vocabulaire économique, sociologique et politique."
+   ],
+   "contenus": [
+    "Marché, concurrence, défaillances ; monnaie, financement ; inflation ; chômage ; socialisation, déviance, réseaux ; opinion publique, vote.",
+    "Regards croisés : justice sociale, travail, engagement."
+   ],
+   "illustration": "Analyse d'un marché de l'électricité : prix, concurrence, régulation. Les élèves distinguent concurrence parfaite et monopole naturel.",
+   "approfondir": "Prolongements : fonctions de coût, théorie des jeux.",
+   "exercices": [
+    {
+     "q": "Calculer un taux de chômage : 2,5 M de chômeurs pour une population active de 30 M.",
+     "a": "2,5/30=8,3 %."
+    },
+    {
+     "q": "Expliquer la défaillance de marché due à une externalité négative.",
+     "a": "Coût social supérieur au coût privé ; solutions : taxe pigouvienne, droits à polluer."
+    }
+   ],
+   "examen": {
+    "title": "Épreuve commune SES – première – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Dissertation",
+      "10",
+      "Sujet de synthèse"
+     ],
+     [
+      "Étude de document",
+      "10",
+      "Étude statistique"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Connaissances",
+      "/5",
+      "0–1.5 : connaissances non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Données",
+      "/5",
+      "0–1.5 : données non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Argumentation",
+      "/6",
+      "0–1.8 : argumentation non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Expression",
+      "/4",
+      "0–1.2 : expression non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "ses-Tle",
+   "subject": "ses",
+   "subjectName": "SES",
+   "level": "Tle",
+   "levelName": "Terminale",
+   "part": "I",
+   "title": "Sciences économiques et sociales – Terminale",
+   "exigences": "Spécialité SES : 6 h hebdomadaires. Épreuve terminale de 4 h (dissertation, épreuve composée, raisonnement s'appuyant sur un dossier documentaire).",
+   "competences": [
+    "Mobiliser les connaissances pour analyser une situation.",
+    "Lire, interpréter et calculer à partir de données statistiques.",
+    "Rédiger une argumentation structurée.",
+    "Distinguer faits, hypothèses et jugements de valeur.",
+    "Utiliser le vocabulaire économique, sociologique et politique."
+   ],
+   "contenus": [
+    "Croissance, fluctuations, mondialisation, politiques économiques ; structure sociale, mobilité, inégalités ; engagements politiques, justice sociale ; Union européenne.",
+    "Concepts : PIB, productivité globale, capital humain, déficit public, politique budgétaire."
+   ],
+   "illustration": "Dissertation « Les politiques de l'emploi sont-elles efficaces ? ». Analyse d'un dossier de données sur le chômage, avec confrontation de politiques de demande et d'offre.",
+   "approfondir": "Prolongements : transition écologique et croissance, intelligence artificielle et emploi.",
+   "exercices": [
+    {
+     "q": "Calculer le taux de croissance : PIB de 2 000 à 2 080 milliards.",
+     "a": "(2 080−2 000)/2 000=4 %."
+    },
+    {
+     "q": "Expliquer l'effet multiplicateur.",
+     "a": "Une dépense initiale engendre une chaîne de revenus ; multiplicateur k=1/(1−c)."
+    }
+   ],
+   "examen": {
+    "title": "Baccalauréat blanc – SES – durée : 4 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Dissertation",
+      "10",
+      "Sujet de synthèse"
+     ],
+     [
+      "Épreuve composée",
+      "10",
+      "Question de cours, document, mobilisation"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Mobilisation des savoirs",
+      "/6",
+      "0–1.8 : mobilisation des savoirs non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyse de documents",
+      "/5",
+      "0–1.5 : analyse de documents non maîtrisé(e), erreurs majeures",
+      "1.5–2.8 : maîtrise partielle, nombreuses imprécisions",
+      "2.8–4.0 : maîtrise satisfaisante, quelques erreurs",
+      "4.0–5 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Argumentation",
+      "/6",
+      "0–1.8 : argumentation non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Expression",
+      "/3",
+      "0–0.9 : expression non maîtrisé(e), erreurs majeures",
+      "0.9–1.7 : maîtrise partielle, nombreuses imprécisions",
+      "1.7–2.4 : maîtrise satisfaisante, quelques erreurs",
+      "2.4–3 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "snt-2nde",
+   "subject": "snt",
+   "subjectName": "SNT",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "I",
+   "title": "Sciences numériques et technologie",
+   "exigences": "1 h 30 hebdomadaires. Introduction à la culture numérique et à Python.",
+   "competences": [
+    "Comprendre le fonctionnement des réseaux et du web.",
+    "Analyser des données et des usages.",
+    "Programmer en Python.",
+    "Évaluer les enjeux éthiques."
+   ],
+   "contenus": [
+    "Internet, web, réseaux sociaux, données structurées, localisation, objets connectés, photographie numérique."
+   ],
+   "illustration": "Étude d'un site web : inspection du HTML/CSS, requêtes HTTP, cookies. Les élèves modifient une page.",
+   "approfondir": "Prolongements : chiffrement, IA générative, empreinte carbone du numérique.",
+   "exercices": [
+    {
+     "q": "Écrire en Python une fonction qui convertit des Celsius en Fahrenheit.",
+     "a": "def f(c): return c*9/5+32"
+    },
+    {
+     "q": "Expliquer ce qu'est une adresse IP.",
+     "a": "Identifiant numérique d'un appareil sur un réseau."
+    }
+   ],
+   "examen": {
+    "title": "Évaluation SNT – durée : 1 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Questions de cours",
+      "8",
+      "Réseaux, web, données"
+     ],
+     [
+      "Programmation",
+      "12",
+      "Script Python"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Connaissances",
+      "/6",
+      "0–1.8 : connaissances non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Programmation",
+      "/8",
+      "0–2.4 : programmation non maîtrisé(e), erreurs majeures",
+      "2.4–4.4 : maîtrise partielle, nombreuses imprécisions",
+      "4.4–6.4 : maîtrise satisfaisante, quelques erreurs",
+      "6.4–8 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Analyse éthique",
+      "/6",
+      "0–1.8 : analyse éthique non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "nsi-1ere",
+   "subject": "nsi",
+   "subjectName": "NSI",
+   "level": "1ere",
+   "levelName": "Première",
+   "part": "I",
+   "title": "Numérique et sciences informatiques",
+   "exigences": "Spécialité NSI : 4 h hebdomadaires. Représentation des données, structures de données, algorithmique, langages, architectures matérielles, Python.",
+   "competences": [
+    "Analyser un problème et concevoir un algorithme.",
+    "Programmer proprement et tester.",
+    "Représenter les données.",
+    "Comprendre l'architecture d'un ordinateur."
+   ],
+   "contenus": [
+    "Représentation binaire, tableaux, dictionnaires, tris, recherche dichotomique, bases de données, HTML et JavaScript, systèmes d'exploitation."
+   ],
+   "illustration": "Implémentation du tri par insertion en Python puis analyse de complexité quadratique.",
+   "approfondir": "Prolongements : algorithmes gloutons, récursivité, cryptographie.",
+   "exercices": [
+    {
+     "q": "Écrire une fonction maximum(L).",
+     "a": "def maximum(L): m=L[0]\n for x in L: \n  if x>m: m=x\n return m"
+    },
+    {
+     "q": "Convertir 45 en binaire.",
+     "a": "101101."
+    }
+   ],
+   "examen": {
+    "title": "Épreuve commune NSI – première – durée : 2 h",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1",
+      "7",
+      "Python"
+     ],
+     [
+      "Exercice 2",
+      "7",
+      "Structures de données"
+     ],
+     [
+      "Exercice 3",
+      "6",
+      "Bases de données SQL"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Algorithmique",
+      "/7",
+      "0–2.1 : algorithmique non maîtrisé(e), erreurs majeures",
+      "2.1–3.9 : maîtrise partielle, nombreuses imprécisions",
+      "3.9–5.6 : maîtrise satisfaisante, quelques erreurs",
+      "5.6–7 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Programmation",
+      "/7",
+      "0–2.1 : programmation non maîtrisé(e), erreurs majeures",
+      "2.1–3.9 : maîtrise partielle, nombreuses imprécisions",
+      "3.9–5.6 : maîtrise satisfaisante, quelques erreurs",
+      "5.6–7 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Connaissances",
+      "/6",
+      "0–1.8 : connaissances non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "nsi-Tle",
+   "subject": "nsi",
+   "subjectName": "NSI",
+   "level": "Tle",
+   "levelName": "Terminale",
+   "part": "I",
+   "title": "Numérique et sciences informatiques",
+   "exigences": "Spécialité NSI : 6 h hebdomadaires. Épreuve écrite de 3 h 30 et épreuve pratique de 1 h.",
+   "competences": [
+    "Concevoir des algorithmes avancés.",
+    "Manipuler piles, files, arbres, graphes.",
+    "Écrire des requêtes SQL.",
+    "Évaluer la complexité."
+   ],
+   "contenus": [
+    "Programmation orientée objet, récursivité, structures linéaires, arbres binaires, graphes, SGBD, protocoles réseau, sécurité."
+   ],
+   "illustration": "Parcours d'un graphe en largeur pour trouver le plus court chemin d'un réseau de transport.",
+   "approfondir": "Prolongements : apprentissage automatique, blockchains.",
+   "exercices": [
+    {
+     "q": "Écrire la fonction récursive factorielle.",
+     "a": "def fact(n): return 1 if n<=1 else n*fact(n-1)"
+    },
+    {
+     "q": "Écrire une requête SQL : noms des élèves de la classe 'Tle1'.",
+     "a": "SELECT nom FROM eleves WHERE classe='Tle1';"
+    }
+   ],
+   "examen": {
+    "title": "Bac blanc NSI – durée : 3 h 30",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Exercice 1",
+      "4",
+      "Questions de cours"
+     ],
+     [
+      "Exercice 2",
+      "8",
+      "Programmation"
+     ],
+     [
+      "Exercice 3",
+      "8",
+      "Base de données"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Algorithmique",
+      "/7",
+      "0–2.1 : algorithmique non maîtrisé(e), erreurs majeures",
+      "2.1–3.9 : maîtrise partielle, nombreuses imprécisions",
+      "3.9–5.6 : maîtrise satisfaisante, quelques erreurs",
+      "5.6–7 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Programmation",
+      "/7",
+      "0–2.1 : programmation non maîtrisé(e), erreurs majeures",
+      "2.1–3.9 : maîtrise partielle, nombreuses imprécisions",
+      "3.9–5.6 : maîtrise satisfaisante, quelques erreurs",
+      "5.6–7 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Connaissances",
+      "/6",
+      "0–1.8 : connaissances non maîtrisé(e), erreurs majeures",
+      "1.8–3.3 : maîtrise partielle, nombreuses imprécisions",
+      "3.3–4.8 : maîtrise satisfaisante, quelques erreurs",
+      "4.8–6 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  },
+  {
+   "id": "eps-2nde",
+   "subject": "eps",
+   "subjectName": "EPS",
+   "level": "2nde",
+   "levelName": "Seconde",
+   "part": "I",
+   "title": "EPS – Seconde",
+   "exigences": "2 h hebdomadaires dans toutes les classes. Trois compétences générales : développer sa motricité, savoir s'entraîner, s'organiser et assumer des rôles. Évaluation en contrôle en cours de formation dans trois activités au moins relevant de champs d'apprentissage différents.",
+   "competences": [
+    "Développer sa motricité et construire un langage du corps.",
+    "S'approprier par la pratique physique des méthodes et outils.",
+    "Partager des règles, assumer des rôles et des responsabilités.",
+    "Construire durablement sa santé."
+   ],
+   "contenus": [
+    "Course de demi-fond, natation de vitesse, badminton, volley-ball, acrosport, escalade, course d'orientation, danse."
+   ],
+   "illustration": "Séquence demi-fond : déterminer la vitesse maximale aérobie (test Luc Léger), construire un plan d'entraînement de six séances, évaluer la progression.",
+   "approfondir": "Prolongements : physiologie de l'effort, nutrition, prévention des blessures.",
+   "exercices": [
+    {
+     "q": "Calculer l'allure à partir de la VMA : VMA 15 km/h, travail à 85 %.",
+     "a": "12,75 km/h soit 4 min 42 s/km."
+    },
+    {
+     "q": "Rédiger un bilan de séance en 5 lignes.",
+     "a": "Observation, ressenti, progrès, difficultés, objectif suivant."
+    }
+   ],
+   "examen": {
+    "title": "CCF EPS – demi-fond – durée : 1 séance",
+    "rows": [
+     [
+      "Partie",
+      "Points",
+      "Contenu / consigne"
+     ],
+     [
+      "Performance",
+      "12",
+      "Barème par niveaux"
+     ],
+     [
+      "Méthodologie",
+      "4",
+      "Préparation, échauffement"
+     ],
+     [
+      "Connaissances",
+      "4",
+      "Savoirs sur la santé"
+     ]
+    ],
+    "notes": []
+   },
+   "evaluation": {
+    "rows": [
+     [
+      "Critère",
+      "Barème",
+      "Très insuffisant",
+      "Insuffisant",
+      "Satisfaisant",
+      "Très satisfaisant"
+     ],
+     [
+      "Performance motrice",
+      "/12",
+      "0–3.6 : performance motrice non maîtrisé(e), erreurs majeures",
+      "3.6–6.6 : maîtrise partielle, nombreuses imprécisions",
+      "6.6–9.6 : maîtrise satisfaisante, quelques erreurs",
+      "9.6–12 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Méthodologie",
+      "/4",
+      "0–1.2 : méthodologie non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ],
+     [
+      "Engagement et responsabilité",
+      "/4",
+      "0–1.2 : engagement et responsabilité non maîtrisé(e), erreurs majeures",
+      "1.2–2.2 : maîtrise partielle, nombreuses imprécisions",
+      "2.2–3.2 : maîtrise satisfaisante, quelques erreurs",
+      "3.2–4 : maîtrise solide, autonome et rigoureuse"
+     ]
+    ],
+    "text": [
+     "Élève : ____________________   Classe : ________   Date : ___________   Évaluateur : ____________________",
+     "Note : ______ / 20      Appréciation et conseils de progression : ________________________________________________"
+    ]
+   }
+  }
+ ],
+ "parts": [
+  {
+   "id": "A",
+   "title": "Mathématiques",
+   "intro": [
+    "Le nouveau programme de seconde (arrêté du 26 février 2026) et de première est structuré en quatre thèmes (nombres et calculs-algèbre, géométrie, fonctions, statistiques et probabilités) et trois parties transversales (automatismes, vocabulaire ensembliste et logique, algorithmique et programmation). La terminale conserve le programme de 2019 jusqu'à sa refonte annoncée."
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Physique",
+   "intro": [
+    "Le programme de physique-chimie est organisé en quatre thèmes : constitution et transformations de la matière, mouvement et interactions, énergie (conversions et transferts), ondes et signaux. Les compétences sont celles de la démarche scientifique : s'approprier, analyser/raisonner, réaliser, valider, communiquer."
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Chimie",
+   "intro": [
+    "La chimie suit les mêmes quatre thèmes. Les capacités expérimentales (dosage, spectrophotométrie, extraction, synthèse) occupent une place importante et sont évaluées en travaux pratiques et à l'épreuve pratique."
+   ]
+  },
+  {
+   "id": "D",
+   "title": "SVT et enseignement scientifique",
+   "intro": [
+    "La SVT s'organise en trois thématiques : la Terre, la vie et l'organisation du vivant ; les enjeux planétaires contemporains ; le corps humain et la santé. L'enseignement scientifique du tronc commun en première et terminale aborde science, climat et société, énergie, évolution et intelligence artificielle."
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Français et philosophie",
+   "intro": [
+    "Le français est enseigné 4 h par semaine en seconde et en première. L'épreuve anticipée (écrit de 4 h et oral de 20 minutes) a lieu en fin de première. La philosophie (4 h) est enseignée en terminale avec une épreuve écrite de 4 h."
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Anglais (LVA/LVB)",
+   "intro": [
+    "Les langues vivantes sont évaluées selon cinq activités langagières : compréhension de l'oral, compréhension de l'écrit, expression orale en continu, interaction orale, expression écrite. Les niveaux visés (CECRL) sont : LVA B1 en seconde, B1+ en première et B2 en fin de terminale ; LVB A2 puis B1 en fin de terminale. Les nouveaux programmes entrent en vigueur en première et terminale à la rentrée 2026 et s'articulent autour de la thématique « Gestes fondateurs et mondes en mouvement » (huit axes, dont « Identités et échanges » et « Espace privé et espace public ») ; en terminale, cinq axes sur six sont traités, l'axe 6 étant propre à l'aire linguistique."
+   ]
+  },
+  {
+   "id": "G",
+   "title": "Espagnol (LVA/LVB/LVC)",
+   "intro": [
+    "L'espagnol suit les mêmes niveaux CECRL que l'anglais selon qu'il est choisi en LVA, LVB ou LVC. En LVB, l'objectif de fin de terminale est B1. La spécialité LLCER espagnol prépare à des études en langues, lettres, droit, relations internationales et à la double délivrance bac-Bachillerato (programme limitatif de l'épreuve de langue et littérature espagnoles pour les sessions 2026 et 2027)."
+   ]
+  },
+  {
+   "id": "H",
+   "title": "Histoire-géographie et EMC",
+   "intro": [
+    "L'histoire-géographie (3 h hebdomadaires dans le tronc commun) développe le raisonnement historique et géographique, l'analyse de documents, la composition et la réalisation de croquis. L'EMC (18 h annuelles) travaille les libertés, la citoyenneté et l'esprit critique."
+   ]
+  },
+  {
+   "id": "I",
+   "title": "SES, numérique (SNT/NSI) et EPS",
+   "intro": [
+    "Ces enseignements complètent le tronc commun et les spécialités. Ils développent la littératie économique et sociale, la culture numérique et les compétences motrices et d'engagement."
+   ]
+  },
+  {
+   "id": "J",
+   "title": "Grand oral, calendrier et suivi"
+  }
+ ]
+}

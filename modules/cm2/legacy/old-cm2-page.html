@@ -1,0 +1,1207 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body><title>Cahier de vacances CM2</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Baloo+2:wght@500;700&family=Caveat:wght@600&display=swap">
+<style>
+:root{
+  --bg:#F4F6FB; --surface:#FFFFFF; --surface-2:#EBEFF8; --ink:#14213D; --ink-2:#4A5878; --line:#D5DCEB; --grid:rgba(60,90,170,.10); --margin:rgba(200,60,60,.35);
+  --c-m:#B85600; --c-m-bg:#FCEBD8; --c-p:#B85600; --c-p-bg:#FCEBD8; --c-f:#6B35B8; --c-f-bg:#EEE5FB;
+  --ok:#157A3C; --ok-bg:#DDF3E5; --bad:#B42318; --bad-bg:#FCE6E3; --warn:#8A5A00; --warn-bg:#FFF1CC; --pen:#C8281E; --accent:#2F55D4; --on-accent:#FFFFFF;
+  --f-head:'Baloo 2','Trebuchet MS',system-ui,sans-serif; --f-body:'Atkinson Hyperlegible','Segoe UI',system-ui,-apple-system,sans-serif; --f-pen:'Caveat','Comic Sans MS',cursive;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0D1322; --surface:#161E34; --surface-2:#1E2846; --ink:#E8EDF9; --ink-2:#A6B2CE; --line:#2C3A5C; --grid:rgba(140,170,255,.07); --margin:rgba(255,120,120,.30);
+  --c-m:#F2A653; --c-m-bg:#40290F; --c-p:#F2A653; --c-p-bg:#40290F; --c-f:#BFA0F5; --c-f-bg:#33204F;
+  --ok:#52D68E; --ok-bg:#12382A; --bad:#FF8F85; --bad-bg:#46201D; --warn:#F2C45E; --warn-bg:#3F3110; --pen:#FF7D6E; --accent:#86A2FF; --on-accent:#0D1322; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0D1322; --surface:#161E34; --surface-2:#1E2846; --ink:#E8EDF9; --ink-2:#A6B2CE; --line:#2C3A5C; --grid:rgba(140,170,255,.07); --margin:rgba(255,120,120,.30);
+  --c-m:#F2A653; --c-m-bg:#40290F; --c-p:#F2A653; --c-p-bg:#40290F; --c-f:#BFA0F5; --c-f-bg:#33204F;
+  --ok:#52D68E; --ok-bg:#12382A; --bad:#FF8F85; --bad-bg:#46201D; --warn:#F2C45E; --warn-bg:#3F3110; --pen:#FF7D6E; --accent:#86A2FF; --on-accent:#0D1322; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{font-size:17px;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-body);padding-block:0 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:900px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-head);line-height:1.25;text-wrap:balance;margin:0}
+h2{font-size:1.45rem} h3{font-size:1.1rem;margin:1.1em 0 .4em}
+p{margin:.5em 0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.muted{color:var(--ink-2)} .small{font-size:.875rem}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.grow{flex:1;min-width:0}
+
+/* header */
+.top{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:16px 8px}
+.brand{font-family:var(--f-head);font-weight:700;font-size:1.2rem;display:flex;flex-direction:column;line-height:1.15}
+.brand small{font-family:var(--f-body);font-weight:400;color:var(--ink-2);font-size:.8rem;letter-spacing:.04em;text-transform:uppercase}
+.seg{display:inline-flex;background:var(--surface-2);border-radius:999px;padding:3px;border:1px solid var(--line)}
+.seg button{border:0;background:transparent;padding:7px 16px;border-radius:999px;font-weight:700;color:var(--ink-2)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.sync{font-size:.8rem;color:var(--ink-2);display:flex;align-items:center;gap:6px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ink-2);display:inline-block}
+.dot.on{background:var(--ok)} .dot.err{background:var(--bad)}
+
+/* buttons */
+.btn{border:1.5px solid var(--accent);background:var(--accent);color:var(--on-accent);padding:10px 18px;border-radius:10px;font-weight:700}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.back{border:0;background:transparent;color:var(--accent);font-weight:700;padding:8px 0}
+
+/* cards */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stack{display:flex;flex-direction:column;gap:14px}
+.hero{margin-top:8px;display:grid;gap:14px}
+.hero .card{display:flex;flex-direction:column;gap:12px}
+.bar{height:10px;background:var(--surface-2);border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+.bar>i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.bar.ok>i{background:var(--ok)}
+.kicker{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+
+/* day strip */
+.strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.day{border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:8px 4px;text-align:center;display:flex;flex-direction:column;gap:2px;align-items:center;min-height:84px;justify-content:center}
+.day b{font-family:var(--f-head);font-size:1.25rem}
+.day span{font-size:.72rem;color:var(--ink-2)}
+.day.today{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
+.day.done{background:var(--ok-bg);border-color:var(--ok)}
+.day.lock{opacity:.55}
+.day.eval b::after{content:" É";font-size:.7rem;color:var(--c-f)}
+.day .mini{width:70%;height:5px;border-radius:9px;background:var(--surface-2);overflow:hidden}
+.day .mini i{display:block;height:100%;background:var(--accent)}
+
+/* schedule */
+.sched{display:flex;flex-direction:column;gap:8px}
+.task{display:grid;grid-template-columns:104px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 14px;border-left-width:6px}
+.task.m{border-left-color:var(--c-m)} .task.p{border-left-color:var(--c-p)} .task.f{border-left-color:var(--c-f)} .task.g{border-left-color:var(--ink-2)}
+.task .t{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink-2);font-size:.9rem}
+.task .nm{font-weight:700} .task .sub{font-size:.85rem;color:var(--ink-2)}
+.task.done{background:var(--ok-bg)}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:99px;margin-right:6px}
+.tag.m{background:var(--c-m-bg);color:var(--c-m)} .tag.p{background:var(--c-p-bg);color:var(--c-p)} .tag.f{background:var(--c-f-bg);color:var(--c-f)} .tag.g{background:var(--surface-2);color:var(--ink-2)}
+.chk{width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:700;color:transparent}
+.task.done .chk{background:var(--ok);border-color:var(--ok);color:#fff}
+.pause{font-size:.85rem;color:var(--ink-2);text-align:center;padding:2px 0;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
+@media (max-width:520px){.task{grid-template-columns:1fr auto}.task .t{grid-column:1/-1}}
+
+/* lesson (cahier seyès) */
+.lesson{position:relative;background-color:var(--surface);background-image:repeating-linear-gradient(to bottom,transparent 0 31px,var(--grid) 31px 32px);border:1px solid var(--line);border-radius:14px;padding:18px 20px 18px 44px}
+.lesson::before{content:"";position:absolute;left:30px;top:0;bottom:0;width:2px;background:var(--margin)}
+.lesson h3{color:var(--accent);margin-top:1em}
+.lesson h3:first-child{margin-top:0}
+.lesson ul,.lesson ol{padding-left:1.2em;margin:.4em 0}
+.lesson li{margin:.3em 0}
+.lesson blockquote{margin:.8em 0;padding:10px 14px;border-left:4px solid var(--c-f);background:var(--surface-2);font-family:var(--f-head);font-size:.98rem;border-radius:0 8px 8px 0}
+.def{background:var(--c-m-bg);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:.7em 0}
+.tip{background:var(--warn-bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:.7em 0}
+.tip::before{content:"À retenir · ";font-weight:700;color:var(--warn)}
+.cap{font-size:.85rem;color:var(--ink-2);text-align:center;margin-top:0}
+svg.plot{display:block;margin:10px auto;max-width:100%;height:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+svg.plot text{fill:var(--ink-2);font:11px var(--f-body)}
+
+/* exercises & quiz */
+.exo .head{display:flex;gap:10px;align-items:baseline;margin-bottom:6px}
+.exo .num{font-family:var(--f-head);font-weight:700;color:var(--accent);font-size:1.2rem}
+.reveal{background:var(--surface-2);border-radius:10px;padding:10px 14px;margin-top:10px;border:1px dashed var(--line)}
+.rate{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rate button{border:1.5px solid var(--line);background:var(--surface);padding:8px 14px;border-radius:99px;font-weight:700}
+.rate button[aria-pressed="true"].ok{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.rate button[aria-pressed="true"].part{background:var(--warn-bg);border-color:var(--warn);color:var(--warn)}
+.rate button[aria-pressed="true"].redo{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{text-align:left;border:1.5px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 14px}
+.opt[aria-pressed="true"]{border-color:var(--accent);background:var(--surface-2)}
+.opt.right{border-color:var(--ok);background:var(--ok-bg)} .opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+input[type=text],input[type=number],input[type=date],textarea{font:inherit;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.numrow{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap} .numrow input{max-width:220px}
+.fb{margin-top:10px;padding:10px 14px;border-radius:10px;font-size:.95rem}
+.fb.ok{background:var(--ok-bg);color:var(--ink);border:1px solid var(--ok)} .fb.bad{background:var(--bad-bg);color:var(--ink);border:1px solid var(--bad)}
+.score{font-family:var(--f-head);font-size:2rem;font-weight:700}
+.badge{display:inline-block;padding:2px 10px;border-radius:99px;font-weight:700;font-size:.82rem;background:var(--surface-2);color:var(--ink-2);border:1px solid var(--line)}
+.badge.ok{background:var(--ok-bg);color:var(--ok);border-color:var(--ok)} .badge.bad{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)} .badge.warn{background:var(--warn-bg);color:var(--warn);border-color:var(--warn)}
+.moods{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.moods button{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 4px;font-size:.82rem;font-weight:700}
+.moods button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
+label.l{display:block;font-weight:700;margin:12px 0 4px}
+
+/* red pen */
+.pen{font-family:var(--f-pen);font-size:1.5rem;line-height:1.2;color:var(--pen);border-left:3px solid var(--pen);padding-left:12px;margin:6px 0}
+
+/* parent */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.tile .big{font-family:var(--f-head);font-size:1.9rem;font-weight:700;line-height:1.1}
+.tile .lab{font-size:.85rem;color:var(--ink-2)}
+.tile.m .bar>i{background:var(--c-m)} .tile.p .bar>i{background:var(--c-p)} .tile.f .bar>i{background:var(--c-f)}
+.tbl{width:100%;border-collapse:collapse}
+.tbl th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);text-align:left;padding:8px;border-bottom:2px solid var(--line)}
+.tbl td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl td.n{font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.sum{white-space:pre-wrap;background:var(--surface-2);border-radius:10px;padding:12px 14px;font-size:.92rem;border:1px dashed var(--line)}
+.kv{display:grid;grid-template-columns:140px 1fr;gap:6px 12px}
+@media (max-width:520px){.kv{grid-template-columns:1fr}}
+details>summary{cursor:pointer;font-weight:700;padding:6px 0}
+.help{background:var(--c-m-bg);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:700;z-index:20;max-width:90vw}
+@media (prefers-reduced-motion:no-preference){.bar>i{transition:width .4s ease}}
+
+svg.vis{display:block;margin:10px auto;max-width:100%;height:auto}
+svg.vis text{fill:var(--ink);font:600 13px var(--f-body)}
+svg.vis text.b{font-weight:700;fill:var(--bad)}
+.tbl.num td,.tbl.num th{text-align:center}
+.lesson-sub{margin:.6em 0;padding:8px 12px;background:var(--surface-2);border-radius:10px}
+.card.star{background:var(--warn-bg);border-color:var(--warn)}
+.bigstar{font-size:2.6rem;line-height:1;color:var(--warn)}
+.dic{font-size:1.1rem;line-height:1.9}
+.dic s.wrong,s.wrong{color:var(--bad);text-decoration:line-through}
+mark.good{background:var(--ok-bg);color:var(--ink);padding:0 4px;border-radius:4px;border:1px solid var(--ok)}
+.num{font-family:var(--f-head);font-weight:700;color:var(--accent);font-size:1.2rem}
+.rate button,.opt{min-height:44px}
+
+</style>
+<div class="wrap"><div id="hdr"></div><main id="app"></main></div>
+<script>
+const Q=(q,o,a,e)=>({q,o,a,e});
+const N=(q,n,e)=>({q,n,e});
+const X=(t,en,corr,ind)=>({t,en,corr,ind});
+const MATHS={};
+MATHS[1]={titre:"Les grands nombres jusqu'au milliard",
+cours:`<h3>Le tableau de numération</h3>
+<p>Un grand nombre se lit par <b>classes</b> de trois chiffres, en partant de la droite. On laisse un petit espace entre les classes.</p>
+<div class="scroll"><table class="tbl num"><thead><tr><th colspan="3">milliards</th><th colspan="3">millions</th><th colspan="3">milliers</th><th colspan="3">unités</th></tr><tr><th>c</th><th>d</th><th>u</th><th>c</th><th>d</th><th>u</th><th>c</th><th>d</th><th>u</th><th>c</th><th>d</th><th>u</th></tr></thead><tbody><tr><td></td><td></td><td>3</td><td>2</td><td>4</td><td>5</td><td>3</td><td>0</td><td>8</td><td>9</td><td>7</td><td>0</td></tr></tbody></table></div>
+<p>Ce nombre s'écrit <b>3 245 308 970</b> et se lit « trois milliards deux cent quarante-cinq millions trois cent huit mille neuf cent soixante-dix ».</p>
+<h3>Chiffre ou nombre ?</h3>
+<ul><li>Dans 3 245 308 970, le <b>chiffre</b> des millions est 5 et le <b>nombre</b> de millions est 3 245.</li>
+<li>La <b>valeur</b> du chiffre 8 (unités de milliers) est 8 000.</li></ul>
+<h3>Décomposer</h3>
+<div class="def">245 308 = 2 × 100 000 + 4 × 10 000 + 5 × 1 000 + 3 × 100 + 8 = 245 × 1 000 + 308</div>
+<div class="tip">1 milliard = 1 000 millions = 1 000 000 000 : <b>neuf zéros</b>. « Vingt » et « cent » prennent un s s'ils sont multipliés et non suivis d'un autre nombre : quatre-vingts, deux cents, mais deux cent trois. « Mille » ne prend jamais de s. « Million » et « milliard » en prennent un au pluriel.</div>`,
+exos:[
+X("Écrire en chiffres","Écris en chiffres : a) trois cent quarante-deux millions cinq cent six mille quatre-vingt-un ; b) deux milliards quarante mille ; c) sept cent mille trois.","a) 342 506 081. b) 2 000 040 000. c) 700 003.","Place chaque classe : milliards, millions, milliers, unités. Mets des zéros là où il n'y a rien."),
+X("Écrire en lettres","Écris en lettres : a) 5 070 200 ; b) 80 000 000 ; c) 1 000 000 000.","a) cinq millions soixante-dix mille deux cents. b) quatre-vingts millions. c) un milliard."),
+X("Chiffres et valeurs","Dans 74 861 235, donne : a) le chiffre des centaines de mille ; b) le nombre de milliers ; c) la valeur du chiffre 6.","a) 8. b) 74 861 milliers. c) 6 est le chiffre des dizaines de mille : sa valeur est 60 000.")],
+quiz:[
+Q("Combien y a-t-il de zéros dans un milliard ?",["6","7","8","9"],3,"1 milliard = 1 000 000 000 : neuf zéros."),
+N("Dans 3 482 915 706, quel est le chiffre des millions ?",["2"],"Les millions sont 482 : le chiffre des millions est le dernier de la classe, 2."),
+N("Écris en chiffres : 6 × 1 000 000 + 3 × 10 000 + 5 × 100.",["6030500"],"6 000 000 + 30 000 + 500 = 6 030 500.")]};
+
+MATHS[2]={titre:"Comparer, ranger, encadrer, arrondir",
+cours:`<h3>Comparer deux nombres</h3>
+<ul><li>Le nombre qui a le plus de chiffres est le plus grand (si le premier chiffre n'est pas zéro).</li>
+<li>S'ils ont autant de chiffres, on compare de la <b>gauche vers la droite</b>, chiffre par chiffre.</li>
+<li>Signes : &lt; (plus petit que), &gt; (plus grand que), = (égal à). Le signe « ouvre sa bouche » vers le plus grand.</li></ul>
+<h3>Ranger</h3>
+<p><b>Ordre croissant</b> : du plus petit au plus grand. <b>Ordre décroissant</b> : du plus grand au plus petit.</p>
+<h3>Encadrer et arrondir</h3>
+<div class="def">Encadrer 4 763 à la dizaine : 4 760 &lt; 4 763 &lt; 4 770.<br>Arrondir 4 763 à la dizaine : 4 760 (chiffre suivant 3, on garde).<br>Arrondir 4 763 au millier : 5 000 (chiffre suivant 7 ≥ 5, on augmente).</div>
+<div class="tip">Règle de l'arrondi : si le chiffre suivant est 5, 6, 7, 8 ou 9, on prend la valeur supérieure. S'il est 0, 1, 2, 3 ou 4, on prend la valeur inférieure.</div>`,
+exos:[
+X("Comparer","Compare avec &lt;, &gt; ou = : a) 45 908 ○ 45 980 ; b) 1 000 000 ○ 999 999 ; c) 3 millions ○ 3 000 000.","a) 45 908 &lt; 45 980. b) 1 000 000 &gt; 999 999. c) 3 millions = 3 000 000."),
+X("Ranger","Range dans l'ordre décroissant : 120 450 ; 102 540 ; 124 050 ; 120 054.","124 050 &gt; 120 450 &gt; 120 054 &gt; 102 540."),
+X("Encadrer et arrondir","Pour 38 746 : encadre-le à la centaine, puis au millier ; arrondis-le à la dizaine de mille.","38 700 &lt; 38 746 &lt; 38 800. 38 000 &lt; 38 746 &lt; 39 000. À la dizaine de mille : 40 000 (chiffre suivant 8).")],
+quiz:[
+Q("Quel est le plus grand nombre ?",["99 999","100 000","98 765","99 099"],1,"100 000 a 6 chiffres, les autres en ont 5."),
+N("Arrondis 6 849 au millier le plus proche.",["7000"],"Chiffre suivant : 8, donc 7 000."),
+Q("Arrondi de 45 250 à la centaine :",["45 200","45 300","45 250","46 000"],1,"Le chiffre suivant est 5 : on prend la valeur supérieure.")]};
+
+MATHS[3]={titre:"Addition et soustraction posées",
+cours:`<h3>Poser une addition</h3>
+<p>On aligne les chiffres <b>de même rang</b> (unités sous unités, dizaines sous dizaines…). On calcule de droite à gauche et on n'oublie pas les retenues.</p>
+<div class="def">48 765 + 9 358 = 58 123</div>
+<h3>Poser une soustraction</h3>
+<p>On écrit le plus grand nombre en haut. Si un chiffre du haut est plus petit que celui du bas, on utilise la <b>retenue</b> : on ajoute 10 en haut et 1 en bas à gauche (technique de la même différence).</p>
+<div class="def">70 004 − 38 659 = 31 345</div>
+<h3>Vérifier</h3>
+<ul><li>Par l'<b>opération inverse</b> : si a − b = c, alors c + b = a.</li>
+<li>Par un <b>ordre de grandeur</b> : 48 765 + 9 358 est proche de 49 000 + 9 000 = 58 000.</li></ul>
+<div class="tip">Avant de poser, demande-toi : « Quel résultat environ ? ». Si ton résultat est très loin, cherche l'erreur.</div>`,
+exos:[
+X("Poser et calculer","Pose et calcule : a) 245 678 + 98 765 ; b) 508 090 − 245 678 ; c) 1 000 000 − 354 287.","a) 344 443. b) 262 412. c) 645 713."),
+X("Estimer puis calculer","Estime le résultat de 4 987 + 3 012 avec des nombres ronds, puis calcule-le.","4 987 ≈ 5 000 et 3 012 ≈ 3 000, donc environ 8 000. Résultat exact : 7 999."),
+X("Problème du stade","Un stade a 62 450 places. Samedi, 48 785 personnes assistent au match. Combien de places restent libres ? Écris une phrase de réponse.","62 450 − 48 785 = 13 665. Il reste 13 665 places libres.")],
+quiz:[
+N("Calcule 3 456 + 2 789.",["6245"],"3 456 + 2 789 = 6 245."),
+N("Calcule 10 000 − 4 321.",["5679"],"10 000 − 4 321 = 5 679."),
+Q("Pour vérifier a − b = c, on peut calculer…",["c + b et retrouver a","a + b","c − a","b − c"],0,"L'addition est l'opération inverse de la soustraction.")]};
+
+MATHS[4]={titre:"La multiplication posée",
+cours:`<h3>Multiplier par 10, 100, 1 000</h3>
+<p>Chaque chiffre est décalé vers la gauche : on ajoute 1, 2 ou 3 zéros. 72 × 1 000 = 72 000 ; 340 × 20 = 34 × 10 × 2 × 10 = 6 800.</p>
+<h3>Multiplication posée</h3>
+<p>On multiplie par le chiffre des unités, puis on met un 0 (ou deux) avant de multiplier par les dizaines (ou les centaines), puis on additionne.</p>
+<div class="def">428 × 36 : 428 × 6 = 2 568 ; 428 × 30 = 12 840 ; 2 568 + 12 840 = <b>15 408</b></div>
+<h3>Astuces de calcul mental</h3>
+<ul><li>× 5 : multiplie par 10 puis divise par 2. × 25 : 25 × 4 = 100.</li><li>× 9 : multiplie par 10 puis enlève le nombre.</li><li>Les <b>tables de multiplication</b> doivent être sues par cœur.</li></ul>
+<div class="tip">Ordre de grandeur : 428 × 36 est proche de 400 × 40 = 16 000. Ton résultat doit être de cet ordre.</div>`,
+exos:[
+X("Calcul en ligne","Calcule : a) 45 × 100 ; b) 72 × 1 000 ; c) 340 × 20 ; d) 25 × 36.","a) 4 500. b) 72 000. c) 6 800. d) 25 × 36 = 25 × 4 × 9 = 100 × 9 = 900."),
+X("Multiplications posées","Pose et calcule : a) 347 × 8 ; b) 523 × 47 ; c) 1 204 × 305.","a) 2 776. b) 523 × 7 = 3 661 ; 523 × 40 = 20 920 ; total 24 581. c) 1 204 × 5 = 6 020 ; 1 204 × 300 = 361 200 ; total 367 220."),
+X("Le cinéma","Un cinéma a 28 rangées de 36 fauteuils. Combien de fauteuils y a-t-il ? Écris une phrase de réponse.","28 × 36 = 1 008. Le cinéma a 1 008 fauteuils.")],
+quiz:[
+N("Calcule 23 × 40.",["920"],"23 × 4 = 92, puis × 10 : 920."),
+N("Calcule 6 × 7 × 5.",["210"],"6 × 7 = 42 ; 42 × 5 = 210."),
+Q("Un ordre de grandeur de 497 × 52 est…",["250","2 500","25 000","250 000"],2,"497 ≈ 500 et 52 ≈ 50 : 500 × 50 = 25 000.")]};
+
+MATHS[5]={titre:"La division euclidienne",
+cours:`<h3>Le principe</h3>
+<p>Diviser 487 par 6, c'est chercher combien de fois 6 « rentre » dans 487.</p>
+<div class="def">487 = 6 × 81 + 1 &nbsp;|&nbsp; dividende = diviseur × quotient + reste &nbsp;|&nbsp; reste &lt; diviseur</div>
+<p>Le <b>quotient</b> est 81 et le <b>reste</b> est 1. Si le reste est 0, on dit que 487 est un multiple de 6 (ce n'est pas le cas ici).</p>
+<h3>Poser la division</h3>
+<ol><li>Je prends les premiers chiffres du dividende pour obtenir un nombre au moins égal au diviseur.</li><li>Je cherche le chiffre du quotient, je multiplie, je soustrais.</li><li>J'abaisse le chiffre suivant et je recommence.</li></ol>
+<div class="def">1 253 ÷ 24 : 24 × 52 = 1 248 ; reste 5. Donc 1 253 = 24 × 52 + 5.</div>
+<h3>Dans les problèmes</h3>
+<p>Partage : « Combien dans chaque part ? » Groupement : « Combien de groupes ? » Quand il y a un reste, on se demande s'il faut <b>un groupe de plus</b> (par exemple pour les bus).</p>`,
+exos:[
+X("Divisions euclidiennes","Effectue et écris l'égalité : a) 487 ÷ 6 ; b) 2 345 ÷ 7 ; c) 1 253 ÷ 24.","a) 487 = 6 × 81 + 1. b) 2 345 = 7 × 335 + 0. c) 1 253 = 24 × 52 + 5."),
+X("Trouve le nombre","Complète : a) 9 × … + 4 = 85 ; b) 15 × … + 7 = 262.","a) 85 − 4 = 81 ; 81 ÷ 9 = 9. b) 262 − 7 = 255 ; 255 ÷ 15 = 17."),
+X("Les bus","Une école organise une sortie pour 350 élèves. Chaque bus a 48 places. Combien de bus faut-il ?","350 = 48 × 7 + 14. Sept bus ne suffisent pas : il reste 14 élèves. Il faut 8 bus.")],
+quiz:[
+N("Quel est le quotient de 365 ÷ 7 ?",["52"],"7 × 52 = 364."),
+N("Quel est le reste de 365 ÷ 7 ?",["1"],"365 − 364 = 1."),
+Q("Quelle égalité correspond à la division euclidienne de 100 par 8 ?",["100 = 8 × 12 + 4","100 = 8 × 13 + 1","100 = 8 × 10 + 20","100 = 8 × 11 + 12"],0,"8 × 12 = 96 et 100 − 96 = 4, reste inférieur à 8.")]};
+
+MATHS[6]={titre:"Multiples, diviseurs et critères de divisibilité",
+cours:`<h3>Multiples et diviseurs</h3>
+<p>Les <b>multiples</b> de 8 sont les résultats de la table de 8 : 0, 8, 16, 24, 32… Si 24 est un multiple de 8, alors 8 est un <b>diviseur</b> de 24 (la division tombe juste, sans reste).</p>
+<p>Diviseurs de 24 : 1 ; 2 ; 3 ; 4 ; 6 ; 8 ; 12 ; 24. On les trouve par paires : 1 × 24, 2 × 12, 3 × 8, 4 × 6.</p>
+<h3>Critères de divisibilité</h3>
+<div class="def">par 2 : le chiffre des unités est pair (0, 2, 4, 6, 8)<br>par 5 : il se termine par 0 ou 5<br>par 10 : il se termine par 0<br>par 3 : la somme des chiffres est dans la table de 3<br>par 9 : la somme des chiffres est dans la table de 9<br>par 4 : les deux derniers chiffres forment un multiple de 4</div>
+<div class="tip">Exemple : 4 572 → 4 + 5 + 7 + 2 = 18. 18 est dans les tables de 3 et de 9, donc 4 572 est divisible par 3 et par 9. Il est aussi pair, et 72 est un multiple de 4.</div>`,
+exos:[
+X("Divisibilité","Pour chaque nombre, dis s'il est divisible par 2, 3, 5, 9, 10 : 1 230 ; 4 572 ; 7 905.","1 230 : par 2, 3, 5, 10 (somme 6, pas par 9). 4 572 : par 2, 3, 9 (somme 18) ; pas par 5 ni 10. 7 905 : par 3 (somme 21) et par 5 ; pas par 2, 9, 10."),
+X("Diviseurs","Trouve tous les diviseurs de 36.","1 ; 2 ; 3 ; 4 ; 6 ; 9 ; 12 ; 18 ; 36 (par paires : 1×36, 2×18, 3×12, 4×9, 6×6)."),
+X("Les billes","Tom a 60 billes. Il veut faire des paquets égaux sans reste. Combien de façons différentes a-t-il ?","Il faut compter les diviseurs de 60 : 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60. Il y a 12 façons.")],
+quiz:[
+Q("Quel nombre est divisible par 9 ?",["1 234","2 187","4 502","7 003"],1,"2 + 1 + 8 + 7 = 18, qui est dans la table de 9."),
+N("Quel est le plus petit multiple de 8 supérieur à 50 ?",["56"],"8 × 7 = 56."),
+N("Combien de diviseurs a le nombre 12 ?",["6"],"1, 2, 3, 4, 6 et 12.")]};
+
+MATHS[8]={titre:"Les fractions : le sens",
+cours:`<h3>Qu'est-ce qu'une fraction ?</h3>
+<p>Une fraction a/b représente <b>a parts égales</b> d'une unité partagée en <b>b parts égales</b>. Le nombre du bas est le <b>dénominateur</b> (en combien de parts on partage), celui du haut est le <b>numérateur</b> (combien de parts on prend).</p>
+[[bar:3/4]]<p class="cap">3/4 : l'unité est partagée en 4 parts égales, on en prend 3.</p>
+[[bar:5/8]]<p class="cap">5/8 : 5 parts sur 8.</p>
+<h3>Fraction d'une quantité</h3>
+<div class="def">3/4 de 20 : 20 ÷ 4 = 5 (une part), puis 5 × 3 = 15.</div>
+<p>On divise par le dénominateur, puis on multiplie par le numérateur.</p>
+<h3>Fractions plus grandes que 1</h3>
+<p>5/4 signifie 5 parts d'un quart : c'est 1 entier et 1/4.</p>
+[[bar:5/4]]`,
+exos:[
+X("La pizza","Une pizza est coupée en 8 parts égales. Marie mange 3 parts, Paul en mange 2. Quelle fraction ont-ils mangée ensemble ? Quelle fraction reste-t-il ?","Ensemble : 3/8 + 2/8 = 5/8. Il reste 3/8."),
+X("Fraction d'une quantité","Calcule : a) 1/4 de 60 ; b) 3/5 de 40 ; c) 2/3 de 90.","a) 60 ÷ 4 = 15. b) 40 ÷ 5 = 8 ; 8 × 3 = 24. c) 90 ÷ 3 = 30 ; 30 × 2 = 60."),
+X("La classe","Dans une classe de 24 élèves, 3/8 sont des garçons. Combien y a-t-il de garçons ? de filles ? Quelle fraction de la classe représentent les filles ?","24 ÷ 8 = 3 ; 3 × 3 = 9 garçons. Filles : 24 − 9 = 15. Fraction : 5/8.")],
+quiz:[
+N("Calcule 1/5 de 35.",["7"],"35 ÷ 5 = 7."),
+N("Calcule 3/4 de 36.",["27"],"36 ÷ 4 = 9 ; 9 × 3 = 27."),
+Q("Dans la fraction 7/9, le dénominateur 9 indique…",["le nombre de parts prises","le nombre de parts égales de l'unité","le nombre d'unités","le résultat"],1,"Le dénominateur dit en combien de parts égales on partage l'unité.")]};
+
+MATHS[9]={titre:"Fractions : droite graduée, comparaison, fractions égales",
+cours:`<h3>Sur la droite graduée</h3>
+<p>Entre 0 et 1, on partage l'unité en autant de parts que le dénominateur. Ici, on a partagé chaque unité en 4 : le point rouge est à 7 graduations de 0, c'est donc 7/4.</p>
+[[fline:3,4,7]]
+<h3>Comparer</h3>
+<ul><li>Même dénominateur : la plus grande fraction a le plus grand numérateur (3/7 &lt; 5/7).</li>
+<li>Même numérateur : la plus grande fraction a le plus petit dénominateur (4/5 &gt; 4/9, car des cinquièmes sont plus grands que des neuvièmes).</li>
+<li>On compare aussi à 1 : une fraction est plus grande que 1 si le numérateur est plus grand que le dénominateur.</li></ul>
+<h3>Fractions égales</h3>
+<div class="def">1/2 = 2/4 = 3/6 = 4/8 : on multiplie (ou divise) le numérateur et le dénominateur par le même nombre.</div>
+<h3>Entier + fraction</h3>
+<p>7/4 = 4/4 + 3/4 = 1 + 3/4. Et 2 + 3/8 = 16/8 + 3/8 = 19/8.</p>`,
+exos:[
+X("Droite graduée","On a une droite graduée de 0 à 2, avec des quarts. À combien de graduations de 0 se trouvent 1/4, 5/4, 7/4 et 3/2 ?","1/4 : 1 graduation. 5/4 : 5 graduations. 7/4 : 7 graduations. 3/2 = 6/4 : 6 graduations."),
+X("Comparer","Compare : a) 3/7 ○ 5/7 ; b) 4/5 ○ 4/9 ; c) 7/4 ○ 1 ; d) 5/10 ○ 1/2.","a) 3/7 &lt; 5/7. b) 4/5 &gt; 4/9. c) 7/4 &gt; 1. d) 5/10 = 1/2."),
+X("Décomposer","a) Écris 9/4 sous la forme entier + fraction. b) Écris 17/5 de la même façon. c) Écris 2 + 3/8 avec une seule fraction.","a) 9/4 = 2 + 1/4. b) 17/5 = 3 + 2/5. c) 2 + 3/8 = 16/8 + 3/8 = 19/8.")],
+quiz:[
+Q("Quelle fraction est égale à 1/2 ?",["2/5","3/6","1/3","2/3"],1,"3/6 : on a multiplié par 3 en haut et en bas."),
+N("7/3 = 2 + a/3. Donne a.",["1"],"7/3 = 6/3 + 1/3."),
+Q("Quelle est la plus grande fraction ?",["3/5","3/8","3/4","3/10"],2,"Même numérateur : le plus petit dénominateur donne la plus grande fraction.")]};
+
+MATHS[10]={titre:"Fractions décimales et nombres à virgule",
+cours:`<h3>Fractions décimales</h3>
+<p>Une fraction décimale a pour dénominateur 10, 100, 1 000…</p>
+<div class="def">3/10 = 0,3 (3 dixièmes) &nbsp;|&nbsp; 25/100 = 0,25 (25 centièmes) &nbsp;|&nbsp; 3 + 6/10 = 3,6</div>
+<p>Dans un nombre à virgule, on lit : <b>dixièmes</b> (1<sup>er</sup> chiffre après la virgule), <b>centièmes</b> (2<sup>e</sup>), <b>millièmes</b> (3<sup>e</sup>).</p>
+<h3>Passer d'une fraction à un décimal</h3>
+<p>On cherche une fraction égale qui a 10 ou 100 au dénominateur.</p>
+<div class="def">1/2 = 5/10 = 0,5 &nbsp;|&nbsp; 1/4 = 25/100 = 0,25 &nbsp;|&nbsp; 3/4 = 75/100 = 0,75 &nbsp;|&nbsp; 1/5 = 2/10 = 0,2</div>
+<h3>Comparer des nombres à virgule</h3>
+<p>On compare d'abord la partie entière, puis les dixièmes, les centièmes… 0,5 = 0,50 est plus grand que 0,45.</p>`,
+exos:[
+X("Fraction décimale ou décimal","Écris en fraction décimale puis en nombre à virgule : a) sept dixièmes ; b) quarante-cinq centièmes ; c) 3 + 6/10.","a) 7/10 = 0,7. b) 45/100 = 0,45. c) 36/10 = 3,6."),
+X("De la fraction au décimal","Écris en nombres à virgule : 1/2 ; 1/4 ; 3/4 ; 1/5 ; 3/5.","1/2 = 0,5 ; 1/4 = 0,25 ; 3/4 = 0,75 ; 1/5 = 0,2 ; 3/5 = 6/10 = 0,6."),
+X("Ranger","Range par ordre croissant : 0,5 ; 0,45 ; 0,05 ; 0,55.","0,05 &lt; 0,45 &lt; 0,5 &lt; 0,55.")],
+quiz:[
+N("Écris 3/4 en nombre à virgule.",["0.75"],"3/4 = 75/100 = 0,75."),
+N("Écris 8/10 + 5/100 en nombre à virgule.",["0.85"],"8 dixièmes et 5 centièmes : 0,85."),
+Q("Quel est le plus grand nombre ?",["0,6","0,59","0,06","0,609"],3,"0,609 &gt; 0,6 car 0,609 = 0,609 et 0,6 = 0,600.")]};
+
+MATHS[11]={titre:"Périmètres et unités de longueur",
+cours:`<h3>Le périmètre</h3>
+<p>Le <b>périmètre</b> d'une figure est la <b>longueur de son contour</b>.</p>
+<div class="def">Polygone : somme de tous les côtés.<br>Carré de côté c : P = 4 × c.<br>Rectangle de longueur L et de largeur l : P = 2 × (L + l).</div>
+[[grid:5,3]]<p class="cap">Rectangle de 5 sur 3 : P = 2 × (5 + 3) = 16.</p>
+<h3>Unités de longueur</h3>
+<div class="scroll"><table class="tbl num"><thead><tr><th>km</th><th>hm</th><th>dam</th><th>m</th><th>dm</th><th>cm</th><th>mm</th></tr></thead><tbody><tr><td></td><td></td><td></td><td>1</td><td>0</td><td>0</td><td></td></tr></tbody></table></div>
+<p>On passe d'une unité à la suivante en multipliant ou en divisant par 10. 1 m = 100 cm ; 1 km = 1 000 m ; 1 cm = 10 mm.</p>
+<div class="tip">Pour calculer un périmètre, convertis d'abord toutes les longueurs dans la même unité.</div>`,
+exos:[
+X("Calcule les périmètres","a) un carré de côté 12 cm ; b) un rectangle de 25 m sur 14 m ; c) un triangle de côtés 7 cm, 9 cm et 11 cm.","a) 4 × 12 = 48 cm. b) 2 × (25 + 14) = 78 m. c) 7 + 9 + 11 = 27 cm."),
+X("Conversions","Convertis : a) 3 km en m ; b) 450 cm en m ; c) 7 m 8 cm en cm ; d) 2 500 mm en cm.","a) 3 000 m. b) 4,5 m. c) 708 cm. d) 250 cm."),
+X("La clôture","Un terrain rectangulaire mesure 45 m sur 30 m. On le clôture entièrement. a) Quelle longueur de clôture ? b) Un poteau tous les 5 m : combien de poteaux ? c) Le grillage coûte 12 rands le mètre : quel prix ?","a) 2 × (45 + 30) = 150 m. b) 150 ÷ 5 = 30 poteaux. c) 150 × 12 = 1 800 rands.")],
+quiz:[
+N("Quel est le périmètre d'un rectangle de 15 cm sur 8 cm ?",["46"],"2 × (15 + 8) = 46 cm."),
+N("Un carré a un périmètre de 36 cm. Quelle est la longueur de son côté en cm ?",["9"],"36 ÷ 4 = 9."),
+N("Convertis 6 km 40 m en mètres.",["6040"],"6 000 m + 40 m = 6 040 m.")]};
+
+MATHS[12]={titre:"Aires",
+cours:`<h3>L'aire</h3>
+<p>L'<b>aire</b> mesure la <b>surface</b> d'une figure. On compte combien de carrés unités elle contient.</p>
+[[grid:5,3]]<p class="cap">5 × 3 = 15 carrés : l'aire est 15 unités d'aire.</p>
+<div class="def">Rectangle : A = L × l<br>Carré : A = c × c<br>Triangle : A = (base × hauteur) ÷ 2</div>
+[[tri:6,4]]<p class="cap">Un triangle est la moitié d'un rectangle : (6 × 4) ÷ 2 = 12.</p>
+<h3>Unités d'aire</h3>
+<p>cm², m², km². 1 m² = 10 000 cm². Un hectare (ha) = 10 000 m².</p>
+<div class="tip">Ne mélange pas : le périmètre se mesure en cm, m… ; l'aire se mesure en cm², m²…. Deux figures de même périmètre n'ont pas toujours la même aire.</div>`,
+exos:[
+X("Calcule les aires","a) rectangle 12 cm sur 7 cm ; b) carré de 9 m de côté ; c) triangle de base 10 cm et de hauteur 6 cm.","a) 12 × 7 = 84 cm². b) 9 × 9 = 81 m². c) (10 × 6) ÷ 2 = 30 cm²."),
+X("Largeur inconnue","Un rectangle a une aire de 72 cm² et une longueur de 9 cm. Quelle est sa largeur ? Quel est son périmètre ?","Largeur : 72 ÷ 9 = 8 cm. Périmètre : 2 × (9 + 8) = 34 cm."),
+X("Le carrelage","Une salle rectangulaire mesure 8 m sur 6 m. On la recouvre de carreaux carrés de 50 cm de côté. Combien de carreaux faut-il ?","8 m = 16 carreaux de 50 cm ; 6 m = 12 carreaux. 16 × 12 = 192 carreaux.")],
+quiz:[
+N("Quelle est l'aire d'un carré de 11 m de côté (en m²) ?",["121"],"11 × 11 = 121."),
+N("Quelle est l'aire d'un triangle de base 8 cm et de hauteur 5 cm (en cm²) ?",["20"],"(8 × 5) ÷ 2 = 20."),
+Q("Deux rectangles ont le même périmètre. Ont-ils forcément la même aire ?",["Oui, toujours","Non, pas forcément","Oui, si ce sont des carrés","On ne peut pas savoir"],1,"Périmètre 16 : 6 × 2 a une aire de 12, 4 × 4 a une aire de 16.")]};
+
+MATHS[13]={titre:"Résolution de problèmes",
+cours:`<h3>La méthode en 6 étapes</h3>
+<ol><li><b>Lire</b> deux fois et souligner les données utiles.</li>
+<li><b>Dessiner</b> un schéma ou un tableau.</li>
+<li><b>Prévoir</b> : combien de calculs ? lesquels ?</li>
+<li><b>Estimer</b> le résultat avec des nombres ronds.</li>
+<li><b>Calculer</b> proprement, étape par étape.</li>
+<li><b>Vérifier</b> (le résultat est-il vraisemblable ?) puis écrire une <b>phrase réponse</b>.</li></ol>
+<h3>Problèmes à plusieurs étapes</h3>
+<p>Certaines questions cachent une question intermédiaire. Exemple : « Il paie avec 100 rands, combien lui rend-on ? » demande d'abord de calculer le prix total.</p>
+<h3>Défis de type Kangourou</h3>
+<p>Ce sont des problèmes de logique : on essaie, on organise dans un tableau, on élimine les réponses impossibles.</p>
+<div class="tip">Une bonne réponse ressemble à : « Thabo se fait rendre 32 rands. » (avec l'unité et une phrase).</div>`,
+exos:[
+X("Chez le papetier","Thabo achète 3 cahiers à 18 rands et 2 stylos à 7 rands. Il paie avec un billet de 100 rands. Combien lui rend-on ?","Cahiers : 3 × 18 = 54. Stylos : 2 × 7 = 14. Total : 68 rands. Monnaie : 100 − 68 = 32 rands."),
+X("Les élèves de l'école","Une école compte 540 élèves. Les 2/5 sont en maternelle, les autres en primaire. Combien d'élèves en primaire ?","540 ÷ 5 = 108 ; 108 × 2 = 216 en maternelle. Primaire : 540 − 216 = 324 élèves."),
+X("Défi","Un rectangle a un périmètre de 36 m. Sa longueur est le double de sa largeur. Quelles sont ses dimensions ?","L + l = 36 ÷ 2 = 18. Comme L = 2 × l, on a 3 × l = 18, donc l = 6 m et L = 12 m. Vérification : 2 × (12 + 6) = 36.","Commence par trouver la somme L + l.")],
+quiz:[
+N("Combien de grammes en tout : 4 paquets de 125 g et 2 paquets de 250 g ?",["1000"],"500 + 500 = 1 000 g."),
+N("Un train part à 8 h 45 et arrive à 11 h 20. Combien de minutes dure le voyage ?",["155"],"8 h 45 → 11 h 45 = 3 h, moins 25 min : 2 h 35 = 155 min."),
+Q("La dernière étape de la résolution d'un problème est…",["recopier l'énoncé","écrire une phrase réponse","faire un dessin","effacer les calculs"],1,"On vérifie, puis on répond par une phrase.")]};
+
+const FR={};
+FR[1]={titre:"Le conte et le récit d'aventure",
+cours:`<h3>Le schéma narratif</h3>
+<p>Presque tous les récits suivent cinq étapes :</p>
+<ol><li><b>La situation initiale</b> : qui ? où ? quand ? (tout va bien ou presque).</li>
+<li><b>L'élément perturbateur</b> : un événement vient tout changer.</li>
+<li><b>Les péripéties</b> : le héros affronte des épreuves, rencontre des aides et des adversaires.</li>
+<li><b>Le dénouement</b> : le problème est résolu (ou non).</li>
+<li><b>La situation finale</b> : ce qui a changé à la fin.</li></ol>
+<h3>Le conte merveilleux</h3>
+<p>Il commence souvent par « <i>Il était une fois…</i> » et finit par une formule (« ils vécurent heureux… »). On y trouve des <b>personnages-types</b> : le héros ou l'héroïne, un adjuvant (qui aide : fée, animal magique), un opposant (qui gêne : ogre, sorcière, géant), des objets magiques et le nombre 3 (trois épreuves, trois vœux).</p>
+<h3>Le récit d'aventure</h3>
+<p>Le héros part en voyage ou en mission, affronte un danger (tempête, désert, forêt), cherche un trésor ou un mystère. L'action va vite et les verbes sont nombreux.</p>
+<div class="tip">Pour repérer l'élément perturbateur, cherche les mots « un jour », « soudain », « un matin » : ils annoncent souvent le changement.</div>`,
+exos:[
+X("Lire un conte","<i>Il était une fois, dans un village près du Drakensberg, une petite fille nommée Lerato qui gardait un troupeau de chèvres. Un matin, un énorme nuage noir engloutit la vallée et les chèvres disparurent. Lerato partit à leur recherche. Elle traversa une forêt où un vieux hibou lui offrit une lanterne magique, puis franchit une rivière grâce à un crocodile qu'elle avait soigné la veille. Au sommet de la montagne, elle trouva le géant qui avait volé les chèvres et le fit rire avec une chanson. Il les lui rendit. Depuis ce jour, Lerato et ses chèvres vécurent heureux et le géant devint leur ami.</i><br>Réponds : a) Quelle est la situation initiale ? b) Quel est l'élément perturbateur ? c) Qui sont les adjuvants ? d) Qui est l'opposant ? e) Comment le problème est-il résolu ?","a) Lerato garde ses chèvres près du Drakensberg. b) Le nuage noir qui engloutit la vallée : les chèvres disparaissent. c) Le hibou (lanterne magique) et le crocodile. d) Le géant. e) Lerato fait rire le géant avec une chanson et il rend les chèvres."),
+X("Remettre dans l'ordre","Remets dans l'ordre du schéma narratif : A) Le héros retrouve son village et tout est calme. B) Un matin, le village est plongé dans l'obscurité. C) Il était une fois un village paisible. D) Le héros affronte un monstre et le vainc. E) Le héros traverse une forêt dangereuse.","C (situation initiale) → B (élément perturbateur) → E puis D (péripéties) → A (situation finale). Le dénouement est la victoire sur le monstre (D)."),
+X("Écrire une situation initiale","Écris une situation initiale de conte en 4 phrases. Commence par « Il était une fois » et présente le héros, le lieu et le moment.","Critères : la formule d'ouverture ; un personnage décrit en une phrase ; un lieu précis ; des verbes à l'imparfait. Exemple : « Il était une fois un jeune pêcheur nommé Sipho qui vivait près de l'océan Indien. Chaque matin, il partait en mer dans son petit bateau bleu. Il aimait chanter pendant que les vagues le berçaient. Tout le village le connaissait pour sa bonne humeur. »")],
+quiz:[
+Q("L'élément perturbateur est…",["la fin de l'histoire","un événement qui change la situation de départ","la présentation du héros","la morale"],1,"C'est le moment où l'histoire démarre vraiment."),
+Q("Quelle formule commence souvent un conte ?",["Il était une fois","Une semaine plus tard","À mon avis","En conclusion"],0,"C'est la formule d'ouverture traditionnelle."),
+Q("Un personnage qui aide le héros est…",["un opposant","un adjuvant","un narrateur","un auteur"],1,"Un adjuvant aide ; un opposant gêne le héros.")]};
+
+FR[2]={titre:"Présent, futur et impératif",
+cours:`<h3>Les trois groupes de verbes</h3>
+<ul><li><b>1<sup>er</sup> groupe</b> : infinitif en -er (chanter), sauf aller.</li><li><b>2<sup>e</sup> groupe</b> : infinitif en -ir, avec « nous finissons » (finir, grandir).</li><li><b>3<sup>e</sup> groupe</b> : tous les autres (aller, prendre, faire, dire, voir, venir, partir…).</li></ul>
+<h3>Le présent</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th></th><th>chanter</th><th>finir</th><th>être</th><th>avoir</th><th>aller</th></tr></thead><tbody>
+<tr><td>je</td><td>chante</td><td>finis</td><td>suis</td><td>ai</td><td>vais</td></tr>
+<tr><td>tu</td><td>chantes</td><td>finis</td><td>es</td><td>as</td><td>vas</td></tr>
+<tr><td>il / elle</td><td>chante</td><td>finit</td><td>est</td><td>a</td><td>va</td></tr>
+<tr><td>nous</td><td>chantons</td><td>finissons</td><td>sommes</td><td>avons</td><td>allons</td></tr>
+<tr><td>vous</td><td>chantez</td><td>finissez</td><td>êtes</td><td>avez</td><td>allez</td></tr>
+<tr><td>ils / elles</td><td>chantent</td><td>finissent</td><td>sont</td><td>ont</td><td>vont</td></tr></tbody></table></div>
+<h3>Le futur</h3>
+<p>On part de l'infinitif et on ajoute : <b>-ai, -as, -a, -ons, -ez, -ont</b> (je chanterai, tu finiras). Radicaux irréguliers : être → je <b>ser</b>ai ; avoir → j'<b>aur</b>ai ; aller → j'<b>ir</b>ai ; faire → je <b>fer</b>ai ; voir → je <b>verr</b>ai ; venir → je <b>viendr</b>ai.</p>
+<h3>L'impératif</h3>
+<p>Il donne un ordre, sans sujet. 3 personnes : tu, nous, vous. <b>Chante</b> ! (sans s pour les verbes en -er) — <b>Chantons</b> ! — <b>Chantez</b> ! Mais : <b>Finis</b>, <b>Prends</b>, <b>Va</b> (le s reste avec -ir et le 3<sup>e</sup> groupe, sauf va).</p>`,
+exos:[
+X("Présent","Conjugue au présent : a) nous (jouer) ; b) ils (finir) ; c) vous (prendre) ; d) tu (aller) ; e) vous (faire).","a) nous jouons. b) ils finissent. c) vous prenez. d) tu vas. e) vous faites."),
+X("Futur","Conjugue au futur : a) je (être) ; b) nous (avoir) ; c) ils (aller) ; d) tu (voir) ; e) elle (manger).","a) je serai. b) nous aurons. c) ils iront. d) tu verras. e) elle mangera."),
+X("Impératif","Transforme en ordre : a) Tu ouvres la porte. b) Nous partons. c) Vous finissez vos devoirs. d) Tu es sage.","a) Ouvre la porte. b) Partons. c) Finissez vos devoirs. d) Sois sage.")],
+quiz:[
+Q("À quel groupe appartient le verbe « finir » ?",["1er","2e","3e","Aucun"],1,"Il se termine par -ir et fait « nous finissons »."),
+Q("Futur de « avoir » à la première personne du singulier :",["j'avais","j'aurai","j'ai","j'aurais"],1,"avoir → j'aurai."),
+Q("Impératif présent de « chanter » à la deuxième personne du singulier :",["chantes","chante","chantez","chanté"],1,"Les verbes en -er perdent le s à l'impératif : Chante !")]};
+
+FR[3]={titre:"L'imparfait et le passé simple",
+cours:`<h3>Les temps du récit</h3>
+<p>Dans un récit au passé, deux temps travaillent ensemble :</p>
+<div class="def"><b>L'imparfait</b> décrit le décor, l'ambiance, les habitudes (c'est l'arrière-plan).<br><b>Le passé simple</b> raconte les actions rapides qui font avancer l'histoire (c'est le premier plan).</div>
+<p>Exemple : « Il <b>faisait</b> nuit et le vent <b>soufflait</b>. Soudain, une ombre <b>apparut</b>. »</p>
+<h3>L'imparfait : -ais, -ais, -ait, -ions, -iez, -aient</h3>
+<p>On part du radical de « nous » au présent : nous mangeons → je mangeais ; nous finissons → je finissais. Exception : être → j'<b>ét</b>ais.</p>
+<h3>Le passé simple (3<sup>e</sup> personne)</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>infinitif</th><th>il / elle</th><th>ils / elles</th></tr></thead><tbody>
+<tr><td>chanter</td><td>chanta</td><td>chantèrent</td></tr>
+<tr><td>finir</td><td>finit</td><td>finirent</td></tr>
+<tr><td>prendre</td><td>prit</td><td>prirent</td></tr>
+<tr><td>être</td><td>fut</td><td>furent</td></tr>
+<tr><td>avoir</td><td>eut</td><td>eurent</td></tr>
+<tr><td>aller</td><td>alla</td><td>allèrent</td></tr>
+<tr><td>venir</td><td>vint</td><td>vinrent</td></tr>
+<tr><td>faire / dire / voir</td><td>fit / dit / vit</td><td>firent / dirent / virent</td></tr></tbody></table></div>`,
+exos:[
+X("Imparfait","Conjugue à l'imparfait : a) nous (manger) ; b) ils (avoir) ; c) je (finir) ; d) vous (voir) ; e) il (être).","a) nous mangions. b) ils avaient. c) je finissais. d) vous voyiez. e) il était."),
+X("Passé simple","Conjugue au passé simple : a) il (ouvrir) ; b) ils (prendre) ; c) elle (aller) ; d) ils (être) ; e) il (venir) ; f) elles (dire).","a) il ouvrit. b) ils prirent. c) elle alla. d) ils furent. e) il vint. f) elles dirent."),
+X("Un récit complet","Complète avec l'imparfait ou le passé simple : « Il (faire) nuit et le vent (souffler). Soudain, une ombre (apparaître) et le chien (aboyer). »","Il faisait nuit et le vent soufflait. Soudain, une ombre apparut et le chien aboya.")],
+quiz:[
+Q("Le passé simple sert surtout à raconter…",["le décor","les actions principales","les habitudes","le futur"],1,"Il fait avancer l'histoire."),
+Q("« Il (prendre) la clé et (ouvrir) la porte. » Au passé simple :",["prenait / ouvrait","prit / ouvrit","a pris / a ouvert","prendra / ouvrira"],1,"prit / ouvrit."),
+Q("Imparfait de « être » à la première personne du pluriel :",["nous sommes","nous étions","nous serons","nous fûmes"],1,"nous étions.")]};
+
+FR[4]={titre:"Passé composé, plus-que-parfait et accord avec être",
+cours:`<h3>Le passé composé</h3>
+<p>Il se forme avec l'<b>auxiliaire avoir ou être au présent</b> + le <b>participe passé</b>. Il raconte un fait terminé : « Hier, nous avons fini le chapitre. »</p>
+<h3>Quand utiliser être ?</h3>
+<ul><li>Avec <b>aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir</b>.</li><li>Avec <b>tous les verbes pronominaux</b> : je me suis levé(e).</li></ul>
+<h3>L'accord du participe passé avec être</h3>
+<div class="def">Avec <b>être</b>, le participe passé s'accorde avec le <b>sujet</b> : Paul est parti. Léa est part<b>ie</b>. Ils sont part<b>is</b>. Elles sont part<b>ies</b>.<br>Avec <b>avoir</b>, il ne s'accorde pas avec le sujet : Elles ont chanté.</div>
+<h3>Le plus-que-parfait</h3>
+<p>Auxiliaire à l'<b>imparfait</b> + participe passé : il <b>avait</b> fini, elle <b>était</b> partie. Il exprime une action <b>antérieure</b> à une autre action passée : « Quand je suis arrivé, le train était déjà parti. »</p>`,
+exos:[
+X("Passé composé","Mets au passé composé : a) nous (finir) ; b) elle (partir) ; c) ils (tomber) ; d) tu (prendre).","a) nous avons fini. b) elle est partie. c) ils sont tombés. d) tu as pris."),
+X("Accorder le participe","Écris le participe passé correctement : a) Les filles sont (arriver). b) Mon frère est (monter). c) Elles sont (sortir). d) Nous (des filles) sommes (rentrer).","a) arrivées. b) monté. c) sorties. d) rentrées."),
+X("Plus-que-parfait","Complète au plus-que-parfait : a) Quand j'arrivai, le train (partir) déjà. b) Il (finir) ses devoirs avant le dîner. c) Elles (voir) le film.","a) était parti. b) avait fini. c) avaient vu.")],
+quiz:[
+Q("Quelle phrase est correcte ?",["Elles sont arrivé.","Elles sont arrivées.","Elles sont arrivés.","Elles sont arrivée."],1,"Avec être, le participe s'accorde avec le sujet féminin pluriel."),
+Q("Le plus-que-parfait se forme avec…",["l'auxiliaire au présent","l'auxiliaire à l'imparfait + participe passé","l'infinitif","l'auxiliaire au futur"],1,"Exemple : il avait fini."),
+Q("Passé composé de « je vais » (garçon) :",["j'ai allé","je suis allé","je suis allée","j'allai"],1,"Aller se conjugue avec être.")]};
+
+FR[5]={titre:"La phrase : simple, complexe, ponctuation",
+cours:`<h3>Qu'est-ce qu'une phrase ?</h3>
+<p>Une phrase commence par une majuscule, se termine par un point (. ? ! …) et a du sens.</p>
+<ul><li><b>Déclarative</b> : elle raconte (.) — <b>interrogative</b> : elle pose une question (?) — <b>exclamative</b> : elle exprime une émotion (!) — <b>injonctive</b> : elle donne un ordre (. ou !).</li>
+<li>Forme <b>affirmative</b> ou <b>négative</b> (ne… pas, ne… jamais).</li></ul>
+<h3>Phrase simple ou complexe ?</h3>
+<p>On compte les <b>verbes conjugués</b>. Chaque verbe conjugué est le noyau d'une <b>proposition</b>.</p>
+<div class="def"><b>Phrase simple</b> : une seule proposition (« Le renard court. »).<br><b>Phrase complexe</b> : au moins deux propositions.</div>
+<h3>Comment relier les propositions ?</h3>
+<ul><li><b>Juxtaposition</b> : une virgule, un point-virgule ou deux-points (« Il pleut, nous restons. »).</li><li><b>Coordination</b> : mais, ou, et, donc, or, ni, car (« Il court mais il tombe. »).</li><li><b>Subordination</b> : que, qui, quand, parce que… (« Elle dit que le géant dort. »).</li></ul>`,
+exos:[
+X("Simple ou complexe ?","Indique si la phrase est simple ou complexe : a) Le renard court. b) Le renard court et le lapin se cache. c) Quand la nuit tombe, les animaux sortent. d) Le vent souffle sur la plaine.","a) simple. b) complexe (2 verbes, coordonnées par et). c) complexe (tombe, sortent). d) simple."),
+X("Compter les propositions","Souligne les verbes conjugués et compte les propositions : a) Lerato regarde la montagne qui brille. b) Il pleut, mais nous sortons quand même. c) Elle dit que le géant dort.","a) regarde, brille : 2 propositions. b) pleut, sortons : 2. c) dit, dort : 2."),
+X("Ponctuer","Recopie en ajoutant majuscules et ponctuation : a) où vas tu demain b) quelle belle journée c) il ouvre la porte puis il entre","a) Où vas-tu demain ? b) Quelle belle journée ! c) Il ouvre la porte, puis il entre.")],
+quiz:[
+N("Combien de propositions dans : « Le chat dort pendant que la souris danse. » ?",["2"],"Deux verbes conjugués : dort, danse."),
+Q("Quelle phrase est interrogative ?",["Tu viens avec nous.","Viens avec nous !","Viens-tu avec nous ?","Il vient avec nous."],2,"Elle pose une question et finit par un point d'interrogation."),
+Q("Dans « Il court mais il tombe », « mais » relie deux propositions…",["juxtaposées","coordonnées","subordonnées","simples"],1,"Mais est une conjonction de coordination.")]};
+
+FR[6]={titre:"Les fonctions : sujet, COD, COI, attribut, compléments",
+cours:`<h3>Le sujet</h3>
+<p>Pour le trouver : « <b>Qui est-ce qui</b> + verbe ? » ou « Qu'est-ce qui + verbe ? ». Dans « Le géant dort », qui est-ce qui dort ? Le géant.</p>
+<h3>Le COD (complément d'objet direct)</h3>
+<p>Il complète le verbe <b>sans préposition</b> : « Lerato garde <b>ses chèvres</b>. » (Elle garde quoi ?)</p>
+<h3>Le COI (complément d'objet indirect)</h3>
+<p>Il complète le verbe <b>avec une préposition</b> (à, de) : « Le géant parle <b>à Lerato</b>. » (Il parle à qui ?)</p>
+<h3>L'attribut du sujet</h3>
+<p>Il suit un verbe d'état (<b>être, sembler, paraître, devenir, rester</b>) et dit comment est le sujet : « Le géant est <b>triste</b>. »</p>
+<h3>Les compléments circonstanciels (CC)</h3>
+<p>Ils donnent des précisions : <b>où</b> (lieu), <b>quand</b> (temps), <b>comment</b> (manière), <b>pourquoi</b> (cause). On peut les déplacer ou les supprimer.</p>
+<div class="def">« Chaque matin, Lerato mène ses chèvres dans la vallée. » : Chaque matin = CC de temps ; Lerato = sujet ; ses chèvres = COD ; dans la vallée = CC de lieu.</div>`,
+exos:[
+X("Les fonctions","Dans « Hier, le hibou offre une lanterne à la fillette. », donne la fonction de chaque groupe : Hier ; le hibou ; une lanterne ; à la fillette.","Hier : CC de temps. Le hibou : sujet. Une lanterne : COD (il offre quoi ?). À la fillette : COI (il offre à qui ?)."),
+X("COI ou CC ?","Dans chaque phrase, dis si le groupe souligné est un COI ou un CC : a) Le géant parle <u>à Lerato</u>. b) Le géant dort <u>dans la grotte</u>. c) Elle se souvient <u>de son voyage</u>.","a) COI. b) CC de lieu. c) COI (se souvenir de quelque chose)."),
+X("Attribut","Trouve l'attribut du sujet : a) Le ciel semble gris. b) Lerato devient courageuse. c) Le crocodile reste calme.","a) gris. b) courageuse. c) calme.")],
+quiz:[
+Q("Un COD répond à la question…",["où ?","quand ?","qui ? ou quoi ? après le verbe","comment ?"],2,"Par exemple : Il mange quoi ? Une pomme."),
+Q("Dans « Le ciel est bleu », « bleu » est…",["un COD","un attribut du sujet","un CC de lieu","le sujet"],1,"Est est un verbe d'état."),
+Q("Dans « Hier, Paul a joué », « Hier » est…",["un sujet","un COD","un CC de temps","un attribut"],2,"Il répond à la question « quand ? ».")]};
+
+FR[8]={titre:"Les accords dans le groupe nominal et sujet-verbe",
+cours:`<h3>Le groupe nominal (GN)</h3>
+<p>Dans un GN, le déterminant et l'adjectif s'accordent en <b>genre</b> (masculin / féminin) et en <b>nombre</b> (singulier / pluriel) avec le <b>nom</b> : <i>les petites chèvres blanches</i>.</p>
+<h3>Le féminin</h3>
+<p>On ajoute souvent un <b>e</b> (grand → grande). Parfois on double la consonne (bon → bonne), ou la terminaison change (heureux → heureuse, gentil → gentille).</p>
+<h3>Le pluriel</h3>
+<div class="def">En général : + <b>s</b> (un chat → des chats).<br>-eau, -au → + <b>x</b> (un bateau → des bateaux) ; -eu → + x (un jeu → des jeux).<br>-al → -<b>aux</b> (un cheval → des chevaux) ; -ail → -aux (un travail → des travaux).<br>Les noms en -s, -x, -z ne changent pas (un pays → des pays).</div>
+<h3>L'accord du verbe avec son sujet</h3>
+<p>Le verbe s'accorde avec le <b>sujet</b>, même s'il est loin du verbe. Pour trouver le sujet : « Qui est-ce qui ? ».</p>
+<ul><li>« Les enfants de la voisine <b>jouent</b>. » (sujet : les enfants)</li><li>« Le chien et le chat <b>dorment</b>. » (deux sujets : pluriel)</li><li>« Les chèvres qui <b>courent</b> dans le pré sont blanches. » (qui remplace les chèvres)</li></ul>`,
+exos:[
+X("Accorder dans le GN","Accorde : a) les (petit) chèvres (blanc) ; b) des (beau) chevaux (sauvage) ; c) une (grand) maison (ancien).","a) les petites chèvres blanches. b) des beaux chevaux sauvages. c) une grande maison ancienne."),
+X("Pluriels","Écris au pluriel : un animal ; un bijou ; un chapeau ; un journal ; un jeu.","des animaux ; des bijoux ; des chapeaux ; des journaux ; des jeux."),
+X("Sujet-verbe","Conjugue au présent : a) Les enfants de la voisine (jouer). b) Le chien et le chat (dormir). c) Les chèvres qui (courir) dans le pré (être) blanches.","a) jouent. b) dorment. c) courent / sont.")],
+quiz:[
+Q("Pluriel de « cheval » :",["chevals","chevaux","chevales","cheval"],1,"Les noms en -al font -aux."),
+Q("Quelle phrase est correcte ?",["Les petits chèvres courent.","Les petites chèvres courent.","Les petites chèvre courent.","Les petite chèvres court."],1,"Déterminant, adjectif et nom s'accordent ; le verbe aussi."),
+Q("Le verbe s'accorde avec…",["le COD","l'attribut","le sujet","le dernier mot de la phrase"],2,"Cherche : « Qui est-ce qui + verbe ? ».")]};
+
+FR[9]={titre:"Les homophones grammaticaux",
+cours:`<h3>Des mots qui se prononcent pareil</h3>
+<p>Pour ne pas se tromper, on <b>remplace</b> par un autre mot.</p>
+<div class="scroll"><table class="tbl"><thead><tr><th>mot</th><th>astuce</th><th>exemple</th></tr></thead><tbody>
+<tr><td>a / à</td><td>a = avait ; à = préposition</td><td>Léa a un chien. Elle joue à la balle.</td></tr>
+<tr><td>et / est</td><td>est = était</td><td>Paul et Léa. Il est grand.</td></tr>
+<tr><td>on / ont</td><td>ont = avaient ; on = il</td><td>On joue. Ils ont fini.</td></tr>
+<tr><td>son / sont</td><td>sont = étaient ; son = mon</td><td>Son ami. Ils sont là.</td></tr>
+<tr><td>ou / où</td><td>ou = ou bien ; où = lieu</td><td>Thé ou café ? Où vas-tu ?</td></tr>
+<tr><td>ce / se</td><td>se = me, te (se lever)</td><td>Ce livre. Il se lève.</td></tr>
+<tr><td>ces / ses</td><td>ses = mes ; ces = ceux-ci</td><td>Ces élèves. Il range ses livres.</td></tr>
+<tr><td>c'est / s'est</td><td>s'est = s'était</td><td>C'est beau. Elle s'est levée.</td></tr>
+<tr><td>la / là / l'a</td><td>l'a = l'avait ; là = ici</td><td>Il l'a vue. Elle est là.</td></tr></tbody></table></div>`,
+exos:[
+X("a ou à ? ont ou on ?","Complète : a) Léa (a/à) un chien qui joue (a/à) la balle. b) Les enfants (on/ont) chanté. Puis (on/ont) a applaudi.","a) Léa a un chien qui joue à la balle. b) Les enfants ont chanté. Puis on a applaudi."),
+X("son / sont, et / est, ou / où","Complète : a) Ses amis (son/sont) là et (et/est) heureux. b) (Ou/Où) vas-tu ? Au parc (ou/où) à la plage ? c) Il (et/est) fort (et/est) courageux.","a) Ses amis sont là et sont heureux. b) Où vas-tu ? Au parc ou à la plage ? c) Il est fort et courageux."),
+X("ces, ses, c'est, s'est","Complète : a) (C'est/S'est) la chèvre de Lerato. b) Lerato (c'est/s'est) levée tôt. c) (Ces/Ses) chèvres sont (ces/ses) amies.","a) C'est. b) s'est. c) Ces chèvres sont ses amies.")],
+quiz:[
+Q("Quelle phrase est correcte ?",["Il a mal à la tête.","Il à mal a la tête.","Il a mal a la tête.","Il à mal à la tête."],0,"« Il avait mal » (a) ; « à la tête » (préposition)."),
+Q("Complète : « Les élèves ___ terminé leurs devoirs. »",["on","ont","ons","onts"],1,"On peut dire « avaient terminé » : ont."),
+Q("Complète : « Paul range ___ affaires. »",["ces","ses","c'est","s'est"],1,"On peut dire « mes affaires » : ses.")]};
+
+FR[10]={titre:"Le lexique : champs lexicaux, synonymes, familles de mots",
+cours:`<h3>Le champ lexical</h3>
+<p>C'est l'ensemble des mots d'un même thème : <i>mer</i> → vague, bateau, plage, marin, naviguer.</p>
+<h3>Synonymes et contraires</h3>
+<ul><li><b>Synonymes</b> : mots de sens proche (grand / immense ; peur / frayeur).</li><li><b>Contraires</b> (antonymes) : courageux / lâche ; apparaître / disparaître.</li></ul>
+<h3>Polysémie</h3>
+<p>Un mot peut avoir <b>plusieurs sens</b> : une <i>feuille</i> d'arbre, une <i>feuille</i> de papier ; une <i>carte</i> au trésor, une <i>carte</i> de jeu.</p>
+<h3>Niveaux de langue</h3>
+<div class="def">familier : bagnole, bouquin, rigoler — courant : voiture, livre, rire — soutenu : automobile, ouvrage, s'esclaffer</div>
+<h3>Formation des mots</h3>
+<ul><li><b>Famille de mots</b> (même radical) : terre, terrain, atterrir, souterrain, terrestre.</li><li><b>Préfixes</b> (avant le radical) : re- (de nouveau : refaire), dé- (contraire : défaire), in-/im- (contraire : impossible).</li><li><b>Suffixes</b> (après le radical) : -eur (chanteur), -ment (lentement), -tion (action).</li></ul>`,
+exos:[
+X("L'intrus","Dans chaque liste, trouve l'intrus du champ lexical de l'aventure : a) danger, boussole, carte, fromage, trésor ; b) explorer, voyage, sieste, expédition, mystère.","a) fromage. b) sieste."),
+X("Synonymes et contraires","a) Trouve un synonyme de : grand, peur, courir. b) Trouve un contraire de : courageux, apparaître, ouvrir.","a) Exemples : immense / vaste ; frayeur / terreur ; se précipiter / filer. b) lâche (peureux) ; disparaître ; fermer."),
+X("Préfixes et famille","a) Donne 3 mots de la famille de « terre ». b) Donne le sens du préfixe dans : refaire, défaire, impossible.","a) terrain, atterrir, souterrain, terrestre, terrasse. b) refaire : de nouveau ; défaire : le contraire de faire ; impossible : le contraire de possible.")],
+quiz:[
+Q("Quel mot est du niveau de langue familier ?",["voiture","bagnole","automobile","véhicule"],1,"« Bagnole » est familier."),
+Q("Le préfixe « re- » signifie souvent…",["le contraire","de nouveau","sans","avant"],1,"Refaire = faire de nouveau."),
+Q("Un mot qui a plusieurs sens est…",["un synonyme","un contraire","polysémique","un préfixe"],2,"Exemple : « carte ».")]};
+
+FR[11]={titre:"Lire pour comprendre : explicite et implicite",
+cours:`<h3>Explicite ou implicite ?</h3>
+<p>Une information est <b>explicite</b> quand elle est écrite dans le texte. Elle est <b>implicite</b> quand il faut la <b>deviner</b> avec des indices : c'est une <b>inférence</b>.</p>
+<div class="def">« Il rentra, ôta son manteau trempé et tendit les mains vers le feu. » → Implicite : il pleut ou il fait froid dehors.</div>
+<h3>Les mots qui remplacent d'autres mots</h3>
+<p>Pour ne pas répéter, l'auteur utilise des pronoms (il, elle, la, celui-ci) ou d'autres noms (la fillette, l'enfant). Il faut retrouver ce qu'ils remplacent.</p>
+<h3>Les connecteurs</h3>
+<p><b>temps</b> : d'abord, puis, ensuite, soudain, enfin — <b>cause</b> : parce que, car — <b>conséquence</b> : donc, alors — <b>opposition</b> : mais, pourtant.</p>
+<h3>Ma méthode</h3>
+<ol><li>Je lis le titre et je fais une hypothèse.</li><li>Je lis tout le texte une première fois.</li><li>Je lis les questions, puis je relis.</li><li>Je <b>justifie</b> avec une phrase du texte.</li></ol>
+<div class="lesson-sub"><b>Texte étudié : « La clé rouillée »</b><br><i>Tom trouva au fond du jardin une clé rouillée. Il la nettoya avec soin, puis il courut vers le vieux hangar. Ses mains tremblaient un peu. La porte grinça, mais elle s'ouvrit. Tom retint son souffle : devant lui, sous une toile d'araignée, brillait un vélo rouge. C'était le vélo dont son grand-père lui parlait toujours.</i></div>`,
+exos:[
+X("Questions explicites","À partir du texte « La clé rouillée » : a) Qu'a trouvé Tom ? b) Où a-t-il trouvé la clé ? c) Qu'y a-t-il dans le hangar ?","a) Une clé rouillée. b) Au fond du jardin. c) Un vélo rouge."),
+X("Questions implicites","a) Pourquoi les mains de Tom tremblent-elles ? b) Le hangar est-il souvent ouvert ? Justifie avec le texte. c) Que ressent Tom à la fin ?","a) Il est ému, impatient, peut-être inquiet : il va découvrir quelque chose d'important. b) Non : « la porte grinça » et « une toile d'araignée » montrent que personne n'y entre. c) De la surprise et de l'émotion (« retint son souffle »)."),
+X("Reprises","Dans le texte, que remplacent : a) « la » dans « Il la nettoya » ; b) « elle » dans « elle s'ouvrit » ; c) « dont » dans « le vélo dont son grand-père lui parlait » ?","a) la clé. b) la porte. c) le vélo.")],
+quiz:[
+Q("Une information implicite est…",["écrite mot pour mot","non dite directement : il faut la deviner avec des indices","toujours fausse","dans le titre"],1,"On la trouve par inférence."),
+Q("Quel connecteur indique l'opposition ?",["puis","car","mais","alors"],2,"« Mais » oppose deux idées."),
+Q("Dans « Tom trouva une clé. Il la nettoya. », « la » remplace…",["Tom","la clé","le jardin","le hangar"],1,"Le pronom « la » reprend « une clé ».")]};
+
+FR[12]={titre:"Écrire un récit : planifier, rédiger, réviser",
+cours:`<h3>1. Planifier</h3>
+<p>Avant d'écrire, je réponds : <b>qui</b> est le héros ? <b>où</b> et <b>quand</b> ? Quel est <b>le problème</b> ? Quelles sont <b>les épreuves</b> ? Comment l'histoire <b>finit</b>-elle ? Je remplis un plan en cinq étapes (le schéma narratif).</p>
+<h3>2. Écrire le premier jet</h3>
+<ul><li>Imparfait pour décrire, passé simple pour les actions.</li><li>Connecteurs : un jour, soudain, ensuite, enfin…</li><li>Dialogues : un tiret ou des guillemets, des verbes de parole (dit-il, répondit-elle, s'écria-t-il).</li></ul>
+<h3>3. Réviser avec la grille</h3>
+<div class="def">□ L'histoire est claire du début à la fin.<br>□ Les temps du récit sont bien employés.<br>□ J'ai accordé les verbes avec leur sujet.<br>□ J'ai accordé les noms et les adjectifs.<br>□ Chaque phrase commence par une majuscule et finit par un point.<br>□ J'ai vérifié les mots difficiles.</div>
+<h3>4. Réécrire</h3>
+<p>Je recopie proprement ma version corrigée. Un auteur relit toujours son texte au moins deux fois.</p>`,
+exos:[
+X("Le plan","Imagine un récit avec : un explorateur, une carte, une île. Remplis ton plan en 5 lignes : situation initiale, élément perturbateur, péripéties, dénouement, situation finale.","Exemple : 1) Zodwa, jeune exploratrice, vit sur un port avec sa carte ancienne. 2) Un matin, la carte se déchire : il en manque la moitié. 3) Elle rencontre une marchande qui détient l'autre moitié ; une tempête l'envoie sur une île ; elle traverse la jungle. 4) Elle trouve le trésor : un livre de légendes. 5) Elle rentre et ouvre une bibliothèque."),
+X("Le premier jet","Écris 8 à 10 lignes : la situation initiale et l'élément perturbateur de ton histoire. Utilise l'imparfait et le passé simple, et au moins deux connecteurs de temps.","Critères : situation claire (qui, où, quand) ; imparfait pour le décor ; passé simple pour l'élément perturbateur (« soudain… ») ; deux connecteurs ; majuscules et points ; au moins un adjectif et un complément circonstanciel."),
+X("Réviser","Corrige les erreurs : « Il fesait nuit. Les enfants sont partit dans la forêt et il aperçois une lumière. »","Il faisait nuit. Les enfants sont partis dans la forêt et ils aperçurent une lumière. (faisait ; partis avec accord ; ils + aperçurent au passé simple, 3e personne du pluriel).")],
+quiz:[
+Q("Avant d'écrire un récit, je dois…",["écrire tout de suite","faire un plan","recopier un texte","lire le dictionnaire"],1,"Un plan aide à construire l'histoire."),
+Q("Pour écrire un dialogue, j'utilise…",["des parenthèses","des tirets ou des guillemets","un tableau","des majuscules partout"],1,"On ajoute des verbes de parole."),
+Q("Le premier jet est…",["la dernière version","une première version à corriger","un titre","un dessin"],1,"On le relit et on le réécrit.")]};
+
+FR[13]={titre:"Le conditionnel et l'oral",
+cours:`<h3>Le conditionnel présent</h3>
+<p>Il se forme avec le <b>radical du futur</b> + les terminaisons de l'<b>imparfait</b> : -ais, -ais, -ait, -ions, -iez, -aient.</p>
+<div class="def">chanter : je chanterais, tu chanterais, il chanterait, nous chanterions, vous chanteriez, ils chanteraient<br>être : je serais ; avoir : j'aurais ; aller : j'irais ; faire : je ferais ; pouvoir : je pourrais ; vouloir : je voudrais</div>
+<p>Il exprime un <b>souhait</b>, une <b>demande polie</b> (« Je voudrais… »), ou une <b>hypothèse</b> : « <b>Si</b> j'avais une carte, je trouverais le trésor » (si + imparfait → conditionnel).</p>
+<h3>Parler à l'oral</h3>
+<ul><li><b>Lire à voix haute</b> : je respecte la ponctuation, je fais des pauses, je fais les liaisons, je change de ton pour les dialogues.</li><li><b>Raconter une histoire</b> : j'utilise mon plan, je varie la voix, je regarde mon auditoire.</li><li><b>Écouter</b> : je ne coupe pas la parole, je peux <b>reformuler</b> (« Si j'ai bien compris… »).</li></ul>`,
+exos:[
+X("Conditionnel","Conjugue au conditionnel : a) je (vouloir) ; b) tu (avoir) ; c) nous (aller) ; d) ils (être) ; e) elle (pouvoir).","a) je voudrais. b) tu aurais. c) nous irions. d) ils seraient. e) elle pourrait."),
+X("Si… alors","Complète : a) Si j'avais un bateau, je (partir) autour du monde. b) Si nous (gagner) le prix, nous (être) heureux.","a) partirais. b) gagnions / serions."),
+X("Lecture à voix haute","Lis trois fois à voix haute le conte de Lerato (jour 1, exercice 1). Enregistre-toi avec un téléphone. Évalue-toi : ponctuation respectée ; voix claire ; rythme ; intonation. Note chaque critère sur 2.","Grille : 1) pauses aux virgules et aux points ; 2) articulation nette ; 3) rythme ni trop lent ni trop rapide ; 4) intonation qui donne vie au conte. Total sur 8. Recommence la lecture pour progresser.")],
+quiz:[
+Q("Conditionnel de « je chante » :",["je chanterai","je chanterais","je chantais","je chantai"],1,"Radical du futur + terminaison de l'imparfait."),
+Q("Complète : « Si j'avais une carte, je ___ (aller) au trésor. »",["irai","irais","allais","allerai"],1,"Si + imparfait → conditionnel : irais."),
+Q("Pour lire à voix haute, il faut…",["lire très vite","respecter la ponctuation","chuchoter","ne pas regarder le texte"],1,"La ponctuation guide les pauses et l'intonation.")]};
+
+const DICTEE={};
+DICTEE[1]={titre:"Un petit pêcheur",phrases:["Il était une fois un petit pêcheur qui vivait près de la mer.","Chaque matin, il partait dans son bateau bleu.","Un jour, il découvrit une bouteille mystérieuse au fond de son filet.","Elle contenait un message écrit par une sirène."]};
+DICTEE[2]={titre:"Demain, l'aventure",phrases:["Demain, nous partirons à l'aventure.","Tu prendras ta lampe et tu seras prêt.","Ils iront jusqu'à la forêt et ils verront des animaux étranges.","Ne perds pas ta carte et finis ton sac avant ce soir !"]};
+DICTEE[3]={titre:"Une nuit sombre",phrases:["Il faisait nuit et le vent soufflait fort.","Soudain, une ombre apparut devant la maison.","Les enfants prirent leurs lampes et ils avancèrent doucement.","Le chien aboya, puis tout redevint calme."]};
+DICTEE[4]={titre:"Le voyage en train",phrases:["Hier, les filles sont arrivées à la gare.","Elles avaient préparé leurs valises la veille.","Mon frère est monté dans le train, puis il s'est assis.","Nous avons attendu longtemps avant de partir."]};
+DICTEE[5]={titre:"La nuit tombe",phrases:["Quand la nuit tombe, les animaux sortent de leur terrier.","Le renard court, mais le lapin se cache sous un buisson.","Où vas-tu si tard ? demanda la petite chouette."]};
+DICTEE[6]={titre:"Chez Lerato",phrases:["Chaque matin, Lerato mène ses chèvres dans la vallée.","Le hibou offre une lanterne à la fillette.","Le géant est triste, car il n'a pas d'amis."]};
+DICTEE[8]={titre:"Les animaux du pré",phrases:["Les petites chèvres blanches courent dans le pré.","Mes deux chevaux gris boivent à la rivière.","Les enfants de la voisine jouent près des animaux curieux."]};
+DICTEE[9]={titre:"Au jardin",phrases:["Léa a un chien qui joue à la balle.","Ses amis sont là et ils ont apporté des gâteaux.","Où sont-ils ? Ils sont dans la cour ou dans le jardin.","C'est la chèvre de Lerato, elle s'est levée tôt."]};
+DICTEE[10]={titre:"Le trésor",phrases:["Le courageux explorateur découvrit un trésor immense sous un grand arbre.","Il eut très peur, mais il ne recula pas.","Il redescendit ensuite vers la plage avec sa boussole."]};
+DICTEE[11]={titre:"La clé rouillée",phrases:["Tom trouva une clé rouillée au fond du jardin.","Il la nettoya, puis il courut vers le vieux hangar.","La porte grinça, mais elle s'ouvrit.","Tom retint son souffle : un vélo rouge brillait sous la poussière."]};
+DICTEE[12]={titre:"L'île",phrases:["Il faisait nuit quand les explorateurs arrivèrent sur l'île.","— Regardez, cria Nina, une lumière brille là-bas !","Ils avancèrent lentement entre les arbres, car la forêt était sombre."]};
+DICTEE[13]={titre:"Si j'avais une carte",phrases:["Si j'avais une carte au trésor, je partirais en voyage.","Nous voudrions explorer une île lointaine.","Mes amis viendraient avec moi et nous serions heureux."]};
+DICTEE[7]={titre:"Dictée d'évaluation 1",phrases:["Il était une fois une petite fille courageuse qui vivait dans un village de montagne.","Chaque matin, elle gardait ses chèvres blanches.","Un jour, un nuage noir couvrit la vallée et les animaux disparurent.","Elle prit sa lanterne et partit à leur recherche."]};
+DICTEE[14]={titre:"Dictée d'évaluation finale",phrases:["Hier, les explorateurs sont arrivés au sommet de la montagne.","Ils avaient marché pendant des heures, mais ils n'avaient pas peur.","Soudain, un grand oiseau passa au-dessus d'eux et poussa un cri.","Les enfants regardèrent la vallée : elle était magnifique !"]};
+
+const EVAL={};
+EVAL[7]={titre:"Évaluation 1 : jours 1 à 6",
+maths:[
+N("Écris en chiffres : quatre cent six millions trois mille.",["406003000"],"406 003 000 : 406 millions, 003 milliers, 000 unités."),
+N("Dans 7 358 214, quel est le chiffre des dizaines de mille ?",["5"],"7 (millions), 3 (centaines de mille), 5 (dizaines de mille)."),
+N("Arrondis 48 567 au millier le plus proche.",["49000"],"Le chiffre suivant est 5 : on prend la valeur supérieure, 49 000."),
+N("Calcule 7 428 + 5 987.",["13415"],"7 428 + 5 987 = 13 415."),
+N("Calcule 36 × 25.",["900"],"36 × 25 = 9 × 4 × 25 = 9 × 100 = 900."),
+N("Quel est le quotient de la division euclidienne de 725 par 8 ?",["90"],"8 × 90 = 720 et il reste 5."),
+Q("Quel nombre est divisible par 3 et par 5 ?",["1 205","2 340","5 003","7 104"],1,"2 340 finit par 0 (divisible par 5) et 2 + 3 + 4 = 9 (divisible par 3)."),
+N("Calcule 3/5 de 40.",["24"],"40 ÷ 5 = 8 ; 8 × 3 = 24."),
+N("Quel est le périmètre d'un rectangle de 18 cm sur 9 cm (en cm) ?",["54"],"2 × (18 + 9) = 54."),
+N("Quelle est l'aire d'un triangle de base 12 cm et de hauteur 7 cm (en cm²) ?",["42"],"(12 × 7) ÷ 2 = 42.")],
+fr:[
+Q("L'élément perturbateur d'un récit est…",["la situation de départ","un événement qui change tout","la fin de l'histoire","la morale"],1,"C'est le moment où le problème apparaît."),
+Q("Futur de « finir » à la 3e personne du singulier :",["il finit","il finira","il finissait","il finirait"],1,"Infinitif + -a : il finira."),
+Q("Passé simple de « prendre » à la 3e personne du singulier :",["il prenait","il prit","il prend","il a pris"],1,"il prit."),
+Q("Imparfait de « avoir » à la 3e personne du pluriel :",["ils ont","ils avaient","ils auront","ils eurent"],1,"ils avaient."),
+Q("Complète : « Elles sont ___ à la gare. »",["partis","partie","parties","parti"],2,"Avec être, le participe s'accorde avec le sujet féminin pluriel : parties."),
+N("Combien de propositions dans : « Le garçon rit parce que le clown tombe. » ?",["2"],"Deux verbes conjugués : rit, tombe."),
+Q("Dans « Le roi mange une pomme », « une pomme » est…",["le sujet","un COD","un attribut","un CC de lieu"],1,"Le roi mange quoi ? Une pomme."),
+Q("Dans « Le géant est gentil », « gentil » est…",["un COD","un COI","un attribut du sujet","un CC de manière"],2,"Après le verbe d'état « est »."),
+Q("Quelle formule ouvre un conte ?",["Il était une fois","Aujourd'hui en France","Selon les experts","Je vous présente"],0,"C'est la formule traditionnelle."),
+Q("Quelle forme est un plus-que-parfait ?",["il finissait","il avait fini","il a fini","il finit"],1,"Auxiliaire à l'imparfait + participe passé.")],
+redac:{titre:"Production d'écrit",duree:"35 minutes",consigne:"Écris le début d'un conte en 8 à 10 lignes : la situation initiale et l'élément perturbateur. Commence par « Il était une fois ». Utilise l'imparfait pour décrire et le passé simple pour l'événement qui change tout.",grille:["La formule d'ouverture, le héros, le lieu et le moment sont présents","L'élément perturbateur est clair","L'imparfait et le passé simple sont bien employés","Les accords (groupe nominal, sujet-verbe) sont respectés","Majuscules, ponctuation et orthographe sont soignées"]}};
+
+EVAL[14]={titre:"Évaluation finale du trimestre 1",
+maths:[
+N("Écris en chiffres : cinq milliards vingt millions.",["5020000000"],"5 020 000 000."),
+Q("Quel est le plus petit nombre ?",["98 765","89 765","98 576","89 657"],3,"Parmi ceux qui commencent par 89, 89 657 est le plus petit."),
+N("Calcule 9 000 − 3 758.",["5242"],"9 000 − 3 758 = 5 242."),
+N("Calcule 347 × 26.",["9022"],"347 × 20 = 6 940 ; 347 × 6 = 2 082 ; total 9 022."),
+N("Quel est le reste de la division de 1 000 par 7 ?",["6"],"7 × 142 = 994 ; 1 000 − 994 = 6."),
+Q("Quel nombre est divisible par 9 ?",["2 466","2 467","2 464","2 460"],0,"2 + 4 + 6 + 6 = 18."),
+N("Calcule 3/4 de 48.",["36"],"48 ÷ 4 = 12 ; 12 × 3 = 36."),
+Q("Quelle fraction est égale à 0,75 ?",["3/4","3/5","7/5","1/4"],0,"3/4 = 75/100 = 0,75."),
+N("Écris 5/2 en nombre à virgule.",["2.5"],"5/2 = 25/10 = 2,5."),
+N("Quel est le périmètre d'un carré de 14 cm de côté (en cm) ?",["56"],"4 × 14 = 56."),
+N("Quelle est l'aire d'un rectangle de 15 cm sur 8 cm (en cm²) ?",["120"],"15 × 8 = 120."),
+N("Sofia achète 3 livres à 85 rands et paie avec 300 rands. Combien lui rend-on de rands ?",["45"],"3 × 85 = 255 ; 300 − 255 = 45.")],
+fr:[
+Q("La situation finale d'un récit est…",["le problème qui arrive","ce qui a changé à la fin de l'histoire","la présentation du héros","une description du décor"],1,"Elle montre le résultat des péripéties."),
+Q("Futur de « aller » à la 1re personne du pluriel :",["nous allons","nous irons","nous allions","nous irions"],1,"aller → nous irons."),
+Q("Imparfait de « manger » à la 1re personne du pluriel :",["nous mangons","nous mangions","nous mangerons","nous mangeâmes"],1,"nous mangions."),
+Q("Passé simple de « être » à la 3e personne du pluriel :",["ils étaient","ils furent","ils sont","ils seront"],1,"ils furent."),
+Q("Complète : « Les filles sont ___ . »",["tombé","tombés","tombées","tombée"],2,"Féminin pluriel avec être : tombées."),
+Q("Complète : « Léa ___ un chat. »",["a","à","as","ah"],0,"On peut dire « Léa avait un chat »."),
+Q("Complète : « Ils ___ partis. »",["son","sont","sons","s'ont"],1,"On peut dire « ils étaient partis »."),
+Q("Conditionnel de « je viens » :",["je viendrai","je viendrais","je venais","je vins"],1,"Radical du futur + terminaison de l'imparfait."),
+Q("Dans « Lerato garde ses chèvres », « ses chèvres » est…",["sujet","COD","COI","attribut"],1,"Lerato garde quoi ? Ses chèvres."),
+Q("Quel est le contraire de « courageux » ?",["brave","lâche","fort","grand"],1,"Lâche est un antonyme de courageux."),
+Q("Quelle phrase est du registre courant ?",["Il m'a filé une bagnole.","Il m'a prêté une voiture.","Il m'a gratifié d'une automobile.","Il m'a refilé sa caisse."],1,"« Prêté une voiture » est courant."),
+Q("Quel connecteur marque l'opposition ?",["donc","pourtant","puis","car"],1,"« Pourtant » oppose deux idées.")],
+redac:{titre:"Production d'écrit",duree:"50 minutes",consigne:"Écris un récit d'aventure complet de 15 à 20 lignes. Le héros trouve une carte au trésor dans le grenier. Suis les cinq étapes du schéma narratif. Utilise l'imparfait, le passé simple, au moins un dialogue et trois connecteurs de temps. Relis-toi avec la grille.",grille:["Le schéma narratif est complet (5 étapes)","Imparfait et passé simple bien employés, avec un dialogue correct","Connecteurs de temps variés","Accords et orthographe grammaticale soignés","Écriture lisible, majuscules et ponctuation"]}};
+
+(function(){
+'use strict';
+const SUBJ={m:{name:'Mathématiques',short:'Maths',data:MATHS,ev:'maths'},f:{name:'Français',short:'Français',data:FR,ev:'fr'}};
+const SK=['m','f'];
+const NDAYS=14, EVALS=[7,14];
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fx=s=>String(s==null?'':s).replace(/\^\{([^}]*)\}/g,'<sup>$1</sup>').replace(/_\{([^}]*)\}/g,'<sub>$1</sub>');
+const rich=s=>fx(s).replace(/\[\[(\w+):([^\]]*)\]\]/g,(_,k,a)=>visual(k,a));
+const pad2=n=>String(n).padStart(2,'0');
+const dayKey=d=>'d'+pad2(d);
+const isEval=d=>EVALS.indexOf(d)>=0;
+
+/* ---------- state & sync ---------- */
+const LS='cahier-cm2-t1-v1', LSR='cahier-cm2-role';
+let S={cfg:{},days:{},parent:{}};
+try{const raw=localStorage.getItem(LS);if(raw){const o=JSON.parse(raw);S={cfg:o.cfg||{},days:o.days||{},parent:o.parent||{}};}}catch(e){}
+let role='eleve';try{role=localStorage.getItem(LSR)||'eleve';}catch(e){}
+let db=null, syncState='local', syncMsg='';
+const dirty={}, writeQ={};
+const persistLocal=()=>{try{localStorage.setItem(LS,JSON.stringify(S));}catch(e){}};
+const docOf=p=>{const a=p.split('/');return a[0]==='config'?S.cfg:a[0]==='days'?S.days[a[1]]:S.parent[a[1]];};
+function touch(path){persistLocal();dirty[path]=true;if(!db)return;const w=writeQ[path]||(writeQ[path]={t:null,busy:false,again:false});clearTimeout(w.t);w.t=setTimeout(()=>runWrite(path,w),600);}
+async function runWrite(path,w){
+  if(w.busy){w.again=true;return;}
+  w.busy=true;
+  try{await db.doc(path).set(JSON.parse(JSON.stringify(docOf(path)||{})));setSync('shared');if(!w.again&&!w.t)dirty[path]=false;}
+  catch(e){setSync('error',e&&e.code);}
+  w.busy=false;
+  if(w.again){w.again=false;clearTimeout(w.t);w.t=setTimeout(()=>runWrite(path,w),300);}
+}
+function setSync(st,code){syncState=st;syncMsg=code==='invalid_argument'?'Lecture seule : il faut le rôle Contributeur pour enregistrer.':code?'Enregistrement impossible pour le moment.':'';const el=document.getElementById('sync');if(el)el.innerHTML=syncHtml();}
+function syncHtml(){
+  if(syncState==='shared')return '<span class="dot on"></span>Suivi partagé actif';
+  if(syncState==='error')return '<span class="dot err"></span>'+esc(syncMsg||'Erreur de synchronisation');
+  return '<span class="dot"></span>Mode local : données sur cet appareil';
+}
+const clone=v=>JSON.parse(JSON.stringify(v));
+function applySnap(coll,snap){
+  let changed=false;
+  snap.docs.forEach(doc=>{
+    const path=coll+'/'+doc.id;if(dirty[path])return;
+    const v=clone(doc.data()||{});const cur=coll==='days'?S.days[doc.id]:S.parent[doc.id];
+    if(JSON.stringify(cur)!==JSON.stringify(v)){if(coll==='days')S.days[doc.id]=v;else S.parent[doc.id]=v;changed=true;}
+  });
+  if(changed){persistLocal();softRender();}
+}
+async function initDb(){
+  try{if(!(window.claude&&window.claude.use))return;db=await window.claude.use('db');}catch(e){db=null;}
+  if(!db){setSync('local');return;}
+  setSync('shared');
+  try{
+    db.collection('days').onSnapshot(s=>applySnap('days',s),e=>setSync('error',e&&e.code));
+    db.collection('parent').onSnapshot(s=>applySnap('parent',s),e=>setSync('error',e&&e.code));
+    db.doc('config/main').onSnapshot(s=>{
+      if(s.exists){if(!dirty['config/main']){const v=clone(s.data());if(JSON.stringify(v)!==JSON.stringify(S.cfg)){S.cfg=v;persistLocal();softRender();}}}
+      else if(!S.cfg.start){S.cfg.start=todayStr();touch('config/main');}
+    },e=>setSync('error',e&&e.code));
+  }catch(e){setSync('error',e&&e.code);}
+}
+
+/* ---------- dates ---------- */
+function todayStr(){const n=new Date();return n.getFullYear()+'-'+pad2(n.getMonth()+1)+'-'+pad2(n.getDate());}
+function parseD(s){const a=s.split('-').map(Number);return new Date(a[0],a[1]-1,a[2]);}
+function startDate(){return parseD(S.cfg.start||todayStr());}
+function dateOf(d){const x=startDate();x.setDate(x.getDate()+d-1);return x;}
+const fmtLong=dt=>dt.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
+const fmtShort=dt=>dt.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric'}).replace('.','');
+function todayIdx(){return Math.round((parseD(todayStr())-startDate())/86400000)+1;}
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+
+/* ---------- calcul mental (généré) ---------- */
+function genMental(d){
+  let seed=d*9301+49297;const r=n=>{seed=(seed*1103515245+12345)&0x7fffffff;return seed%n;};
+  const q=[];const P=(t,a,e)=>q.push({q:t,n:[String(a)],e});
+  let a=3+r(7),b=3+r(7);P(a+' × '+b+' = ?',a*b,'Table de '+a+' : '+a+' × '+b+' = '+a*b+'.');
+  a=12+r(88);b=[10,100,1000][r(3)];P(a+' × '+b+' = ?',a*b,'On décale les chiffres : '+a+' × '+b+' = '+a*b+'.');
+  if(d<4){a=11+r(79);P('Complète pour aller à 100 : '+a+' + ? = 100',100-a,'100 − '+a+' = '+(100-a)+'.');}
+  else{a=(21+r(79))*5;P('Complète pour aller à 1 000 : '+a+' + ? = 1 000',1000-a,'1 000 − '+a+' = '+(1000-a)+'.');}
+  if(r(2)){a=21+r(78);P('Quel est le double de '+a+' ?',2*a,'Le double de '+a+' est '+(2*a)+'.');}
+  else{a=(11+r(40))*2;P('Quelle est la moitié de '+a+' ?',a/2,'La moitié de '+a+' est '+(a/2)+'.');}
+  b=2+r(8);const c=3+r(10);P((b*c)+' ÷ '+b+' = ?',c,b+' × '+c+' = '+(b*c)+', donc '+(b*c)+' ÷ '+b+' = '+c+'.');
+  if(d<8){a=5;b=12+r(40);P('5 × '+b+' = ?',5*b,'× 5, c\'est × 10 puis ÷ 2 : '+(10*b)+' ÷ 2 = '+(5*b)+'.');}
+  else{const den=[2,3,4,5][r(4)];const k=3+r(8);const num=den===2?1:1+r(2);P(num+'/'+den+' de '+(den*k)+' = ?',num*k,'On divise '+(den*k)+' par '+den+' ('+k+'), puis on multiplie par '+num+' : '+(num*k)+'.');}
+  if(d>=6){const pc=[10,25,50][r(3)];const base=[40,60,80,100,120,200][r(6)];P(pc+' % de '+base+' = ?',base*pc/100,pc+' % de '+base+' = '+(base*pc/100)+'.');}
+  else{a=24+r(60);b=18+r(40);P(a+' + '+b+' = ?',a+b,a+' + '+b+' = '+(a+b)+'.');}
+  const u=r(3);if(u===0){a=2+r(8);P(a+' m = ? cm',a*100,'1 m = 100 cm, donc '+a+' m = '+(a*100)+' cm.');}else if(u===1){a=2+r(8);P(a+' km = ? m',a*1000,'1 km = 1 000 m, donc '+a+' km = '+(a*1000)+' m.');}else{a=1+r(4);P(a+' h 30 min = ? minutes',a*60+30,a+' h = '+(a*60)+' min, plus 30 min = '+(a*60+30)+' min.');}
+  return q;
+}
+
+/* ---------- plans ---------- */
+function D(d){const k=dayKey(d);if(!S.days[k])S.days[k]={t:{},q:{},x:{}};const o=S.days[k];o.t=o.t||{};o.q=o.q||{};o.x=o.x||{};return o;}
+const peekD=d=>S.days[dayKey(d)];
+const saveD=d=>touch('days/'+dayKey(d));
+const evalLessonDays=d=>d===7?[1,2,3,4,5,6]:[1,2,3,4,5,6,8,9,10,11,12,13];
+function tasksFor(d){
+  const T=[];const add=(id,time,min,type,s,title,sub)=>T.push({id,time,min,type,s,title,sub});
+  add('flash','09:00',10,'flash','g',d===1?'Test de départ : calcul mental':'Calcul mental','8 questions rapides, sans calculatrice');
+  if(isEval(d)){
+    const ev=EVAL[d];
+    add('m-rev','09:10',25,'rev','m','Maths · Relire les fiches','Cours des jours '+(d===7?'1 à 6':'1 à 13'));
+    add('m-eval','09:35',35,'eval','m','Maths · Épreuve',ev.maths.length+' questions, sans aide');
+    add('f-rev','14:00',25,'rev','f','Français · Relire les fiches','Notions, conjugaison et règles');
+    add('f-eval','14:25',25,'eval','f','Français · Épreuve',ev.fr.length+' questions');
+    add('dictee','14:50',20,'dictee','f','Dictée d\'évaluation',DICTEE[d].phrases.length+' phrases');
+    add('f-redac','15:15',d===7?35:50,'redac','f','Français · '+ev.redac.titre,'Écrire un texte');
+    add('corr','16:00',25,'corr','g','Corriger ses erreurs','Comprendre chaque erreur');
+  }else{
+    SK.forEach(s=>{
+      const X=SUBJ[s].data[d];const base=s==='m'?['09:10',20,'09:30',40,'10:10']:['14:00',20,'14:20',40,'15:00'];
+      add(s+'-cours',base[0],base[1],'cours',s,SUBJ[s].short+' · Cours',X.titre);
+      add(s+'-exos',base[2],base[3],'exos',s,SUBJ[s].short+' · Exercices',X.exos.length+' exercices sur ta feuille, puis correction');
+      add(s+'-quiz',base[4],10,'quiz',s,SUBJ[s].short+' · Quiz',X.quiz.length+' questions pour vérifier');
+    });
+    add('dictee','15:10',15,'dictee','f','Dictée',DICTEE[d].titre);
+  }
+  add('lecture','16:30',25,'lecture','g','Lecture',isEval(d)?'Un livre de ton choix : 25 minutes':'Ton livre du moment : 25 minutes');
+  add('bilan','17:00',10,'bilan','g','Bilan du jour','Raconte ta journée à tes parents');
+  return T;
+}
+function themeOf(d){if(isEval(d))return [EVAL[d].titre];return SK.map(s=>SUBJ[s].short+' : '+SUBJ[s].data[d].titre);}
+const taskDone=(d,id)=>{const o=peekD(d);return !!(o&&o.t&&o.t[id]);};
+function setDone(d,id,v){const o=D(d);if(v===false)delete o.t[id];else if(!o.t[id])o.t[id]=Date.now();saveD(d);}
+function progress(d){const T=tasksFor(d);const n=T.filter(t=>taskDone(d,t.id)).length;return {n,total:T.length,pct:Math.round(100*n/T.length)};}
+const submitted=d=>{const o=peekD(d);return !!(o&&o.sub);};
+const minsOf=d=>tasksFor(d).reduce((a,t)=>a+t.min,0);
+const minsDone=d=>tasksFor(d).reduce((a,t)=>a+(taskDone(d,t.id)?t.min:0),0);
+const hm=m=>Math.floor(m/60)+' h '+pad2(m%60);
+
+/* ---------- quiz ---------- */
+function getQuiz(d,key){
+  if(key==='flash'){const qs=genMental(d);return {mode:'practice',qs};}
+  const s=key[0];
+  if(key.endsWith('-quiz'))return {mode:'practice',qs:SUBJ[s].data[d].quiz};
+  return {mode:'exam',qs:EVAL[d][SUBJ[s].ev]};
+}
+function parseNum(s){s=String(s).trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.').replace(/−/g,'-').replace(/^[a-z]+=/,'');
+  if(/^-?\d+(\.\d+)?\/-?\d+(\.\d+)?$/.test(s)){const p=s.split('/');return +p[0]/+p[1];}
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s))return +s;return NaN;}
+function checkAns(q,v){
+  if(v===undefined||v===null||v==='')return false;
+  if(q.o)return +v===q.a;
+  const x=parseNum(v);if(isNaN(x))return false;
+  return q.n.some(a=>{const w=parseNum(a);return Math.abs(x-w)<=1e-6*Math.max(1,Math.abs(w));});
+}
+const goodText=q=>q.o?q.o[q.a]:String(q.n[0]).replace('.',',');
+function qState(d,key){const o=D(d);if(!o.q[key])o.q[key]={a:{},ok:{}};const s=o.q[key];s.a=s.a||{};s.ok=s.ok||{};return s;}
+function quizScore(d,key){const o=peekD(d);if(!o||!o.q[key]||!o.q[key].done)return null;const st=o.q[key];const qz=getQuiz(d,key);let n=0;qz.qs.forEach((q,i)=>{if(st.ok&&st.ok[i]===1)n++;});return {n,total:qz.qs.length};}
+function subjAvg(s){let n=0,t=0;for(let d=1;d<=NDAYS;d++){if(isEval(d))continue;const r=quizScore(d,s+'-quiz');if(r){n+=r.n;t+=r.total;}}return t?{n,t,pct:Math.round(100*n/t)}:null;}
+function evalResult(d){
+  const out={};let n=0,t=0,any=false;
+  SK.forEach(s=>{const r=quizScore(d,s+'-eval');out[s]=r;if(r){n+=r.n;t+=r.total;any=true;}});
+  out.n=n;out.t=t;out.any=any;out.complete=SK.every(s=>out[s]);out.s20=t?Math.round(200*n/t)/10:null;return out;
+}
+function starsOf(d){const o=peekD(d);if(!o)return 0;let n=Object.keys(o.t||{}).length;['flash','m-quiz','f-quiz','m-eval','f-eval'].forEach(k=>{const r=quizScore(d,k);if(r&&r.n===r.total)n++;});const dc=o.dic;if(dc&&dc.done&&dc.err===0)n++;return n;}
+const starsTotal=()=>{let n=0;for(let d=1;d<=NDAYS;d++)n+=starsOf(d);return n;};
+
+/* ---------- visuels ---------- */
+function visual(k,a){
+  const p=a.split(',');
+  if(k==='bar'){const f=p[0].split('/').map(Number),num=f[0],den=f[1],units=Math.ceil(num/den);const W=440,gap=12,uw=(W-gap*(units-1))/units,cw=uw/den;
+    let s='<svg class="vis" viewBox="0 0 '+W+' 54" role="img" aria-label="Fraction '+num+' sur '+den+'">';
+    for(let u=0;u<units;u++){for(let c=0;c<den;c++){const idx=u*den+c;s+='<rect x="'+(u*(uw+gap)+c*cw).toFixed(1)+'" y="8" width="'+cw.toFixed(1)+'" height="36" fill="'+(idx<num?'var(--c-m)':'var(--surface)')+'" stroke="var(--ink)" stroke-width="1.5"/>';}}
+    return s+'</svg>';}
+  if(k==='fline'){const max=+p[0],den=+p[1],pt=+p[2];const W=460,l=20,r=20,y0=46,sc=(W-l-r)/max;
+    let s='<svg class="vis" viewBox="0 0 '+W+' 96" role="img" aria-label="Droite graduée">';
+    s+='<line x1="'+l+'" y1="'+y0+'" x2="'+(W-r)+'" y2="'+y0+'" stroke="var(--ink)" stroke-width="2"/>';
+    for(let i=0;i<=max*den;i++){const x=l+i/den*sc,big=i%den===0;s+='<line x1="'+x+'" y1="'+(y0-(big?10:6))+'" x2="'+x+'" y2="'+(y0+(big?10:6))+'" stroke="var(--ink)" stroke-width="'+(big?2:1.4)+'"/>';if(big)s+='<text x="'+x+'" y="'+(y0+28)+'" text-anchor="middle">'+(i/den)+'</text>';}
+    const px=l+pt/den*sc;s+='<circle cx="'+px+'" cy="'+y0+'" r="6" fill="var(--bad)"/><text x="'+px+'" y="'+(y0-16)+'" text-anchor="middle" class="b">'+pt+'/'+den+'</text>';
+    return s+'</svg>';}
+  if(k==='grid'){const w=+p[0],h=+p[1],c=Math.min(36,Math.floor(380/w));const W=w*c+20,H=h*c+30;
+    let s='<svg class="vis" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Rectangle '+w+' sur '+h+'" style="max-width:'+W+'px">';
+    s+='<rect x="10" y="4" width="'+w*c+'" height="'+h*c+'" fill="var(--c-m-bg)" stroke="var(--ink)" stroke-width="2"/>';
+    for(let i=1;i<w;i++)s+='<line x1="'+(10+i*c)+'" y1="4" x2="'+(10+i*c)+'" y2="'+(4+h*c)+'" stroke="var(--ink-2)" stroke-width="1"/>';
+    for(let j=1;j<h;j++)s+='<line x1="10" y1="'+(4+j*c)+'" x2="'+(10+w*c)+'" y2="'+(4+j*c)+'" stroke="var(--ink-2)" stroke-width="1"/>';
+    s+='<text x="'+(10+w*c/2)+'" y="'+(h*c+22)+'" text-anchor="middle">'+w+'</text>';
+    return s+'</svg>';}
+  if(k==='tri'){const b=+p[0],h=+p[1],c=36,W=b*c+80,H=h*c+34;
+    let s='<svg class="vis" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Triangle" style="max-width:'+W+'px">';
+    s+='<rect x="30" y="6" width="'+b*c+'" height="'+h*c+'" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-dasharray="5 4"/>';
+    s+='<polygon points="30,'+(6+h*c)+' '+(30+b*c)+','+(6+h*c)+' '+(30+b*c*0.35)+',6" fill="var(--c-f-bg)" stroke="var(--c-f)" stroke-width="2.5"/>';
+    s+='<text x="'+(30+b*c/2)+'" y="'+(h*c+26)+'" text-anchor="middle">base '+b+'</text><text x="16" y="'+(6+h*c/2)+'" text-anchor="middle" transform="rotate(-90 16 '+(6+h*c/2)+')">hauteur '+h+'</text>';
+    return s+'</svg>';}
+  return '';
+}
+
+/* ---------- dictée ---------- */
+function tokenize(s){return (String(s).replace(/’/g,"'").replace(/\s+/g,' ').trim().match(/[\p{L}\p{N}]+(?:['\-][\p{L}\p{N}]+)*|[^\s\p{L}\p{N}]/gu))||[];}
+function diffTokens(model,child){
+  const n=model.length,m=child.length;const dp=[];for(let i=0;i<=n;i++)dp.push(new Array(m+1).fill(0));
+  for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)dp[i][j]=model[i]===child[j]?dp[i+1][j+1]+1:Math.max(dp[i+1][j],dp[i][j+1]);
+  const ops=[];let i=0,j=0;
+  while(i<n&&j<m){if(model[i]===child[j]){ops.push(['eq',model[i]]);i++;j++;}else if(dp[i+1][j]>=dp[i][j+1]){ops.push(['del',model[i]]);i++;}else{ops.push(['ins',child[j]]);j++;}}
+  while(i<n)ops.push(['del',model[i++]]);while(j<m)ops.push(['ins',child[j++]]);
+  return ops;
+}
+function dicteeCheck(d,text){
+  const model=tokenize(DICTEE[d].phrases.join(' ')),ops=diffTokens(model,tokenize(text));
+  let html='',err=0,dels=[],inss=[];
+  const sp=t=>(html===''||/^[.,)]$/.test(t))?'':' ';
+  const flush=()=>{if(!dels.length&&!inss.length)return;err+=Math.max(dels.length,inss.length);
+    if(inss.length){const t=inss.join(' ');html+=sp(t)+'<s class="wrong">'+esc(t)+'</s>';}
+    if(dels.length){const t=dels.join(' ');html+=' <mark class="good">'+esc(t)+'</mark>';}
+    dels=[];inss=[];};
+  ops.forEach(o=>{if(o[0]==='eq'){flush();html+=sp(o[1])+esc(o[1]);}else if(o[0]==='del')dels.push(o[1]);else inss.push(o[1]);});
+  flush();
+  return {html,err,n:model.filter(t=>/[\p{L}\p{N}]/u.test(t)).length};
+}
+function speak(text,rate){
+  try{if(!('speechSynthesis' in window))throw 0;const u=new SpeechSynthesisUtterance(text);u.lang='fr-FR';u.rate=rate;const v=(speechSynthesis.getVoices()||[]).find(x=>/^fr/i.test(x.lang));if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u);}
+  catch(e){toast('L\'écoute n\'est pas disponible ici : demande à un adulte de dicter.');}
+}
+
+/* ---------- UI state ---------- */
+let V={s:'home'};
+const UI={hint:{},corr:{},pendingRender:false};
+const app=()=>document.getElementById('app');
+function go(v){V=v;render();window.scrollTo(0,0);}
+function softRender(){const a=document.activeElement;if(a&&app().contains(a)&&(a.tagName==='INPUT'||a.tagName==='TEXTAREA')){UI.pendingRender=true;return;}render();}
+function toast(msg){let t=document.getElementById('toast');if(!t){t=document.createElement('div');t.id='toast';t.className='toast';document.body.appendChild(t);}t.textContent=msg;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>{t.hidden=true;},2400);}
+const name=()=>S.cfg.name||'';
+
+function headerHtml(){
+  return '<div class="top"><div class="brand">Cahier de vacances<small>CM2 · Trimestre 1</small></div>'+
+  '<div class="seg" role="group" aria-label="Choisir l\'espace"><button data-act="role" data-r="eleve" aria-pressed="'+(role==='eleve')+'">Élève</button><button data-act="role" data-r="parent" aria-pressed="'+(role==='parent')+'">Parent</button></div></div>'+
+  '<div class="sync" id="sync">'+syncHtml()+'</div>';
+}
+
+/* ---------- élève ---------- */
+function dayTile(d,parent){
+  const ti=todayIdx(),dt=dateOf(d),p=progress(d),sub=submitted(d),future=d>ti,cls=['day'];
+  if(d===ti)cls.push('today');if(sub)cls.push('done');if(future&&!parent)cls.push('lock');if(isEval(d))cls.push('eval');
+  return '<button class="'+cls.join(' ')+'" data-act="'+(parent?'pday':'day')+'" data-d="'+d+'" aria-label="Jour '+d+', '+fmtLong(dt)+', '+p.pct+' pour cent"><span>'+esc(fmtShort(dt))+'</span><b>'+d+'</b>'+(sub?'<span>Envoyé</span>':'<div class="mini"><i style="width:'+p.pct+'%"></i></div>')+'</button>';
+}
+function rewardCard(){
+  const goal=+S.cfg.goal||100,st=starsTotal(),pct=Math.min(100,Math.round(100*st/goal));
+  let h='<div class="card star"><div class="row"><div class="bigstar" aria-hidden="true">★</div><div class="grow"><div class="kicker">Mes étoiles</div><div class="score">'+st+' <span class="muted small">sur '+goal+'</span></div></div></div><div class="bar" style="margin-top:6px"><i style="width:'+pct+'%"></i></div>';
+  if(S.cfg.reward)h+='<p style="margin-bottom:0">'+(st>=goal?'<b>Bravo ! Ta récompense est débloquée :</b> ':'À '+goal+' étoiles, ta récompense : ')+'<b>'+esc(S.cfg.reward)+'</b></p>';
+  else h+='<p class="muted small" style="margin-bottom:0">Une étoile pour chaque étape terminée, et une de plus pour chaque quiz sans faute.</p>';
+  return h+'</div>';
+}
+function homeStudent(){
+  const ti=todayIdx();let h='<div class="hero">';
+  if(ti<1)h+='<div class="card"><div class="kicker">Bientôt</div><h2>Le cahier commence le '+esc(fmtLong(startDate()))+'</h2><p class="muted">Reviens ce jour-là pour le jour 1.</p></div>';
+  else if(ti>NDAYS)h+='<div class="card"><div class="kicker">Terminé</div><h2>Les 14 jours sont passés</h2><p class="muted">Tu peux rouvrir une journée pour finir ce qui reste.</p></div>';
+  else{const p=progress(ti);
+    h+='<div class="card"><div class="kicker">Aujourd\'hui · Jour '+ti+' sur '+NDAYS+'</div><h2>'+(name()?'Bonjour '+esc(name())+' ! ':'Bonjour ! ')+esc(cap(fmtLong(dateOf(ti))))+'</h2><div class="muted small">'+themeOf(ti).map(esc).join(' · ')+'</div>'+
+      '<div class="row"><div class="grow"><div class="bar"><i style="width:'+p.pct+'%"></i></div></div><b>'+p.n+' / '+p.total+'</b></div>'+
+      '<div class="row"><button class="btn" data-act="day" data-d="'+ti+'">'+(p.n?'Reprendre ma journée':'Commencer ma journée')+'</button><span class="muted small">≈ '+hm(minsOf(ti))+' de travail avec des pauses</span></div></div>';}
+  h+=rewardCard();
+  h+='<div class="card"><h2>Mes 14 jours</h2><div class="strip" style="margin-top:12px">'+[...Array(NDAYS)].map((_,i)=>dayTile(i+1,false)).join('')+'</div><p class="muted small">Chaque jour se débloque à sa date. Les jours 7 et 14 (É) sont des évaluations.</p></div></div>';
+  return h;
+}
+function dayScreen(d){
+  const dt=dateOf(d),ti=todayIdx(),T=tasksFor(d),p=progress(d),pen=S.parent[dayKey(d)];
+  if(d>ti&&role==='eleve')return '<button class="back" data-act="home">‹ Retour</button><div class="card"><h2>Jour '+d+' : pas encore !</h2><p>Cette journée sera disponible le '+esc(fmtLong(dt))+'.</p></div>';
+  let h='<button class="back" data-act="home">‹ Mes 14 jours</button><div class="card stack"><div><div class="kicker">Jour '+d+' sur '+NDAYS+(isEval(d)?' · Évaluation':'')+'</div><h2>'+esc(cap(fmtLong(dt)))+'</h2></div><div class="muted small">'+themeOf(d).map(esc).join('<br>')+'</div><div class="row"><div class="grow"><div class="bar"><i style="width:'+p.pct+'%"></i></div></div><b>'+p.n+' / '+p.total+'</b></div></div>';
+  if(pen&&pen.comment)h+='<div class="card" style="margin-top:14px"><div class="kicker">Le mot de tes parents</div><div class="pen">'+esc(pen.comment)+'</div></div>';
+  h+='<div class="sched" style="margin-top:16px">';
+  T.forEach(t=>{
+    if(t.id==='f-cours'||t.id==='f-rev')h+='<div class="pause">Pause déjeuner et détente</div>';
+    if(t.id==='lecture')h+='<div class="pause">Pause goûter</div>';
+    const dn=taskDone(d,t.id);
+    h+='<button class="task '+t.s+(dn?' done':'')+'" data-act="task" data-d="'+d+'" data-t="'+t.id+'"><span class="t">'+t.time+' · '+t.min+' min</span><span><span class="nm">'+esc(t.title)+'</span><br><span class="sub">'+rich(esc(t.sub))+'</span></span><span class="chk" aria-hidden="true">✓</span></button>';
+  });
+  return h+'</div>';
+}
+const TYPELAB={flash:'Calcul mental',cours:'Cours',exos:'Exercices',quiz:'Quiz',eval:'Épreuve',rev:'Fiches',redac:'Écriture',lecture:'Lecture',corr:'Correction',bilan:'Bilan',dictee:'Dictée'};
+function taskScreen(d,id){
+  const t=tasksFor(d).find(x=>x.id===id);if(!t)return dayScreen(d);
+  let h='<button class="back" data-act="day" data-d="'+d+'">‹ Jour '+d+'</button><div class="row" style="margin:6px 0 12px"><span class="tag '+t.s+'">'+TYPELAB[t.type]+'</span><h2 class="grow">'+esc(t.title)+'</h2></div>';
+  const s=t.s;
+  if(t.type==='cours')h+=coursView(d,s,id);else if(t.type==='exos')h+=exosView(d,s,id);
+  else if(t.type==='quiz'||t.type==='flash'||t.type==='eval')h+=quizView(d,id,t);
+  else if(t.type==='rev')h+=revView(d,s,id);else if(t.type==='redac')h+=redacView(d,id);
+  else if(t.type==='corr')h+=corrView(d,id);else if(t.type==='lecture')h+=lectureView(d,id);
+  else if(t.type==='bilan')h+=bilanView(d,id);else if(t.type==='dictee')h+=dicteeView(d,id);
+  return h;
+}
+function coursView(d,s,id){const X=SUBJ[s].data[d],dn=taskDone(d,id);
+  return '<p class="muted">Lis la leçon avec un crayon. Recopie dans ton cahier les parties encadrées.</p><div class="lesson">'+rich(X.cours)+'</div><div class="row" style="margin-top:14px">'+(dn?'<span class="badge ok">Leçon terminée</span>':'<button class="btn" data-act="cours-done" data-d="'+d+'" data-t="'+id+'">J\'ai lu et recopié la leçon</button>')+'<button class="btn ghost" data-act="day" data-d="'+d+'">Retour à la journée</button></div>';}
+function exosView(d,s,id){
+  const X=SUBJ[s].data[d],o=D(d);let h='<p class="muted">Cherche sur ta feuille avant de regarder la correction. Ensuite, dis honnêtement comment tu as réussi : tes parents verront tes réponses.</p><div class="stack">';
+  X.exos.forEach((e,i)=>{
+    const k=s+'-'+i,r=o.x[d+':'+k]||'',ck=d+k;
+    h+='<div class="card exo"><div class="head"><span class="num">'+(i+1)+'</span><h3 style="margin:0">'+esc(e.t)+'</h3></div><div>'+rich(e.en)+'</div>';
+    if(e.ind)h+=(UI.hint[ck]?'<div class="reveal"><b>Indice :</b> '+rich(e.ind)+'</div>':'<button class="btn ghost" style="margin-top:10px" data-act="hint" data-k="'+ck+'">Un indice</button>');
+    if(UI.corr[ck])h+='<div class="reveal"><b>Correction</b><br>'+rich(e.corr)+'</div>';
+    else h+='<div style="margin-top:10px"><button class="btn ghost" data-act="corr" data-k="'+ck+'">J\'ai cherché : voir la correction</button></div>';
+    if(UI.corr[ck]||r)h+='<div class="rate" role="group" aria-label="Mon résultat"><button class="ok" data-act="rate" data-d="'+d+'" data-k="'+k+'" data-v="ok" aria-pressed="'+(r==='ok')+'">J\'ai réussi</button><button class="part" data-act="rate" data-d="'+d+'" data-k="'+k+'" data-v="part" aria-pressed="'+(r==='part')+'">En partie</button><button class="redo" data-act="rate" data-d="'+d+'" data-k="'+k+'" data-v="redo" aria-pressed="'+(r==='redo')+'">À revoir</button></div>';
+    h+='</div>';
+  });
+  const done=X.exos.every((e,i)=>o.x[d+':'+s+'-'+i]);
+  return h+'</div><div class="row" style="margin-top:14px">'+(done?'<span class="badge ok">Exercices terminés</span>':'<span class="muted small">Note chaque exercice pour valider cette étape.</span>')+'</div>';
+}
+function quizView(d,key,t){
+  const qz=getQuiz(d,key),st=qState(d,key),exam=qz.mode==='exam',dn=!!st.done;let h='';
+  if(exam&&!dn)h+='<div class="help"><b>Comme à l\'école.</b> Réponds seul, sans leçon ni correction. Durée conseillée : '+t.min+' minutes. La correction apparaît quand tu rends ta copie.</div>';
+  else if(key==='flash')h+='<p class="muted">'+(d===1?'Ce test sert à voir ce que tu sais déjà. Pas de calculatrice !':'Réponds le plus vite possible, sans calculatrice. Écris seulement le nombre.')+'</p>';
+  h+='<div class="stack" style="margin-top:12px">';
+  qz.qs.forEach((q,i)=>{
+    const graded=st.ok[i]!==undefined,shown=graded&&(!exam||dn),ans=st.a[i];
+    h+='<div class="card"><div class="kicker">Question '+(i+1)+' sur '+qz.qs.length+'</div><p style="font-weight:700;margin-top:4px">'+rich(q.q)+'</p>';
+    if(q.o){h+='<div class="opts">'+q.o.map((o,j)=>{let c='opt';if(shown){if(j===q.a)c+=' right';else if(+ans===j)c+=' wrong';}
+      return '<button class="'+c+'" data-act="pick" data-d="'+d+'" data-k="'+key+'" data-i="'+i+'" data-v="'+j+'" aria-pressed="'+(ans!==undefined&&+ans===j)+'"'+((exam&&dn)||(!exam&&graded)?' disabled':'')+'>'+rich(o)+'</button>';}).join('')+'</div>';}
+    else h+='<div class="numrow"><input type="text" inputmode="decimal" autocomplete="off" id="qa-'+key+'-'+i+'" data-in="qa" data-d="'+d+'" data-k="'+key+'" data-i="'+i+'" value="'+esc(ans==null?'':ans)+'" placeholder="Ta réponse" aria-label="Réponse '+(i+1)+'"'+((exam&&dn)||(!exam&&graded)?' disabled':'')+'>'+(!exam&&!graded?'<button class="btn" data-act="num-check" data-d="'+d+'" data-k="'+key+'" data-i="'+i+'">Valider</button>':'')+'</div>';
+    if(shown)h+='<div class="fb '+(st.ok[i]===1?'ok':'bad')+'"><b>'+(st.ok[i]===1?'Bravo !':'Pas tout à fait.')+'</b> Réponse attendue : '+rich(goodText(q))+'.<br>'+rich(q.e)+'</div>';
+    h+='</div>';
+  });
+  h+='</div>';
+  const answered=qz.qs.filter((q,i)=>st.ok[i]!==undefined).length;
+  if(exam&&!dn)h+='<div class="row" style="margin-top:14px"><button class="btn" data-act="exam-submit" data-d="'+d+'" data-k="'+key+'">Rendre ma copie</button><span class="muted small">Les questions sans réponse comptent zéro.</span></div>';
+  if(dn){const r=quizScore(d,key);h+='<div class="card" style="margin-top:14px"><div class="kicker">Résultat</div><div class="score">'+r.n+' / '+r.total+'</div><div class="bar'+(r.n===r.total?' ok':'')+'" style="margin-top:8px"><i style="width:'+Math.round(100*r.n/r.total)+'%"></i></div><p class="muted">'+(r.n===r.total?'Sans faute : une étoile en plus !':r.n/r.total>=0.6?'Bon travail. Relis les corrections des erreurs.':'À retravailler : relis la leçon, puis refais les exercices ratés.')+'</p></div>';}
+  else if(!exam&&answered>0)h+='<p class="muted small" style="margin-top:12px">'+answered+' / '+qz.qs.length+' réponses validées.</p>';
+  return h;
+}
+function revView(d,s,id){
+  const days=evalLessonDays(d).filter(x=>SUBJ[s].data[x]),dn=taskDone(d,id);
+  let h='<p class="muted">Relis chaque leçon en 2 à 4 minutes. Cache le texte et redis les règles de mémoire.</p><div class="stack">';
+  days.forEach(x=>{h+='<details class="card"><summary>Jour '+x+' · '+esc(SUBJ[s].data[x].titre)+'</summary><div class="lesson" style="margin-top:10px">'+rich(SUBJ[s].data[x].cours)+'</div></details>';});
+  return h+'</div><div class="row" style="margin-top:14px">'+(dn?'<span class="badge ok">Révision terminée</span>':'<button class="btn" data-act="rev-done" data-d="'+d+'" data-t="'+id+'">J\'ai relu les leçons</button>')+'</div>';
+}
+function dicteeView(d,id){
+  const o=D(d),DD=DICTEE[d],dc=o.dic||{},supp=('speechSynthesis' in window),done=!!dc.done;
+  let h='<p class="muted">'+(supp?'Écoute chaque phrase autant de fois que nécessaire, puis écris-la dans la zone de texte. Pense aux accords, à la ponctuation et aux majuscules.':'Demande à un adulte de te dicter le texte, phrase par phrase.')+'</p>';
+  if(!done){
+    if(supp)h+='<div class="stack">'+DD.phrases.map((p,i)=>'<div class="row"><span class="num">'+(i+1)+'</span><button class="btn ghost" data-act="listen" data-d="'+d+'" data-i="'+i+'" data-r="0.85">Écouter la phrase '+(i+1)+'</button><button class="btn ghost" data-act="listen" data-d="'+d+'" data-i="'+i+'" data-r="0.55">Plus lentement</button></div>').join('')+'</div>';
+    h+='<details style="margin-top:10px"><summary>Texte réservé à l\'adulte qui dicte</summary><p class="sum">'+esc(DD.phrases.join('\n'))+'</p></details>';
+    h+='<label class="l" for="dic">Ma dictée</label><textarea id="dic" data-in="dic" data-d="'+d+'" style="min-height:190px" placeholder="Écris ici ce que tu entends">'+esc(dc.text||'')+'</textarea><div class="row" style="margin-top:12px"><button class="btn" data-act="dic-check" data-d="'+d+'">Je corrige ma dictée</button><span class="muted small">Ne regarde pas la correction avant d\'avoir fini.</span></div>';
+  }else{
+    const r=dicteeCheck(d,dc.text||'');
+    h+='<div class="card"><div class="kicker">Correction · '+esc(DD.titre)+'</div><div class="score">'+r.err+' erreur'+(r.err>1?'s':'')+' <span class="muted small">sur '+r.n+' mots</span></div><p class="dic">'+r.html+'</p><p class="muted small">Les mots <mark class="good">surlignés</mark> sont ceux du texte. Ce que tu as écrit de faux est <s class="wrong">barré</s>.</p></div>';
+    h+='<label class="l" for="dicfix">Récris correctement les mots où tu t\'es trompé (dictée négociée)</label><textarea id="dicfix" data-in="dicfix" data-d="'+d+'" style="min-height:90px">'+esc(dc.fix||'')+'</textarea><div class="row" style="margin-top:12px"><span class="badge ok">Dictée corrigée</span><button class="btn ghost" data-act="dic-reopen" data-d="'+d+'">Recommencer</button></div>';
+  }
+  return h;
+}
+function redacView(d,id){
+  const R=EVAL[d].redac,o=D(d),dn=taskDone(d,id);
+  return '<div class="card"><div class="kicker">'+esc(R.titre)+' · '+esc(R.duree)+'</div><p>'+rich(R.consigne)+'</p><details><summary>Grille d\'évaluation</summary><ul>'+R.grille.map(g=>'<li>'+rich(g)+'</li>').join('')+'</ul></details></div><label class="l" for="redac">Mon texte</label><textarea id="redac" data-in="redac" data-d="'+d+'" style="min-height:280px" placeholder="Écris ton texte ici, ou sur ta feuille puis recopie-le">'+esc(o.redac||'')+'</textarea><div class="row" style="margin-top:12px">'+(dn?'<span class="badge ok">Texte rendu</span><button class="btn ghost" data-act="redac-reopen" data-d="'+d+'">Modifier</button>':'<button class="btn" data-act="redac-done" data-d="'+d+'">Rendre mon texte</button>')+'</div><p class="muted small">Tes parents pourront lire ton texte et le noter.</p>';
+}
+function missedList(d){const out=[];SK.forEach(s=>{const k=s+'-eval',st=peekD(d)&&peekD(d).q[k];if(!st||!st.done)return;getQuiz(d,k).qs.forEach((q,i)=>{if(st.ok[i]!==1)out.push({s,q,a:st.a[i]});});});return out;}
+function corrView(d,id){
+  const ms=missedList(d),dn=taskDone(d,id),pending=SK.filter(s=>{const st=peekD(d)&&peekD(d).q[s+'-eval'];return !(st&&st.done);});
+  let h='';
+  if(pending.length)h+='<div class="help">Rends d\'abord toutes les épreuves ('+pending.map(s=>SUBJ[s].short).join(', ')+') pour voir la correction.</div>';
+  if(!ms.length&&!pending.length)h+='<div class="card"><h3>Aucune erreur</h3><p>Excellent travail : rien à corriger.</p></div>';
+  h+='<div class="stack" style="margin-top:12px">'+ms.map(m=>'<div class="card"><span class="tag '+m.s+'">'+SUBJ[m.s].short+'</span><p style="font-weight:700">'+rich(m.q.q)+'</p><div class="fb ok">Réponse attendue : '+rich(goodText(m.q))+'.<br>'+rich(m.q.e)+'</div>'+(m.a!==undefined&&m.a!==''?'<p class="muted small">Ta réponse : '+(m.q.o?rich(m.q.o[m.a]):esc(m.a))+'</p>':'<p class="muted small">Pas de réponse.</p>')+'</div>').join('')+'</div>';
+  return h+'<div class="row" style="margin-top:14px">'+(dn?'<span class="badge ok">Erreurs relues</span>':(pending.length?'':'<button class="btn" data-act="corr-done" data-d="'+d+'" data-t="'+id+'">J\'ai relu et compris mes erreurs</button>'))+'</div>';
+}
+function lectureView(d,id){
+  const o=D(d),dn=taskDone(d,id);
+  return '<p class="muted">Lis 25 minutes loin des écrans. L\'objectif de l\'année est de lire au moins 7 livres complets : note-les dans ton carnet de lecture.</p><label class="l" for="book">Titre du livre</label><input type="text" id="book" data-in="book" data-d="'+d+'" value="'+esc(o.book||'')+'"><label class="l" for="pages">Pages lues aujourd\'hui</label><input type="number" min="0" id="pages" data-in="pages" data-d="'+d+'" value="'+esc(o.pages||'')+'" style="max-width:160px"><label class="l" for="phrase">Une phrase pour dire ce que tu as lu (facultatif)</label><textarea id="phrase" data-in="phrase" data-d="'+d+'" style="min-height:80px">'+esc(o.phrase||'')+'</textarea><div class="row" style="margin-top:12px">'+(dn?'<span class="badge ok">Lecture terminée</span>':'<button class="btn" data-act="lecture-done" data-d="'+d+'">Lecture terminée</button>')+'</div>';
+}
+const MOODS=['Très dur','Dur','Moyen','Bien','Super'];
+function bilanView(d){
+  const o=D(d),p=progress(d),left=p.total-p.n-(taskDone(d,'bilan')?0:1);
+  let h='<p class="muted">Ce bilan est lu par tes parents ce soir. Écris-le toi-même, avec tes mots.</p><div class="card"><div class="row"><div class="grow"><div class="bar"><i style="width:'+p.pct+'%"></i></div></div><b>'+p.n+' / '+p.total+'</b></div>'+(left>0?'<p class="muted small">Il reste '+left+' étape'+(left>1?'s':'')+'. Tu peux envoyer ton bilan quand même : tes parents verront ce qui manque.</p>':'<p class="small" style="color:var(--ok)"><b>Toutes les étapes sont faites !</b></p>')+'</div>';
+  h+='<label class="l">Comment s\'est passée ma journée ?</label><div class="moods">'+MOODS.map((m,i)=>'<button data-act="mood" data-d="'+d+'" data-v="'+(i+1)+'" aria-pressed="'+(o.mood===i+1)+'">'+m+'</button>').join('')+'</div>';
+  h+='<label class="l" for="learned">Ce que j\'ai appris aujourd\'hui</label><textarea id="learned" data-in="learned" data-d="'+d+'">'+esc(o.learned||'')+'</textarea><label class="l" for="hard">Ce qui était difficile ou ce pour quoi j\'ai besoin d\'aide</label><textarea id="hard" data-in="hard" data-d="'+d+'">'+esc(o.hard||'')+'</textarea>';
+  return h+'<div class="row" style="margin-top:14px">'+(o.sub?'<span class="badge ok">Bilan envoyé le '+esc(new Date(o.sub).toLocaleString('fr-FR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}))+'</span><button class="btn ghost" data-act="bilan-send" data-d="'+d+'">Renvoyer</button>':'<button class="btn ok" data-act="bilan-send" data-d="'+d+'">Envoyer mon bilan à mes parents</button>')+'</div>';
+}
+
+/* ---------- parent ---------- */
+function statusOf(d){const ti=todayIdx(),p=progress(d);
+  if(submitted(d))return {t:'Bilan envoyé',c:'ok'};if(d>ti)return {t:'À venir',c:''};
+  if(p.n>0)return {t:d<ti?'Incomplet':'En cours',c:d<ti?'bad':'warn'};return {t:d<ti?'Non fait':'Pas commencé',c:d<ti?'bad':'warn'};}
+function dicBadge(d){const o=peekD(d);if(!o||!o.dic||!o.dic.done)return '<span class="badge">Dictée —</span>';const e=o.dic.err;return '<span class="badge '+(e===0?'ok':e<=3?'':'bad')+'">Dictée '+e+' err.</span>';}
+function scoreBadges(d){
+  if(isEval(d)){const r=evalResult(d);return (r.any?'<span class="badge">'+r.n+'/'+r.t+'</span> ':'<span class="muted">—</span> ')+dicBadge(d);}
+  return SK.map(s=>{const r=quizScore(d,s+'-quiz');return '<span class="badge '+(r?(r.n===r.total?'ok':r.n/r.total<0.5?'bad':''):'')+'" title="'+SUBJ[s].name+'">'+s.toUpperCase()+' '+(r?r.n+'/'+r.total:'—')+'</span>';}).join(' ')+' '+dicBadge(d);
+}
+function parentHome(){
+  const ti=todayIdx();let tn=0,tt=0,subs=0;for(let d=1;d<=NDAYS;d++){const p=progress(d);tn+=p.n;tt+=p.total;if(submitted(d))subs++;}
+  let errs=0,nd=0;for(let d=1;d<=NDAYS;d++){const o=peekD(d);if(o&&o.dic&&o.dic.done){errs+=o.dic.err;nd++;}}
+  let h='<div class="hero"><div class="card"><div class="kicker">Suivi'+(name()?' de '+esc(name()):'')+'</div><h2>'+(ti<1?'Le cahier démarre le '+esc(fmtLong(startDate())):ti>NDAYS?'Les 14 jours sont terminés':'Jour '+ti+' sur '+NDAYS+' · '+esc(fmtLong(dateOf(ti))))+'</h2>';
+  if(ti>=1&&ti<=NDAYS){const p=progress(ti),st=statusOf(ti);h+='<div class="row"><span class="badge '+st.c+'">'+st.t+'</span><span>'+p.n+' étapes sur '+p.total+' · '+hm(minsDone(ti))+' travaillées sur '+hm(minsOf(ti))+'</span></div><div class="row"><button class="btn" data-act="pday" data-d="'+ti+'">Voir la journée</button></div>';}
+  h+='</div><div class="tiles"><div class="card tile"><div class="lab">Bilans envoyés</div><div class="big">'+subs+' / '+NDAYS+'</div></div><div class="card tile"><div class="lab">Étapes réalisées</div><div class="big">'+Math.round(100*tn/tt)+' %</div><div class="bar" style="margin-top:8px"><i style="width:'+Math.round(100*tn/tt)+'%"></i></div></div>';
+  SK.forEach(s=>{const a=subjAvg(s);h+='<div class="card tile '+s+'"><div class="lab">Quiz · '+SUBJ[s].name+'</div><div class="big">'+(a?a.pct+' %':'—')+'</div><div class="bar" style="margin-top:8px"><i style="width:'+(a?a.pct:0)+'%"></i></div></div>';});
+  h+='<div class="card tile"><div class="lab">Dictées</div><div class="big">'+(nd?(errs/nd).toFixed(1).replace('.',','):'—')+'</div><div class="lab">erreurs en moyenne ('+nd+' dictée'+(nd>1?'s':'')+')</div></div>';
+  [7,14].forEach(x=>{const r=evalResult(x);h+='<div class="card tile"><div class="lab">'+esc(EVAL[x].titre)+'</div><div class="big">'+(r.any?r.s20+' / 20':'—')+'</div><div class="lab">'+(r.any?'questions de l\'épreuve'+(r.complete?'':' (partiel)'):'Pas encore passée')+'</div></div>';});
+  h+='<div class="card tile"><div class="lab">Étoiles gagnées</div><div class="big">'+starsTotal()+' / '+(+S.cfg.goal||100)+'</div><div class="lab">'+(S.cfg.reward?'Récompense : '+esc(S.cfg.reward):'Aucune récompense définie')+'</div></div></div>';
+  h+='<div class="card"><h2>Les 14 jours</h2><div class="scroll" style="margin-top:8px"><table class="tbl"><thead><tr><th>Jour</th><th>Date</th><th>État</th><th>Étapes</th><th>Résultats</th><th></th></tr></thead><tbody>';
+  for(let d=1;d<=NDAYS;d++){const st=statusOf(d),p=progress(d);h+='<tr><td class="n"><b>'+d+'</b>'+(isEval(d)?' <span class="badge warn">Éval</span>':'')+'</td><td>'+esc(fmtShort(dateOf(d)))+'</td><td><span class="badge '+st.c+'">'+st.t+'</span></td><td class="n">'+p.n+'/'+p.total+'</td><td>'+scoreBadges(d)+'</td><td><button class="btn ghost" data-act="pday" data-d="'+d+'">Détail</button></td></tr>';}
+  return h+'</tbody></table></div></div><div class="row"><button class="btn ghost" data-act="psettings">Réglages</button><button class="btn ghost" data-act="copy-all">Copier le rapport complet</button></div></div>';
+}
+function ratingStats(d){const o=peekD(d)||{x:{}};let ok=0,part=0,redo=0,n=0;Object.keys(o.x||{}).forEach(k=>{if(k.split(':')[0]!==String(d))return;n++;const v=o.x[k];if(v==='ok')ok++;else if(v==='part')part++;else if(v==='redo')redo++;});return {ok,part,redo,n};}
+function summaryText(d){
+  const o=peekD(d)||{},p=progress(d),L=[];
+  L.push('Jour '+d+' ('+fmtLong(dateOf(d))+')'+(name()?' — '+name():''));
+  L.push('Étapes réalisées : '+p.n+'/'+p.total+' ('+hm(minsDone(d))+' sur '+hm(minsOf(d))+' prévues)');
+  const f=quizScore(d,'flash');L.push((d===1?'Test de départ (calcul mental) : ':'Calcul mental : ')+(f?f.n+'/'+f.total:'non fait'));
+  if(isEval(d)){const r=evalResult(d);SK.forEach(s=>{const q=r[s];L.push(SUBJ[s].name+' (épreuve) : '+(q?q.n+'/'+q.total:'non passée'));});if(r.any)L.push('Total : '+r.n+'/'+r.t+', soit '+r.s20+'/20');
+    const P=S.parent[dayKey(d)];L.push('Production d\'écrit : '+(taskDone(d,'f-redac')?'rendue':'non rendue')+(P&&P.grade!=null&&P.grade!==''?', note '+P.grade+'/20':''));}
+  else SK.forEach(s=>{const r=quizScore(d,s+'-quiz');const ex=[0,1,2].filter(i=>o.x&&o.x[d+':'+s+'-'+i]).length;L.push(SUBJ[s].name+' : leçon '+(taskDone(d,s+'-cours')?'lue':'à lire')+', exercices '+(taskDone(d,s+'-exos')?'terminés':ex+' notés')+', quiz '+(r?r.n+'/'+r.total:'non fait'));});
+  if(o.dic&&o.dic.done){const r=dicteeCheck(d,o.dic.text||'');L.push('Dictée : '+r.err+' erreur'+(r.err>1?'s':'')+' sur '+r.n+' mots');}else L.push('Dictée : non faite');
+  const rs=ratingStats(d);if(rs.n)L.push('Auto-évaluation des exercices : '+rs.ok+' réussis, '+rs.part+' en partie, '+rs.redo+' à revoir');
+  if(o.pages||o.book)L.push('Lecture : '+(o.pages||0)+' page(s)'+(o.book?' de « '+o.book+' »':''));
+  if(o.mood)L.push('Ressenti : '+MOODS[o.mood-1]);if(o.learned)L.push('Appris : '+o.learned);if(o.hard)L.push('Difficile : '+o.hard);
+  L.push(o.sub?'Bilan envoyé.':'Bilan du soir pas encore envoyé.');
+  return L.join('\n');
+}
+function parentDay(d){
+  const o=peekD(d)||{},T=tasksFor(d),p=progress(d),st=statusOf(d),pk=dayKey(d),P=S.parent[pk]||{};
+  let h='<button class="back" data-act="phome">‹ Suivi</button><div class="card stack"><div class="row"><div class="grow"><div class="kicker">Jour '+d+' sur '+NDAYS+(isEval(d)?' · Évaluation':'')+'</div><h2>'+esc(cap(fmtLong(dateOf(d))))+'</h2></div><span class="badge '+st.c+'">'+st.t+'</span></div><div class="muted small">'+themeOf(d).map(esc).join('<br>')+'</div><div class="row"><div class="grow"><div class="bar"><i style="width:'+p.pct+'%"></i></div></div><b>'+p.n+' / '+p.total+'</b></div><div class="muted small">Temps de travail réalisé : '+hm(minsDone(d))+' sur '+hm(minsOf(d))+' prévues</div></div>';
+  h+='<div class="card" style="margin-top:14px"><div class="row"><h3 class="grow" style="margin:0">Résumé à envoyer ou garder</h3><button class="btn ghost" data-act="copy-day" data-d="'+d+'">Copier</button></div><div class="sum" style="margin-top:10px">'+esc(summaryText(d))+'</div></div>';
+  h+='<div class="card" style="margin-top:14px"><h3 style="margin-top:0">Étapes de la journée</h3><div class="scroll"><table class="tbl"><tbody>'+T.map(t=>'<tr><td class="n">'+t.time+'</td><td><span class="tag '+t.s+'">'+(t.s==='g'?'Général':SUBJ[t.s].short)+'</span>'+esc(t.title)+'</td><td>'+(taskDone(d,t.id)?'<span class="badge ok">Fait '+new Date(o.t[t.id]).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})+'</span>':'<span class="badge">À faire</span>')+'</td></tr>').join('')+'</tbody></table></div></div>';
+  const keys=isEval(d)?['flash','m-eval','f-eval']:['flash','m-quiz','f-quiz'];
+  h+='<div class="card" style="margin-top:14px"><h3 style="margin-top:0">Quiz et erreurs</h3><div class="stack">';
+  keys.forEach(k=>{
+    const label=k==='flash'?(d===1?'Test de départ':'Calcul mental'):SUBJ[k[0]].name+(k.endsWith('eval')?' · épreuve':' · quiz');
+    const st2=o.q&&o.q[k];if(!st2||!st2.done){h+='<div class="row"><b class="grow">'+esc(label)+'</b><span class="badge">Non fait</span></div>';return;}
+    const qz=getQuiz(d,k),r=quizScore(d,k),miss=qz.qs.map((q,i)=>({q,i})).filter(x=>st2.ok[x.i]!==1);
+    h+='<details><summary>'+esc(label)+' — '+r.n+'/'+r.total+(miss.length?' · '+miss.length+' erreur'+(miss.length>1?'s':''):' · sans faute')+'</summary>'+(miss.length?miss.map(x=>'<div class="fb bad" style="margin:8px 0"><b>'+rich(x.q.q)+'</b><br>Réponse de l\'enfant : '+(st2.a[x.i]===undefined||st2.a[x.i]===''?'aucune':x.q.o?rich(x.q.o[st2.a[x.i]]):esc(st2.a[x.i]))+'<br>Réponse attendue : '+rich(goodText(x.q))+'</div>').join(''):'<p class="muted">Aucune erreur.</p>')+'</details>';
+  });
+  h+='</div></div>';
+  h+='<div class="card" style="margin-top:14px"><h3 style="margin-top:0">Dictée</h3>';
+  if(o.dic&&o.dic.done){const r=dicteeCheck(d,o.dic.text||'');h+='<p><b>'+r.err+' erreur'+(r.err>1?'s':'')+'</b> sur '+r.n+' mots</p><p class="dic">'+r.html+'</p>'+(o.dic.fix?'<p class="muted small">Mots recopiés par l\'enfant : '+esc(o.dic.fix)+'</p>':'');}
+  else h+='<p class="muted">Dictée non faite.</p>';
+  h+='</div>';
+  if(!isEval(d)){const rs=ratingStats(d);
+    h+='<div class="card" style="margin-top:14px"><h3 style="margin-top:0">Exercices (auto-évaluation)</h3>'+(rs.n?'<p>'+rs.ok+' réussi'+(rs.ok>1?'s':'')+' · '+rs.part+' en partie · '+rs.redo+' à revoir</p>':'<p class="muted">Aucun exercice noté.</p>')+'<div class="scroll"><table class="tbl"><tbody>'+SK.map(s=>SUBJ[s].data[d].exos.map((e,i)=>{const v=o.x&&o.x[d+':'+s+'-'+i];return '<tr><td><span class="tag '+s+'">'+SUBJ[s].short+'</span>'+esc(e.t)+'</td><td>'+(v==='ok'?'<span class="badge ok">Réussi</span>':v==='part'?'<span class="badge warn">En partie</span>':v==='redo'?'<span class="badge bad">À revoir</span>':'<span class="badge">—</span>')+'</td></tr>';}).join('')).join('')+'</tbody></table></div></div>';}
+  else{h+='<div class="card" style="margin-top:14px"><h3 style="margin-top:0">'+esc(EVAL[d].redac.titre)+'</h3><p class="muted small">'+rich(EVAL[d].redac.consigne)+'</p>'+(o.redac?'<div class="sum" style="font-family:var(--f-body)">'+esc(o.redac)+'</div>':'<p class="muted">Pas encore de texte.</p>')+'<details style="margin-top:8px"><summary>Grille de correction</summary><ul>'+EVAL[d].redac.grille.map(g=>'<li>'+rich(g)+'</li>').join('')+'</ul></details><label class="l" for="pgrade">Note sur 20</label><input type="number" id="pgrade" min="0" max="20" step="0.5" data-in="pgrade" data-d="'+d+'" value="'+esc(P.grade==null?'':P.grade)+'" style="max-width:140px"></div>';}
+  h+='<div class="card" style="margin-top:14px"><h3 style="margin-top:0">Bilan de l\'enfant</h3><div class="kv"><b>Ressenti</b><span>'+(o.mood?MOODS[o.mood-1]:'<span class="muted">—</span>')+'</span><b>Lecture</b><span>'+(o.pages||o.book?esc((o.pages||0)+' page(s)'+(o.book?' · '+o.book:'')):'<span class="muted">—</span>')+'</span><b>Appris</b><span>'+(o.learned?esc(o.learned):'<span class="muted">—</span>')+'</span><b>Difficile</b><span>'+(o.hard?esc(o.hard):'<span class="muted">—</span>')+'</span></div></div>';
+  h+='<div class="card" style="margin-top:14px"><h3 style="margin-top:0">Votre retour</h3><label class="l" for="pcomment">Mot pour '+esc(name()||'votre enfant')+' (visible dans son espace)</label><textarea id="pcomment" data-in="pcomment" data-d="'+d+'" style="min-height:90px" placeholder="Bravo pour… ; demain, pense à…">'+esc(P.comment||'')+'</textarea><div class="row" style="margin-top:12px">'+(P.valid?'<span class="badge ok">Journée validée</span><button class="btn ghost" data-act="p-unvalid" data-d="'+d+'">Annuler la validation</button>':'<button class="btn ok" data-act="p-valid" data-d="'+d+'">Valider la journée</button>')+'</div></div>';
+  return h;
+}
+function settingsView(){
+  return '<button class="back" data-act="phome">‹ Suivi</button><div class="card stack"><h2>Réglages</h2><div><label class="l" for="sname">Prénom de l\'enfant</label><input type="text" id="sname" data-in="sname" value="'+esc(S.cfg.name||'')+'" style="max-width:320px"></div><div><label class="l" for="sstart">Date du jour 1</label><input type="date" id="sstart" data-in="sstart" value="'+esc(S.cfg.start||todayStr())+'" style="max-width:220px"><p class="muted small">Les jours se débloquent chaque matin pour l\'enfant. Vous voyez toujours toutes les journées.</p></div><div><label class="l" for="sreward">Récompense à gagner</label><input type="text" id="sreward" data-in="sreward" value="'+esc(S.cfg.reward||'')+'" placeholder="Une sortie au parc, une glace…"><label class="l" for="sgoal">Nombre d\'étoiles à atteindre</label><input type="number" id="sgoal" min="10" max="400" data-in="sgoal" value="'+esc(S.cfg.goal||100)+'" style="max-width:160px"><p class="muted small">Il y a environ 190 étoiles à gagner sur les 14 jours. 100 correspond à environ la moitié du programme.</p></div></div>'+
+  '<div class="help" style="margin-top:14px"><b>Suivre à distance.</b> Ouvrez ce lien depuis votre compte Claude, puis partagez-le avec votre enfant en tant que <b>Contributeur</b> (il peut modifier les données). Vous voyez alors son travail en direct. Chacun choisit son espace avec le bouton Élève / Parent. Sans partage, les données restent sur l\'appareil utilisé.</div>'+
+  '<div class="card" style="margin-top:14px"><h3 style="margin-top:0">Plan d\'une journée</h3><p class="muted">Environ 3 h 20 de travail, avec pauses : calcul mental et mathématiques le matin ; français et dictée l\'après-midi ; lecture et bilan en fin de journée. Les jours 7 et 14 sont des évaluations.</p></div>';
+}
+function allText(){const t=[];for(let d=1;d<=NDAYS;d++)t.push(summaryText(d));return t.join('\n\n———\n\n');}
+
+/* ---------- render & events ---------- */
+function render(){
+  let h='';const s=V.s;
+  if(role==='eleve'){h=s==='day'?dayScreen(V.d):s==='task'?taskScreen(V.d,V.t):homeStudent();}
+  else{h=s==='pday'?parentDay(V.d):s==='psettings'?settingsView():parentHome();}
+  document.getElementById('hdr').innerHTML=headerHtml();app().innerHTML=h;
+}
+function setRole(r){role=r;try{localStorage.setItem(LSR,r);}catch(e){}V={s:r==='parent'?'phome':'home'};render();window.scrollTo(0,0);}
+async function copyText(txt){try{await navigator.clipboard.writeText(txt);toast('Copié');}catch(e){const ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand('copy');}catch(x){}document.body.removeChild(ta);toast(ok?'Copié':'Sélectionnez le texte pour le copier');}}
+function afterQuiz(d,key){const st=qState(d,key),qz=getQuiz(d,key);if(qz.qs.every((q,i)=>st.ok[i]!==undefined)){st.done=st.done||Date.now();setDone(d,key,true);}saveD(d);}
+document.addEventListener('click',e=>{
+  const el=e.target.closest('[data-act]');if(!el)return;const act=el.dataset.act,d=+el.dataset.d;
+  switch(act){
+    case 'role':setRole(el.dataset.r);break;
+    case 'home':go({s:'home'});break;case 'phome':go({s:'phome'});break;case 'psettings':go({s:'psettings'});break;
+    case 'day':go({s:'day',d});break;case 'pday':go({s:'pday',d});break;
+    case 'task':go({s:'task',d,t:el.dataset.t});break;
+    case 'cours-done':case 'rev-done':case 'corr-done':setDone(d,el.dataset.t,true);toast('Étape terminée : une étoile !');go({s:'day',d});break;
+    case 'hint':UI.hint[el.dataset.k]=1;render();break;
+    case 'corr':UI.corr[el.dataset.k]=1;render();break;
+    case 'rate':{const o=D(d);o.x[d+':'+el.dataset.k]=el.dataset.v;const s=el.dataset.k[0];if(SUBJ[s].data[d].exos.every((x,i)=>o.x[d+':'+s+'-'+i]))setDone(d,s+'-exos',true);saveD(d);render();break;}
+    case 'pick':{const key=el.dataset.k,i=+el.dataset.i,v=+el.dataset.v,st=qState(d,key),qz=getQuiz(d,key);
+      if(qz.mode==='exam'){st.a[i]=v;saveD(d);render();}else{if(st.ok[i]!==undefined)break;st.a[i]=v;st.ok[i]=checkAns(qz.qs[i],v)?1:0;afterQuiz(d,key);render();}break;}
+    case 'num-check':{const key=el.dataset.k,i=+el.dataset.i,st=qState(d,key),qz=getQuiz(d,key);const inp=document.getElementById('qa-'+key+'-'+i);const v=inp?inp.value.trim():'';if(!v){toast('Écris une réponse');break;}st.a[i]=v;st.ok[i]=checkAns(qz.qs[i],v)?1:0;afterQuiz(d,key);render();break;}
+    case 'exam-submit':{const key=el.dataset.k,st=qState(d,key),qz=getQuiz(d,key);qz.qs.forEach((q,i)=>{st.ok[i]=checkAns(q,st.a[i])?1:0;});st.done=Date.now();setDone(d,key,true);saveD(d);render();break;}
+    case 'listen':speak(DICTEE[d].phrases[+el.dataset.i],+el.dataset.r);break;
+    case 'dic-check':{const o=D(d);const ta=document.getElementById('dic');const txt=(ta?ta.value:(o.dic&&o.dic.text))||'';if(!txt.trim()){toast('Écris d\'abord ta dictée');break;}const r=dicteeCheck(d,txt);o.dic=Object.assign(o.dic||{},{text:txt,done:Date.now(),err:r.err,n:r.n});setDone(d,'dictee',true);saveD(d);render();break;}
+    case 'dic-reopen':{const o=D(d);if(o.dic){o.dic.done=0;}setDone(d,'dictee',false);saveD(d);render();break;}
+    case 'redac-done':setDone(d,'f-redac',true);toast('Texte rendu');go({s:'day',d});break;
+    case 'redac-reopen':setDone(d,'f-redac',false);render();break;
+    case 'lecture-done':setDone(d,'lecture',true);toast('Lecture enregistrée');go({s:'day',d});break;
+    case 'mood':{D(d).mood=+el.dataset.v;saveD(d);render();break;}
+    case 'bilan-send':{const o=D(d);o.sub=Date.now();setDone(d,'bilan',true);saveD(d);toast('Bilan envoyé à tes parents');go({s:'day',d});break;}
+    case 'copy-day':copyText(summaryText(d));break;case 'copy-all':copyText(allText());break;
+    case 'p-valid':case 'p-unvalid':{const k=dayKey(d);S.parent[k]=S.parent[k]||{};S.parent[k].valid=act==='p-valid'?Date.now():0;touch('parent/'+k);render();break;}
+  }
+});
+document.addEventListener('input',e=>{
+  const el=e.target,k=el.dataset&&el.dataset.in;if(!k)return;const d=+el.dataset.d,v=el.value;
+  if(k==='qa'){qState(d,el.dataset.k).a[+el.dataset.i]=v;saveD(d);return;}
+  if(k==='dic'){const o=D(d);o.dic=o.dic||{};o.dic.text=v;saveD(d);return;}
+  if(k==='dicfix'){const o=D(d);o.dic=o.dic||{};o.dic.fix=v;saveD(d);return;}
+  if(k==='redac'||k==='book'||k==='phrase'||k==='learned'||k==='hard'){D(d)[k]=v;saveD(d);return;}
+  if(k==='pages'){D(d).pages=v===''?'':+v;saveD(d);return;}
+  if(k==='pcomment'||k==='pgrade'){const key=dayKey(d);S.parent[key]=S.parent[key]||{};if(k==='pcomment')S.parent[key].comment=v;else S.parent[key].grade=v===''?null:+v;touch('parent/'+key);return;}
+  if(k==='sname'){S.cfg.name=v;touch('config/main');return;}
+  if(k==='sstart'){if(v){S.cfg.start=v;touch('config/main');}return;}
+  if(k==='sreward'){S.cfg.reward=v;touch('config/main');return;}
+  if(k==='sgoal'){S.cfg.goal=v===''?100:+v;touch('config/main');return;}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.in==='qa'){const b=e.target.parentElement.querySelector('[data-act="num-check"]');if(b)b.click();}});
+document.addEventListener('focusout',()=>{setTimeout(()=>{if(UI.pendingRender){const a=document.activeElement;if(!(a&&app().contains(a)&&(a.tagName==='INPUT'||a.tagName==='TEXTAREA'))){UI.pendingRender=false;render();}}},50);});
+
+if(!S.cfg.start){S.cfg.start=todayStr();persistLocal();}
+V={s:role==='parent'?'phome':'home'};
+render();initDb();
+window.__cahier={S,tasksFor,getQuiz,checkAns,EVAL,SUBJ,render,go,setRole,todayIdx,progress,genMental,dicteeCheck,DICTEE};
+})();
+
+</script>
+</body></html>

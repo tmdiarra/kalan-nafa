@@ -1,0 +1,23 @@
+{
+  "name": "kalan-nafa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Kalan Nafa: one learning app for the French curriculum, CP to Terminale.",
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "python3 build.py && node tests/check.js && node tests/run-all.js",
+    "convert:5e": "node tools/convert-5e.js",
+    "convert:cm2": "node tools/convert-cm2.js",
+    "smoke": "node tests/smoke.js",
+    "e2e": "node tests/e2e-5e.js && node tests/e2e-cm2.js && node tests/e2e-lycee.js && node tests/e2e-cp.js && node tests/e2e-family.js && node tests/e2e-player.js 6e && node tests/e2e-player.js 3e && node tests/e2e-player.js ce1 && node tests/e2e-player.js ce2 && node tests/e2e-player.js 4e",
+    "start": "python3 -m http.server 8080 --directory dist",
+    "convert:cp": "node tools/convert-cp.js",
+    "convert:lycee": "node tools/convert-lycee.js",
+    "test:rules": "firebase emulators:exec --only firestore --project demo-kn \"node tests/rules.test.js\"",
+    "convert:map": "node tools/convert-map.js",
+    "docker:build": "docker build -t kalan-nafa .",
+    "docker:run": "docker run -d -p 8088:80 --name kalan-nafa kalan-nafa",
+    "docker:compose": "docker compose up --build"
+  },
+  "license": "UNLICENSED"
+}

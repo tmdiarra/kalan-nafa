@@ -1,0 +1,168 @@
+[
+ {
+  "id": "ce1.addition-lecon",
+  "skill": "ce1.ma.addition",
+  "title": "L’addition posée",
+  "minutes": 8,
+  "summary": "On additionne chiffre par chiffre en commençant par les unités.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "On aligne les chiffres : unités sous unités, dizaines sous dizaines. On additionne en commençant par la droite. Si le total dépasse 9, on écrit les unités et on retient la dizaine."
+   },
+   {
+    "kind": "example",
+    "title": "Exemple",
+    "text": "47 + 25 : 7 + 5 = 12, on écrit 2 et on retient 1. Puis 4 + 2 + 1 = 7. Résultat : 72."
+   }
+  ]
+ },
+ {
+  "id": "ce1.homophones-lecon",
+  "skill": "ce1.fr.homophones",
+  "title": "a ou à ?",
+  "minutes": 6,
+  "summary": "« a » se remplace par « avait ».",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour savoir si on écrit **a** ou **à**, on essaie de remplacer par « avait ». Si la phrase a du sens, on écrit « a » (verbe avoir)."
+   },
+   {
+    "kind": "example",
+    "title": "Exemple",
+    "text": "Il a un chat (il avait un chat). Il va à l’école (on ne peut pas dire « il va avait l’école »)."
+   }
+  ]
+ },
+ {
+  "id": "ce1.nombres-1000-lecon",
+  "skill": "ce1.ma.nombres-1000",
+  "title": "Les nombres jusqu’à 1 000",
+  "minutes": 8,
+  "summary": "Centaines, dizaines, unités.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Dans 347 : 3 centaines, 4 dizaines et 7 unités. 347 = 300 + 40 + 7."
+   }
+  ]
+ },
+ {
+  "id": "ce1.soustraction-lecon",
+  "skill": "ce1.ma.soustraction",
+  "title": "La soustraction",
+  "minutes": 8,
+  "summary": "Soustraire, c’est enlever ou chercher la différence.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "On soustrait en commençant par les unités. Si le chiffre du haut est trop petit, on prend une dizaine : 52 − 17 : 12 − 7 = 5, puis 4 − 1 = 3. Résultat : 35."
+   }
+  ]
+ },
+ {
+  "id": "ce1.double-moitie-lecon",
+  "skill": "ce1.ma.double-moitie",
+  "title": "Doubles et moitiés",
+  "minutes": 8,
+  "summary": "Le double, c’est deux fois ; la moitié, c’est partager en deux.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Le double de 8 est 8 + 8 = 16. La moitié de 16 est 8. La moitié d’un nombre pair se trouve en le partageant en deux parts égales."
+   }
+  ]
+ },
+ {
+  "id": "ce1.multiplication-lecon",
+  "skill": "ce1.ma.multiplication",
+  "title": "La multiplication",
+  "minutes": 8,
+  "summary": "Multiplier, c’est additionner plusieurs fois le même nombre.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "4 × 3 veut dire 3 + 3 + 3 + 3 = 12. Les tables de 2, 5 et 10 sont les plus faciles à retenir."
+   }
+  ]
+ },
+ {
+  "id": "ce1.partage-lecon",
+  "skill": "ce1.ma.partage",
+  "title": "Partager",
+  "minutes": 8,
+  "summary": "Partager en parts égales.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "12 bonbons partagés entre 3 enfants : chaque enfant en reçoit 4, car 3 × 4 = 12."
+   }
+  ]
+ },
+ {
+  "id": "ce1.fractions-simples-lecon",
+  "skill": "ce1.ma.fractions-simples",
+  "title": "Moitié, tiers, quart",
+  "minutes": 8,
+  "summary": "Moitié : 2 parts égales. Tiers : 3 parts. Quart : 4 parts.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Le quart de 20, c’est 20 partagé en 4 parts égales : 5. Le tiers de 18, c’est 18 partagé en 3 parts : 6."
+   }
+  ]
+ },
+ {
+  "id": "ce1.monnaie-lecon",
+  "skill": "ce1.ma.monnaie",
+  "title": "Euros et centimes",
+  "minutes": 8,
+  "summary": "1 € = 100 centimes.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "On peut payer avec des pièces et des billets de valeurs différentes. 3 pièces de 2 € et 1 pièce de 1 € font 3 × 2 + 1 = 7 €."
+   }
+  ]
+ },
+ {
+  "id": "ce1.longueurs-masses-lecon",
+  "skill": "ce1.ma.longueurs-masses",
+  "title": "Longueurs et masses",
+  "minutes": 8,
+  "summary": "1 m = 100 cm ; 1 kg = 1 000 g.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Pour mesurer une longueur, on utilise la règle (cm) ou le mètre (m). On pèse avec une balance : le kilogramme (kg) et le gramme (g)."
+   }
+  ]
+ },
+ {
+  "id": "ce1.heure-calendrier-lecon",
+  "skill": "ce1.ma.heure-calendrier",
+  "title": "Le temps",
+  "minutes": 8,
+  "summary": "1 semaine = 7 jours ; 1 an = 12 mois ; 1 h = 60 min.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "La semaine compte 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. L’année compte 12 mois. Une heure dure 60 minutes."
+   }
+  ]
+ },
+ {
+  "id": "ce1.figures-geometrie-lecon",
+  "skill": "ce1.ma.figures-geometrie",
+  "title": "Figures simples",
+  "minutes": 8,
+  "summary": "Triangle : 3 côtés. Carré et rectangle : 4 côtés et 4 angles droits.",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Un triangle a 3 côtés et 3 sommets. Un carré et un rectangle ont 4 côtés et 4 angles droits. Le carré a 4 côtés de même longueur."
+   }
+  ]
+ }
+]

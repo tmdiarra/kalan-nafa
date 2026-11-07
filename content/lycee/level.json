@@ -1,0 +1,91 @@
+{
+ "id": "lycee",
+ "label": "Seconde · Première · Terminale",
+ "cycle": "lycee",
+ "ages": "15–18 ans",
+ "mode": "programme",
+ "theme": "lycee",
+ "locale": "fr",
+ "audio": false,
+ "subjects": [
+  {
+   "id": "maths",
+   "name": "Mathématiques"
+  },
+  {
+   "id": "physique",
+   "name": "Physique"
+  },
+  {
+   "id": "chimie",
+   "name": "Chimie"
+  },
+  {
+   "id": "svt",
+   "name": "SVT"
+  },
+  {
+   "id": "ensci",
+   "name": "Enseignement scientifique"
+  },
+  {
+   "id": "francais",
+   "name": "Français"
+  },
+  {
+   "id": "philo",
+   "name": "Philosophie"
+  },
+  {
+   "id": "anglais",
+   "name": "Anglais"
+  },
+  {
+   "id": "espagnol",
+   "name": "Espagnol"
+  },
+  {
+   "id": "histgeo",
+   "name": "Histoire-géographie"
+  },
+  {
+   "id": "emc",
+   "name": "EMC"
+  },
+  {
+   "id": "ses",
+   "name": "SES"
+  },
+  {
+   "id": "snt",
+   "name": "SNT"
+  },
+  {
+   "id": "nsi",
+   "name": "NSI"
+  },
+  {
+   "id": "eps",
+   "name": "EPS"
+  }
+ ],
+ "activities": [
+  "choice",
+  "open"
+ ],
+ "tools": [
+  "calculator",
+  "timer",
+  "notebook",
+  "bibliography",
+  "flashcards",
+  "grand-oral"
+ ],
+ "scoring": {
+  "scale": 20
+ },
+ "parent": {
+  "view": "code"
+ },
+ "status": "review"
+}

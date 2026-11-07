@@ -1,0 +1,699 @@
+[
+ {
+  "id": "ce1.addition-q1",
+  "skill": "ce1.ma.addition",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 47 + 25.",
+  "answer": "72",
+  "solution": "7 + 5 = 12, on retient 1 ; 4 + 2 + 1 = 7. Résultat : 72."
+ },
+ {
+  "id": "ce1.multiplication-q1",
+  "skill": "ce1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 5 × 4.",
+  "answer": "20",
+  "solution": "5 × 4 = 20."
+ },
+ {
+  "id": "ce1.double-moitie-q1",
+  "skill": "ce1.ma.double-moitie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le double de 15 ?",
+  "answer": "30",
+  "solution": "15 + 15 = 30."
+ },
+ {
+  "id": "ce1.comparer-ranger-q1",
+  "skill": "ce1.ma.comparer-ranger",
+  "type": "order",
+  "difficulty": 2,
+  "prompt": "Range ces nombres du plus petit au plus grand.",
+  "items": [
+   "53",
+   "305",
+   "350",
+   "530"
+  ],
+  "solution": "53 < 305 < 350 < 530."
+ },
+ {
+  "id": "ce1.nom-verbe-adjectif-q1",
+  "skill": "ce1.fr.nom-verbe-adjectif",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Quel mot est un nom dans « Le petit chien court » ?",
+  "options": [
+   "chien",
+   "petit",
+   "court",
+   "le"
+  ],
+  "answer": 0,
+  "solution": "« Chien » désigne un animal : c’est un nom."
+ },
+ {
+  "id": "ce1.homophones-q1",
+  "skill": "ce1.fr.homophones",
+  "type": "typed",
+  "difficulty": 1,
+  "prompt": "Complète avec a ou à : Il ___ un chat.",
+  "answer": "a",
+  "solution": "On peut dire « il avait un chat » : on écrit « a »."
+ },
+ {
+  "id": "ce1.present-q1",
+  "skill": "ce1.fr.present",
+  "type": "typed",
+  "difficulty": 1,
+  "prompt": "Conjugue « chanter » au présent : il …",
+  "answer": "chante",
+  "solution": "Au présent, « il » prend la terminaison -e : il chante."
+ },
+ {
+  "id": "ce1.nombres-1000-q1",
+  "skill": "ce1.ma.nombres-1000",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 5 centaines, 5 dizaines et 6 unités.",
+  "answer": "556",
+  "solution": "500 + 50 + 6 = 556."
+ },
+ {
+  "id": "ce1.nombres-1000-q2",
+  "skill": "ce1.ma.nombres-1000",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 6 centaines, 8 dizaines et 5 unités.",
+  "answer": "685",
+  "solution": "600 + 80 + 5 = 685."
+ },
+ {
+  "id": "ce1.nombres-1000-q3",
+  "skill": "ce1.ma.nombres-1000",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Écris en chiffres : 1 centaines, 5 dizaines et 6 unités.",
+  "answer": "156",
+  "solution": "100 + 50 + 6 = 156."
+ },
+ {
+  "id": "ce1.nombres-1000-q4",
+  "skill": "ce1.ma.nombres-1000",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Quel est le chiffre des dizaines dans 359 ?",
+  "options": [
+   "5",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Dans 359, le chiffre des dizaines est 5."
+ },
+ {
+  "id": "ce1.nombres-1000-q5",
+  "skill": "ce1.ma.nombres-1000",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Quel est le chiffre des dizaines dans 168 ?",
+  "options": [
+   "6",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Dans 168, le chiffre des dizaines est 6."
+ },
+ {
+  "id": "ce1.comparer-ranger-q2",
+  "skill": "ce1.ma.comparer-ranger",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel nombre vient juste après 574 ?",
+  "answer": "575",
+  "solution": "574 + 1 = 575."
+ },
+ {
+  "id": "ce1.comparer-ranger-q3",
+  "skill": "ce1.ma.comparer-ranger",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel nombre vient juste après 372 ?",
+  "answer": "373",
+  "solution": "372 + 1 = 373."
+ },
+ {
+  "id": "ce1.addition-q2",
+  "skill": "ce1.ma.addition",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 42 + 20.",
+  "answer": "62",
+  "solution": "42 + 20 = 62."
+ },
+ {
+  "id": "ce1.addition-q3",
+  "skill": "ce1.ma.addition",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 34 + 19.",
+  "answer": "53",
+  "solution": "34 + 19 = 53."
+ },
+ {
+  "id": "ce1.addition-q4",
+  "skill": "ce1.ma.addition",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 44 + 28.",
+  "answer": "72",
+  "solution": "44 + 28 = 72."
+ },
+ {
+  "id": "ce1.soustraction-q1",
+  "skill": "ce1.ma.soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 81 − 20.",
+  "answer": "61",
+  "solution": "81 − 20 = 61."
+ },
+ {
+  "id": "ce1.soustraction-q2",
+  "skill": "ce1.ma.soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 61 − 19.",
+  "answer": "42",
+  "solution": "61 − 19 = 42."
+ },
+ {
+  "id": "ce1.soustraction-q3",
+  "skill": "ce1.ma.soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 68 − 46.",
+  "answer": "22",
+  "solution": "68 − 46 = 22."
+ },
+ {
+  "id": "ce1.soustraction-q4",
+  "skill": "ce1.ma.soustraction",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Calcule 72 − 37.",
+  "answer": "35",
+  "solution": "72 − 37 = 35."
+ },
+ {
+  "id": "ce1.double-moitie-q2",
+  "skill": "ce1.ma.double-moitie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le double de 36 ?",
+  "answer": "72",
+  "solution": "36 + 36 = 72."
+ },
+ {
+  "id": "ce1.double-moitie-q3",
+  "skill": "ce1.ma.double-moitie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le double de 43 ?",
+  "answer": "86",
+  "solution": "43 + 43 = 86."
+ },
+ {
+  "id": "ce1.double-moitie-q4",
+  "skill": "ce1.ma.double-moitie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quel est le double de 39 ?",
+  "answer": "78",
+  "solution": "39 + 39 = 78."
+ },
+ {
+  "id": "ce1.double-moitie-q5",
+  "skill": "ce1.ma.double-moitie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quelle est la moitié de 34 ?",
+  "answer": "17",
+  "solution": "34 ÷ 2 = 17."
+ },
+ {
+  "id": "ce1.double-moitie-q6",
+  "skill": "ce1.ma.double-moitie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quelle est la moitié de 66 ?",
+  "answer": "33",
+  "solution": "66 ÷ 2 = 33."
+ },
+ {
+  "id": "ce1.double-moitie-q7",
+  "skill": "ce1.ma.double-moitie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quelle est la moitié de 24 ?",
+  "answer": "12",
+  "solution": "24 ÷ 2 = 12."
+ },
+ {
+  "id": "ce1.multiplication-q2",
+  "skill": "ce1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 10 × 6.",
+  "answer": "60",
+  "solution": "10 × 6 = 60."
+ },
+ {
+  "id": "ce1.multiplication-q3",
+  "skill": "ce1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 5 × 6.",
+  "answer": "30",
+  "solution": "5 × 6 = 30."
+ },
+ {
+  "id": "ce1.multiplication-q4",
+  "skill": "ce1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 10 × 5.",
+  "answer": "50",
+  "solution": "10 × 5 = 50."
+ },
+ {
+  "id": "ce1.multiplication-q5",
+  "skill": "ce1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 2 × 8.",
+  "answer": "16",
+  "solution": "2 × 8 = 16."
+ },
+ {
+  "id": "ce1.multiplication-q6",
+  "skill": "ce1.ma.multiplication",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Calcule 10 × 4.",
+  "answer": "40",
+  "solution": "10 × 4 = 40."
+ },
+ {
+  "id": "ce1.partage-q1",
+  "skill": "ce1.ma.partage",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "On partage 4 billes entre 2 enfants, à parts égales. Combien de billes reçoit chaque enfant ?",
+  "answer": "2",
+  "solution": "2 × 2 = 4, donc chaque enfant reçoit 2 billes."
+ },
+ {
+  "id": "ce1.partage-q2",
+  "skill": "ce1.ma.partage",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "On partage 6 billes entre 3 enfants, à parts égales. Combien de billes reçoit chaque enfant ?",
+  "answer": "2",
+  "solution": "3 × 2 = 6, donc chaque enfant reçoit 2 billes."
+ },
+ {
+  "id": "ce1.partage-q3",
+  "skill": "ce1.ma.partage",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "On partage 12 billes entre 3 enfants, à parts égales. Combien de billes reçoit chaque enfant ?",
+  "answer": "4",
+  "solution": "3 × 4 = 12, donc chaque enfant reçoit 4 billes."
+ },
+ {
+  "id": "ce1.problemes-q1",
+  "skill": "ce1.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Tom a 30 billes. Il en gagne 23. Combien de billes a-t-il maintenant ?",
+  "answer": "53",
+  "solution": "30 + 23 = 53 billes."
+ },
+ {
+  "id": "ce1.problemes-q2",
+  "skill": "ce1.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Tom a 41 billes. Il en gagne 24. Combien de billes a-t-il maintenant ?",
+  "answer": "65",
+  "solution": "41 + 24 = 65 billes."
+ },
+ {
+  "id": "ce1.problemes-q3",
+  "skill": "ce1.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Tom a 13 billes. Il en gagne 10. Combien de billes a-t-il maintenant ?",
+  "answer": "23",
+  "solution": "13 + 10 = 23 billes."
+ },
+ {
+  "id": "ce1.problemes-q4",
+  "skill": "ce1.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Tom a 31 billes. Il en gagne 15. Combien de billes a-t-il maintenant ?",
+  "answer": "46",
+  "solution": "31 + 15 = 46 billes."
+ },
+ {
+  "id": "ce1.problemes-q5",
+  "skill": "ce1.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Dans une classe, il y a 16 élèves, et 4 élèves par table. Combien y a-t-il de tables ?",
+  "answer": "4",
+  "solution": "16 ÷ 4 = 4 tables."
+ },
+ {
+  "id": "ce1.problemes-q6",
+  "skill": "ce1.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Dans une classe, il y a 10 élèves, et 2 élèves par table. Combien y a-t-il de tables ?",
+  "answer": "5",
+  "solution": "10 ÷ 2 = 5 tables."
+ },
+ {
+  "id": "ce1.problemes-q7",
+  "skill": "ce1.ma.problemes",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Dans une classe, il y a 8 élèves, et 2 élèves par table. Combien y a-t-il de tables ?",
+  "answer": "4",
+  "solution": "8 ÷ 2 = 4 tables."
+ },
+ {
+  "id": "ce1.fractions-simples-q1",
+  "skill": "ce1.ma.fractions-simples",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quelle est la moitié de 32 ?",
+  "answer": "16",
+  "solution": "32 ÷ 2 = 16."
+ },
+ {
+  "id": "ce1.fractions-simples-q2",
+  "skill": "ce1.ma.fractions-simples",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Quelle est la moitié de 12 ?",
+  "answer": "6",
+  "solution": "12 ÷ 2 = 6."
+ },
+ {
+  "id": "ce1.fractions-simples-q3",
+  "skill": "ce1.ma.fractions-simples",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Quel est le quart de 12 ?",
+  "answer": "3",
+  "solution": "12 ÷ 4 = 3."
+ },
+ {
+  "id": "ce1.monnaie-q1",
+  "skill": "ce1.ma.monnaie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Tu as 6 pièces de 2 € et 2 pièces de 1 €. Combien d’euros as-tu ?",
+  "answer": "14",
+  "solution": "6 × 2 + 2 = 14 €."
+ },
+ {
+  "id": "ce1.monnaie-q2",
+  "skill": "ce1.ma.monnaie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Tu as 3 pièces de 2 € et 3 pièces de 1 €. Combien d’euros as-tu ?",
+  "answer": "9",
+  "solution": "3 × 2 + 3 = 9 €."
+ },
+ {
+  "id": "ce1.monnaie-q3",
+  "skill": "ce1.ma.monnaie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Tu as 2 pièces de 2 € et 1 pièces de 1 €. Combien d’euros as-tu ?",
+  "answer": "5",
+  "solution": "2 × 2 + 1 = 5 €."
+ },
+ {
+  "id": "ce1.monnaie-q4",
+  "skill": "ce1.ma.monnaie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un jouet coûte 14 €. Tu paies avec un billet de 20 €. Combien d’euros te rend-on ?",
+  "answer": "6",
+  "solution": "20 − 14 = 6 €."
+ },
+ {
+  "id": "ce1.monnaie-q5",
+  "skill": "ce1.ma.monnaie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un jouet coûte 15 €. Tu paies avec un billet de 20 €. Combien d’euros te rend-on ?",
+  "answer": "5",
+  "solution": "20 − 15 = 5 €."
+ },
+ {
+  "id": "ce1.monnaie-q6",
+  "skill": "ce1.ma.monnaie",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "Un jouet coûte 10 €. Tu paies avec un billet de 20 €. Combien d’euros te rend-on ?",
+  "answer": "10",
+  "solution": "20 − 10 = 10 €."
+ },
+ {
+  "id": "ce1.longueurs-masses-q1",
+  "skill": "ce1.ma.longueurs-masses",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "7 m, c’est combien de centimètres ?",
+  "answer": "700",
+  "solution": "1 m = 100 cm, donc 7 m = 700 cm."
+ },
+ {
+  "id": "ce1.longueurs-masses-q2",
+  "skill": "ce1.ma.longueurs-masses",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "2 m, c’est combien de centimètres ?",
+  "answer": "200",
+  "solution": "1 m = 100 cm, donc 2 m = 200 cm."
+ },
+ {
+  "id": "ce1.longueurs-masses-q3",
+  "skill": "ce1.ma.longueurs-masses",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "9 m, c’est combien de centimètres ?",
+  "answer": "900",
+  "solution": "1 m = 100 cm, donc 9 m = 900 cm."
+ },
+ {
+  "id": "ce1.longueurs-masses-q4",
+  "skill": "ce1.ma.longueurs-masses",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "5 kg, c’est combien de grammes ?",
+  "answer": "5000",
+  "solution": "1 kg = 1 000 g, donc 5 kg = 5 000 g."
+ },
+ {
+  "id": "ce1.longueurs-masses-q5",
+  "skill": "ce1.ma.longueurs-masses",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 2,
+  "prompt": "6 kg, c’est combien de grammes ?",
+  "answer": "6000",
+  "solution": "1 kg = 1 000 g, donc 6 kg = 6 000 g."
+ },
+ {
+  "id": "ce1.heure-calendrier-q1",
+  "skill": "ce1.ma.heure-calendrier",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Combien y a-t-il de jours dans une semaine ?",
+  "answer": "7",
+  "solution": "Il y a 7 jours dans une semaine."
+ },
+ {
+  "id": "ce1.heure-calendrier-q2",
+  "skill": "ce1.ma.heure-calendrier",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Combien y a-t-il de mois dans une année ?",
+  "answer": "12",
+  "solution": "Il y a 12 mois dans une année."
+ },
+ {
+  "id": "ce1.heure-calendrier-q3",
+  "skill": "ce1.ma.heure-calendrier",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Une heure dure combien de minutes ?",
+  "answer": "60",
+  "solution": "1 h = 60 min."
+ },
+ {
+  "id": "ce1.figures-geometrie-q1",
+  "skill": "ce1.ma.figures-geometrie",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Combien de côtés a un triangle ?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Un triangle a 3 côtés."
+ },
+ {
+  "id": "ce1.figures-geometrie-q2",
+  "skill": "ce1.ma.figures-geometrie",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Combien d’angles droits a un rectangle ?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "Un rectangle a 4 angles droits."
+ },
+ {
+  "id": "ce1.figures-geometrie-q3",
+  "skill": "ce1.ma.figures-geometrie",
+  "type": "choice",
+  "difficulty": 2,
+  "prompt": "Quelle figure a quatre côtés de même longueur et quatre angles droits ?",
+  "options": [
+   "Le carré",
+   "Le triangle",
+   "Le rond",
+   "Le rectangle long"
+  ],
+  "answer": 0,
+  "solution": "C’est le carré."
+ },
+ {
+  "id": "ce1.symetrie-q1",
+  "skill": "ce1.ma.symetrie",
+  "type": "choice",
+  "difficulty": 1,
+  "prompt": "Si on plie une figure symétrique le long de son axe, les deux parties…",
+  "options": [
+   "se superposent",
+   "se croisent",
+   "ne se touchent pas",
+   "changent de forme"
+  ],
+  "answer": 0,
+  "solution": "Les deux moitiés d’une figure symétrique se superposent exactement."
+ },
+ {
+  "id": "ce1.tableaux-q1",
+  "skill": "ce1.ma.tableaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Un tableau indique le nombre de gommes vendues : lundi 4, mardi 12, mercredi 10. Combien de gommes ont été vendues en tout ?",
+  "answer": "26",
+  "solution": "4 + 12 + 10 = 26."
+ },
+ {
+  "id": "ce1.tableaux-q2",
+  "skill": "ce1.ma.tableaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Un tableau indique le nombre de gommes vendues : lundi 11, mardi 7, mercredi 12. Combien de gommes ont été vendues en tout ?",
+  "answer": "30",
+  "solution": "11 + 7 + 12 = 30."
+ },
+ {
+  "id": "ce1.tableaux-q3",
+  "skill": "ce1.ma.tableaux",
+  "type": "typed",
+  "kind": "number",
+  "difficulty": 1,
+  "prompt": "Un tableau indique le nombre de gommes vendues : lundi 10, mardi 15, mercredi 5. Combien de gommes ont été vendues en tout ?",
+  "answer": "30",
+  "solution": "10 + 15 + 5 = 30."
+ }
+]
