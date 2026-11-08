@@ -5,3 +5,7 @@ node_modules/
 voice_clips/
 voices/
 shots/
+
+# Account server: database and secrets
+server/data/
+.env

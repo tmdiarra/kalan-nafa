@@ -4,7 +4,7 @@
 | Topic | Decision |
 |---|---|
 | Launch audience | Family plus a pilot class |
-| Accounts | Parent owns the account; children are PIN-opened profiles; teacher links a class by code |
+| Accounts | Server accounts (2026-11): pupils, parents, teachers, administrators with username and password; parents and teachers create and follow pupils; teacher accounts approved by an administrator. Self-hosted Node server (SQLite, Argon2id) instead of Firebase, so the data stays with the school or family and no paid plan is needed. Local mode (device profiles with PIN) remains when no server is present. See docs/ACCOUNTS.md |
 | Level content | Full-year skill map per level; 14-day workbooks become plans generated from skills |
 | Location | French families abroad and France; GDPR as standard; EU data region; check POPIA for South African users |
 | Existing data | None to keep; old storage keys are retired |

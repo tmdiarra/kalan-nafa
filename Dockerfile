@@ -3,12 +3,12 @@
 # -------------------------------------------------------------
 # Stage 1: Build & Verification Stage
 # -------------------------------------------------------------
-FROM python:3.12-alpine AS builder
+FROM node:24-alpine AS builder
 
 WORKDIR /app
 
-# Install Node.js (needed to run check.js and run-all.js verification tests)
-RUN apk add --no-cache nodejs
+# Node 24 (tests, account server checks) and Python 3 (build.py)
+RUN apk add --no-cache python3
 
 # Copy project source code
 COPY . .

@@ -13,6 +13,7 @@
 2. [Démarrage rapide & Accès hors-ligne](#2-démarrage-rapide--accès-hors-ligne)
 3. [Le Portail d'accueil (Le Hub)](#3-le-portail-daccueil-le-hub)
 4. [L'Espace Famille & Tableau de bord Parent](#4-lespace-famille--tableau-de-bord-parent)
+   - [Comptes : élèves, parents, enseignants, administrateurs](#comptes--élèves-parents-enseignants-administrateurs)
 5. [Guide par Niveau & Cycle scolaire](#5-guide-par-niveau--cycle-scolaire)
    - [Cycle 2 : CP (Safari CP)](#cycle-2--cp-safari-cp)
    - [Cycle 2 : CE1 & CE2 (Parcours par compétences)](#cycle-2--ce1--ce2-parcours-par-compétences)
@@ -136,6 +137,51 @@ Pour chaque enfant, le tableau de bord affiche :
 - **Télécharger les données (JSON) :** Exportez l'intégralité du compte famille et des historiques d'exercices dans un fichier JSON sur votre disque dur pour créer une sauvegarde personnelle.
 - **Supprimer un profil :** Supprime définitivement un profil et toutes ses données associées (respect de la vie privée).
 - **Synchronisation en ligne :** Optionnelle et soumise à consentement parental explicite.
+
+---
+
+### Comptes : élèves, parents, enseignants, administrateurs
+Quand Kalan Nafa est installé avec son serveur (Docker), chacun peut avoir un compte avec un **identifiant et un mot de passe**. On y accède par le bouton **« 👤 Mon compte »** de l'accueil ou par la pastille 👤 en bas de chaque page (adresse `compte/`).
+
+**Créer un compte.** Choisir *Élève*, *Parent* ou *Enseignant*, puis :
+- choisir un identifiant (sans adresse e-mail) ;
+- choisir un mot de passe d'au moins 8 caractères. Une petite phrase est le plus simple et le plus sûr.
+
+À la création, le site affiche **8 codes de secours**. Ils servent à changer le mot de passe en cas d'oubli : il faut les imprimer ou les télécharger. Les comptes enseignants doivent être **validés par un administrateur** avant de pouvoir créer des classes.
+
+**Parents.** Dans « Mes enfants », le parent :
+- **crée le compte d'un enfant**. Un identifiant et un mot de passe facile à taper (trois mots) sont proposés, sur une carte de connexion à imprimer ;
+- ou **suit un enfant qui a déjà un compte** : l'enfant crée un code dans son espace (« Créer un code pour un parent », valable 2 jours) et le lui donne.
+
+Pour chaque enfant, le parent voit les notions travaillées et maîtrisées, le temps de la semaine, la dernière activité et les notions à retravailler. Il peut aussi donner un nouveau mot de passe, ne plus suivre l'enfant, ou supprimer un compte qu'il a créé.
+
+**Enseignants.** L'enseignant :
+- crée ses classes ; chacune a un **code** que les élèves saisissent pour la rejoindre ;
+- peut créer d'un coup les comptes de toute la classe, en collant la liste des prénoms et noms. Le site produit des **cartes de connexion** à imprimer ;
+- suit la progression de chaque élève dans un tableau.
+
+Par sécurité, il ne peut changer que le mot de passe des comptes qu'il a lui-même créés.
+
+**Élèves.** L'élève se connecte, puis va apprendre. Sa progression est enregistrée sur son compte : il la retrouve sur un autre ordinateur ou une tablette. Il peut :
+- rejoindre une classe avec le code de l'enseignant ;
+- créer un code pour qu'un parent le suive.
+
+**Administrateurs.** L'administrateur :
+- valide les comptes enseignants ;
+- recherche les utilisateurs, change un rôle, désactive ou réactive un compte ;
+- donne un mot de passe temporaire (à changer à la connexion suivante) ;
+- consulte le **journal de sécurité**.
+
+Le premier administrateur est créé sur le serveur (voir `docs/ACCOUNTS.md`).
+
+**Sécurité et données (menu « Sécurité »).** Chacun peut :
+- changer son mot de passe ;
+- voir les appareils connectés et les déconnecter ;
+- générer de nouveaux codes de secours ;
+- **exporter toutes ses données** (fichier JSON) ;
+- **supprimer son compte**.
+
+Les mots de passe sont protégés par Argon2id ; après plusieurs erreurs, le compte est bloqué quelques minutes. Sans serveur (par exemple sur GitHub Pages), le site fonctionne comme avant en **mode local** : les progrès restent sur l'appareil.
 
 ---
 

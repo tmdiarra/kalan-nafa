@@ -9,7 +9,7 @@
   var byId = {}; D.levels.forEach(function (l) { byId[l.id] = l; });
   var html = '';
   var who = null; try { var ac = JSON.parse(localStorage.getItem('kn:v1:acct') || 'null'); if (ac) who = (ac.children || []).filter(function (c) { return c.id === ac.active; })[0] || null; } catch (e) { who = null; }
-  html += '<section class="resume"><span>' + (who ? 'Profil actif : <b>' + esc(who.nick) + '</b>' : 'Créez un espace famille pour suivre les progrès de chaque enfant.') + '</span><a class="btn" href="famille/index.html">Espace famille</a></section>';
+  html += '<section class="resume"><span>' + (who ? 'Profil actif : <b>' + esc(who.nick) + '</b>' : 'Créez un espace famille pour suivre les progrès de chaque enfant.') + '</span><span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="compte/index.html">👤 Mon compte</a><a class="btn" href="famille/index.html" style="background:transparent;color:inherit;border:1px solid currentColor">Espace famille</a></span></section>';
   var last = P.last();
   if (last && byId[last.id] && byId[last.id].status === 'ready') {
     var lv = byId[last.id];

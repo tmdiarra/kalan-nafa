@@ -239,6 +239,14 @@ def build_can():
             .replace('/*GEN*/', '').replace('/*SCRIPT*/', js))
     wr(out / 'index.html', inject(html))
 
+def build_account():
+    """Account page (dist/compte/): sign in, sign up and dashboards for pupils, parents, teachers and administrators.
+    Talks to the account server (server/) through /api/v1; without it the page explains the local mode."""
+    a = PLAT / 'account'
+    js = '\n'.join([rd(PLAT / 'engine/srs.js'), rd(PLAT / 'engine/learner.js'), rd(PLAT / 'services/auth.js'), rd(a / 'account.js')])
+    if '</script' in js.lower(): sys.exit('account: a script contains "</script"')
+    wr(DIST / 'compte/index.html', rd(a / 'template.html').replace('/*STYLE*/', rd(a / 'account.css')).replace('/*SCRIPT*/', js))
+
 def build_hub():
     levels = json.loads(rd(PLAT / 'levels.json'))
     t = rd(PLAT / 'hub/template.html')
@@ -248,7 +256,7 @@ def build_hub():
              .replace('/*SCRIPT*/', rd(PLAT / 'hub/hub.js')))
     wr(DIST / 'index.html', html)
 
-BUILDERS = {'cp': build_cp, 'ce1': build_ce1, 'ce2': build_ce2, 'cm1': build_cm1, 'cm2': build_cm2, '6e': build_6e, '5e': build_5e, '4e': build_4e, '3e': build_3e, 'lycee': build_lycee, 'can': build_can}
+BUILDERS = {'cp': build_cp, 'ce1': build_ce1, 'ce2': build_ce2, 'cm1': build_cm1, 'cm2': build_cm2, '6e': build_6e, '5e': build_5e, '4e': build_4e, '3e': build_3e, 'lycee': build_lycee, 'can': build_can, 'compte': build_account}
 # Any other level marked ready in levels.json with content/<id>/ is built by the generic player.
 for _l in json.loads(rd(PLAT / 'levels.json'))['levels']:
     if _l['status'] == 'ready' and _l['id'] not in BUILDERS and (ROOT / 'content' / _l['id'] / 'bundle.js').exists():

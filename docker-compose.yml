@@ -7,9 +7,37 @@ services:
     ports:
       - "${PORT:-8088}:80"
     restart: unless-stopped
+    depends_on:
+      - accounts
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:80/"]
       interval: 30s
       timeout: 3s
       retries: 3
 
+  # Account server: users, roles, sessions, progress. Not published on the host: reached only through nginx (/api/).
+  accounts:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    container_name: kalan-nafa-accounts
+    restart: unless-stopped
+    environment:
+      KN_DB: /data/kalan-nafa.db
+      KN_HOST: 0.0.0.0
+      KN_PORT: "8787"
+      KN_TRUST_PROXY: "1"
+      # Secrets: put them in a .env file next to this one (never commit it).
+      KN_PEPPER: ${KN_PEPPER:-}
+      KN_ADMIN_USERNAME: ${KN_ADMIN_USERNAME:-}
+      KN_ADMIN_PASSWORD: ${KN_ADMIN_PASSWORD:-}
+    volumes:
+      - kn-accounts:/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/api/v1/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  kn-accounts:

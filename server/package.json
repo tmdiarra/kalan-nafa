@@ -1,0 +1,14 @@
+{
+  "name": "kalan-nafa-accounts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kalan Nafa account server: pupils, parents, teachers and administrators. No dependencies (Node >= 24.7).",
+  "main": "src/index.js",
+  "engines": { "node": ">=24.7" },
+  "scripts": {
+    "start": "node src/index.js",
+    "admin": "node bin/kn-admin.js",
+    "test": "node ../tests/accounts.test.js"
+  },
+  "license": "UNLICENSED"
+}

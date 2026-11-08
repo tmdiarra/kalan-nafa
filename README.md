@@ -10,6 +10,7 @@ One learning application for the French curriculum, from CP to Terminale. It mer
 | 5e (cycle 4) | `modules/5e` | Cap 5e | Full programme in the CM2 shell: 11 subjects, 44 sequences, 190 séances (lesson + teacher fiche), interactive maths and science illustrations, evaluations; the 14-day revision workbook (240 exercises) at `5e/revisions/` |
 | 4e (cycle 4) | `modules/4e` | Cap 4e | Full programme in the CM2 shell: 11 subjects, 49 sequences, 165 séances (lesson + teacher fiche), interactive maths and science illustrations (cycle 4 widgets: Pythagoras, powers, cosine, double distributivity, translations, pyramid volume, Ohm’s law, median), real evaluation subjects with answer keys, printing; the skills revision player at `4e/revisions/` |
 | 3e (cycle 4) | `modules/3e` | Cap 3e | Full programme and brevet preparation in the CM2 shell: 11 subjects, 53 sequences, 168 séances, interactive illustrations (Thalès, functions, trigonometry, probability trees, rotations and homotheties…), real evaluation subjects with answer keys, printing; the skills revision player at `3e/revisions/` |
+| Accounts | `server/`, `platform/account` | Comptes | Pupil, parent, teacher and administrator accounts: username and password sign-up, parents and teachers create and follow pupils, class codes, progress synced across devices, administration and audit log. Node 24 server with no dependencies (SQLite, Argon2id); see `docs/ACCOUNTS.md` |
 | All levels | `platform/can` | Course aux nombres | 30 mental-calculation questions in 10 minutes for every level (CP to Terminale): original generated training, the official papers of `course aux nombres/` by level with a 10-minute clock, printable sheets with answer keys, results history |
 | Lycée | `modules/lycee` | Cap Lycée | 34 courses, 15 subjects, spaced repetition, Firebase sync |
 
@@ -19,7 +20,7 @@ CE1, CE2 and 6e use the generic skills player (`platform/player`); see `docs/ROA
 
 ### Local (Python & Node)
 ```bash
-python3 build.py            # builds everything into dist/
+python3 build.py            # builds everything into dist/ (static site; accounts need the server: docker compose)
 node tests/check.js         # integrity checks (registry, build output, module tests)
 node tests/run-all.js       # schema, engine, services and content tests (or: npm test runs all)
 npm start                   # serves dist/ on http://localhost:8080

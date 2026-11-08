@@ -6,7 +6,7 @@ Levels reach the outside world only through these four services (`platform/servi
 |---|---|---|
 | Storage | `get`, `set`, `remove`, `keys` (async, JSON values) | memory store; local store with in-memory fallback when `localStorage` is blocked |
 | Sync | `load(id)`, `save(record)`, `flush()`, `status()`; remote is `{ pull, push }` | local-first engine with consent gate and merge; memory remote for tests. **No Firebase remote yet** |
-| Accounts | parent account, child profiles, PIN, consent, erasure | local implementation |
+| Accounts | parent account, child profiles, PIN, consent, erasure | local implementation (local mode). Server accounts: `platform/services/auth.js` (`KN.auth`) and `server/`, see docs/ACCOUNTS.md |
 | Audio | `speak(text, opts)`, `stop()`; plug-in `clipFor` for recorded clips | clip, then device voice, then none |
 | Level record | `KN.record.create({ level, nick })` then `init()`, `attempt(skillId, result, opts)`, `time(minutes)`; used by 5e and CM2 | done (local only) |
 | Parent dashboard | `dashboard.summarise` in the engine | done |
