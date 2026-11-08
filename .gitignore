@@ -9,3 +9,6 @@ shots/
 # Account server: database and secrets
 server/data/
 .env
+
+# Office lock files
+~$*
