@@ -7,6 +7,9 @@
      KN_TRUST_PROXY    1 when behind nginx: use X-Forwarded-For / X-Forwarded-Proto
      KN_COOKIE_SECURE  1 to force Secure cookies, 0 to disable (default: auto from X-Forwarded-Proto)
      KN_ADMIN_USERNAME, KN_ADMIN_PASSWORD   create the first administrator at start-up if none exists
+     KN_ALLOWED_ORIGINS  comma-separated public addresses of the site when it is served by another host that proxies
+                       /api/ here (e.g. https://kalan-nafa.netlify.app,https://www.example.org)
+     PORT              used when KN_PORT is not set (Render, Fly.io, Railway…)
    Run: node server/src/index.js */
 const http = require('node:http');
 const path = require('node:path');
@@ -24,7 +27,7 @@ function createApp(o = {}) {
   const config = {
     trustProxy: o.trustProxy != null ? o.trustProxy : process.env.KN_TRUST_PROXY === '1',
     cookieSecure: o.cookieSecure != null ? o.cookieSecure : (process.env.KN_COOKIE_SECURE === '1' ? true : process.env.KN_COOKIE_SECURE === '0' ? false : 'auto'),
-    allowedOrigins: o.allowedOrigins || []
+    allowedOrigins: o.allowedOrigins || String(process.env.KN_ALLOWED_ORIGINS || '').split(',').map((x) => x.trim().replace(/\/+$/, '')).filter(Boolean)
   };
   const now = o.now || Date.now;
   const db = open(o.db || process.env.KN_DB || path.join(__dirname, '../data/kalan-nafa.db'));
@@ -79,7 +82,7 @@ if (require.main === module) {
     const app = createApp({ db: file });
     if (await app.ensureAdmin(process.env.KN_ADMIN_USERNAME, process.env.KN_ADMIN_PASSWORD)) console.log('[kn-accounts] administrator created:', process.env.KN_ADMIN_USERNAME);
     app.sweep(); setInterval(app.sweep, 60 * 60 * 1000).unref();
-    const port = +(process.env.KN_PORT || 8787), host = process.env.KN_HOST || '127.0.0.1';
+    const port = +(process.env.KN_PORT || process.env.PORT || 8787), host = process.env.KN_HOST || '127.0.0.1';
     app.server.listen(port, host, () => console.log(`[kn-accounts] listening on http://${host}:${port}`));
     const stop = () => app.close().then(() => process.exit(0));
     process.on('SIGTERM', stop); process.on('SIGINT', stop);

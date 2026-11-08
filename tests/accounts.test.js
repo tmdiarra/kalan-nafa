@@ -245,6 +245,17 @@ const t = async (name, f) => { n++; try { await f(); console.log('ok   ' + name)
     assert.ok(!kid.cookie().includes(s.id_hash));
   });
 
+  await t('behind a proxy (Netlify): the public site address is accepted as Origin, other sites are not', async () => {
+    const app2 = createApp({ db: ':memory:', trustProxy: true, allowedOrigins: ['https://kalan-nafa.netlify.app'], onError: () => {} });
+    await new Promise((r) => app2.server.listen(0, '127.0.0.1', r));
+    const u = 'http://127.0.0.1:' + app2.server.address().port + '/api/v1/auth/login';
+    const go = (origin, extra = {}) => fetch(u, { method: 'POST', headers: { 'X-KN-CSRF': '1', 'Content-Type': 'application/json', Origin: origin, ...extra }, body: '{"username":"x","password":"y"}' }).then((r) => r.status);
+    assert.strictEqual(await go('https://kalan-nafa.netlify.app'), 401, 'allowed origin reaches the login check');
+    assert.strictEqual(await go('https://evil.example'), 403);
+    assert.strictEqual(await go('https://site.example', { 'X-Forwarded-Host': 'site.example' }), 401, 'forwarded host accepted behind a trusted proxy');
+    await app2.close();
+  });
+
   await app.close();
   console.log(bad ? bad + ' failed' : `accounts: all ${n} checks passed`);
   process.exit(bad ? 1 : 0);

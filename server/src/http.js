@@ -79,7 +79,10 @@ function createRouter(o) {
         const origin = req.headers.origin;
         if (origin && origin !== 'null') {
           let host = ''; try { host = new URL(origin).host; } catch (e) { /* bad origin */ }
-          if (host !== req.headers.host && !(cfg.allowedOrigins || []).includes(origin)) throw new HttpError(403, 'origin', 'Origine refusée.');
+          /* Same site: the Host seen by the server, or (behind a trusted proxy such as nginx or Netlify) the forwarded
+             host, or an origin listed in KN_ALLOWED_ORIGINS (the public address of the site). */
+          const fwd = cfg.trustProxy ? String(req.headers['x-forwarded-host'] || '').split(',')[0].trim() : '';
+          if (host !== req.headers.host && (!fwd || host !== fwd) && !(cfg.allowedOrigins || []).includes(origin)) throw new HttpError(403, 'origin', 'Origine refusée.');
         }
       }
       let body = {};

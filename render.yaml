@@ -1,0 +1,29 @@
+# Render Blueprint: the Kalan Nafa account server (the static site stays on Netlify).
+# Render > New > Blueprint > choose this repository. Fill in the secret values when Render asks for them.
+services:
+  - type: web
+    name: kalan-nafa-accounts
+    runtime: docker
+    dockerfilePath: ./server/Dockerfile
+    dockerContext: .
+    plan: starter            # a persistent disk needs a paid instance (the free one has no disk)
+    region: frankfurt        # EU region
+    healthCheckPath: /api/v1/health
+    autoDeploy: true
+    disk:
+      name: kn-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: KN_DB
+        value: /data/kalan-nafa.db
+      - key: KN_TRUST_PROXY
+        value: "1"
+      - key: KN_PEPPER
+        generateValue: true          # random secret created once by Render; never change it afterwards
+      - key: KN_ALLOWED_ORIGINS
+        sync: false                  # your Netlify address, e.g. https://kalan-nafa.netlify.app
+      - key: KN_ADMIN_USERNAME
+        sync: false
+      - key: KN_ADMIN_PASSWORD
+        sync: false                  # 12 characters at least
