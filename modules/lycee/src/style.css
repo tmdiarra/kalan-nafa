@@ -233,3 +233,21 @@ body.ly-printing #ly-print{display:block;position:fixed;inset:0;z-index:10000;ov
 }
 .lp-key li>div{white-space:pre-wrap}
 .lp-task>div{margin:2px 0}
+/* ---- vectors: arrow over a whole name (~AB~), interactive labs, checked exercises, drills ---- */
+.vec{position:relative;display:inline-block;padding-top:.32em;line-height:1;font-style:italic}
+.vec::before{content:"";position:absolute;left:.04em;right:.18em;top:.12em;border-top:.09em solid currentColor}
+.vec::after{content:"";position:absolute;right:.06em;top:-.02em;width:.2em;height:.2em;border-top:.09em solid currentColor;border-right:.09em solid currentColor;transform:rotate(45deg)}
+.cb.lab{--sc:#7c3aed}.cb.try{--sc:#0f766e}.cb.drill{--sc:#c2410c}
+.vl-stage{margin:.5rem 0;border:1px solid var(--c-line);border-radius:12px;background:var(--c-card);overflow:hidden}
+.vl-svg{display:block;width:100%;height:auto;max-width:640px;margin:0 auto;color:var(--c-text);user-select:none;-webkit-user-select:none}
+.vl-svg .vl-t{font-family:inherit}.vl-3d{touch-action:none;cursor:grab}.vl-3d:active{cursor:grabbing}
+.vl-h{cursor:grab;touch-action:none;outline:none}.vl-h.drag{cursor:grabbing}.vl-h:focus circle:nth-child(2),.vl-h:hover circle:nth-child(2){stroke-width:5}
+.vl-h:focus-visible circle:first-child{stroke:var(--c-primary);stroke-width:3;stroke-dasharray:4 3}
+.vl-read{background:var(--c-card);border:1px solid var(--c-line);border-radius:10px;padding:.4rem .8rem;margin:.5rem 0}.vl-read p{margin:.35rem 0}
+.vl-coords{font-variant-numeric:tabular-nums}
+.vl-slider{display:flex;align-items:center;gap:.5rem;font-weight:700;margin:.4rem 0}.vl-slider input{flex:1;accent-color:var(--sc)}.vl-k{min-width:2.5rem;text-align:right}
+.vl-goals{list-style:none;padding:0;margin:.3rem 0}.vl-goals li{padding:.2rem 0}.vl-goals li.ok{color:var(--c-ok);font-weight:700}.vl-bravo{color:var(--c-ok)}
+.vl-fields{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:.5rem 0}.vl-field{display:flex;align-items:center;gap:.4rem;font-weight:700}
+.vl-field input,.vl-field select{width:7.5rem;padding:.35rem .5rem}.vl-field input.ok,.vl-field select.ok{border-color:var(--c-ok);background:var(--c-ok-soft)}.vl-field input.bad,.vl-field select.bad{border-color:var(--c-bad);background:var(--c-bad-soft)}
+.vl-tabs{margin:.4rem 0;flex-wrap:wrap}
+@media print{.cb.lab .vl-stage,.cb.drill .row{display:none}}

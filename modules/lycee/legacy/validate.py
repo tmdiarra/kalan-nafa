@@ -1,7 +1,7 @@
 import json,sys,glob
 ok=True
 B={b['id'] for b in json.load(open('blocks.json'))['blocks']}
-KINDS={'h','p','list','steps','def','key','warn','tip','form','ex','fig','table','quote'}
+KINDS={'h','p','list','steps','def','key','warn','tip','form','ex','fig','table','quote','lab','try','drill'}
 for f in sys.argv[1:] or sorted(glob.glob('content/*.json')):
     d=json.load(open(f))
     for bid,c in d.items():
@@ -18,6 +18,9 @@ for f in sys.argv[1:] or sorted(glob.glob('content/*.json')):
                 if x['t']=='table' and any(len(r)!=len(x['head']) for r in x['rows']): print(bid,ch['id'],'table width'); ok=False
                 if x['t'] in('list','steps') and not isinstance(x['x'],list): print(bid,ch['id'],'list x'); ok=False
                 if x['t']=='ex' and not (x.get('q') and x.get('s')): print(bid,ch['id'],'ex incomplete'); ok=False
+                if x['t']=='try' and not (x.get('q') and x.get('s') and (x.get('fields') or (x.get('choices') and isinstance(x.get('a'),int)))): print(bid,ch['id'],'try incomplete'); ok=False
+                if x['t']=='lab' and not x.get('mode'): print(bid,ch['id'],'lab without mode'); ok=False
+                if x['t']=='drill' and not x.get('kinds'): print(bid,ch['id'],'drill without kinds'); ok=False
             for q in ch['quiz']:
                 nq+=1
                 if not(isinstance(q['o'],list) and len(q['o'])>=3 and 0<=q['a']<len(q['o']) and q.get('e')): print(bid,ch['id'],'bad quiz',q['q'][:40]); ok=False

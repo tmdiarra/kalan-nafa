@@ -71,6 +71,10 @@ python3 build.py ../public/index.html
 
 Content was written from the official programmes and the author's subject knowledge. Most programme pages could not be opened in full during writing, so check facts, dates and lists of set works (for example the French literature list) against the current Bulletin officiel before relying on them.
 
+## Vector lessons (Seconde, Première, Terminale)
+
+Mathematics has eleven chapters on vectors, built from `docs/Dossier_Vecteurs_Lycee.pdf`: five in Seconde (notion and translation; sum, Chasles and product by a real; coordinates; collinearity and determinant; alignment, parallelism and equations of lines), three in Première (scalar product: definitions; angles, orthogonality and Al-Kashi; normal vector, lines and circles) and three in Terminale (vectors of space; lines and planes; scalar product, orthogonality and planes). For self-study they add three kinds of interactive block: manipulations with draggable points or a rotating 3D figure (`lab`), exercises checked in the page with hints (`try`) and unlimited generated exercises with step-by-step corrections (`drill`). See `legacy/CONTENT_SPEC.md`.
+
 ## Update the content
 
 The curriculum lives in `tools/blocks.json` and `tools/general.json`, generated from the Word file. To regenerate after editing the report:

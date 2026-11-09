@@ -3,15 +3,25 @@
   'use strict';
   var L = root.LYCEE, U = L.U, S = L.store, h = U.h, ui = L.ui;
 
-  /** inline markup: **bold**, *italic*, `code`  (built with DOM nodes, never innerHTML) */
+  /** a vector name with an arrow over the whole name: ~AB~ → AB with an arrow (CSS .vec) */
+  var VEC = /~([A-Za-zΩ0-9₀-₉′']{1,6})~/;
+  function vecSpan(name) { return h('span', { class: 'vec', 'aria-label': 'vecteur ' + name }, name); }
+  /** inline markup: **bold**, *italic*, `code`, ~AB~ vector  (built with DOM nodes, never innerHTML) */
   function inline(text) {
-    var frag = document.createDocumentFragment(), re = /(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g, last = 0, m, s = String(text == null ? '' : text);
+    var frag = document.createDocumentFragment(), re = /(\*\*(?:[^*]|\*(?!\*))+\*\*|\*[^*]+\*|`[^`]+`|~[A-Za-zΩ0-9₀-₉′']{1,6}~)/g, last = 0, m, s = String(text == null ? '' : text);
     while ((m = re.exec(s))) {
       if (m.index > last) frag.appendChild(document.createTextNode(s.slice(last, m.index)));
       var t = m[0];
-      frag.appendChild(t[0] === '`' ? h('code', null, t.slice(1, -1)) : t.slice(0, 2) === '**' ? h('strong', null, t.slice(2, -2)) : h('em', null, t.slice(1, -1)));
+      frag.appendChild(t[0] === '`' ? h('code', null, t.slice(1, -1)) : t[0] === '~' ? vecSpan(t.slice(1, -1)) : t.slice(0, 2) === '**' ? h('strong', null, inline(t.slice(2, -2))) : h('em', null, t.slice(1, -1)));
       last = m.index + t.length;
     }
+    if (last < s.length) frag.appendChild(document.createTextNode(s.slice(last)));
+    return frag;
+  }
+  /** formula lines keep * and ` literally (they hold code) but show vector arrows */
+  function vecOnly(text) {
+    var frag = document.createDocumentFragment(), re = new RegExp(VEC.source, 'g'), last = 0, m, s = String(text);
+    while ((m = re.exec(s))) { if (m.index > last) frag.appendChild(document.createTextNode(s.slice(last, m.index))); frag.appendChild(vecSpan(m[1])); last = m.index + m[0].length; }
     if (last < s.length) frag.appendChild(document.createTextNode(s.slice(last)));
     return frag;
   }
@@ -30,7 +40,7 @@
       case 'key': return box('key', 'À retenir', Array.isArray(x.x) ? h('ul', null, x.x.map(function (i) { return h('li', null, inline(i)); })) : para(x.x));
       case 'warn': return box('warn', 'Piège à éviter', para(x.x));
       case 'tip': return box('tip', 'Méthode' + (x.title ? ' — ' + x.title : ''), Array.isArray(x.x) ? h('ol', { class: 'steps' }, x.x.map(function (i) { return h('li', null, inline(i)); })) : para(x.x));
-      case 'form': return box('form', 'Formule' + (x.title ? ' — ' + x.title : ''), [].concat(x.x).map(function (f) { return h('div', { class: 'form-line' }, f); }).concat(x.n ? [para(x.n)] : []));
+      case 'form': return box('form', 'Formule' + (x.title ? ' — ' + x.title : ''), [].concat(x.x).map(function (f) { return h('div', { class: 'form-line' }, vecOnly(f)); }).concat(x.n ? [para(x.n)] : []));
       case 'ex': {
         var sol = h('details', { class: 'reveal' }, h('summary', null, 'Voir la solution détaillée'), h('div', { style: { marginTop: '.4rem' } }, (x.s || []).map(function (l) { return para(l); })));
         return box('ex', 'Exemple résolu' + (x.title ? ' — ' + x.title : ''), [para(x.q), sol]);
@@ -39,7 +49,8 @@
       case 'table': return h('div', { class: 'tblwrap' }, h('table', null, x.cap ? h('caption', { class: 'small muted' }, x.cap) : null, h('thead', null, h('tr', null, x.head.map(function (c) { return h('th', null, inline(c)); }))), h('tbody', null, x.rows.map(function (r) { return h('tr', null, r.map(function (c) { return h('td', null, inline(c)); })); }))));
       case 'quote': return h('blockquote', { class: 'cb', style: { fontStyle: 'italic' } }, inline(x.x), x.by ? h('div', { class: 'small muted' }, '— ' + x.by) : null);
     }
-    return null;
+    var extra = L.extraBlocks && L.extraBlocks[x.t];   // interactive kinds (lab, try, drill) live in 11b-vector-lab.js
+    return extra ? extra(x) : null;
   }
   L.renderBlock = renderBlock;
 
@@ -86,7 +97,7 @@
     function drawPage() {
       U.clear(page); var ch = crs.chapters[cur];
       page.appendChild(h('div', { class: 'card accent', style: { '--sc': c.s.color } },
-        h('div', { class: 'row between' }, h('h3', { style: { margin: 0 } }, (cur + 1) + '. ' + ch.title), ui.speakBtn(ch.sum + ' ' + ch.blocks.filter(function (x) { return x.t === 'p'; }).map(function (x) { return x.x.replace(/[*`]/g, ''); }).join(' '))),
+        h('div', { class: 'row between' }, h('h3', { style: { margin: 0 } }, (cur + 1) + '. ' + ch.title), ui.speakBtn(ch.sum + ' ' + ch.blocks.filter(function (x) { return x.t === 'p'; }).map(function (x) { return x.x.replace(/[*`~]/g, ''); }).join(' '))),
         ch.sum ? h('p', { class: 'muted', style: { marginBottom: 0 } }, ch.sum) : null,
         ch.time ? h('div', { class: 'small muted' }, '⏱ environ ' + ch.time + ' min de lecture') : null));
       var body = h('div', { class: 'card', style: { marginTop: '1rem', '--sc': c.s.color } }, ch.blocks.map(renderBlock));

@@ -78,7 +78,7 @@
   "id": "lycee.maths.2nde-vecteurs",
   "level": "lycee",
   "subject": "maths",
-  "title": "Vecteurs et colinéarité",
+  "title": "Vecteurs 1 — La notion de vecteur et la translation",
   "official": {
    "cycle": "lycee",
    "status": "unmapped",
@@ -87,6 +87,66 @@
   "legacy": {
    "block": "maths-2nde",
    "chapter": "vecteurs"
+  }
+ },
+ {
+  "id": "lycee.maths.2nde-vecteurs-operations",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Vecteurs 2 — Somme, relation de Chasles et produit par un réel",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-operations"
+  }
+ },
+ {
+  "id": "lycee.maths.2nde-vecteurs-coordonnees",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Vecteurs 3 — Coordonnées, norme et milieu",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-coordonnees"
+  }
+ },
+ {
+  "id": "lycee.maths.2nde-vecteurs-colinearite",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Vecteurs 4 — Colinéarité et déterminant",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-colinearite"
+  }
+ },
+ {
+  "id": "lycee.maths.2nde-vecteurs-droites",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Vecteurs 5 — Alignement, parallélisme et équations de droites",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites"
   }
  },
  {
@@ -213,7 +273,7 @@
   "id": "lycee.maths.1ere-produit-scalaire",
   "level": "lycee",
   "subject": "maths",
-  "title": "Produit scalaire, orthogonalité et cercles",
+  "title": "Produit scalaire 1 — Définitions et calculs",
   "official": {
    "cycle": "lycee",
    "status": "unmapped",
@@ -222,6 +282,36 @@
   "legacy": {
    "block": "maths-1ere",
    "chapter": "produit-scalaire"
+  }
+ },
+ {
+  "id": "lycee.maths.1ere-produit-scalaire-applications",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Produit scalaire 2 — Angles, orthogonalité et Al-Kashi",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-applications"
+  }
+ },
+ {
+  "id": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Produit scalaire 3 — Vecteur normal, droites et cercles",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles"
   }
  },
  {
@@ -333,7 +423,7 @@
   "id": "lycee.maths.tle-espace",
   "level": "lycee",
   "subject": "maths",
-  "title": "Géométrie dans l’espace",
+  "title": "Espace 1 — Vecteurs de l’espace, colinéarité et coplanarité",
   "official": {
    "cycle": "lycee",
    "status": "unmapped",
@@ -342,6 +432,36 @@
   "legacy": {
    "block": "maths-Tle",
    "chapter": "espace"
+  }
+ },
+ {
+  "id": "lycee.maths.tle-espace-droites-plans",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Espace 2 — Droites et plans : représentations paramétriques et positions relatives",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-droites-plans"
+  }
+ },
+ {
+  "id": "lycee.maths.tle-espace-produit-scalaire",
+  "level": "lycee",
+  "subject": "maths",
+  "title": "Espace 3 — Produit scalaire, orthogonalité et équations de plans",
+  "official": {
+   "cycle": "lycee",
+   "status": "unmapped",
+   "note": "Chapter title from the legacy Cap Lycée course. A teacher must map it to the programme domain and expectation."
+  },
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire"
   }
  },
  {

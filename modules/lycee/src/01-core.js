@@ -85,7 +85,8 @@
   /** Detailed course (chapters, figures, quizzes, glossary) for a block, or null. */
   L.course = function (bid) { return CRS[bid] || null; };
   /** flatten a content block to plain text (for search) */
-  L.cbText = function (x) { if (!x) return ''; if (x.t === 'fig') return x.cap || ''; if (x.t === 'table') return (x.head || []).join(' ') + ' ' + (x.rows || []).map(function (r) { return r.join(' '); }).join(' '); if (x.t === 'list' || x.t === 'steps') return (x.x || []).join(' ; '); if (x.t === 'ex') return (x.q || '') + ' ' + (x.s || []).join(' '); return [x.h, x.title, x.x].filter(Boolean).map(function (v) { return Array.isArray(v) ? v.join(' ') : v; }).join(' '); };
+  L.cbText = function (x) { var r = cbText0(x); return r ? r.replace(/~([^~\s]{1,6})~/g, '$1') : r; };
+  function cbText0(x) { if (!x) return ''; if (x.t === 'try') return (x.title || '') + ' ' + (x.q || '') + ' ' + (x.s || []).join(' '); if (x.t === 'lab' || x.t === 'drill') return [x.title, x.x].filter(Boolean).join(' — '); if (x.t === 'fig') return x.cap || ''; if (x.t === 'table') return (x.head || []).join(' ') + ' ' + (x.rows || []).map(function (r) { return r.join(' '); }).join(' '); if (x.t === 'list' || x.t === 'steps') return (x.x || []).join(' ; '); if (x.t === 'ex') return (x.q || '') + ' ' + (x.s || []).join(' '); return [x.h, x.title, x.x].filter(Boolean).map(function (v) { return Array.isArray(v) ? v.join(' ') : v; }).join(' '); }
   L.parts = RAW.parts;
   L.general = RAW.general;
   L.intro = RAW.intro || '';

@@ -1,6 +1,8 @@
 /* ===== Cap Lycée — revision engines (flashcards, quiz) and the revision hub ===== */
 (function (root) {
   'use strict';
+  /* course questions may hold inline markup (**bold**, ~AB~ vectors); other questions are plain text */
+  function rich(t) { return root.LYCEE.inline ? root.LYCEE.inline(t) : String(t == null ? '' : t); }
   var L = root.LYCEE, U = L.U, S = L.store, h = U.h, ui = L.ui;
 
   /* ---------- Flashcard session ---------- */
@@ -67,11 +69,11 @@
           if (answered) return; answered = true; var ok = o === q.answer; results[i] = ok;
           btns.forEach(function (x) { x.disabled = true; if (x.dataset.v === q.answer) x.classList.add('right'); }); if (!ok) b.classList.add('wrong');
           if (ok) score++; else wrong.push(q);
-          U.append(fb, h('div', { class: 'callout ' + (ok ? 'ok' : 'bad') }, h('b', null, ok ? 'Exact ! ' : 'Pas tout à fait. La bonne réponse : ' + q.answer + '. '), q.why));
-          next.classList.remove('hidden'); next.focus(); } }, o);
+          U.append(fb, h('div', { class: 'callout ' + (ok ? 'ok' : 'bad') }, h('b', null, ok ? 'Exact ! ' : ['Pas tout à fait. La bonne réponse : ', rich(q.answer), '. ']), rich(q.why)));
+          next.classList.remove('hidden'); next.focus(); } }, rich(o));
         b.dataset.v = o; return b;
       });
-      box.appendChild(h('div', { class: 'card', style: { '--sc': opts.color || 'var(--c-primary)' } }, h('div', { class: 'small bold muted' }, q.tag), h('h3', { style: { marginTop: '.3rem' } }, q.q), btns, fb, h('div', { style: { marginTop: '.6rem' } }, next)));
+      box.appendChild(h('div', { class: 'card', style: { '--sc': opts.color || 'var(--c-primary)' } }, h('div', { class: 'small bold muted' }, q.tag), h('h3', { style: { marginTop: '.3rem' } }, rich(q.q)), btns, fb, h('div', { style: { marginTop: '.6rem' } }, next)));
     }
     function finish() {
       var n = questions.length, pct = Math.round(100 * score / n), added = 0;

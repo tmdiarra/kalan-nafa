@@ -21,6 +21,9 @@
   /* static version of a block: worked examples show their solution, no accordion */
   function block(x) {
     if (x.t === 'ex') return h('div', { class: 'cb ex' }, h('div', { class: 'cbt' }, 'Exemple résolu' + (x.title ? ' — ' + x.title : '')), h('p', null, inline(x.q)), (x.s || []).map(function (l) { return h('p', null, inline(l)); }));
+    if (x.t === 'try') return h('div', { class: 'cb try' }, h('div', { class: 'cbt' }, 'À toi de jouer' + (x.title ? ' — ' + x.title : '')), h('p', null, inline(x.q)), x.choices ? h('ol', { type: 'a' }, x.choices.map(function (c) { return h('li', null, inline(c)); })) : null, h('p', { class: 'small' }, 'Réponse : ………………………………………………'), x.s && x.s.length ? h('div', { class: 'small' }, h('b', null, 'Correction : '), x.s.map(function (l) { return h('p', null, inline(l)); })) : null);
+    if (x.t === 'lab') return h('div', { class: 'cb lab' }, h('div', { class: 'cbt' }, 'Manipulation' + (x.title ? ' — ' + x.title : '')), x.x ? h('p', null, inline(x.x)) : null, h('p', { class: 'small' }, 'À faire dans l’application (onglet Cours) ou dans GeoGebra.'));
+    if (x.t === 'drill') return h('div', { class: 'cb drill' }, h('div', { class: 'cbt' }, 'Entraînement' + (x.title ? ' — ' + x.title : '')), h('p', { class: 'small' }, 'Exercices générés à volonté dans l’application (onglet Cours).'));
     try { return L.renderBlock(x); } catch (e) { return null; }
   }
   function chapter(ch, n, key) {

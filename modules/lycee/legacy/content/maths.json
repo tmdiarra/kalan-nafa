@@ -1456,35 +1456,46 @@
    },
    {
     "id": "vecteurs",
-    "title": "Vecteurs et colinéarité",
-    "time": 14,
-    "sum": "Manipuler les vecteurs (coordonnées, somme, produit par un réel, Chasles) et démontrer un parallélisme ou un alignement par la colinéarité.",
+    "title": "Vecteurs 1 — La notion de vecteur et la translation",
+    "time": 25,
+    "sum": "Comprendre qu’un vecteur est un déplacement, reconnaître deux vecteurs égaux et faire le lien avec les parallélogrammes et les milieux.",
     "blocks": [
      {
-      "t": "def",
-      "title": "Vecteur",
-      "x": "Le vecteur AB est défini par une **direction**, un **sens** et une **norme** (longueur AB). Il représente la translation qui amène A en B. Deux vecteurs sont **égaux** s’ils ont mêmes direction, sens et norme."
+      "t": "p",
+      "x": "Un **vecteur** décrit un **déplacement** : « 3 carreaux vers la droite et 2 vers le haut ». Ce déplacement ne dépend pas du point de départ : c’est la même consigne pour tout le monde. Ce chapitre ouvre une série de cinq chapitres sur les vecteurs ; prenez le temps de bien le comprendre, tout le reste s’appuie dessus."
      },
      {
-      "t": "form",
-      "title": "Coordonnées",
+      "t": "key",
       "x": [
-       "AB a pour coordonnées (x_B − x_A ; y_B − y_A)",
-       "u(x ; y) + v(x′ ; y′) = (x + x′ ; y + y′)",
-       "k·u = (kx ; ky)",
-       "‖u‖ = √(x² + y²)"
+       "**Méthode de travail en autonomie** : lisez une partie, faites la manipulation interactive, puis refaites chaque exemple résolu **sans regarder** la solution.",
+       "Les encadrés « À toi de jouer » vérifient votre réponse et proposent des **indices** : utilisez-les avant d’ouvrir la correction.",
+       "Terminez par le quiz du chapitre ; visez 100 % avant de passer au chapitre suivant."
       ]
+     },
+     {
+      "t": "h",
+      "x": "1. Translation et vecteur"
+     },
+     {
+      "t": "def",
+      "title": "Translation",
+      "x": "La **translation** qui transforme A en B fait glisser **tous** les points du plan de la même façon : dans la direction de la droite (AB), dans le sens de A vers B, et d’une longueur égale à AB. Le **vecteur** ~AB~ est la flèche qui code ce glissement."
+     },
+     {
+      "t": "def",
+      "title": "Les trois caractéristiques d’un vecteur non nul",
+      "x": "Un vecteur ~AB~ est caractérisé par : sa **direction** (celle de la droite (AB)) ; son **sens** (de A vers B) ; sa **norme** ‖~AB~‖, qui est la longueur AB. Le point A est l’**origine**, B l’**extrémité**."
      },
      {
       "t": "fig",
       "type": "vec",
       "x": [
        -1,
-       6
+       9
       ],
       "y": [
        -1,
-       5
+       6
       ],
       "vecs": [
        {
@@ -1500,12 +1511,24 @@
        },
        {
         "a": [
-         0,
+         5,
          0
         ],
         "b": [
-         3,
+         8,
          2
+        ],
+        "l": "u",
+        "c": 1
+       },
+       {
+        "a": [
+         0,
+         3
+        ],
+        "b": [
+         3,
+         5
         ],
         "l": "u",
         "c": 1
@@ -1516,8 +1539,8 @@
         "x": 1,
         "y": 1,
         "l": "A",
-        "dx": -12,
-        "dy": -8
+        "dx": -14,
+        "dy": 4
        },
        {
         "x": 4,
@@ -1525,212 +1548,1998 @@
         "l": "B"
        }
       ],
-      "cap": "Le vecteur AB de A(1 ; 1) à B(4 ; 3) a pour coordonnées (3 ; 2). Le vecteur u = (3 ; 2) tracé depuis l’origine lui est égal."
+      "cap": "Trois flèches, un seul vecteur : chacune représente le déplacement « 3 vers la droite, 2 vers le haut »."
+     },
+     {
+      "t": "p",
+      "x": "**Image mentale.** Un vecteur, c’est une consigne écrite sur un ticket : « avance de 3 vers l’est et de 2 vers le nord ». Le ticket ne dit pas où vous êtes ; il dit seulement **comment** vous déplacer. Chaque flèche dessinée est un **représentant** du vecteur."
+     },
+     {
+      "t": "h",
+      "x": "2. Égalité de vecteurs"
+     },
+     {
+      "t": "def",
+      "title": "Vecteurs égaux",
+      "x": "Deux vecteurs sont **égaux** lorsqu’ils ont **même direction, même sens et même norme**. Leur position dans le plan n’a pas d’importance : on peut dessiner un vecteur à partir de n’importe quel point."
+     },
+     {
+      "t": "key",
+      "x": [
+       "~AB~ = ~CD~ ⇔ ABDC est un parallélogramme (éventuellement aplati).",
+       "~AB~ = ~CD~ ⇔ les segments [AD] et [BC] ont le même milieu.",
+       "~AB~ = ~0~ ⇔ A = B."
+      ]
+     },
+     {
+      "t": "lab",
+      "mode": "translation",
+      "title": "image d’un point par une translation",
+      "x": "D est l’image de C par la translation de vecteur ~AB~. Déplacez A, B et C : observez que ~CD~ reste égal à ~AB~ et que ABDC reste un parallélogramme.",
+      "goals": [
+       {
+        "id": "flat"
+       },
+       {
+        "id": "rect"
+       }
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "L’ordre des lettres compte ! ~AB~ = ~CD~ donne le parallélogramme **ABDC**, pas ABCD. Pour le parallélogramme ABCD, l’égalité correcte est **~AB~ = ~DC~**."
+     },
+     {
+      "t": "tip",
+      "title": "Lire le bon quadrilatère",
+      "x": [
+       "Écrivez l’égalité, par exemple ~AB~ = ~DC~.",
+       "Parcourez : origine du 1er vecteur → extrémité du 1er → extrémité du 2e → origine du 2e.",
+       "Ici : A → B → C → D. Le parallélogramme est donc ABCD.",
+       "Avec ~AB~ = ~CD~ on obtient A → B → D → C : c’est ABDC."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Démontrer qu’un quadrilatère est un parallélogramme",
+      "q": "ABCD est un quadrilatère non croisé tel que ~AB~ = ~DC~. Montrer que ABCD est un parallélogramme.",
+      "s": [
+       "L’égalité ~AB~ = ~DC~ signifie que les vecteurs ont même direction, même sens et même norme.",
+       "Même direction : (AB) // (DC). Même norme : AB = DC.",
+       "Un quadrilatère non croisé qui a deux côtés opposés **parallèles et de même longueur** est un parallélogramme.",
+       "Conclusion : **ABCD est un parallélogramme**."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Le bon ordre",
+      "q": "ABCD est un parallélogramme. Quelle égalité est vraie ?",
+      "choices": [
+       "~AB~ = ~CD~",
+       "~AB~ = ~DC~",
+       "~AC~ = ~BD~",
+       "~AD~ = ~CB~"
+      ],
+      "a": 1,
+      "hints": [
+       "Dessinez un parallélogramme ABCD en tournant dans l’ordre des lettres.",
+       "Les flèches ~AB~ et ~DC~ vont toutes les deux « vers la droite » sur votre dessin."
+      ],
+      "s": [
+       "Dans ABCD, les côtés [AB] et [DC] sont opposés, parallèles, de même longueur et **parcourus dans le même sens** de A vers B et de D vers C.",
+       "Donc **~AB~ = ~DC~**. ~CD~ est l’opposé de ~AB~ ; ~AC~ et ~BD~ sont les diagonales (pas égales en général)."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Quel parallélogramme ?",
+      "q": "On sait que ~MN~ = ~PQ~. Quel quadrilatère est un parallélogramme (éventuellement aplati) ?",
+      "choices": [
+       "MNPQ",
+       "MNQP",
+       "MPNQ",
+       "MQPN"
+      ],
+      "a": 1,
+      "hints": [
+       "Utilisez la méthode « Lire le bon quadrilatère » : origine du 1er, extrémité du 1er, extrémité du 2e, origine du 2e."
+      ],
+      "s": [
+       "On parcourt M → N → Q → P.",
+       "Le parallélogramme est **MNQP** (ses diagonales [MQ] et [NP] ont le même milieu)."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "3. Vecteur nul et vecteurs opposés"
+     },
+     {
+      "t": "def",
+      "title": "Vecteur nul",
+      "x": "Pour tout point A, ~AA~ = ~0~ : c’est le « déplacement immobile ». Le vecteur nul n’a ni direction ni sens, et sa norme vaut 0."
+     },
+     {
+      "t": "def",
+      "title": "Vecteur opposé",
+      "x": "L’**opposé** de ~u~ = ~AB~ est −~u~ = ~BA~ : même direction, même norme, **sens contraire**. On a ~AB~ + ~BA~ = ~0~."
+     },
+     {
+      "t": "warn",
+      "x": "Ne confondez pas **AB** (une longueur, un nombre toujours positif ou nul) et **~AB~** (un vecteur). On a ~AB~ = −~BA~, mais AB = BA."
+     },
+     {
+      "t": "h",
+      "x": "4. Milieu d’un segment"
      },
      {
       "t": "form",
-      "title": "Relation de Chasles",
+      "title": "Trois façons de dire « I est le milieu de [AB] »",
       "x": [
-       "AB + BC = AC"
+       "~AI~ = ~IB~",
+       "~AB~ = 2~AI~",
+       "~IA~ + ~IB~ = ~0~"
       ],
-      "n": "on « enchaîne » les vecteurs : l’extrémité du premier est l’origine du second."
-     },
-     {
-      "t": "ex",
-      "title": "Calculs de vecteurs",
-      "q": "u(2 ; −1), v(−3 ; 4). Calculer u + v, 3u − 2v et ‖v‖.",
-      "s": [
-       "u + v = (2 − 3 ; −1 + 4) = **(−1 ; 3)**.",
-       "3u = (6 ; −3) ; 2v = (−6 ; 8) ; 3u − 2v = (6 + 6 ; −3 − 8) = **(12 ; −11)**.",
-       "‖v‖ = √(9 + 16) = **5**."
-      ]
-     },
-     {
-      "t": "ex",
-      "title": "Parallélogramme",
-      "q": "A(1 ; 2), B(5 ; 3), C(6 ; 6). Trouver D tel que ABCD soit un parallélogramme.",
-      "s": [
-       "ABCD est un parallélogramme ⇔ AB = DC.",
-       "AB = (4 ; 1). Soit D(x ; y) : DC = (6 − x ; 6 − y) = (4 ; 1).",
-       "x = 2 et y = 5 : **D(2 ; 5)**. Vérification : AD = (1 ; 3) = BC ✔."
-      ]
+      "n": "Ces trois égalités sont **équivalentes** : choisissez celle qui simplifie votre démonstration."
      },
      {
       "t": "fig",
       "type": "vec",
       "x": [
-       0,
-       8
+       -1,
+       7
       ],
       "y": [
-       0,
-       8
+       -1,
+       3
       ],
-      "polys": [
+      "vecs": [
        {
-        "p": [
-         [
-          1,
-          2
-         ],
-         [
-          5,
-          3
-         ],
-         [
-          6,
-          6
-         ],
-         [
-          2,
-          5
-         ]
+        "a": [
+         0,
+         0
         ],
-        "fill": true
+        "b": [
+         3,
+         1
+        ],
+        "l": "AI"
+       },
+       {
+        "a": [
+         3,
+         1
+        ],
+        "b": [
+         6,
+         2
+        ],
+        "l": "IB",
+        "c": 2
        }
       ],
       "pts": [
        {
-        "x": 1,
-        "y": 2,
-        "l": "A"
+        "x": 0,
+        "y": 0,
+        "l": "A",
+        "dx": -14,
+        "dy": 4
        },
        {
-        "x": 5,
-        "y": 3,
-        "l": "B"
+        "x": 3,
+        "y": 1,
+        "l": "I",
+        "dy": 18
        },
        {
         "x": 6,
-        "y": 6,
-        "l": "C"
-       },
-       {
-        "x": 2,
-        "y": 5,
-        "l": "D"
+        "y": 2,
+        "l": "B"
        }
       ],
-      "cap": "Le parallélogramme ABCD : les côtés opposés AB et DC sont égaux, AD et BC aussi."
-     },
-     {
-      "t": "h",
-      "x": "Colinéarité"
-     },
-     {
-      "t": "def",
-      "title": "Vecteurs colinéaires",
-      "x": "Deux vecteurs non nuls u et v sont **colinéaires** s’il existe un réel k tel que v = k·u : ils ont la même direction. Avec u(x ; y) et v(x′ ; y′), c’est équivalent à **xy′ − x′y = 0** (le déterminant est nul)."
+      "cap": "I milieu de [AB] : les vecteurs AI et IB sont égaux."
      },
      {
       "t": "ex",
-      "title": "Tester la colinéarité",
-      "q": "u(2 ; 3) et v(−4 ; −6) sont-ils colinéaires ? Même question pour w(1 ; 2) et z(3 ; 5).",
+      "title": "Raisonner avec un milieu",
+      "q": "I est le milieu de [AB]. Le point C vérifie ~IC~ = ~AI~. Que peut-on dire du point C ?",
       "s": [
-       "Déterminant de u et v : 2 × (−6) − (−4) × 3 = −12 + 12 = 0 : **colinéaires** (v = −2u).",
-       "Déterminant de w et z : 1 × 5 − 3 × 2 = −1 ≠ 0 : **non colinéaires**."
+       "I est le milieu de [AB], donc ~AI~ = ~IB~.",
+       "Par hypothèse ~IC~ = ~AI~, donc ~IC~ = ~IB~.",
+       "Deux vecteurs égaux de même origine I ont la même extrémité : **C = B**."
       ]
      },
      {
-      "t": "ex",
-      "title": "Points alignés",
-      "q": "A(1 ; 1), B(3 ; 2), C(7 ; 4) sont-ils alignés ?",
-      "s": [
-       "AB = (2 ; 1) et AC = (6 ; 3).",
-       "Déterminant : 2 × 3 − 6 × 1 = 0 : AB et AC sont colinéaires.",
-       "Ils ont le point A en commun, donc A, B, C sont **alignés**."
-      ]
+      "t": "table",
+      "head": [
+       "Terme",
+       "Définition courte"
+      ],
+      "rows": [
+       [
+        "Direction",
+        "Famille de droites parallèles"
+       ],
+       [
+        "Sens",
+        "L’un des deux parcours possibles sur une direction"
+       ],
+       [
+        "Norme",
+        "Longueur du vecteur, notée ‖~u~‖"
+       ],
+       [
+        "Représentant",
+        "Une flèche particulière qui dessine le vecteur"
+       ],
+       [
+        "Vecteurs opposés",
+        "Même direction et même norme, sens contraires"
+       ],
+       [
+        "Vecteur unitaire",
+        "Vecteur de norme 1"
+       ]
+      ],
+      "cap": "Vocabulaire à connaître"
      },
      {
       "t": "key",
       "x": [
-       "(AB) // (CD) ⇔ AB et CD colinéaires.",
-       "A, B, C alignés ⇔ AB et AC colinéaires.",
-       "Un déterminant nul signifie que les vecteurs ont la même direction."
+       "Un vecteur = une direction + un sens + une norme ; il n’a pas de position fixe.",
+       "~AB~ = ~DC~ ⇔ ABCD parallélogramme (attention à l’ordre des lettres).",
+       "I milieu de [AB] ⇔ ~AI~ = ~IB~.",
+       "AB est un nombre, ~AB~ est un vecteur."
       ]
-     },
-     {
-      "t": "warn",
-      "x": "Colinéaires ne veut pas dire égaux : v = −2u est colinéaire à u mais de sens opposé et deux fois plus long."
      }
     ],
     "quiz": [
      {
-      "q": "Pour A(1 ; 4) et B(5 ; 2), le vecteur AB est…",
+      "q": "Le vecteur ~AB~ et le vecteur ~BA~ ont…",
       "o": [
-       "(4 ; −2)",
-       "(6 ; 6)",
-       "(−4 ; 2)",
-       "(4 ; 2)"
+       "la même norme et des sens contraires",
+       "le même sens",
+       "des directions différentes",
+       "des normes différentes"
       ],
       "a": 0,
-      "e": "(5 − 1 ; 2 − 4) = (4 ; −2)."
+      "e": "~BA~ est l’opposé de ~AB~ : même direction, même norme, sens contraire."
      },
      {
-      "q": "u(2 ; 5) et v(4 ; 10) sont…",
+      "q": "Si ~AB~ = ~CD~, alors le parallélogramme (éventuellement aplati) est…",
       "o": [
-       "colinéaires",
-       "orthogonaux",
-       "égaux",
-       "de normes égales"
+       "ABCD",
+       "ABDC",
+       "ACBD",
+       "ADBC"
       ],
-      "a": 0,
-      "e": "v = 2u ; déterminant 2 × 10 − 4 × 5 = 0."
+      "a": 1,
+      "e": "On parcourt A → B → D → C."
      },
      {
-      "q": "Si ABCD est un parallélogramme, alors…",
+      "q": "I est le milieu de [AB]. Laquelle de ces égalités est fausse ?",
       "o": [
-       "AB = DC",
-       "AB = CD",
-       "AC = BD",
-       "AB = AD"
+       "~AI~ = ~BI~",
+       "~AI~ = ~IB~",
+       "~AB~ = 2~AI~",
+       "~IA~ + ~IB~ = ~0~"
       ],
       "a": 0,
-      "e": "Les côtés opposés AB et DC sont égaux (mêmes sens)."
+      "e": "~AI~ et ~BI~ sont opposés : ~AI~ = −~BI~."
      },
      {
-      "q": "AB + BC est égal à…",
+      "q": "~AB~ = ~0~ signifie que…",
       "o": [
-       "AC",
-       "CA",
-       "AB − BC",
-       "BA"
+       "A = B",
+       "AB = 1",
+       "(AB) passe par l’origine",
+       "A et B sont symétriques par rapport à O"
       ],
       "a": 0,
-      "e": "C’est la relation de Chasles."
+      "e": "Le seul déplacement de longueur nulle est le vecteur nul : A et B sont confondus."
      },
      {
-      "q": "‖(−6 ; 8)‖ vaut…",
+      "q": "Deux vecteurs de même direction et de même norme sont…",
       "o": [
-       "10",
-       "2",
-       "14",
-       "√2"
+       "égaux ou opposés",
+       "toujours égaux",
+       "toujours opposés",
+       "perpendiculaires"
       ],
       "a": 0,
-      "e": "√(36 + 64) = 10."
+      "e": "Il manque l’information sur le sens : ils peuvent être égaux ou opposés."
      }
     ],
     "gloss": [
      [
       "Vecteur",
-      "Objet défini par direction, sens et norme."
+      "Objet qui code un déplacement : une direction, un sens et une norme (longueur)."
+     ],
+     [
+      "Translation",
+      "Transformation qui fait glisser tous les points du plan selon un même vecteur."
      ],
      [
       "Norme",
-      "Longueur d’un vecteur."
+      "Longueur d’un vecteur ; la norme du vecteur AB est la distance AB."
      ],
      [
-      "Colinéaires",
-      "Vecteurs de même direction : l’un est un multiple de l’autre."
+      "Vecteurs égaux",
+      "Vecteurs de même direction, même sens et même norme."
+     ],
+     [
+      "Vecteur nul",
+      "Vecteur AA, de norme 0, sans direction ni sens."
+     ],
+     [
+      "Vecteurs opposés",
+      "Vecteurs de même direction et de même norme mais de sens contraires, comme AB et BA."
+     ]
+    ]
+   },
+   {
+    "id": "vecteurs-operations",
+    "title": "Vecteurs 2 — Somme, relation de Chasles et produit par un réel",
+    "time": 30,
+    "sum": "Additionner et soustraire des vecteurs, utiliser la relation de Chasles et la règle du parallélogramme, multiplier un vecteur par un réel et démontrer des égalités vectorielles.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Additionner deux vecteurs, c’est **enchaîner deux déplacements** : on fait le premier, puis le second. Ce chapitre donne les outils de calcul qui servent dans toutes les démonstrations vectorielles."
+     },
+     {
+      "t": "h",
+      "x": "1. Somme et relation de Chasles"
+     },
+     {
+      "t": "def",
+      "title": "Somme de deux vecteurs",
+      "x": "La somme ~u~ + ~v~ est le vecteur du déplacement obtenu en effectuant ~u~ **puis** ~v~."
+     },
+     {
+      "t": "form",
+      "title": "Relation de Chasles",
+      "x": [
+       "~AB~ + ~BC~ = ~AC~"
+      ],
+      "n": "Vraie pour **tous** points A, B, C. L’extrémité du premier vecteur est l’origine du second : les deux lettres B « collées » disparaissent."
+     },
+     {
+      "t": "lab",
+      "mode": "chasles",
+      "title": "relation de Chasles",
+      "x": "Déplacez B (et les autres points) : la flèche verte ~AC~ est toujours la somme de la bleue ~AB~ et de l’orange ~BC~.",
+      "goals": [
+       {
+        "id": "back"
+       },
+       {
+        "id": "line"
+       }
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Construire u + v bout à bout",
+      "x": [
+       "Tracez un représentant de ~u~.",
+       "À partir de **l’extrémité** de ~u~, tracez un représentant de ~v~.",
+       "La somme ~u~ + ~v~ va de l’origine de ~u~ à l’extrémité de ~v~."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "2. Règle du parallélogramme"
+     },
+     {
+      "t": "form",
+      "title": "Deux vecteurs de même origine",
+      "x": [
+       "ABCD parallélogramme ⇒ ~AB~ + ~AD~ = ~AC~"
+      ],
+      "n": "Quand les deux vecteurs partent du même point, leur somme est la **diagonale** du parallélogramme issue de ce point."
+     },
+     {
+      "t": "fig",
+      "type": "vec",
+      "x": [
+       -1,
+       6
+      ],
+      "y": [
+       -1,
+       3
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          5,
+          2
+         ],
+         [
+          1,
+          2
+         ]
+        ],
+        "fill": true,
+        "c": 5
+       }
+      ],
+      "vecs": [
+       {
+        "a": [
+         0,
+         0
+        ],
+        "b": [
+         4,
+         0
+        ],
+        "l": "AB",
+        "dy": 16
+       },
+       {
+        "a": [
+         0,
+         0
+        ],
+        "b": [
+         1,
+         2
+        ],
+        "l": "AD",
+        "c": 3,
+        "dx": -18
+       },
+       {
+        "a": [
+         0,
+         0
+        ],
+        "b": [
+         5,
+         2
+        ],
+        "l": "AC",
+        "c": 2
+       }
+      ],
+      "pts": [
+       {
+        "x": 0,
+        "y": 0,
+        "l": "A",
+        "dx": -14,
+        "dy": 4
+       },
+       {
+        "x": 4,
+        "y": 0,
+        "l": "B",
+        "dy": 16
+       },
+       {
+        "x": 5,
+        "y": 2,
+        "l": "C"
+       },
+       {
+        "x": 1,
+        "y": 2,
+        "l": "D"
+       }
+      ],
+      "cap": "Règle du parallélogramme : AB + AD = AC."
+     },
+     {
+      "t": "p",
+      "x": "Pourquoi ? Dans le parallélogramme ABCD, ~AD~ = ~BC~. Donc ~AB~ + ~AD~ = ~AB~ + ~BC~ = ~AC~ par Chasles : les deux règles disent la même chose."
+     },
+     {
+      "t": "h",
+      "x": "3. Différence de deux vecteurs"
+     },
+     {
+      "t": "form",
+      "title": "Soustraire, c’est ajouter l’opposé",
+      "x": [
+       "~u~ − ~v~ = ~u~ + (−~v~)",
+       "~AB~ − ~AC~ = ~AB~ + ~CA~ = ~CA~ + ~AB~ = ~CB~"
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "~AB~ − ~AC~ n’est **pas** ~BC~ : c’est ~CB~. Réécrivez toujours une différence comme une somme avec l’opposé avant d’appliquer Chasles."
+     },
+     {
+      "t": "h",
+      "x": "4. Produit d’un vecteur par un réel"
+     },
+     {
+      "t": "def",
+      "title": "Le vecteur k·u",
+      "x": "Pour un réel k et un vecteur ~u~ non nul, k~u~ a la **même direction** que ~u~ ; le **même sens** si k > 0, le **sens contraire** si k < 0 ; et pour norme |k| × ‖~u~‖. Si k = 0 ou ~u~ = ~0~, alors k~u~ = ~0~."
+     },
+     {
+      "t": "lab",
+      "mode": "scalar",
+      "title": "multiplier par k",
+      "x": "Faites varier k avec le curseur et déplacez B. Observez la direction, le sens et la longueur de k~u~.",
+      "goals": [
+       {
+        "id": "neg"
+       },
+       {
+        "id": "half"
+       },
+       {
+        "id": "zero"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Règle",
+       "Écriture"
+      ],
+      "rows": [
+       [
+        "Distributivité sur les vecteurs",
+        "k(~u~ + ~v~) = k~u~ + k~v~"
+       ],
+       [
+        "Distributivité sur les réels",
+        "(k + k′)~u~ = k~u~ + k′~u~"
+       ],
+       [
+        "Associativité",
+        "k(k′~u~) = (kk′)~u~"
+       ],
+       [
+        "Produit nul",
+        "k~u~ = ~0~ ⇔ k = 0 ou ~u~ = ~0~"
+       ]
+      ],
+      "cap": "On calcule avec les vecteurs presque comme avec des nombres."
+     },
+     {
+      "t": "warn",
+      "x": "−2~u~ est deux fois plus long que ~u~ et de sens contraire. Sa norme est 2‖~u~‖ et **pas** −2‖~u~‖ : une norme n’est jamais négative."
+     },
+     {
+      "t": "h",
+      "x": "5. Démontrer avec Chasles"
+     },
+     {
+      "t": "tip",
+      "title": "Réduire une somme de vecteurs",
+      "x": [
+       "Transformez chaque soustraction en addition de l’opposé (−~CB~ = ~BC~).",
+       "Réordonnez les vecteurs pour que l’extrémité de l’un soit l’origine du suivant.",
+       "Appliquez Chasles autant de fois que nécessaire.",
+       "Concluez par une phrase."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Simplifier une expression",
+      "q": "Simplifier ~AB~ + ~CA~ − ~CB~.",
+      "s": [
+       "−~CB~ = ~BC~, donc l’expression vaut ~AB~ + ~CA~ + ~BC~.",
+       "On réordonne : ~CA~ + ~AB~ + ~BC~.",
+       "~CA~ + ~AB~ = ~CB~, puis ~CB~ + ~BC~ = ~CC~ = **~0~**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Une somme de quatre vecteurs",
+      "q": "Simplifier ~AB~ + ~CD~ + ~BC~ + ~DA~.",
+      "s": [
+       "On regroupe pour enchaîner les lettres : (~AB~ + ~BC~) + (~CD~ + ~DA~).",
+       "= ~AC~ + ~CA~ = **~0~** : on a fait le tour A → B → C → D → A et on est revenu au point de départ."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "La relation du milieu",
+      "q": "I est le milieu de [AB]. Montrer que pour tout point M : ~MA~ + ~MB~ = 2~MI~.",
+      "s": [
+       "On insère I par Chasles : ~MA~ = ~MI~ + ~IA~ et ~MB~ = ~MI~ + ~IB~.",
+       "Donc ~MA~ + ~MB~ = 2~MI~ + (~IA~ + ~IB~).",
+       "I est le milieu de [AB], donc ~IA~ + ~IB~ = ~0~.",
+       "Conclusion : **~MA~ + ~MB~ = 2~MI~**."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Insérer un point",
+      "x": [
+       "Pour faire apparaître un point O utile, écrivez ~AB~ = ~AO~ + ~OB~.",
+       "Choisissez O pour que les nouveaux vecteurs soient connus (milieu, sommet d’un parallélogramme…)."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Exprimer un vecteur en fonction de deux autres",
+      "q": "ABC est un triangle et I le milieu de [BC]. Exprimer ~AI~ en fonction de ~AB~ et ~AC~.",
+      "s": [
+       "On insère B : ~AI~ = ~AB~ + ~BI~ = ~AB~ + ½~BC~.",
+       "On insère A dans ~BC~ : ~BC~ = ~BA~ + ~AC~ = −~AB~ + ~AC~.",
+       "~AI~ = ~AB~ − ½~AB~ + ½~AC~ = **½~AB~ + ½~AC~**.",
+       "Contrôle : c’est aussi la moitié de la diagonale du parallélogramme construit sur ~AB~ et ~AC~."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Une différence",
+      "q": "Que vaut ~AB~ − ~AC~ ?",
+      "choices": [
+       "~BC~",
+       "~CB~",
+       "~CA~",
+       "~0~"
+      ],
+      "a": 1,
+      "hints": [
+       "Remplacez −~AC~ par ~CA~.",
+       "Réordonnez : ~CA~ + ~AB~."
+      ],
+      "s": [
+       "~AB~ − ~AC~ = ~AB~ + ~CA~ = ~CA~ + ~AB~ = **~CB~**."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Réduire",
+      "q": "Simplifier ~MA~ − ~MB~ + ~AB~.",
+      "choices": [
+       "~0~",
+       "2~AB~",
+       "~MB~",
+       "~BA~"
+      ],
+      "a": 0,
+      "hints": [
+       "−~MB~ = ~BM~.",
+       "Mettez les vecteurs bout à bout : ~BM~ + ~MA~ + ~AB~."
+      ],
+      "s": [
+       "~MA~ − ~MB~ + ~AB~ = ~BM~ + ~MA~ + ~AB~ = ~BA~ + ~AB~ = **~0~**."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "Chasles : ~AB~ + ~BC~ = ~AC~.",
+       "Parallélogramme ABCD : ~AB~ + ~AD~ = ~AC~.",
+       "~AB~ − ~AC~ = ~CB~.",
+       "k~u~ : même direction ; même sens si k > 0 ; norme |k|‖~u~‖.",
+       "I milieu de [AB] ⇔ ~MA~ + ~MB~ = 2~MI~ pour tout M."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "~AB~ + ~BC~ + ~CA~ = ?",
+      "o": [
+       "~0~",
+       "~AC~",
+       "2~AB~",
+       "~BA~"
+      ],
+      "a": 0,
+      "e": "~AB~ + ~BC~ = ~AC~ et ~AC~ + ~CA~ = ~0~."
+     },
+     {
+      "q": "ABCD est un parallélogramme. ~AB~ + ~AD~ = ?",
+      "o": [
+       "~AC~",
+       "~BD~",
+       "~DB~",
+       "~CA~"
+      ],
+      "a": 0,
+      "e": "Règle du parallélogramme : c’est la diagonale issue de A."
+     },
+     {
+      "q": "Le vecteur −3~u~ a…",
+      "o": [
+       "la même direction que ~u~, le sens contraire et une norme 3 fois plus grande",
+       "une norme négative",
+       "une direction perpendiculaire à ~u~",
+       "le même sens que ~u~"
+      ],
+      "a": 0,
+      "e": "k = −3 < 0 : sens contraire, norme |−3| × ‖~u~‖."
+     },
+     {
+      "q": "~AB~ − ~CB~ = ?",
+      "o": [
+       "~AC~",
+       "~CA~",
+       "~AB~",
+       "~0~"
+      ],
+      "a": 0,
+      "e": "−~CB~ = ~BC~, donc ~AB~ + ~BC~ = ~AC~."
+     },
+     {
+      "q": "I milieu de [AB]. ~MA~ + ~MB~ = ?",
+      "o": [
+       "2~MI~",
+       "~MI~",
+       "~AB~",
+       "~0~"
+      ],
+      "a": 0,
+      "e": "On insère I par Chasles et on utilise ~IA~ + ~IB~ = ~0~."
+     }
+    ],
+    "gloss": [
+     [
+      "Relation de Chasles",
+      "Pour tous points A, B, C : AB + BC = AC (en vecteurs)."
+     ],
+     [
+      "Règle du parallélogramme",
+      "Si ABCD est un parallélogramme, la somme des vecteurs AB et AD est le vecteur AC."
+     ],
+     [
+      "Différence de vecteurs",
+      "u − v = u + (−v) : on ajoute l’opposé."
+     ],
+     [
+      "Produit par un réel",
+      "k·u a la direction de u, le sens de u si k > 0 (contraire si k < 0) et la norme |k|·‖u‖."
+     ],
+     [
+      "Insertion de point",
+      "Technique qui écrit AB = AO + OB pour faire apparaître un point utile."
+     ]
+    ]
+   },
+   {
+    "id": "vecteurs-coordonnees",
+    "title": "Vecteurs 3 — Coordonnées, norme et milieu",
+    "time": 30,
+    "sum": "Calculer les coordonnées d’un vecteur, d’une somme, d’un multiple, une norme, une distance et un milieu ; trouver un point défini par une égalité vectorielle ; décomposer un vecteur dans une base.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Avec un repère, la géométrie devient du **calcul** : chaque vecteur est décrit par deux nombres. Plus besoin de figure exacte, tout se vérifie par des opérations simples."
+     },
+     {
+      "t": "h",
+      "x": "1. Coordonnées d’un vecteur"
+     },
+     {
+      "t": "def",
+      "title": "Coordonnées dans un repère (O ; I, J)",
+      "x": "Tout vecteur s’écrit d’une seule façon ~u~ = x~OI~ + y~OJ~. On note ~u~(x ; y) : **x** est le déplacement horizontal, **y** le déplacement vertical (on écrit aussi les coordonnées en colonne)."
+     },
+     {
+      "t": "form",
+      "title": "Coordonnées du vecteur AB",
+      "x": [
+       "A(x_A ; y_A), B(x_B ; y_B)  ⇒  ~AB~(x_B − x_A ; y_B − y_A)"
+      ],
+      "n": "**Arrivée moins départ.**"
+     },
+     {
+      "t": "lab",
+      "mode": "coords",
+      "title": "coordonnées, distance et milieu",
+      "x": "Déplacez A et B. Les pointillés montrent le déplacement horizontal (x_B − x_A) puis vertical (y_B − y_A) ; I est le milieu de [AB].",
+      "range": {
+       "x": [
+        -4,
+        7
+       ],
+       "y": [
+        -3,
+        6
+       ]
+      },
+      "goals": [
+       {
+        "id": "five"
+       },
+       {
+        "id": "vert"
+       },
+       {
+        "id": "opp"
+       }
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Calculer « départ moins arrivée » donne le vecteur **opposé** ~BA~. Dites-vous la phrase « arrivée moins départ » à chaque calcul."
+     },
+     {
+      "t": "h",
+      "x": "2. Formules de calcul"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Objet",
+       "Formule",
+       "Exemple avec ~u~(3 ; −1), ~v~(−2 ; 4)"
+      ],
+      "rows": [
+       [
+        "Égalité",
+        "~u~ = ~v~ ⇔ x = x′ et y = y′",
+        "~u~ ≠ ~v~"
+       ],
+       [
+        "Somme",
+        "~u~ + ~v~(x + x′ ; y + y′)",
+        "(1 ; 3)"
+       ],
+       [
+        "Multiple",
+        "k~u~(kx ; ky)",
+        "2~u~(6 ; −2)"
+       ],
+       [
+        "Opposé",
+        "−~u~(−x ; −y)",
+        "(−3 ; 1)"
+       ],
+       [
+        "Norme",
+        "‖~u~‖ = √(x² + y²)",
+        "√(9 + 1) = √10"
+       ],
+       [
+        "Distance",
+        "AB = √((x_B − x_A)² + (y_B − y_A)²)",
+        "A(0 ; 0), B(3 ; −1) : √10"
+       ],
+       [
+        "Milieu I de [AB]",
+        "I((x_A + x_B)/2 ; (y_A + y_B)/2)",
+        "A(1 ; 2), B(5 ; −4) : I(3 ; −1)"
+       ]
+      ],
+      "cap": "Norme et distance : en repère orthonormé uniquement."
+     },
+     {
+      "t": "warn",
+      "x": "Les formules de norme et de distance exigent un repère **orthonormé**. Et √(x² + y²) ne se simplifie **jamais** en x + y : √(9 + 16) = 5, alors que 3 + 4 = 7."
+     },
+     {
+      "t": "p",
+      "x": "**D’où vient la formule de la norme ?** Le vecteur ~u~(x ; y) est l’hypoténuse d’un triangle rectangle de côtés |x| et |y| : c’est le théorème de Pythagore."
+     },
+     {
+      "t": "h",
+      "x": "3. Exemples complets"
+     },
+     {
+      "t": "ex",
+      "title": "Calculs de base",
+      "q": "A(−2 ; 3), B(5 ; −1), C(1 ; 4). Calculer ~AB~, ~AC~, ~AB~ + ~AC~ et 2~AB~ − 3~AC~.",
+      "s": [
+       "~AB~(5 − (−2) ; −1 − 3) = **(7 ; −4)** et ~AC~(1 − (−2) ; 4 − 3) = **(3 ; 1)**.",
+       "~AB~ + ~AC~ = (7 + 3 ; −4 + 1) = **(10 ; −3)**.",
+       "2~AB~ = (14 ; −8) et 3~AC~ = (9 ; 3), donc 2~AB~ − 3~AC~ = (14 − 9 ; −8 − 3) = **(5 ; −11)**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Quatrième sommet d’un parallélogramme",
+      "q": "A(0 ; 0), B(4 ; 1), C(6 ; 5). Trouver D tel que ABCD soit un parallélogramme.",
+      "s": [
+       "ABCD parallélogramme ⇔ ~AB~ = ~DC~.",
+       "~AB~(4 ; 1). On pose D(x ; y) : ~DC~(6 − x ; 5 − y).",
+       "6 − x = 4 et 5 − y = 1, donc **D(2 ; 4)**.",
+       "Contrôle : le milieu de [AC] est (3 ; 2,5) et celui de [BD] aussi."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Nature d’un triangle",
+      "q": "A(1 ; 1), B(5 ; 3), C(3 ; 7) dans un repère orthonormé. Quelle est la nature du triangle ABC ?",
+      "s": [
+       "AB² = 4² + 2² = 20 ; BC² = (−2)² + 4² = 20 ; AC² = 2² + 6² = 40.",
+       "AB = BC : le triangle est **isocèle en B**.",
+       "AB² + BC² = 40 = AC² : d’après la réciproque de Pythagore, il est **rectangle en B**.",
+       "ABC est **isocèle rectangle en B**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Point défini par une égalité vectorielle",
+      "q": "A(1 ; 2), B(7 ; 5). Trouver M tel que ~AM~ = ⅓~AB~.",
+      "s": [
+       "~AB~(6 ; 3), donc ⅓~AB~(2 ; 1).",
+       "Avec M(x ; y) : ~AM~(x − 1 ; y − 2) = (2 ; 1).",
+       "x = 3 et y = 3 : **M(3 ; 3)**."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Trouver un point inconnu",
+      "x": [
+       "Posez les coordonnées inconnues : M(x ; y).",
+       "Écrivez les coordonnées des deux vecteurs de l’égalité, en fonction de x et y.",
+       "Égalez abscisses entre elles, ordonnées entre elles, et résolvez.",
+       "Vérifiez en recalculant les deux vecteurs."
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "calculs en coordonnées",
+      "kinds": [
+       "coords",
+       "norm",
+       "midpoint",
+       "combo",
+       "para4"
+      ],
+      "x": "Choisissez un type d’exercice. Chaque clic sur « Nouvel exercice » génère de nouvelles valeurs, avec une correction pas à pas."
+     },
+     {
+      "t": "h",
+      "x": "4. Décomposer un vecteur dans une base"
+     },
+     {
+      "t": "def",
+      "title": "Base du plan",
+      "x": "Deux vecteurs ~u~ et ~v~ **non colinéaires** forment une **base** : tout vecteur ~w~ s’écrit de façon unique ~w~ = a~u~ + b~v~. Pour trouver a et b, on écrit le système donné par les coordonnées."
+     },
+     {
+      "t": "ex",
+      "title": "Décomposition",
+      "q": "~u~(1 ; 2), ~v~(2 ; −1), ~w~(5 ; 0). Écrire ~w~ = a~u~ + b~v~.",
+      "s": [
+       "Abscisses : a + 2b = 5 ; ordonnées : 2a − b = 0.",
+       "La 2e équation donne b = 2a ; dans la 1re : 5a = 5, donc a = 1 et b = 2.",
+       "**~w~ = ~u~ + 2~v~**. Vérification : (1 ; 2) + (4 ; −2) = (5 ; 0) ✓."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Décomposer",
+      "q": "~u~(1 ; 1), ~v~(1 ; −1) et ~w~(4 ; 2). Trouver a et b tels que ~w~ = a~u~ + b~v~.",
+      "fields": [
+       {
+        "l": "a =",
+        "a": 3
+       },
+       {
+        "l": "b =",
+        "a": 1
+       }
+      ],
+      "hints": [
+       "Écrivez le système : a + b = 4 et a − b = 2.",
+       "Additionnez les deux équations."
+      ],
+      "s": [
+       "a + b = 4 et a − b = 2. En additionnant : 2a = 6, donc **a = 3**, puis **b = 1**.",
+       "Vérification : 3(1 ; 1) + (1 ; −1) = (4 ; 2) ✓."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Distance et milieu",
+      "q": "A(−1 ; 4) et B(3 ; −2) dans un repère orthonormé. Donner le milieu I de [AB] et la longueur AB (exacte ou au centième).",
+      "fields": [
+       {
+        "l": "x_I =",
+        "a": 1
+       },
+       {
+        "l": "y_I =",
+        "a": 1
+       },
+       {
+        "l": "AB =",
+        "a": 7.211102550927978,
+        "tol": 0.006
+       }
+      ],
+      "hints": [
+       "Milieu : moyenne des abscisses, moyenne des ordonnées.",
+       "~AB~(4 ; −6), puis AB = √(4² + 6²)."
+      ],
+      "s": [
+       "I((−1 + 3)/2 ; (4 − 2)/2) = **I(1 ; 1)**.",
+       "~AB~(4 ; −6), AB = √(16 + 36) = √52 = **2√13 ≈ 7,21**."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "~AB~(x_B − x_A ; y_B − y_A) : arrivée moins départ.",
+       "On additionne et on multiplie coordonnée par coordonnée.",
+       "‖~u~‖ = √(x² + y²) et AB = √((x_B − x_A)² + (y_B − y_A)²) en repère orthonormé.",
+       "Milieu : I((x_A + x_B)/2 ; (y_A + y_B)/2).",
+       "Point inconnu : poser M(x ; y) et résoudre."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "A(2 ; 3) et B(−1 ; 7). ~AB~ a pour coordonnées…",
+      "o": [
+       "(−3 ; 4)",
+       "(3 ; −4)",
+       "(1 ; 10)",
+       "(−3 ; −4)"
+      ],
+      "a": 0,
+      "e": "Arrivée moins départ : (−1 − 2 ; 7 − 3)."
+     },
+     {
+      "q": "La norme de ~u~(5 ; 12) est…",
+      "o": [
+       "13",
+       "17",
+       "√17",
+       "169"
+      ],
+      "a": 0,
+      "e": "√(25 + 144) = √169 = 13."
+     },
+     {
+      "q": "~u~(2 ; −1) et ~v~(−3 ; 4). 2~u~ − ~v~ = ?",
+      "o": [
+       "(7 ; −6)",
+       "(1 ; 2)",
+       "(−1 ; 3)",
+       "(7 ; 2)"
+      ],
+      "a": 0,
+      "e": "2~u~(4 ; −2) ; (4 + 3 ; −2 − 4) = (7 ; −6)."
+     },
+     {
+      "q": "Le milieu de [AB] avec A(−3 ; 5) et B(7 ; 1) est…",
+      "o": [
+       "(2 ; 3)",
+       "(5 ; −2)",
+       "(4 ; 6)",
+       "(10 ; −4)"
+      ],
+      "a": 0,
+      "e": "((−3 + 7)/2 ; (5 + 1)/2) = (2 ; 3)."
+     },
+     {
+      "q": "Pour utiliser AB = √((x_B − x_A)² + (y_B − y_A)²), le repère doit être…",
+      "o": [
+       "orthonormé",
+       "quelconque",
+       "centré en A",
+       "gradué de 1 en 1"
+      ],
+      "a": 0,
+      "e": "Le calcul repose sur Pythagore : il faut des axes perpendiculaires et la même unité."
+     }
+    ],
+    "gloss": [
+     [
+      "Coordonnées d’un vecteur",
+      "Couple (x ; y) tel que u = x·OI + y·OJ : déplacement horizontal puis vertical."
+     ],
+     [
+      "Arrivée moins départ",
+      "Règle de calcul : AB a pour coordonnées (x_B − x_A ; y_B − y_A)."
+     ],
+     [
+      "Repère orthonormé",
+      "Repère dont les axes sont perpendiculaires et ont la même unité de longueur."
+     ],
+     [
+      "Distance AB",
+      "Norme du vecteur AB : √((x_B − x_A)² + (y_B − y_A)²) en repère orthonormé."
+     ],
+     [
+      "Base du plan",
+      "Couple de deux vecteurs non colinéaires ; tout vecteur s’écrit de façon unique a·u + b·v."
+     ]
+    ]
+   },
+   {
+    "id": "vecteurs-colinearite",
+    "title": "Vecteurs 4 — Colinéarité et déterminant",
+    "time": 25,
+    "sum": "Savoir quand deux vecteurs sont colinéaires, utiliser le critère du déterminant xy′ − yx′ = 0 et interpréter le déterminant comme une aire.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Deux vecteurs **colinéaires** ont la même direction : leurs flèches sont parallèles. Cette idée simple permet de démontrer qu’une droite est parallèle à une autre ou que trois points sont alignés (chapitre suivant)."
+     },
+     {
+      "t": "h",
+      "x": "1. Définition"
+     },
+     {
+      "t": "def",
+      "title": "Vecteurs colinéaires",
+      "x": "Deux vecteurs ~u~ et ~v~ sont **colinéaires** si l’un est un multiple de l’autre : il existe un réel k tel que ~v~ = k~u~ (ou ~u~ = k~v~). Le vecteur nul est colinéaire à tous les vecteurs."
+     },
+     {
+      "t": "p",
+      "x": "Géométriquement, deux vecteurs non nuls sont colinéaires lorsqu’ils ont **la même direction** (même sens ou sens contraires)."
+     },
+     {
+      "t": "h",
+      "x": "2. Le critère du déterminant"
+     },
+     {
+      "t": "def",
+      "title": "Déterminant de deux vecteurs",
+      "x": "Pour ~u~(x ; y) et ~v~(x′ ; y′), le **déterminant** est le nombre det(~u~, ~v~) = **xy′ − yx′**."
+     },
+     {
+      "t": "form",
+      "title": "Critère de colinéarité",
+      "x": [
+       "~u~(x ; y) et ~v~(x′ ; y′) colinéaires  ⇔  xy′ − yx′ = 0"
+      ],
+      "n": "Ce critère ne demande aucune division : il marche même si une coordonnée est nulle."
+     },
+     {
+      "t": "tip",
+      "title": "Retenir le déterminant : le produit en croix",
+      "x": [
+       "Écrivez les coordonnées en colonnes : ~u~ à gauche, ~v~ à droite.",
+       "Multipliez en descendant : x × y′.",
+       "Multipliez en montant : y × x′.",
+       "Soustrayez : det = xy′ − yx′."
+      ]
+     },
+     {
+      "t": "form",
+      "title": "Disposition en colonnes",
+      "x": [
+       "| x   x′ |",
+       "| y   y′ |   →   det = x·y′ − y·x′"
+      ]
+     },
+     {
+      "t": "lab",
+      "mode": "colin",
+      "title": "déterminant et parallélogramme",
+      "x": "Déplacez les extrémités de ~u~ (bleu) et de ~v~ (orange). Le parallélogramme construit sur ~u~ et ~v~ a pour aire |det| ; il s’aplatit exactement quand det = 0.",
+      "range": {
+       "x": [
+        -5,
+        6
+       ],
+       "y": [
+        -4,
+        5
+       ]
+      },
+      "goals": [
+       {
+        "id": "det0"
+       },
+       {
+        "id": "opp"
+       },
+       {
+        "id": "area6"
+       }
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Méthode pas à pas",
+      "x": [
+       "Écrivez clairement les coordonnées des deux vecteurs.",
+       "Calculez xy′ puis yx′ séparément (attention aux signes).",
+       "Soustrayez et concluez : 0 → colinéaires ; non nul → non colinéaires.",
+       "Facultatif : donnez k tel que ~v~ = k~u~ (k = x′/x si x ≠ 0)."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Trois cas types",
+      "q": "a) ~u~(2 ; −3), ~v~(−6 ; 9). b) ~u~(3 ; 5), ~v~(6 ; 9). c) Pour quelle valeur de m les vecteurs ~u~(m ; 4) et ~v~(3 ; 2) sont-ils colinéaires ?",
+      "s": [
+       "a) det = 2 × 9 − (−3) × (−6) = 18 − 18 = 0 : **colinéaires**, et ~v~ = −3~u~ (car −6 = −3 × 2).",
+       "b) det = 3 × 9 − 5 × 6 = 27 − 30 = −3 ≠ 0 : **non colinéaires**.",
+       "c) det = m × 2 − 4 × 3 = 2m − 12. Colinéaires ⇔ 2m − 12 = 0 ⇔ **m = 6**."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Erreurs classiques : calculer xx′ − yy′ ou xy′ + yx′. La bonne formule est **xy′ − yx′** (produit en croix, puis différence). Et un déterminant nul ne veut pas dire « vecteurs égaux » : seulement « même direction »."
+     },
+     {
+      "t": "h",
+      "x": "3. Pourquoi le critère est-il vrai ?"
+     },
+     {
+      "t": "p",
+      "x": "Si ~v~ = k~u~, alors x′ = kx et y′ = ky, donc xy′ − yx′ = x(ky) − y(kx) = 0. Réciproquement, si xy′ − yx′ = 0 et x ≠ 0, on pose k = x′/x : alors x′ = kx et y′ = (yx′)/x = ky, donc ~v~ = k~u~. (Si x = 0 on raisonne de même avec y.)"
+     },
+     {
+      "t": "h",
+      "x": "4. Interprétation : une aire"
+     },
+     {
+      "t": "p",
+      "x": "En repère orthonormé, **|det(~u~, ~v~)|** est l’**aire du parallélogramme** construit sur ~u~ et ~v~. Le triangle correspondant a une aire deux fois plus petite. Le déterminant est nul exactement quand le parallélogramme est aplati."
+     },
+     {
+      "t": "fig",
+      "type": "vec",
+      "x": [
+       -1,
+       6
+      ],
+      "y": [
+       -1,
+       5
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          1
+         ],
+         [
+          5,
+          4
+         ],
+         [
+          1,
+          3
+         ]
+        ],
+        "fill": true,
+        "c": 5
+       }
+      ],
+      "vecs": [
+       {
+        "a": [
+         0,
+         0
+        ],
+        "b": [
+         4,
+         1
+        ],
+        "l": "AB",
+        "dy": 16
+       },
+       {
+        "a": [
+         0,
+         0
+        ],
+        "b": [
+         1,
+         3
+        ],
+        "l": "AD",
+        "c": 3,
+        "dx": -18
+       }
+      ],
+      "pts": [
+       {
+        "x": 0,
+        "y": 0,
+        "l": "A",
+        "dx": -14,
+        "dy": 4
+       },
+       {
+        "x": 4,
+        "y": 1,
+        "l": "B"
+       },
+       {
+        "x": 1,
+        "y": 3,
+        "l": "D"
+       },
+       {
+        "x": 5,
+        "y": 4,
+        "l": "C"
+       }
+      ],
+      "cap": "Aire du parallélogramme = |det(AB, AD)| = |4 × 3 − 1 × 1| = 11."
+     },
+     {
+      "t": "ex",
+      "title": "Calculer une aire",
+      "q": "A(0 ; 0), B(4 ; 1), D(1 ; 3) dans un repère orthonormé. Calculer l’aire du parallélogramme ABCD et celle du triangle ABD.",
+      "s": [
+       "~AB~(4 ; 1) et ~AD~(1 ; 3).",
+       "det = 4 × 3 − 1 × 1 = 11.",
+       "Aire du parallélogramme : **11** unités d’aire ; aire du triangle ABD : **5,5**."
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "colinéarité",
+      "kinds": [
+       "det",
+       "param"
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Trouver le paramètre",
+      "q": "~u~(m ; 6) et ~v~(2 ; 3). Pour quelle valeur de m ces vecteurs sont-ils colinéaires ?",
+      "fields": [
+       {
+        "l": "m =",
+        "a": 4
+       }
+      ],
+      "hints": [
+       "det(~u~, ~v~) = m × 3 − 6 × 2.",
+       "Résolvez 3m − 12 = 0."
+      ],
+      "s": [
+       "det = 3m − 12. Colinéaires ⇔ 3m − 12 = 0 ⇔ **m = 4**.",
+       "Vérification : ~u~(4 ; 6) = 2~v~ ✓."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Colinéaires ?",
+      "q": "~u~(4 ; −6) et ~v~(−2 ; 3) sont-ils colinéaires ?",
+      "choices": [
+       "Oui, et ~u~ = −2~v~",
+       "Oui, et ~u~ = 2~v~",
+       "Non, car det = 24",
+       "Non, car ils ne sont pas égaux"
+      ],
+      "a": 0,
+      "hints": [
+       "Calculez 4 × 3 − (−6) × (−2)."
+      ],
+      "s": [
+       "det = 4 × 3 − (−6) × (−2) = 12 − 12 = 0 : colinéaires.",
+       "4 = −2 × (−2) et −6 = −2 × 3, donc **~u~ = −2~v~** (sens contraires)."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "Colinéaires ⇔ ~v~ = k~u~ ⇔ **xy′ − yx′ = 0**.",
+       "k > 0 : même sens ; k < 0 : sens contraires.",
+       "det(~v~, ~u~) = −det(~u~, ~v~) ; det(~u~, ~u~) = 0.",
+       "|det| = aire du parallélogramme construit sur les deux vecteurs."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "~u~(4 ; −6) et ~v~(−2 ; 3) sont…",
+      "o": [
+       "colinéaires",
+       "égaux",
+       "orthogonaux",
+       "de même norme"
+      ],
+      "a": 0,
+      "e": "det = 4 × 3 − (−6)(−2) = 12 − 12 = 0."
+     },
+     {
+      "q": "det(~u~, ~v~) avec ~u~(1 ; 2) et ~v~(3 ; 4) vaut…",
+      "o": [
+       "−2",
+       "2",
+       "10",
+       "11"
+      ],
+      "a": 0,
+      "e": "1 × 4 − 2 × 3 = 4 − 6 = −2."
+     },
+     {
+      "q": "Un déterminant nul signifie que les vecteurs…",
+      "o": [
+       "ont la même direction",
+       "sont égaux",
+       "sont perpendiculaires",
+       "ont la même norme"
+      ],
+      "a": 0,
+      "e": "Colinéaires = même direction ; ils peuvent avoir des sens et des normes différents."
+     },
+     {
+      "q": "~u~(m ; 3) et ~v~(4 ; 6) sont colinéaires pour m =…",
+      "o": [
+       "2",
+       "8",
+       "4,5",
+       "−2"
+      ],
+      "a": 0,
+      "e": "6m − 12 = 0, donc m = 2."
+     },
+     {
+      "q": "L’aire du parallélogramme construit sur ~u~(3 ; 0) et ~v~(1 ; 2) est…",
+      "o": [
+       "6",
+       "3",
+       "5",
+       "2"
+      ],
+      "a": 0,
+      "e": "|3 × 2 − 0 × 1| = 6."
+     }
+    ],
+    "gloss": [
+     [
+      "Vecteurs colinéaires",
+      "Vecteurs dont l’un est un multiple de l’autre ; ils ont la même direction."
      ],
      [
       "Déterminant",
-      "xy′ − x′y, nul si et seulement si les vecteurs sont colinéaires."
+      "Nombre det(u, v) = xy′ − yx′ pour u(x ; y) et v(x′ ; y′)."
      ],
      [
-      "Chasles",
-      "Relation AB + BC = AC."
+      "Critère de colinéarité",
+      "u et v sont colinéaires si et seulement si leur déterminant est nul."
+     ],
+     [
+      "Produit en croix",
+      "Moyen de retenir le déterminant : x fois y′, moins y fois x′."
+     ],
+     [
+      "Aire et déterminant",
+      "La valeur absolue du déterminant est l’aire du parallélogramme construit sur les deux vecteurs."
+     ]
+    ]
+   },
+   {
+    "id": "vecteurs-droites",
+    "title": "Vecteurs 5 — Alignement, parallélisme et équations de droites",
+    "time": 35,
+    "sum": "Démontrer un alignement ou un parallélisme avec la colinéarité, utiliser un vecteur directeur, écrire et exploiter une équation cartésienne ou réduite de droite, étudier la position relative de deux droites.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "La colinéarité a deux grandes applications : prouver que des **points sont alignés** et que des **droites sont parallèles**. Elle permet aussi d’écrire l’**équation d’une droite**."
+     },
+     {
+      "t": "h",
+      "x": "1. Alignement et parallélisme"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Question",
+       "Critère vectoriel",
+       "Rédaction type"
+      ],
+      "rows": [
+       [
+        "A, B, C alignés ?",
+        "~AB~ et ~AC~ colinéaires",
+        "Calculer ~AB~ et ~AC~, puis leur déterminant"
+       ],
+       [
+        "(AB) // (CD) ?",
+        "~AB~ et ~CD~ colinéaires",
+        "Calculer ~AB~ et ~CD~, puis leur déterminant"
+       ],
+       [
+        "Trapèze ?",
+        "Une seule paire de côtés opposés colinéaires",
+        "Vérifier l’autre paire : déterminant non nul"
+       ],
+       [
+        "Parallélogramme ?",
+        "~AB~ = ~DC~",
+        "Comparer les coordonnées"
+       ],
+       [
+        "I milieu de [AB] ?",
+        "~AI~ = ~IB~",
+        "Comparer, ou formule du milieu"
+       ]
+      ],
+      "cap": "Quel critère pour quelle question ?"
+     },
+     {
+      "t": "ex",
+      "title": "Points alignés",
+      "q": "A(1 ; 1), B(3 ; 2), C(7 ; 4). Les points sont-ils alignés ?",
+      "s": [
+       "~AB~(2 ; 1) et ~AC~(6 ; 3).",
+       "det = 2 × 3 − 1 × 6 = 0 : les vecteurs sont colinéaires.",
+       "Ils ont le point A en commun, donc **A, B et C sont alignés**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Points non alignés",
+      "q": "A(−1 ; 2), B(2 ; 3), C(5 ; 5). Les points sont-ils alignés ?",
+      "s": [
+       "~AB~(3 ; 1) et ~AC~(6 ; 3).",
+       "det = 3 × 3 − 1 × 6 = 3 ≠ 0.",
+       "Les vecteurs ne sont pas colinéaires : **A, B, C ne sont pas alignés**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Nature d’un quadrilatère",
+      "q": "A(0 ; 0), B(4 ; 0), C(3 ; 2), D(1 ; 2). Quelle est la nature de ABCD ?",
+      "s": [
+       "~AB~(4 ; 0) et ~DC~(2 ; 0) : det = 4 × 0 − 0 × 2 = 0, donc **(AB) // (DC)**.",
+       "~AD~(1 ; 2) et ~BC~(−1 ; 2) : det = 1 × 2 − 2 × (−1) = 4 ≠ 0 : (AD) et (BC) ne sont pas parallèles.",
+       "Une seule paire de côtés parallèles : ABCD est un **trapèze** (et ~AB~ ≠ ~DC~, ce n’est pas un parallélogramme)."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Pour l’alignement, les deux vecteurs doivent avoir **un point commun** (A dans ~AB~ et ~AC~). Montrer que ~AB~ et ~CD~ sont colinéaires prouve seulement que (AB) // (CD)."
+     },
+     {
+      "t": "drill",
+      "title": "alignement",
+      "kinds": [
+       "align"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "2. Vecteur directeur d’une droite"
+     },
+     {
+      "t": "def",
+      "title": "Vecteur directeur",
+      "x": "Un **vecteur directeur** d’une droite d est un vecteur **non nul** qui a la direction de d. Une droite a une infinité de vecteurs directeurs, tous colinéaires entre eux. Une droite est déterminée par **un point et un vecteur directeur**."
+     },
+     {
+      "t": "fig",
+      "type": "vec",
+      "x": [
+       -2,
+       6
+      ],
+      "y": [
+       -1,
+       4
+      ],
+      "lines": [
+       {
+        "a": [
+         -2,
+         0
+        ],
+        "b": [
+         6,
+         4
+        ],
+        "l": "d",
+        "c": 2,
+        "dx": -10
+       }
+      ],
+      "vecs": [
+       {
+        "a": [
+         0,
+         1
+        ],
+        "b": [
+         2,
+         2
+        ],
+        "l": "u",
+        "c": 0
+       }
+      ],
+      "pts": [
+       {
+        "x": 0,
+        "y": 1,
+        "l": "A",
+        "dx": -16,
+        "dy": -2
+       }
+      ],
+      "cap": "La droite x − 2y + 2 = 0 passe par A(0 ; 1) et a pour vecteur directeur u(2 ; 1)."
+     },
+     {
+      "t": "h",
+      "x": "3. Équation cartésienne"
+     },
+     {
+      "t": "def",
+      "title": "Théorème",
+      "x": "Toute droite a une équation de la forme **ax + by + c = 0** avec (a ; b) ≠ (0 ; 0), et ~u~(−b ; a) est un vecteur directeur. Réciproquement, une telle équation définit toujours une droite."
+     },
+     {
+      "t": "tip",
+      "title": "Équation de la droite passant par A de vecteur directeur u(α ; β)",
+      "x": [
+       "M(x ; y) est sur d ⇔ ~AM~(x − x_A ; y − y_A) et ~u~(α ; β) sont colinéaires.",
+       "Écrivez det(~AM~, ~u~) = 0 : (x − x_A) × β − (y − y_A) × α = 0.",
+       "Développez et réduisez.",
+       "Vérifiez en remplaçant x et y par les coordonnées de A."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Avec un point et un vecteur directeur",
+      "q": "Équation de la droite d passant par A(1 ; 2) de vecteur directeur ~u~(2 ; −1).",
+      "s": [
+       "M(x ; y) ∈ d ⇔ ~AM~(x − 1 ; y − 2) et ~u~(2 ; −1) colinéaires.",
+       "(x − 1)(−1) − (y − 2)(2) = 0 ⇔ −x + 1 − 2y + 4 = 0 ⇔ **x + 2y − 5 = 0** (en multipliant par −1).",
+       "Vérification avec A : 1 + 4 − 5 = 0 ✓."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Avec deux points",
+      "q": "Équation de la droite (AB) avec A(0 ; 1) et B(2 ; 5).",
+      "s": [
+       "Vecteur directeur : ~AB~(2 ; 4).",
+       "det(~AM~, ~AB~) = x × 4 − (y − 1) × 2 = 4x − 2y + 2 = 0, soit **2x − y + 1 = 0**.",
+       "Vérification : A : 0 − 1 + 1 = 0 ✓ ; B : 4 − 5 + 1 = 0 ✓."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Lire une équation",
+      "q": "Donner un vecteur directeur et un point de la droite 2x − 3y + 6 = 0.",
+      "s": [
+       "a = 2, b = −3 : un vecteur directeur est ~u~(−b ; a) = **(3 ; 2)**.",
+       "Pour x = 0 : −3y + 6 = 0, y = 2. Le point **(0 ; 2)** est sur la droite."
+      ]
+     },
+     {
+      "t": "lab",
+      "mode": "line",
+      "title": "équation d’une droite",
+      "x": "Déplacez A (un point de la droite) et P (l’extrémité du vecteur directeur ~u~ = ~AP~). L’équation est recalculée en direct.",
+      "range": {
+       "x": [
+        -5,
+        6
+       ],
+       "y": [
+        -4,
+        5
+       ]
+      },
+      "goals": [
+       {
+        "id": "o"
+       },
+       {
+        "id": "horiz"
+       },
+       {
+        "id": "vert"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Droite",
+       "Équation",
+       "Vecteur directeur"
+      ],
+      "rows": [
+       [
+        "Cartésienne",
+        "ax + by + c = 0",
+        "~u~(−b ; a)"
+       ],
+       [
+        "Réduite (non verticale)",
+        "y = mx + p",
+        "~u~(1 ; m)"
+       ],
+       [
+        "Verticale",
+        "x = k",
+        "~u~(0 ; 1)"
+       ],
+       [
+        "Horizontale",
+        "y = k",
+        "~u~(1 ; 0)"
+       ]
+      ],
+      "cap": "Les différentes formes d’équation"
+     },
+     {
+      "t": "h",
+      "x": "4. Équation réduite et coefficient directeur"
+     },
+     {
+      "t": "p",
+      "x": "Si b ≠ 0, on peut isoler y : **y = mx + p**. Le nombre m est le **coefficient directeur** (la pente) et p l’**ordonnée à l’origine**. Si ~u~(α ; β) dirige la droite avec α ≠ 0, alors **m = β/α**."
+     },
+     {
+      "t": "ex",
+      "title": "De la forme cartésienne à la forme réduite",
+      "q": "Donner l’équation réduite de la droite 2x − 3y + 6 = 0.",
+      "s": [
+       "On isole y : −3y = −2x − 6.",
+       "On divise par −3 : **y = ⅔x + 2**. Coefficient directeur ⅔, ordonnée à l’origine 2."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Une droite a une **infinité** d’équations cartésiennes (on peut tout multiplier par un même nombre non nul : x + 2y − 5 = 0 et 2x + 4y − 10 = 0 représentent la même droite), mais **une seule** équation réduite."
+     },
+     {
+      "t": "h",
+      "x": "5. Position relative de deux droites"
+     },
+     {
+      "t": "p",
+      "x": "Deux droites sont **parallèles** si leurs vecteurs directeurs sont colinéaires (pour ax + by + c = 0 et a′x + b′y + c′ = 0 : ab′ − ba′ = 0). Sinon elles sont **sécantes** : on trouve leur point d’intersection en résolvant le système formé par les deux équations."
+     },
+     {
+      "t": "ex",
+      "title": "Parallèles ou confondues ?",
+      "q": "Les droites d : 3x − 2y + 1 = 0 et d′ : 6x − 4y + 5 = 0 sont-elles parallèles ? confondues ?",
+      "s": [
+       "Vecteurs directeurs (2 ; 3) et (4 ; 6) : det = 2 × 6 − 3 × 4 = 0 : **parallèles**.",
+       "Le point (1 ; 2) est sur d (3 − 4 + 1 = 0) mais pas sur d′ (6 − 8 + 5 = 3 ≠ 0).",
+       "Les droites sont **strictement parallèles** (non confondues)."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Point d’intersection",
+      "q": "d : x + 2y − 5 = 0 et d′ : 2x − y = 0. Trouver leur point d’intersection.",
+      "s": [
+       "d′ donne y = 2x. On remplace dans d : x + 4x − 5 = 0, donc x = 1 et y = 2.",
+       "Les droites se coupent en **(1 ; 2)**. Vérification : 1 + 4 − 5 = 0 ✓ et 2 − 2 = 0 ✓."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Un point sur une droite",
+      "q": "A(0 ; 1), B(2 ; 5). Déterminer y pour que M(3 ; y) soit sur (AB).",
+      "s": [
+       "~AB~(2 ; 4) et ~AM~(3 ; y − 1).",
+       "M ∈ (AB) ⇔ det = 2(y − 1) − 4 × 3 = 0 ⇔ 2y − 14 = 0 ⇔ **y = 7**."
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "droites",
+      "kinds": [
+       "lineq",
+       "intersect"
+      ],
+      "x": "Pour les équations, toute équation proportionnelle à la bonne est acceptée."
+     },
+     {
+      "t": "try",
+      "title": "Écrire une équation",
+      "q": "Donner une équation cartésienne ax + by + c = 0 de la droite passant par A(2 ; −1) de vecteur directeur ~u~(3 ; 1).",
+      "prop": true,
+      "fields": [
+       {
+        "l": "a =",
+        "a": 1
+       },
+       {
+        "l": "b =",
+        "a": -3
+       },
+       {
+        "l": "c =",
+        "a": -5
+       }
+      ],
+      "hints": [
+       "~AM~(x − 2 ; y + 1) et ~u~(3 ; 1) doivent être colinéaires.",
+       "det = (x − 2) × 1 − (y + 1) × 3."
+      ],
+      "s": [
+       "(x − 2) × 1 − (y + 1) × 3 = 0 ⇔ x − 2 − 3y − 3 = 0 ⇔ **x − 3y − 5 = 0**.",
+       "Vérification : 2 + 3 − 5 = 0 ✓. Toute équation proportionnelle (par exemple 2x − 6y − 10 = 0) est aussi correcte."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Position relative",
+      "q": "Les droites d : 2x + y − 3 = 0 et d′ : −4x − 2y + 6 = 0 sont…",
+      "choices": [
+       "sécantes",
+       "strictement parallèles",
+       "confondues",
+       "perpendiculaires"
+      ],
+      "a": 2,
+      "hints": [
+       "Comparez les coefficients : que se passe-t-il si l’on multiplie l’équation de d par −2 ?"
+      ],
+      "s": [
+       "−2 × (2x + y − 3) = −4x − 2y + 6 : les deux équations sont proportionnelles.",
+       "Elles décrivent la même droite : d et d′ sont **confondues**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "6. Bilan de Seconde sur les vecteurs"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Erreur fréquente",
+       "Correction"
+      ],
+      "rows": [
+       [
+        "~AB~(x_A − x_B ; y_A − y_B)",
+        "Arrivée moins départ"
+       ],
+       [
+        "Confondre AB et ~AB~",
+        "AB est un nombre positif ; ~AB~ est un vecteur"
+       ],
+       [
+        "~AB~ = ~CD~ pour ABCD parallélogramme",
+        "Il faut ~AB~ = ~DC~"
+       ],
+       [
+        "xx′ − yy′ pour la colinéarité",
+        "xy′ − yx′"
+       ],
+       [
+        "Oublier la racine dans la norme",
+        "√(x² + y²)"
+       ],
+       [
+        "Norme dans un repère non orthonormé",
+        "Vérifier l’hypothèse « orthonormé »"
+       ],
+       [
+        "Alignement avec ~AB~ et ~CD~",
+        "Un point commun : ~AB~ et ~AC~"
+       ],
+       [
+        "Diviser par une coordonnée nulle",
+        "Utiliser le déterminant"
+       ],
+       [
+        "Oublier un signe en calculant 2~AB~ − 3~AC~",
+        "Distribuer le coefficient sur chaque coordonnée"
+       ],
+       [
+        "Ne pas conclure",
+        "« Donc A, B, C sont alignés. »"
+       ]
+      ],
+      "cap": "Les dix erreurs les plus fréquentes"
+     },
+     {
+      "t": "key",
+      "x": [
+       "A, B, C alignés ⇔ ~AB~ et ~AC~ colinéaires.",
+       "(AB) // (CD) ⇔ ~AB~ et ~CD~ colinéaires.",
+       "ax + by + c = 0 a pour vecteur directeur (−b ; a).",
+       "Équation par un point A et ~u~ : det(~AM~, ~u~) = 0.",
+       "Droites parallèles ⇔ vecteurs directeurs colinéaires ; sinon on résout le système.",
+       "Toujours conclure par une phrase."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Pour prouver que A, B, C sont alignés, on montre que…",
+      "o": [
+       "~AB~ et ~AC~ sont colinéaires",
+       "~AB~ = ~AC~",
+       "~AB~ et ~CD~ sont colinéaires",
+       "AB = AC"
+      ],
+      "a": 0,
+      "e": "Deux vecteurs colinéaires ayant un point commun : les points sont sur une même droite."
+     },
+     {
+      "q": "Un vecteur directeur de la droite 3x − 5y + 1 = 0 est…",
+      "o": [
+       "(5 ; 3)",
+       "(3 ; −5)",
+       "(−5 ; 3)",
+       "(3 ; 5)"
+      ],
+      "a": 0,
+      "e": "ax + by + c = 0 a pour vecteur directeur (−b ; a) = (5 ; 3)."
+     },
+     {
+      "q": "La droite y = 2x − 1 a pour vecteur directeur…",
+      "o": [
+       "(1 ; 2)",
+       "(2 ; 1)",
+       "(2 ; −1)",
+       "(−1 ; 2)"
+      ],
+      "a": 0,
+      "e": "y = mx + p a pour vecteur directeur (1 ; m)."
+     },
+     {
+      "q": "Les droites x + 2y − 1 = 0 et 2x + 4y + 3 = 0 sont…",
+      "o": [
+       "strictement parallèles",
+       "sécantes",
+       "confondues",
+       "perpendiculaires"
+      ],
+      "a": 0,
+      "e": "Coefficients proportionnels pour x et y (det = 1 × 4 − 2 × 2 = 0) mais pas pour la constante."
+     },
+     {
+      "q": "Une équation de la droite passant par A(0 ; 3) de vecteur directeur (1 ; 2) est…",
+      "o": [
+       "2x − y + 3 = 0",
+       "x + 2y − 3 = 0",
+       "2x + y − 3 = 0",
+       "x − 2y + 6 = 0"
+      ],
+      "a": 0,
+      "e": "det(~AM~, ~u~) = x × 2 − (y − 3) × 1 = 2x − y + 3."
+     },
+     {
+      "q": "A(0 ; 0), B(2 ; 1), C(4 ; 3). Les points A, B, C…",
+      "o": [
+       "ne sont pas alignés",
+       "sont alignés",
+       "forment un parallélogramme",
+       "sont confondus"
+      ],
+      "a": 0,
+      "e": "~AB~(2 ; 1), ~AC~(4 ; 3) : det = 6 − 4 = 2 ≠ 0."
+     }
+    ],
+    "gloss": [
+     [
+      "Vecteur directeur",
+      "Vecteur non nul dont la direction est celle de la droite."
+     ],
+     [
+      "Équation cartésienne",
+      "Équation ax + by + c = 0, avec (a ; b) ≠ (0 ; 0), vérifiée par les points de la droite et eux seuls."
+     ],
+     [
+      "Équation réduite",
+      "Équation y = mx + p d’une droite non verticale ; m est le coefficient directeur."
+     ],
+     [
+      "Coefficient directeur",
+      "Nombre m de y = mx + p ; si u(α ; β) dirige la droite, m = β/α."
+     ],
+     [
+      "Droites sécantes",
+      "Droites non parallèles ; elles ont un unique point commun."
+     ],
+     [
+      "Points alignés",
+      "Points situés sur une même droite ; A, B, C alignés si AB et AC sont colinéaires."
      ]
     ]
    },
@@ -3801,219 +5610,412 @@
    },
    {
     "id": "produit-scalaire",
-    "title": "Produit scalaire, orthogonalité et cercles",
-    "time": 16,
-    "sum": "Calculer un produit scalaire de plusieurs manières, déterminer des angles et des orthogonalités, écrire une équation de droite par vecteur normal et de cercle.",
+    "title": "Produit scalaire 1 — Définitions et calculs",
+    "time": 35,
+    "sum": "Connaître les quatre expressions du produit scalaire (normes et angle, projeté orthogonal, coordonnées, normes seules), savoir choisir la bonne et calculer avec les règles de bilinéarité.",
     "blocks": [
+     {
+      "t": "p",
+      "x": "En Seconde, le **déterminant** testait le parallélisme. En Première, le **produit scalaire** mesure à quel point deux vecteurs « vont dans la même direction ». Il sert à calculer des **angles**, des **longueurs** et à prouver des **perpendicularités**."
+     },
+     {
+      "t": "key",
+      "x": [
+       "**Prérequis à revoir** (chapitres Vecteurs de Seconde) : coordonnées d’un vecteur, norme √(x² + y²), relation de Chasles, colinéarité.",
+       "Trigonométrie : cos θ dans un triangle rectangle (côté adjacent / hypoténuse) et valeurs remarquables (cos 60° = ½, cos 90° = 0, cos 120° = −½)."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "1. Avec les normes et l’angle"
+     },
      {
       "t": "def",
       "title": "Produit scalaire",
-      "x": "Pour deux vecteurs u(x ; y) et v(x′ ; y′) dans un repère orthonormé : **u · v = xx′ + yy′ = ‖u‖ × ‖v‖ × cos θ**, où θ est l’angle entre u et v. Le résultat est un **nombre** (pas un vecteur)."
+      "x": "Pour deux vecteurs non nuls ~u~ et ~v~ formant un angle θ : **~u~ · ~v~ = ‖~u~‖ × ‖~v~‖ × cos θ**. Si l’un des vecteurs est nul, ~u~ · ~v~ = 0. Le résultat est un **nombre réel**, pas un vecteur."
      },
      {
-      "t": "form",
-      "title": "Propriétés",
-      "x": [
-       "u · v = v · u",
-       "u · (v + w) = u · v + u · w ;  (k u) · v = k (u · v)",
-       "u · u = ‖u‖²",
-       "u · v = ½(‖u + v‖² − ‖u‖² − ‖v‖²)",
-       "u ⊥ v ⇔ u · v = 0 (vecteurs non nuls)"
+      "t": "p",
+      "x": "**Intuition.** cos θ mesure l’« accord » des directions : il vaut 1 quand les vecteurs vont dans le même sens, 0 quand ils sont perpendiculaires, −1 quand ils sont opposés. Le produit scalaire pondère cet accord par les longueurs."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Angle θ",
+       "cos θ",
+       "Signe de ~u~ · ~v~"
+      ],
+      "rows": [
+       [
+        "0° (même sens)",
+        "1",
+        "positif, maximal : ‖~u~‖ × ‖~v~‖"
+       ],
+       [
+        "entre 0° et 90° (aigu)",
+        "positif",
+        "positif"
+       ],
+       [
+        "90° (droit)",
+        "0",
+        "**nul**"
+       ],
+       [
+        "entre 90° et 180° (obtus)",
+        "négatif",
+        "négatif"
+       ],
+       [
+        "180° (sens contraires)",
+        "−1",
+        "négatif, minimal : −‖~u~‖ × ‖~v~‖"
+       ]
+      ],
+      "cap": "Le signe du produit scalaire dépend de l’angle."
+     },
+     {
+      "t": "lab",
+      "mode": "dot",
+      "title": "produit scalaire, angle et projection",
+      "x": "Déplacez les extrémités de ~u~ (bleu) et de ~v~ (orange). Observez le signe du produit, l’angle et le projeté H de l’extrémité de ~v~ sur la direction de ~u~.",
+      "range": {
+       "x": [
+        -5,
+        6
+       ],
+       "y": [
+        -4,
+        5
+       ]
+      },
+      "goals": [
+       {
+        "id": "zero"
+       },
+       {
+        "id": "neg"
+       },
+       {
+        "id": "same"
+       }
       ]
      },
      {
       "t": "ex",
-      "title": "Calcul et angle",
-      "q": "A(1 ; 2), B(4 ; 6), C(5 ; 1). Calculer AB · AC et l’angle BAC.",
+      "title": "Avec l’angle",
+      "q": "‖~u~‖ = 3 et ‖~v~‖ = 4. Calculer ~u~ · ~v~ si l’angle entre ~u~ et ~v~ vaut a) 60° ; b) 120° ; c) 90°.",
       "s": [
-       "AB = (3 ; 4), AC = (4 ; −1) : AB · AC = 3 × 4 + 4 × (−1) = **8**.",
-       "‖AB‖ = 5 et ‖AC‖ = √17.",
-       "cos(BAC) = 8/(5√17) ≈ 0,388 donc BAC ≈ **67,2°**."
-      ]
-     },
-     {
-      "t": "fig",
-      "type": "vec",
-      "x": [
-       0,
-       7
-      ],
-      "y": [
-       0,
-       7
-      ],
-      "vecs": [
-       {
-        "a": [
-         1,
-         2
-        ],
-        "b": [
-         4,
-         6
-        ],
-        "l": "AB"
-       },
-       {
-        "a": [
-         1,
-         2
-        ],
-        "b": [
-         5,
-         1
-        ],
-        "l": "AC",
-        "c": 1
-       }
-      ],
-      "pts": [
-       {
-        "x": 1,
-        "y": 2,
-        "l": "A"
-       },
-       {
-        "x": 4,
-        "y": 6,
-        "l": "B"
-       },
-       {
-        "x": 5,
-        "y": 1,
-        "l": "C"
-       }
-      ],
-      "cap": "Les vecteurs AB (3 ; 4) et AC (4 ; −1) issus de A(1 ; 2) forment un angle d’environ 67°."
-     },
-     {
-      "t": "ex",
-      "title": "Orthogonalité",
-      "q": "Les vecteurs u(2 ; −3) et v(6 ; 4) sont-ils orthogonaux ? Trouver k pour que w(k ; 5) soit orthogonal à u.",
-      "s": [
-       "u · v = 12 − 12 = 0 : **orthogonaux**.",
-       "u · w = 2k − 15 = 0 donc **k = 7,5**."
+       "a) 3 × 4 × cos 60° = 12 × ½ = **6**.",
+       "b) 3 × 4 × cos 120° = 12 × (−½) = **−6**.",
+       "c) 3 × 4 × cos 90° = **0** : les vecteurs sont orthogonaux."
       ]
      },
      {
       "t": "h",
-      "x": "Droites et vecteur normal"
-     },
-     {
-      "t": "def",
-      "title": "Vecteur normal",
-      "x": "Un **vecteur normal** à une droite d est un vecteur non nul orthogonal à d. Si n(a ; b) est normal à d, alors d a une équation **ax + by + c = 0**. Réciproquement, ax + by + c = 0 admet n(a ; b) pour vecteur normal."
-     },
-     {
-      "t": "ex",
-      "title": "Équation par vecteur normal",
-      "q": "Trouver l’équation de la droite d passant par A(2 ; 1) de vecteur normal n(3 ; −2).",
-      "s": [
-       "d : 3x − 2y + c = 0.",
-       "A ∈ d : 3 × 2 − 2 × 1 + c = 0 donc c = −4.",
-       "**d : 3x − 2y − 4 = 0**."
-      ]
-     },
-     {
-      "t": "h",
-      "x": "Équation d’un cercle"
+      "x": "2. Avec le projeté orthogonal"
      },
      {
       "t": "form",
-      "title": "Cercle de centre Ω(a ; b) et de rayon r",
+      "title": "Projection",
       "x": [
-       "(x − a)² + (y − b)² = r²"
+       "H projeté orthogonal de C sur (AB) :  ~AB~ · ~AC~ = ~AB~ · ~AH~",
+       "= AB × AH si ~AB~ et ~AH~ sont de même sens",
+       "= −AB × AH si ~AB~ et ~AH~ sont de sens contraires"
       ],
-      "n": "un point M(x ; y) est sur le cercle si ΩM = r."
-     },
-     {
-      "t": "ex",
-      "title": "Lire une équation de cercle",
-      "q": "Écrire le cercle de centre Ω(1 ; −2) et de rayon 3. Reconnaître x² + y² − 4x + 6y − 3 = 0.",
-      "s": [
-       "Premier cercle : (x − 1)² + (y + 2)² = 9.",
-       "x² − 4x = (x − 2)² − 4 et y² + 6y = (y + 3)² − 9.",
-       "L’équation devient (x − 2)² + (y + 3)² − 4 − 9 − 3 = 0, soit (x − 2)² + (y + 3)² = 16 : cercle de centre **(2 ; −3)** et de rayon **4**."
-      ]
-     },
-     {
-      "t": "ex",
-      "title": "Cercle de diamètre [AB]",
-      "q": "Donner l’équation du cercle de diamètre [AB] avec A(−1 ; 0) et B(3 ; 2).",
-      "s": [
-       "M(x ; y) est sur le cercle de diamètre [AB] ⇔ MA · MB = 0 (angle droit en M).",
-       "MA = (−1 − x ; −y), MB = (3 − x ; 2 − y) : MA · MB = (−1 − x)(3 − x) + (−y)(2 − y) = x² − 2x − 3 + y² − 2y.",
-       "Équation : **x² + y² − 2x − 2y − 3 = 0**, soit (x − 1)² + (y − 1)² = 5 (centre (1 ; 1), rayon √5)."
-      ]
+      "n": "On remplace un vecteur « en biais » par son ombre sur l’autre direction."
      },
      {
       "t": "fig",
       "type": "geo",
       "pts": {
        "A": [
-        20,
-        50
+        8,
+        15
        ],
        "B": [
-        80,
-        50
+        92,
+        15
        ],
-       "M": [
-        50,
+       "C": [
+        58,
+        85
+       ],
+       "H": [
+        58,
+        15,
+        0,
         20
-       ],
-       "O": [
-        50,
-        50
        ]
       },
       "polys": [
        [
         "A",
-        "M",
-        "B"
-       ]
-      ],
-      "rights": [
-       [
-        "A",
-        "M",
-        "B"
-       ]
-      ],
-      "circles": [
-       [
-        "O",
-        30
+        "B",
+        "C"
        ]
       ],
       "segs": [
        [
-        "A",
-        "B",
+        "C",
+        "H",
         "",
-        null,
-        false
+        3,
+        true
        ]
       ],
-      "cap": "Un point M du cercle de diamètre [AB] voit [AB] sous un angle droit : MA · MB = 0."
+      "rights": [
+       [
+        "H",
+        "B",
+        "C"
+       ]
+      ],
+      "notes": [
+       [
+        30,
+        8,
+        "AH = 3"
+       ],
+       [
+        72,
+        8,
+        "AB = 5"
+       ]
+      ],
+      "cap": "Projeté orthogonal : AB · AC = AB × AH = 5 × 3 = 15."
      },
      {
-      "t": "key",
+      "t": "ex",
+      "title": "Dans un carré",
+      "q": "ABCD est un carré de côté 4. Calculer ~AB~ · ~AC~, ~AB~ · ~CD~ et ~AB~ · ~BC~.",
+      "s": [
+       "Le projeté de C sur (AB) est B : ~AB~ · ~AC~ = ~AB~ · ~AB~ = AB² = **16**.",
+       "~CD~ = −~AB~ : ~AB~ · ~CD~ = −AB² = **−16**.",
+       "(AB) ⊥ (BC) : ~AB~ · ~BC~ = **0**."
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Quand utiliser la projection ?",
       "x": [
-       "u · v = xx′ + yy′ = ‖u‖‖v‖ cos θ ; orthogonaux ⇔ u · v = 0.",
-       "Droite : ax + by + c = 0 de vecteur normal (a ; b).",
-       "Cercle : (x − a)² + (y − b)² = r² ; centre et rayon se lisent après complétion du carré."
+       "La figure contient un angle droit visible (carré, rectangle, triangle rectangle, hauteur).",
+       "Projetez l’extrémité de l’un des vecteurs sur la droite qui porte l’autre.",
+       "Faites attention au sens : même sens → +, sens contraires → −."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "3. Avec les coordonnées"
+     },
+     {
+      "t": "form",
+      "title": "En repère orthonormé",
+      "x": [
+       "~u~(x ; y) et ~v~(x′ ; y′)  ⇒  ~u~ · ~v~ = xx′ + yy′",
+       "~u~ · ~u~ = x² + y² = ‖~u~‖²"
+      ],
+      "n": "Valable **uniquement** dans un repère orthonormé."
+     },
+     {
+      "t": "ex",
+      "title": "Orthogonalité",
+      "q": "~u~(3 ; −2) et ~v~(4 ; 6). Calculer ~u~ · ~v~.",
+      "s": [
+       "~u~ · ~v~ = 3 × 4 + (−2) × 6 = 12 − 12 = **0**.",
+       "Les vecteurs sont **orthogonaux**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Produit scalaire et angle",
+      "q": "A(1 ; 2), B(4 ; 6), C(5 ; 1). Calculer ~AB~ · ~AC~ puis l’angle BAC.",
+      "s": [
+       "~AB~(3 ; 4) et ~AC~(4 ; −1) : ~AB~ · ~AC~ = 12 − 4 = **8**.",
+       "AB = 5 et AC = √17.",
+       "cos(BAC) = 8 / (5√17) ≈ 0,388, donc **BAC ≈ 67,2°**."
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "produit scalaire en coordonnées",
+      "kinds": [
+       "dot"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "4. Avec les normes seulement"
+     },
+     {
+      "t": "form",
+      "title": "Identités de polarisation",
+      "x": [
+       "~u~ · ~v~ = ½(‖~u~ + ~v~‖² − ‖~u~‖² − ‖~v~‖²)",
+       "~u~ · ~v~ = ½(‖~u~‖² + ‖~v~‖² − ‖~u~ − ~v~‖²)"
+      ],
+      "n": "Utiles quand on connaît les trois côtés d’un triangle."
+     },
+     {
+      "t": "ex",
+      "title": "Trois longueurs",
+      "q": "‖~u~‖ = 3, ‖~v~‖ = 4 et ‖~u~ + ~v~‖ = 6. Calculer ~u~ · ~v~.",
+      "s": [
+       "~u~ · ~v~ = ½(36 − 9 − 16) = ½ × 11 = **5,5**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "5. Règles de calcul"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Propriété",
+       "Écriture"
+      ],
+      "rows": [
+       [
+        "Symétrie",
+        "~u~ · ~v~ = ~v~ · ~u~"
+       ],
+       [
+        "Bilinéarité",
+        "~u~ · (~v~ + ~w~) = ~u~ · ~v~ + ~u~ · ~w~ ;  (k~u~) · ~v~ = k(~u~ · ~v~)"
+       ],
+       [
+        "Carré scalaire",
+        "~u~ · ~u~ = ‖~u~‖²"
+       ],
+       [
+        "Identité 1",
+        "‖~u~ + ~v~‖² = ‖~u~‖² + 2~u~ · ~v~ + ‖~v~‖²"
+       ],
+       [
+        "Identité 2",
+        "‖~u~ − ~v~‖² = ‖~u~‖² − 2~u~ · ~v~ + ‖~v~‖²"
+       ],
+       [
+        "Identité 3",
+        "(~u~ + ~v~) · (~u~ − ~v~) = ‖~u~‖² − ‖~v~‖²"
+       ]
+      ],
+      "cap": "On développe comme avec les identités remarquables."
+     },
+     {
+      "t": "ex",
+      "title": "Une norme à partir d’un produit scalaire",
+      "q": "‖~u~‖ = 3, ‖~v~‖ = 4 et ~u~ · ~v~ = −6. Calculer ‖~u~ + ~v~‖.",
+      "s": [
+       "‖~u~ + ~v~‖² = 9 + 2 × (−6) + 16 = 13.",
+       "**‖~u~ + ~v~‖ = √13**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Développer",
+      "q": "‖~u~‖ = 2, ‖~v~‖ = 1 et ~u~ · ~v~ = 1. Calculer (2~u~ − ~v~) · (~u~ + 3~v~).",
+      "s": [
+       "On développe : 2~u~ · ~u~ + 6~u~ · ~v~ − ~v~ · ~u~ − 3~v~ · ~v~ = 2‖~u~‖² + 5~u~ · ~v~ − 3‖~v~‖².",
+       "= 2 × 4 + 5 × 1 − 3 × 1 = **10**."
       ]
      },
      {
       "t": "warn",
-      "x": "u · v est un nombre, pas un vecteur ; et u · v = 0 ne veut pas dire u = 0 ou v = 0 : les vecteurs peuvent être orthogonaux."
+      "x": "Le produit scalaire est un **nombre** : écrire « ~u~ · ~v~ = ~0~ » est une faute. La formule xx′ + yy′ n’est valable qu’en repère **orthonormé**. Et ~u~ · ~v~ = ~u~ · ~w~ n’entraîne **pas** ~v~ = ~w~ : on ne « simplifie » pas par ~u~."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Données de l’énoncé",
+       "Formule à choisir"
+      ],
+      "rows": [
+       [
+        "Coordonnées en repère orthonormé",
+        "xx′ + yy′"
+       ],
+       [
+        "Deux longueurs et l’angle",
+        "‖~u~‖ × ‖~v~‖ × cos θ"
+       ],
+       [
+        "Un angle droit sur la figure",
+        "Projeté orthogonal"
+       ],
+       [
+        "Les trois côtés d’un triangle",
+        "Polarisation (ou Al-Kashi)"
+       ]
+      ],
+      "cap": "Quelle expression du produit scalaire ?"
+     },
+     {
+      "t": "try",
+      "title": "Avec les coordonnées",
+      "q": "~u~(−2 ; 5) et ~v~(3 ; 1) dans un repère orthonormé. Calculer ~u~ · ~v~.",
+      "fields": [
+       {
+        "l": "~u~ · ~v~ =",
+        "a": -1
+       }
+      ],
+      "hints": [
+       "xx′ + yy′ = (−2) × 3 + 5 × 1."
+      ],
+      "s": [
+       "~u~ · ~v~ = −6 + 5 = **−1** (angle légèrement obtus)."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Dans un carré",
+      "q": "ABCD est un carré de côté 3. Calculer ~AB~ · ~AC~.",
+      "fields": [
+       {
+        "l": "~AB~ · ~AC~ =",
+        "a": 9
+       }
+      ],
+      "hints": [
+       "Projetez C sur la droite (AB) : où tombe-t-il ?"
+      ],
+      "s": [
+       "Le projeté orthogonal de C sur (AB) est B.",
+       "~AB~ · ~AC~ = ~AB~ · ~AB~ = AB² = **9**."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Le signe",
+      "q": "Deux vecteurs non nuls forment un angle de 135°. Leur produit scalaire est…",
+      "choices": [
+       "positif",
+       "nul",
+       "négatif",
+       "impossible à prévoir"
+      ],
+      "a": 2,
+      "hints": [
+       "Quel est le signe de cos 135° ?"
+      ],
+      "s": [
+       "cos 135° = −√2/2 < 0 et les normes sont positives : le produit scalaire est **négatif**."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "~u~ · ~v~ = ‖~u~‖‖~v~‖ cos θ = xx′ + yy′ (repère orthonormé).",
+       "Projeté : ~AB~ · ~AC~ = ~AB~ · ~AH~ = ±AB × AH.",
+       "~u~ · ~u~ = ‖~u~‖² ; ~u~ · ~v~ = ½(‖~u~ + ~v~‖² − ‖~u~‖² − ‖~v~‖²).",
+       "Signe : positif si angle aigu, nul si angle droit, négatif si obtus."
+      ]
      }
     ],
     "quiz": [
      {
-      "q": "Pour u(2 ; 3) et v(4 ; −1), u · v =…",
+      "q": "Pour ~u~(2 ; 3) et ~v~(4 ; −1), ~u~ · ~v~ =…",
       "o": [
        "5",
        "11",
@@ -4024,15 +6026,749 @@
       "e": "2 × 4 + 3 × (−1) = 5."
      },
      {
-      "q": "u(1 ; 2) et v(−4 ; 2) sont…",
+      "q": "‖~u~‖ = 2, ‖~v~‖ = 5 et l’angle vaut 60°. ~u~ · ~v~ =…",
+      "o": [
+       "5",
+       "10",
+       "5√3",
+       "−5"
+      ],
+      "a": 0,
+      "e": "2 × 5 × cos 60° = 10 × ½ = 5."
+     },
+     {
+      "q": "Un produit scalaire négatif signifie que l’angle entre les vecteurs est…",
+      "o": [
+       "obtus",
+       "aigu",
+       "droit",
+       "nul"
+      ],
+      "a": 0,
+      "e": "Le cosinus est négatif entre 90° et 180°."
+     },
+     {
+      "q": "‖~u~ − ~v~‖² est égal à…",
+      "o": [
+       "‖~u~‖² − 2~u~ · ~v~ + ‖~v~‖²",
+       "‖~u~‖² − ‖~v~‖²",
+       "‖~u~‖² + ‖~v~‖²",
+       "(‖~u~‖ − ‖~v~‖)²"
+      ],
+      "a": 0,
+      "e": "C’est l’analogue de (a − b)² = a² − 2ab + b²."
+     },
+     {
+      "q": "Dans un carré ABCD de côté 2, ~AB~ · ~AD~ vaut…",
+      "o": [
+       "0",
+       "4",
+       "2",
+       "−4"
+      ],
+      "a": 0,
+      "e": "(AB) ⊥ (AD) : le produit scalaire est nul."
+     }
+    ],
+    "gloss": [
+     [
+      "Produit scalaire",
+      "Nombre u · v = ‖u‖ × ‖v‖ × cos θ ; en repère orthonormé, xx′ + yy′."
+     ],
+     [
+      "Projeté orthogonal",
+      "Point H de la droite (AB) tel que (CH) soit perpendiculaire à (AB)."
+     ],
+     [
+      "Carré scalaire",
+      "u · u = ‖u‖² : le produit scalaire d’un vecteur par lui-même est le carré de sa norme."
+     ],
+     [
+      "Bilinéarité",
+      "Le produit scalaire se développe comme un produit : u · (v + w) = u · v + u · w et (ku) · v = k(u · v)."
+     ],
+     [
+      "Polarisation",
+      "Formule u · v = ½(‖u + v‖² − ‖u‖² − ‖v‖²) qui calcule un produit scalaire avec des normes seulement."
+     ]
+    ]
+   },
+   {
+    "id": "produit-scalaire-applications",
+    "title": "Produit scalaire 2 — Angles, orthogonalité et Al-Kashi",
+    "time": 30,
+    "sum": "Démontrer une orthogonalité, calculer un angle avec le cosinus, appliquer le théorème d’Al-Kashi dans un triangle quelconque et transformer MA · MB avec le milieu de [AB].",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Le produit scalaire répond à deux questions : « ces deux droites sont-elles perpendiculaires ? » et « quel angle forment-elles ? ». Il généralise aussi le théorème de Pythagore à **tous** les triangles."
+     },
+     {
+      "t": "h",
+      "x": "1. Orthogonalité"
+     },
+     {
+      "t": "def",
+      "title": "Vecteurs orthogonaux",
+      "x": "~u~ et ~v~ sont **orthogonaux** lorsque **~u~ · ~v~ = 0**. Pour des vecteurs non nuls, cela signifie que leurs directions sont perpendiculaires. Le vecteur nul est orthogonal à tous les vecteurs."
+     },
+     {
+      "t": "tip",
+      "title": "Montrer qu’un triangle est rectangle",
+      "x": [
+       "Repérez le sommet où l’angle droit semble se trouver (un schéma aide).",
+       "Calculez les deux vecteurs issus de ce sommet.",
+       "Calculez leur produit scalaire.",
+       "S’il est nul, concluez : « le triangle est rectangle en … »."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Triangle rectangle",
+      "q": "A(1 ; 0), B(4 ; 1), C(2 ; 7) dans un repère orthonormé. Montrer que ABC est rectangle.",
+      "s": [
+       "On teste le sommet B : ~BA~(−3 ; −1) et ~BC~(−2 ; 6).",
+       "~BA~ · ~BC~ = (−3)(−2) + (−1)(6) = 6 − 6 = 0.",
+       "(BA) ⊥ (BC) : **ABC est rectangle en B**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Trouver un paramètre",
+      "q": "Déterminer m pour que ~u~(m ; 2) et ~v~(3 ; −6) soient orthogonaux.",
+      "s": [
+       "~u~ · ~v~ = 3m − 12.",
+       "Orthogonaux ⇔ 3m − 12 = 0 ⇔ **m = 4**."
+      ]
+     },
+     {
+      "t": "lab",
+      "mode": "triangle",
+      "title": "Al-Kashi en direct",
+      "x": "Déplacez les sommets. L’angle en A est calculé avec Al-Kashi, et le signe de ~AB~ · ~AC~ confirme s’il est aigu, droit ou obtus.",
+      "range": {
+       "x": [
+        -2,
+        8
+       ],
+       "y": [
+        -2,
+        5
+       ]
+      },
+      "goals": [
+       {
+        "id": "right"
+       },
+       {
+        "id": "obtuse"
+       }
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "orthogonalité",
+      "kinds": [
+       "orthom",
+       "dot"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "2. Calculer un angle"
+     },
+     {
+      "t": "form",
+      "title": "Cosinus de l’angle",
+      "x": [
+       "cos θ = (~u~ · ~v~) / (‖~u~‖ × ‖~v~‖)"
+      ],
+      "n": "On calcule le produit scalaire avec les coordonnées, puis on divise par le produit des normes."
+     },
+     {
+      "t": "tip",
+      "title": "Avec la calculatrice",
+      "x": [
+       "Gardez les valeurs exactes (fractions, racines) le plus longtemps possible.",
+       "Vérifiez que cos θ est entre −1 et 1 ; sinon, il y a une erreur plus haut.",
+       "Calculatrice en **mode degrés** : θ = cos⁻¹(valeur). Arrondissez seulement à la fin."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Un angle remarquable",
+      "q": "~u~(1 ; √3) et ~v~(2 ; 0). Calculer l’angle entre ~u~ et ~v~.",
+      "s": [
+       "~u~ · ~v~ = 1 × 2 + √3 × 0 = 2.",
+       "‖~u~‖ = √(1 + 3) = 2 et ‖~v~‖ = 2.",
+       "cos θ = 2/4 = ½, donc **θ = 60°**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Angle d’un triangle",
+      "q": "A(1 ; 1), B(5 ; 2), C(2 ; 5). Mesure de l’angle BAC à 0,1° près.",
+      "s": [
+       "~AB~(4 ; 1) et ~AC~(1 ; 4) : ~AB~ · ~AC~ = 4 + 4 = 8.",
+       "AB = AC = √17.",
+       "cos(BAC) = 8/17, donc **BAC ≈ 61,9°**."
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "angles",
+      "kinds": [
+       "angle"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "3. Théorème d’Al-Kashi"
+     },
+     {
+      "t": "form",
+      "title": "Dans tout triangle ABC (a = BC, b = CA, c = AB)",
+      "x": [
+       "a² = b² + c² − 2bc cos Â",
+       "b² = a² + c² − 2ac cos B̂",
+       "c² = a² + b² − 2ab cos Ĉ"
+      ],
+      "n": "Si Â = 90°, cos Â = 0 et on retrouve **Pythagore**. Al-Kashi est un « Pythagore corrigé »."
+     },
+     {
+      "t": "p",
+      "x": "**Démonstration (à savoir refaire).** ~BC~ = ~AC~ − ~AB~ par Chasles. Donc a² = ‖~AC~ − ~AB~‖² = AC² − 2~AC~ · ~AB~ + AB² = b² + c² − 2bc cos Â."
+     },
+     {
+      "t": "tip",
+      "title": "Deux usages d’Al-Kashi",
+      "x": [
+       "Deux côtés et l’angle compris connus → on calcule le **troisième côté**.",
+       "Les trois côtés connus → on isole **cos** de l’angle, puis on utilise cos⁻¹.",
+       "L’angle cherché est toujours **opposé** au côté isolé à gauche du signe =."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Un côté",
+      "q": "Triangle ABC avec AB = 5, AC = 8 et Â = 60°. Calculer ~AB~ · ~AC~ puis BC.",
+      "s": [
+       "~AB~ · ~AC~ = 5 × 8 × cos 60° = **20**.",
+       "BC² = AB² + AC² − 2~AB~ · ~AC~ = 25 + 64 − 40 = 49.",
+       "**BC = 7**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Un angle",
+      "q": "Un triangle a pour côtés 4, 5 et 6. Calculer l’angle opposé au côté de longueur 6.",
+      "s": [
+       "36 = 16 + 25 − 2 × 4 × 5 × cos θ, donc 40 cos θ = 5.",
+       "cos θ = 5/40 = ⅛, donc **θ ≈ 82,8°**."
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "Al-Kashi",
+      "kinds": [
+       "kashi"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "4. Pour aller plus loin : MA · MB et le milieu"
+     },
+     {
+      "t": "form",
+      "title": "Avec I milieu de [AB]",
+      "x": [
+       "~MA~ · ~MB~ = MI² − ¼AB²"
+      ],
+      "n": "Preuve : ~MA~ = ~MI~ + ~IA~ et ~MB~ = ~MI~ − ~IA~ (car ~IB~ = −~IA~) ; on applique l’identité 3."
+     },
+     {
+      "t": "ex",
+      "title": "Ensembles de points",
+      "q": "AB = 6 et I est le milieu de [AB]. Décrire l’ensemble des points M tels que a) ~MA~ · ~MB~ = 0 ; b) ~MA~ · ~MB~ = 7.",
+      "s": [
+       "~MA~ · ~MB~ = MI² − 9.",
+       "a) MI² = 9, MI = 3 : c’est le **cercle de centre I et de rayon 3**, c’est-à-dire le cercle de diamètre [AB].",
+       "b) MI² = 16, MI = 4 : c’est le **cercle de centre I et de rayon 4**."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Le troisième côté",
+      "q": "Dans un triangle ABC, AB = 3, AC = 4 et Â = 60°. Calculer BC (valeur exacte ou au centième).",
+      "fields": [
+       {
+        "l": "BC =",
+        "a": 3.605551275463989,
+        "tol": 0.006
+       }
+      ],
+      "hints": [
+       "Al-Kashi : BC² = AB² + AC² − 2 × AB × AC × cos Â.",
+       "cos 60° = ½."
+      ],
+      "s": [
+       "BC² = 9 + 16 − 2 × 3 × 4 × ½ = 25 − 12 = 13.",
+       "**BC = √13 ≈ 3,61**."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Rectangle ?",
+      "q": "A(0 ; 0), B(3 ; 1), C(2 ; 4). En quel sommet le triangle ABC est-il rectangle ?",
+      "choices": [
+       "en A",
+       "en B",
+       "en C",
+       "il n’est pas rectangle"
+      ],
+      "a": 1,
+      "hints": [
+       "Testez chaque sommet : calculez les deux vecteurs issus de ce sommet et leur produit scalaire."
+      ],
+      "s": [
+       "En A : ~AB~(3 ; 1) · ~AC~(2 ; 4) = 6 + 4 = 10 ≠ 0.",
+       "En B : ~BA~(−3 ; −1) · ~BC~(−1 ; 3) = 3 − 3 = **0**.",
+       "Le triangle est **rectangle en B**."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "Orthogonaux ⇔ ~u~ · ~v~ = 0.",
+       "cos θ = ~u~ · ~v~ / (‖~u~‖ ‖~v~‖).",
+       "Al-Kashi : a² = b² + c² − 2bc cos Â (Pythagore si Â = 90°).",
+       "~MA~ · ~MB~ = MI² − ¼AB², avec I milieu de [AB]."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "~u~(2 ; −1) et ~v~(1 ; 2) sont…",
       "o": [
        "orthogonaux",
        "colinéaires",
        "égaux",
-       "de même norme"
+       "opposés"
       ],
       "a": 0,
-      "e": "u · v = −4 + 4 = 0."
+      "e": "2 × 1 + (−1) × 2 = 0."
+     },
+     {
+      "q": "Si ~u~ · ~v~ = 6, ‖~u~‖ = 3 et ‖~v~‖ = 4, alors cos θ =…",
+      "o": [
+       "½",
+       "2",
+       "¼",
+       "−½"
+      ],
+      "a": 0,
+      "e": "6 / 12 = ½, donc θ = 60°."
+     },
+     {
+      "q": "Dans un triangle de côtés a = 7, b = 5, c = 3, l’angle Â est…",
+      "o": [
+       "obtus",
+       "droit",
+       "aigu",
+       "nul"
+      ],
+      "a": 0,
+      "e": "cos Â = (25 + 9 − 49)/30 = −0,5 < 0 : Â = 120°."
+     },
+     {
+      "q": "Al-Kashi avec Â = 90° redonne…",
+      "o": [
+       "le théorème de Pythagore",
+       "le théorème de Thalès",
+       "la relation de Chasles",
+       "l’inégalité triangulaire"
+      ],
+      "a": 0,
+      "e": "cos 90° = 0 : a² = b² + c²."
+     },
+     {
+      "q": "I milieu de [AB], AB = 4. L’ensemble des M tels que ~MA~ · ~MB~ = 0 est…",
+      "o": [
+       "le cercle de centre I et de rayon 2",
+       "la médiatrice de [AB]",
+       "la droite (AB)",
+       "le point I"
+      ],
+      "a": 0,
+      "e": "~MA~ · ~MB~ = MI² − 4 = 0 ⇔ MI = 2."
+     }
+    ],
+    "gloss": [
+     [
+      "Vecteurs orthogonaux",
+      "Vecteurs dont le produit scalaire est nul ; non nuls, ils ont des directions perpendiculaires."
+     ],
+     [
+      "Théorème d’Al-Kashi",
+      "Dans un triangle : a² = b² + c² − 2bc cos Â ; il généralise Pythagore."
+     ],
+     [
+      "Cosinus d’un angle de vecteurs",
+      "cos θ = u · v / (‖u‖ ‖v‖)."
+     ],
+     [
+      "Triangle rectangle (preuve)",
+      "On montre que le produit scalaire des deux vecteurs issus du sommet est nul."
+     ],
+     [
+      "Relation MA · MB",
+      "Avec I milieu de [AB] : MA · MB = MI² − AB²/4."
+     ]
+    ]
+   },
+   {
+    "id": "produit-scalaire-droites-cercles",
+    "title": "Produit scalaire 3 — Vecteur normal, droites et cercles",
+    "time": 30,
+    "sum": "Utiliser un vecteur normal pour écrire l’équation d’une droite, construire perpendiculaires, hauteurs et tangentes, et écrire ou reconnaître l’équation d’un cercle.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "En Seconde, on décrivait une droite par un **vecteur directeur** (sa direction). En Première, on peut aussi la décrire par un **vecteur normal** (perpendiculaire à sa direction). C’est souvent plus rapide pour les perpendiculaires et les tangentes."
+     },
+     {
+      "t": "h",
+      "x": "1. Vecteur normal à une droite"
+     },
+     {
+      "t": "def",
+      "title": "Vecteur normal",
+      "x": "Un **vecteur normal** à une droite d est un vecteur **non nul** orthogonal à un vecteur directeur de d. La droite passant par A de vecteur normal ~n~ est l’ensemble des points M tels que **~AM~ · ~n~ = 0**."
+     },
+     {
+      "t": "form",
+      "title": "Lien avec l’équation cartésienne",
+      "x": [
+       "d : ax + by + c = 0  ⇔  ~n~(a ; b) est normal à d",
+       "vecteur directeur : ~u~(−b ; a), et ~u~ · ~n~ = −ba + ab = 0"
+      ],
+      "n": "Les coefficients de x et de y donnent directement un vecteur normal."
+     },
+     {
+      "t": "lab",
+      "mode": "normal",
+      "title": "droite de vecteur normal donné",
+      "x": "Déplacez A (point de la droite) et N (extrémité du vecteur normal ~n~ = ~AN~). La droite verte reste perpendiculaire à ~n~.",
+      "range": {
+       "x": [
+        -4,
+        7
+       ],
+       "y": [
+        -3,
+        6
+       ]
+      },
+      "goals": [
+       {
+        "id": "o"
+       },
+       {
+        "id": "horiz"
+       }
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Droite passant par A de vecteur normal n(a ; b)",
+      "x": [
+       "Écrivez d : ax + by + c = 0 avec les coordonnées de ~n~.",
+       "Remplacez x et y par les coordonnées de A pour trouver c.",
+       "Ou directement : a(x − x_A) + b(y − y_A) = 0."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Équation par vecteur normal",
+      "q": "Équation de la droite d passant par A(2 ; 1) de vecteur normal ~n~(3 ; −2).",
+      "s": [
+       "d : 3x − 2y + c = 0.",
+       "A ∈ d : 6 − 2 + c = 0, donc c = −4.",
+       "**d : 3x − 2y − 4 = 0**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Perpendiculaire passant par un point",
+      "q": "d : 2x − y + 3 = 0. Équation de la perpendiculaire d′ à d passant par A(1 ; 4).",
+      "s": [
+       "Un vecteur directeur de d est ~u~(1 ; 2) ; il est **normal** à d′.",
+       "d′ : x + 2y + c = 0 ; A ∈ d′ : 1 + 8 + c = 0, donc c = −9.",
+       "**d′ : x + 2y − 9 = 0**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Hauteurs et orthocentre",
+      "q": "A(0 ; 0), B(6 ; 0), C(2 ; 4). Trouver l’orthocentre H du triangle ABC.",
+      "s": [
+       "Hauteur issue de C : normale ~AB~(6 ; 0), passe par C : 6x + c = 0 avec 12 + c = 0, soit **x = 2**.",
+       "Hauteur issue de A : normale ~BC~(−4 ; 4), passe par A : −4x + 4y = 0, soit **y = x**.",
+       "Intersection : **H(2 ; 2)**.",
+       "Contrôle avec la 3e hauteur (normale ~AC~(2 ; 4), passe par B) : 2x + 4y − 12 = 0 ; 4 + 8 − 12 = 0 ✓."
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "vecteur normal",
+      "kinds": [
+       "normaleq"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "2. Projeté orthogonal d’un point sur une droite"
+     },
+     {
+      "t": "ex",
+      "title": "Projeté et distance",
+      "q": "d : x + 2y − 5 = 0 et A(5 ; 5). Trouver le projeté orthogonal H de A sur d, puis la distance de A à d.",
+      "s": [
+       "(AH) est dirigée par le vecteur normal ~n~(1 ; 2) : H(5 + t ; 5 + 2t).",
+       "H ∈ d : 5 + t + 10 + 4t − 5 = 0, donc 5t = −10, t = −2 et **H(3 ; 1)**.",
+       "AH = |t| × ‖~n~‖ = 2√5 ≈ 4,47.",
+       "Pour aller plus loin : la formule |ax_A + by_A + c| / √(a² + b²) = |5 + 10 − 5| / √5 = 2√5 donne le même résultat."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "3. Équation d’un cercle"
+     },
+     {
+      "t": "form",
+      "title": "Cercle de centre Ω(a ; b) et de rayon r",
+      "x": [
+       "(x − a)² + (y − b)² = r²"
+      ],
+      "n": "M(x ; y) est sur le cercle ⇔ ΩM = r ⇔ ΩM² = r²."
+     },
+     {
+      "t": "tip",
+      "title": "Reconnaître un cercle",
+      "x": [
+       "Regroupez les termes en x et ceux en y.",
+       "Complétez les carrés : x² − 2ax = (x − a)² − a².",
+       "Mettez sous la forme (x − a)² + (y − b)² = k.",
+       "Si k > 0 : cercle de rayon √k ; si k = 0 : un seul point ; si k < 0 : aucun point."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Écrire et reconnaître",
+      "q": "a) Écrire l’équation du cercle de centre Ω(1 ; −2) et de rayon 3. b) Reconnaître x² + y² − 4x + 6y − 3 = 0.",
+      "s": [
+       "a) **(x − 1)² + (y + 2)² = 9**.",
+       "b) x² − 4x = (x − 2)² − 4 et y² + 6y = (y + 3)² − 9.",
+       "(x − 2)² + (y + 3)² − 4 − 9 − 3 = 0, soit (x − 2)² + (y + 3)² = 16.",
+       "Cercle de **centre (2 ; −3) et de rayon 4**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Ce n’est pas toujours un cercle",
+      "q": "Quel est l’ensemble des points vérifiant x² + y² − 2x + 4y + 10 = 0 ?",
+      "s": [
+       "(x − 1)² − 1 + (y + 2)² − 4 + 10 = 0, soit (x − 1)² + (y + 2)² = −5.",
+       "Une somme de carrés ne peut pas être négative : **l’ensemble est vide**."
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "cercles",
+      "kinds": [
+       "circle"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "4. Cercle de diamètre [AB]"
+     },
+     {
+      "t": "form",
+      "title": "Caractérisation",
+      "x": [
+       "M appartient au cercle de diamètre [AB]  ⇔  ~MA~ · ~MB~ = 0"
+      ],
+      "n": "Un point du cercle « voit » le diamètre sous un angle droit."
+     },
+     {
+      "t": "lab",
+      "mode": "circle",
+      "title": "cercle de diamètre [AB]",
+      "x": "Déplacez M : le produit ~MA~ · ~MB~ est nul exactement quand M est sur le cercle, négatif à l’intérieur, positif à l’extérieur.",
+      "range": {
+       "x": [
+        -1,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ]
+      },
+      "goals": [
+       {
+        "id": "on"
+       },
+       {
+        "id": "inside"
+       }
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Équation du cercle de diamètre [AB]",
+      "q": "A(1 ; 2), B(5 ; 4). Équation du cercle de diamètre [AB].",
+      "s": [
+       "~MA~(1 − x ; 2 − y) et ~MB~(5 − x ; 4 − y).",
+       "~MA~ · ~MB~ = (1 − x)(5 − x) + (2 − y)(4 − y) = x² − 6x + 5 + y² − 6y + 8.",
+       "Équation : **x² + y² − 6x − 6y + 13 = 0**, soit (x − 3)² + (y − 3)² = 5.",
+       "Centre (3 ; 3) (milieu de [AB]) et rayon √5 ✓."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "5. Tangente à un cercle"
+     },
+     {
+      "t": "p",
+      "x": "La tangente au cercle de centre Ω en un point T est la droite passant par T et **perpendiculaire** au rayon [ΩT] : le vecteur ~ΩT~ est un **vecteur normal** de la tangente."
+     },
+     {
+      "t": "ex",
+      "title": "Équation d’une tangente",
+      "q": "Le cercle de centre Ω(1 ; 1) passe par T(4 ; 5). Équation de la tangente en T.",
+      "s": [
+       "~ΩT~(3 ; 4) est normal à la tangente : 3x + 4y + c = 0.",
+       "T est sur la tangente : 12 + 20 + c = 0, donc c = −32.",
+       "**Tangente : 3x + 4y − 32 = 0**."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Une tangente",
+      "q": "Donner une équation ax + by + c = 0 de la tangente au cercle x² + y² = 25 au point T(3 ; 4).",
+      "prop": true,
+      "fields": [
+       {
+        "l": "a =",
+        "a": 3
+       },
+       {
+        "l": "b =",
+        "a": 4
+       },
+       {
+        "l": "c =",
+        "a": -25
+       }
+      ],
+      "hints": [
+       "Le centre est O(0 ; 0). Le vecteur ~OT~ est normal à la tangente.",
+       "Cherchez c en écrivant que T est sur la droite 3x + 4y + c = 0."
+      ],
+      "s": [
+       "~OT~(3 ; 4) est normal : 3x + 4y + c = 0.",
+       "9 + 16 + c = 0 donc c = −25 : **3x + 4y − 25 = 0**."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Centre et rayon",
+      "q": "Le cercle a pour équation x² + y² + 4x − 2y − 4 = 0. Donner son centre Ω(a ; b) et son rayon r.",
+      "fields": [
+       {
+        "l": "a =",
+        "a": -2
+       },
+       {
+        "l": "b =",
+        "a": 1
+       },
+       {
+        "l": "r =",
+        "a": 3
+       }
+      ],
+      "hints": [
+       "x² + 4x = (x + 2)² − 4.",
+       "y² − 2y = (y − 1)² − 1."
+      ],
+      "s": [
+       "(x + 2)² − 4 + (y − 1)² − 1 − 4 = 0, soit (x + 2)² + (y − 1)² = 9.",
+       "Centre **Ω(−2 ; 1)**, rayon **3**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "6. Bilan de Première"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Si l’énoncé demande…",
+       "Utiliser…"
+      ],
+      "rows": [
+       [
+        "Alignement, parallélisme, point sur une droite",
+        "Déterminant (colinéarité, Seconde)"
+       ],
+       [
+        "Perpendiculaire, angle droit, hauteur, tangente",
+        "Produit scalaire"
+       ],
+       [
+        "Parallélogramme, milieu, translation",
+        "Égalité de vecteurs, Chasles"
+       ],
+       [
+        "Distance, nature d’un triangle",
+        "Norme ou Al-Kashi"
+       ],
+       [
+        "Équation de droite",
+        "Vecteur directeur ou vecteur normal"
+       ],
+       [
+        "Angle quelconque",
+        "cos θ = ~u~ · ~v~ / (‖~u~‖ ‖~v~‖)"
+       ]
+      ],
+      "cap": "Quel outil choisir ?"
+     },
+     {
+      "t": "key",
+      "x": [
+       "ax + by + c = 0 : ~n~(a ; b) normal, ~u~(−b ; a) directeur.",
+       "Droite par A de normale ~n~ : ~AM~ · ~n~ = 0.",
+       "Cercle : (x − a)² + (y − b)² = r² ; compléter les carrés pour le reconnaître.",
+       "Cercle de diamètre [AB] : ~MA~ · ~MB~ = 0.",
+       "Tangente en T : ~ΩT~ est un vecteur normal."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Un vecteur normal à la droite 2x − 5y + 1 = 0 est…",
+      "o": [
+       "(2 ; −5)",
+       "(5 ; 2)",
+       "(−5 ; 2)",
+       "(1 ; 2)"
+      ],
+      "a": 0,
+      "e": "Les coefficients de x et y donnent un vecteur normal."
      },
      {
       "q": "Un cercle d’équation (x − 3)² + (y + 1)² = 25 a pour centre…",
@@ -4043,47 +6779,66 @@
        "(25 ; 0)"
       ],
       "a": 0,
-      "e": "Les signes sont ceux de la forme (x − a)² + (y − b)² : a = 3, b = −1."
+      "e": "Forme (x − a)² + (y − b)² : a = 3, b = −1."
      },
      {
-      "q": "Un vecteur normal à la droite 2x − 5y + 1 = 0 est…",
+      "q": "M est sur le cercle de diamètre [AB] si et seulement si…",
       "o": [
-       "(2 ; −5)",
-       "(5 ; 2)",
-       "(−5 ; 2)",
-       "(1 ; 0)"
+       "~MA~ · ~MB~ = 0",
+       "MA = MB",
+       "~MA~ = ~MB~",
+       "MA + MB = AB"
       ],
       "a": 0,
-      "e": "Pour ax + by + c = 0, (a ; b) est normal."
+      "e": "Angle droit en M."
      },
      {
-      "q": "Si ‖u‖ = 2, ‖v‖ = 3 et θ = 60°, alors u · v =…",
+      "q": "La tangente en T au cercle de centre Ω est…",
+      "o": [
+       "perpendiculaire à (ΩT)",
+       "parallèle à (ΩT)",
+       "la droite (ΩT)",
+       "quelconque"
+      ],
+      "a": 0,
+      "e": "~ΩT~ est un vecteur normal de la tangente."
+     },
+     {
+      "q": "x² + y² − 6x = 0 est l’équation d’un cercle de rayon…",
       "o": [
        "3",
        "6",
-       "3√3",
-       "1"
+       "9",
+       "√6"
       ],
       "a": 0,
-      "e": "2 × 3 × cos 60° = 6 × 0,5 = 3."
+      "e": "(x − 3)² + y² = 9."
      }
     ],
     "gloss": [
      [
-      "Produit scalaire",
-      "Nombre u · v = xx′ + yy′ = ‖u‖‖v‖cos θ."
-     ],
-     [
-      "Orthogonaux",
-      "Vecteurs dont le produit scalaire est nul."
-     ],
-     [
       "Vecteur normal",
-      "Vecteur orthogonal à la direction d’une droite."
+      "Vecteur non nul orthogonal à la direction d’une droite ; pour ax + by + c = 0, n(a ; b)."
      ],
      [
-      "Équation de cercle",
-      "(x − a)² + (y − b)² = r²."
+      "Équation d’un cercle",
+      "(x − a)² + (y − b)² = r² pour le cercle de centre (a ; b) et de rayon r."
+     ],
+     [
+      "Cercle de diamètre [AB]",
+      "Ensemble des points M tels que MA · MB = 0."
+     ],
+     [
+      "Tangente à un cercle",
+      "Droite perpendiculaire au rayon au point de contact."
+     ],
+     [
+      "Orthocentre",
+      "Point de concours des trois hauteurs d’un triangle."
+     ],
+     [
+      "Compléter le carré",
+      "Écrire x² − 2ax sous la forme (x − a)² − a²."
      ]
     ]
    },
@@ -5869,271 +8624,341 @@
    },
    {
     "id": "espace",
-    "title": "Géométrie dans l’espace",
-    "time": 18,
-    "sum": "Se repérer dans l’espace, utiliser vecteurs, droites et plans (représentations paramétriques, équations cartésiennes), le produit scalaire et l’orthogonalité.",
+    "title": "Espace 1 — Vecteurs de l’espace, colinéarité et coplanarité",
+    "time": 35,
+    "sum": "Étendre le calcul vectoriel à l’espace : combinaisons linéaires, colinéarité, coplanarité, bases, repères et coordonnées (x ; y ; z).",
     "blocks": [
      {
       "t": "p",
-      "x": "Dans un repère orthonormé (O ; i, j, k) de l’espace, un point a trois coordonnées (x ; y ; z). Les formules du plan se prolongent avec une coordonnée de plus."
+      "x": "Bonne nouvelle : **presque tout ce que vous savez sur les vecteurs du plan reste vrai dans l’espace** (translation, égalité, Chasles, parallélogramme, produit par un réel, milieu). La nouveauté est une troisième dimension, donc une troisième coordonnée, et une notion nouvelle : la **coplanarité**."
+     },
+     {
+      "t": "key",
+      "x": [
+       "**Prérequis** : chapitres Vecteurs de Seconde (Chasles, coordonnées, colinéarité) et Produit scalaire de Première.",
+       "Faites **toujours** un dessin en perspective, même rapide : la plupart des exercices se passent dans un cube ou un pavé."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "1. Vecteurs de l’espace"
+     },
+     {
+      "t": "def",
+      "title": "Vecteur de l’espace",
+      "x": "Comme dans le plan, le vecteur ~AB~ code la translation qui envoie A sur B : une direction, un sens, une norme. Toutes les règles de calcul se conservent : **~AB~ + ~BC~ = ~AC~**, ABDC parallélogramme ⇔ ~AB~ = ~CD~, k(~u~ + ~v~) = k~u~ + k~v~…"
+     },
+     {
+      "t": "def",
+      "title": "Combinaison linéaire",
+      "x": "Un vecteur de la forme a~u~ + b~v~ (ou a~u~ + b~v~ + c~w~), où a, b, c sont des réels, est une **combinaison linéaire** de ~u~, ~v~ (et ~w~)."
+     },
+     {
+      "t": "lab",
+      "mode": "space",
+      "title": "décomposer une diagonale du cube",
+      "x": "Faites tourner le cube. La grande diagonale ~AG~ (rouge) est la somme des trois arêtes ~AB~, ~AD~ et ~AE~.",
+      "pts": {
+       "A": [
+        0,
+        0,
+        0
+       ],
+       "B": [
+        1,
+        0,
+        0
+       ],
+       "C": [
+        1,
+        1,
+        0
+       ],
+       "D": [
+        0,
+        1,
+        0
+       ],
+       "E": [
+        0,
+        0,
+        1
+       ],
+       "F": [
+        1,
+        0,
+        1
+       ],
+       "G": [
+        1,
+        1,
+        1
+       ],
+       "H": [
+        0,
+        1,
+        1
+       ]
+      },
+      "segs": [
+       [
+        "A",
+        "B"
+       ],
+       [
+        "B",
+        "C"
+       ],
+       [
+        "C",
+        "D"
+       ],
+       [
+        "D",
+        "A"
+       ],
+       [
+        "E",
+        "F"
+       ],
+       [
+        "F",
+        "G"
+       ],
+       [
+        "G",
+        "H"
+       ],
+       [
+        "H",
+        "E"
+       ],
+       [
+        "A",
+        "E"
+       ],
+       [
+        "B",
+        "F"
+       ],
+       [
+        "C",
+        "G"
+       ],
+       [
+        "D",
+        "H"
+       ]
+      ],
+      "vecs": [
+       [
+        "A",
+        "B",
+        0,
+        "i"
+       ],
+       [
+        "A",
+        "D",
+        3,
+        "j"
+       ],
+       [
+        "A",
+        "E",
+        2,
+        "k"
+       ],
+       [
+        "A",
+        "G",
+        1
+       ]
+      ],
+      "show": [
+       "AG",
+       "AC",
+       "BH"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Chasles dans un cube",
+      "q": "ABCDEFGH est un cube. Montrer que ~AG~ = ~AB~ + ~AD~ + ~AE~.",
+      "s": [
+       "Chasles : ~AG~ = ~AB~ + ~BC~ + ~CG~.",
+       "ABCD et BCGF sont des carrés : ~BC~ = ~AD~ et ~CG~ = ~AE~.",
+       "Donc **~AG~ = ~AB~ + ~AD~ + ~AE~**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "2. Colinéarité et droites"
+     },
+     {
+      "t": "def",
+      "title": "Vecteurs colinéaires",
+      "x": "~u~ et ~v~ sont **colinéaires** s’il existe un réel k tel que ~v~ = k~u~ (ou ~u~ = k~v~). Une **droite** est déterminée par un point A et un vecteur directeur ~u~ non nul : M ∈ d ⇔ ~AM~ = t~u~ pour un réel t."
+     },
+     {
+      "t": "warn",
+      "x": "Le déterminant 2 × 2 de Seconde **ne suffit plus** dans l’espace : il faut trouver le **même** coefficient k pour les trois coordonnées."
+     },
+     {
+      "t": "tip",
+      "title": "Tester la colinéarité dans l’espace",
+      "x": [
+       "Choisissez une coordonnée non nulle de ~u~ et calculez k (par exemple k = x′/x).",
+       "Vérifiez que ce même k marche pour les deux autres coordonnées.",
+       "Si un seul rapport diffère, les vecteurs ne sont **pas** colinéaires."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Colinéaires ou non",
+      "q": "~u~(2 ; −1 ; 3), ~v~(−4 ; 2 ; −6) et ~w~(4 ; −2 ; 7). Étudier la colinéarité de ~u~ et ~v~, puis de ~u~ et ~w~.",
+      "s": [
+       "−4 = −2 × 2 ; 2 = −2 × (−1) ; −6 = −2 × 3 : **~v~ = −2~u~**, colinéaires.",
+       "Pour ~w~ : 4 = 2 × 2 et −2 = 2 × (−1), mais 7 ≠ 2 × 3 = 6 : **non colinéaires**."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Points alignés",
+      "q": "A(1 ; 2 ; 0), B(3 ; 1 ; 2) et C(7 ; −1 ; 6). Les points sont-ils alignés ?",
+      "s": [
+       "~AB~(2 ; −1 ; 2) et ~AC~(6 ; −3 ; 6).",
+       "~AC~ = 3~AB~ : les vecteurs sont colinéaires et ont le point A en commun.",
+       "**A, B et C sont alignés**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "3. Coplanarité"
+     },
+     {
+      "t": "def",
+      "title": "Vecteurs coplanaires",
+      "x": "Trois vecteurs sont **coplanaires** si, dessinés à partir d’un même point, ils sont dans un même plan. Si ~u~ et ~v~ ne sont pas colinéaires : ~u~, ~v~, ~w~ coplanaires ⇔ il existe des réels a et b tels que **~w~ = a~u~ + b~v~**."
+     },
+     {
+      "t": "def",
+      "title": "Plan de l’espace",
+      "x": "Un **plan** est déterminé par un point A et deux vecteurs non colinéaires ~u~ et ~v~ (un couple de vecteurs directeurs) : M ∈ P ⇔ ~AM~ = s~u~ + t~v~ pour des réels s et t. Quatre points A, B, C, D sont **coplanaires** ⇔ ~AB~, ~AC~, ~AD~ sont coplanaires."
+     },
+     {
+      "t": "tip",
+      "title": "Montrer que trois vecteurs sont coplanaires",
+      "x": [
+       "Vérifiez que ~u~ et ~v~ ne sont pas colinéaires.",
+       "Cherchez a et b avec ~w~ = a~u~ + b~v~ : deux coordonnées donnent un système.",
+       "Testez la troisième coordonnée : si elle marche, coplanaires ; sinon, non coplanaires."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Coplanaires ?",
+      "q": "~u~(1 ; 0 ; 1), ~v~(0 ; 1 ; 1). a) ~w~(2 ; 3 ; 5) ; b) ~w~′(1 ; 1 ; 1). Ces vecteurs sont-ils coplanaires avec ~u~ et ~v~ ?",
+      "s": [
+       "a) a~u~ + b~v~ = (a ; b ; a + b). x : a = 2, y : b = 3, z : a + b = 5 ✓. **~w~ = 2~u~ + 3~v~ : coplanaires**.",
+       "b) a = 1, b = 1, mais a + b = 2 ≠ 1. **~w~′ n’est pas coplanaire avec ~u~ et ~v~**."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Trois vecteurs deux à deux non colinéaires **peuvent** être coplanaires (comme ~u~, ~v~, ~u~ + ~v~). Il faut vraiment chercher a et b."
+     },
+     {
+      "t": "h",
+      "x": "4. Bases, repères et coordonnées"
+     },
+     {
+      "t": "def",
+      "title": "Base et repère de l’espace",
+      "x": "Trois vecteurs **non coplanaires** (~i~, ~j~, ~k~) forment une **base** : tout vecteur s’écrit de façon unique ~w~ = x~i~ + y~j~ + z~k~ ; on note ~w~(x ; y ; z). Avec une origine O, (O ; ~i~, ~j~, ~k~) est un **repère**. Il est **orthonormé** si les trois vecteurs sont orthogonaux deux à deux et de norme 1."
      },
      {
       "t": "form",
-      "title": "Formules dans l’espace",
+      "title": "Formules en coordonnées",
       "x": [
-       "AB a pour coordonnées (x_B − x_A ; y_B − y_A ; z_B − z_A)",
-       "‖u‖ = √(x² + y² + z²) ;  AB = √((x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²)",
+       "~AB~(x_B − x_A ; y_B − y_A ; z_B − z_A)",
+       "~u~ + ~v~(x + x′ ; y + y′ ; z + z′) ;  k~u~(kx ; ky ; kz)",
        "Milieu de [AB] : ((x_A + x_B)/2 ; (y_A + y_B)/2 ; (z_A + z_B)/2)",
-       "u · v = xx′ + yy′ + zz′ = ‖u‖‖v‖cos θ"
-      ]
-     },
-     {
-      "t": "def",
-      "title": "Colinéarité et coplanarité",
-      "x": "Deux vecteurs sont **colinéaires** si l’un est multiple de l’autre. Trois vecteurs u, v, w (avec u et v non colinéaires) sont **coplanaires** s’il existe des réels α et β tels que w = αu + βv. Quatre points A, B, C, D sont coplanaires si les vecteurs AB, AC, AD sont coplanaires."
-     },
-     {
-      "t": "h",
-      "x": "Droites et plans"
-     },
-     {
-      "t": "def",
-      "title": "Représentation paramétrique d’une droite",
-      "x": "La droite passant par A(x_A ; y_A ; z_A) de **vecteur directeur** u(a ; b ; c) est l’ensemble des points M(x ; y ; z) tels que **x = x_A + ta, y = y_A + tb, z = z_A + tc** (t ∈ R)."
-     },
-     {
-      "t": "def",
-      "title": "Plan et vecteur normal",
-      "x": "Un **vecteur normal** à un plan P est un vecteur non nul orthogonal à tous les vecteurs de P. Si n(a ; b ; c) est normal à P, alors P a une **équation cartésienne ax + by + cz + d = 0**. Un plan est déterminé par un point et un vecteur normal."
-     },
-     {
-      "t": "ex",
-      "title": "Produit scalaire et angle",
-      "q": "A(1 ; 0 ; 2), B(3 ; 1 ; 0), C(0 ; 2 ; 1). Calculer AB · AC et l’angle BAC.",
-      "s": [
-       "AB = (2 ; 1 ; −2) et AC = (−1 ; 2 ; −1).",
-       "AB · AC = −2 + 2 + 2 = **2**. ‖AB‖ = √9 = 3 et ‖AC‖ = √6.",
-       "cos(BAC) = 2/(3√6) ≈ 0,272 donc **BAC ≈ 74,2°**."
+       "‖~u~‖ = √(x² + y² + z²) (repère orthonormé)"
       ]
      },
      {
       "t": "ex",
-      "title": "Équation du plan (ABC)",
-      "q": "Avec les mêmes points, trouver un vecteur normal puis l’équation de (ABC).",
+      "title": "Coordonnées dans un cube",
+      "q": "Dans le repère (A ; ~AB~, ~AD~, ~AE~) du cube ABCDEFGH, donner les coordonnées de G, du centre K de la face EFGH et du milieu I de [CG].",
       "s": [
-       "On cherche n(a ; b ; c) orthogonal à AB et AC : 2a + b − 2c = 0 et −a + 2b − c = 0.",
-       "Le vecteur n(3 ; 4 ; 5) convient : 6 + 4 − 10 = 0 et −3 + 8 − 5 = 0.",
-       "Plan : 3x + 4y + 5z + d = 0 ; A ∈ plan : 3 + 10 + d = 0 donc d = −13. **(ABC) : 3x + 4y + 5z − 13 = 0**. Contrôle : B → 9 + 4 − 13 = 0 ✔ ; C → 8 + 5 − 13 = 0 ✔."
+       "~AG~ = ~AB~ + ~AD~ + ~AE~, donc **G(1 ; 1 ; 1)**.",
+       "K est le milieu de [EG] avec E(0 ; 0 ; 1) : **K(0,5 ; 0,5 ; 1)**.",
+       "C(1 ; 1 ; 0) et G(1 ; 1 ; 1) : **I(1 ; 1 ; 0,5)**."
       ]
      },
      {
-      "t": "ex",
-      "title": "Intersection droite-plan",
-      "q": "Droite d : x = t, y = 1 + t, z = 2 − t. Où coupe-t-elle le plan 3x + 4y + 5z − 13 = 0 ?",
-      "s": [
-       "On remplace x, y, z dans l’équation du plan : 3t + 4(1 + t) + 5(2 − t) − 13 = 0.",
-       "On développe : 3t + 4 + 4t + 10 − 5t − 13 = 2t + 1 = 0 donc t = −1/2.",
-       "Point d’intersection : (−1/2 ; 1/2 ; 5/2). (Vérification : −1,5 + 2 + 12,5 − 13 = 0 ✔.)"
+      "t": "drill",
+      "title": "coordonnées dans l’espace",
+      "kinds": [
+       "s3coords"
       ]
      },
      {
-      "t": "h",
-      "x": "Orthogonalité"
-     },
-     {
-      "t": "fig",
-      "type": "diagram",
-      "w": 380,
-      "h": 300,
-      "shapes": [
+      "t": "try",
+      "title": "Décomposer",
+      "q": "~u~(1 ; 2 ; −1), ~v~(2 ; 0 ; 1) et ~w~(4 ; 4 ; −1). Trouver a et b tels que ~w~ = a~u~ + b~v~.",
+      "fields": [
        {
-        "k": "line",
-        "x1": 60,
-        "y1": 250,
-        "x2": 220,
-        "y2": 250
+        "l": "a =",
+        "a": 2
        },
        {
-        "k": "line",
-        "x1": 220,
-        "y1": 250,
-        "x2": 290,
-        "y2": 200
-       },
-       {
-        "k": "line",
-        "x1": 60,
-        "y1": 90,
-        "x2": 220,
-        "y2": 90
-       },
-       {
-        "k": "line",
-        "x1": 220,
-        "y1": 90,
-        "x2": 290,
-        "y2": 40
-       },
-       {
-        "k": "line",
-        "x1": 290,
-        "y1": 40,
-        "x2": 130,
-        "y2": 40
-       },
-       {
-        "k": "line",
-        "x1": 130,
-        "y1": 40,
-        "x2": 60,
-        "y2": 90
-       },
-       {
-        "k": "line",
-        "x1": 60,
-        "y1": 250,
-        "x2": 60,
-        "y2": 90
-       },
-       {
-        "k": "line",
-        "x1": 220,
-        "y1": 250,
-        "x2": 220,
-        "y2": 90
-       },
-       {
-        "k": "line",
-        "x1": 290,
-        "y1": 200,
-        "x2": 290,
-        "y2": 40
-       },
-       {
-        "k": "line",
-        "x1": 290,
-        "y1": 200,
-        "x2": 130,
-        "y2": 200,
-        "c": "#9aa5b5"
-       },
-       {
-        "k": "line",
-        "x1": 130,
-        "y1": 200,
-        "x2": 60,
-        "y2": 250,
-        "c": "#9aa5b5"
-       },
-       {
-        "k": "line",
-        "x1": 130,
-        "y1": 200,
-        "x2": 130,
-        "y2": 40,
-        "c": "#9aa5b5"
-       },
-       {
-        "k": "arrow",
-        "x1": 60,
-        "y1": 250,
-        "x2": 290,
-        "y2": 40,
-        "c": "#d1242f",
-        "dash": true
-       },
-       {
-        "k": "path",
-        "d": "M220 250 L130 200 L60 90 Z",
-        "c": "#2563eb",
-        "fill": "rgba(37,99,235,0.15)"
-       },
-       {
-        "k": "text",
-        "x": 42,
-        "y": 268,
-        "t": "A",
-        "b": true
-       },
-       {
-        "k": "text",
-        "x": 228,
-        "y": 268,
-        "t": "B",
-        "b": true
-       },
-       {
-        "k": "text",
-        "x": 300,
-        "y": 208,
-        "t": "C",
-        "b": true
-       },
-       {
-        "k": "text",
-        "x": 112,
-        "y": 210,
-        "t": "D",
-        "b": true
-       },
-       {
-        "k": "text",
-        "x": 42,
-        "y": 88,
-        "t": "E",
-        "b": true
-       },
-       {
-        "k": "text",
-        "x": 236,
-        "y": 78,
-        "t": "F",
-        "b": true
-       },
-       {
-        "k": "text",
-        "x": 300,
-        "y": 38,
-        "t": "G",
-        "b": true
-       },
-       {
-        "k": "text",
-        "x": 112,
-        "y": 36,
-        "t": "H",
-        "b": true
+        "l": "b =",
+        "a": 1
        }
       ],
-      "cap": "Cube ABCDEFGH : la diagonale (AG) est orthogonale au plan (BDE)."
+      "hints": [
+       "La 2e coordonnée donne 2a = 4.",
+       "Utilisez ensuite la 1re coordonnée, et vérifiez avec la 3e."
+      ],
+      "s": [
+       "y : 2a = 4, donc **a = 2** ; x : a + 2b = 4, donc **b = 1**.",
+       "z : −a + b = −2 + 1 = −1 ✓. ~w~ = 2~u~ + ~v~, donc les trois vecteurs sont coplanaires."
+      ]
      },
      {
-      "t": "ex",
-      "title": "Orthogonalité dans un cube",
-      "q": "Dans le repère (A ; AB, AD, AE) du cube d’arête 1, montrer que (AG) ⊥ (BDE).",
+      "t": "try",
+      "title": "Colinéaires ?",
+      "q": "~u~(1 ; −2 ; 3) et ~v~(−2 ; 4 ; −5) sont-ils colinéaires ?",
+      "choices": [
+       "Oui, ~v~ = −2~u~",
+       "Non",
+       "Oui, ~v~ = 2~u~",
+       "On ne peut pas savoir"
+      ],
+      "a": 1,
+      "hints": [
+       "Calculez le rapport pour chaque coordonnée."
+      ],
       "s": [
-       "A(0 ; 0 ; 0), B(1 ; 0 ; 0), D(0 ; 1 ; 0), E(0 ; 0 ; 1), G(1 ; 1 ; 1). AG = (1 ; 1 ; 1).",
-       "BD = (−1 ; 1 ; 0) et BE = (−1 ; 0 ; 1) : AG · BD = −1 + 1 = 0 ; AG · BE = −1 + 1 = 0.",
-       "AG est orthogonal à deux vecteurs non colinéaires du plan (BDE) : **(AG) ⊥ (BDE)**, et AG est un vecteur normal de (BDE) d’équation x + y + z − 1 = 0."
+       "Rapports : −2/1 = −2 ; 4/(−2) = −2 ; −5/3 ≈ −1,67.",
+       "Les rapports ne sont pas tous égaux : **non colinéaires**."
       ]
      },
      {
       "t": "key",
       "x": [
-       "Une droite est orthogonale à un plan si elle est orthogonale à **deux vecteurs non colinéaires** du plan.",
-       "Plan ax + by + cz + d = 0 : vecteur normal (a ; b ; c).",
-       "Droite : représentation paramétrique, point + vecteur directeur.",
-       "Intersection : substituer la représentation paramétrique dans l’équation du plan."
+       "Les règles du plan restent vraies : Chasles, parallélogramme, k~u~, milieu.",
+       "Colinéaires : même k sur les trois coordonnées.",
+       "Coplanaires (~u~, ~v~ non colinéaires) : ~w~ = a~u~ + b~v~.",
+       "Base = trois vecteurs non coplanaires ; coordonnées (x ; y ; z)."
       ]
-     },
-     {
-      "t": "warn",
-      "x": "Deux droites de l’espace qui ne se coupent pas ne sont pas forcément parallèles : elles peuvent être **non coplanaires**."
      }
     ],
     "quiz": [
      {
-      "q": "La distance entre A(0 ; 0 ; 0) et B(1 ; 2 ; 2) est…",
+      "q": "Dans l’espace, la distance entre A(0 ; 0 ; 0) et B(1 ; 2 ; 2) est…",
       "o": [
        "3",
        "5",
@@ -6141,8 +8966,949 @@
        "9"
       ],
       "a": 0,
-      "e": "√(1 + 4 + 4) = 3."
+      "e": "√(1 + 4 + 4) = √9 = 3."
      },
+     {
+      "q": "~u~(1 ; 2 ; 3) et ~v~(2 ; 4 ; 5) sont…",
+      "o": [
+       "non colinéaires",
+       "colinéaires",
+       "égaux",
+       "opposés"
+      ],
+      "a": 0,
+      "e": "Les rapports sont 2, 2 et 5/3 : pas le même coefficient."
+     },
+     {
+      "q": "Trois vecteurs forment une base de l’espace s’ils sont…",
+      "o": [
+       "non coplanaires",
+       "deux à deux colinéaires",
+       "de même norme",
+       "coplanaires"
+      ],
+      "a": 0,
+      "e": "Il faut qu’ils « couvrent » les trois dimensions."
+     },
+     {
+      "q": "Dans le cube ABCDEFGH, ~AB~ + ~AD~ + ~AE~ =…",
+      "o": [
+       "~AG~",
+       "~AC~",
+       "~AH~",
+       "~AF~"
+      ],
+      "a": 0,
+      "e": "C’est la grande diagonale du cube."
+     },
+     {
+      "q": "Le milieu de [AB] avec A(2 ; 0 ; −4) et B(4 ; 6 ; 2) est…",
+      "o": [
+       "(3 ; 3 ; −1)",
+       "(6 ; 6 ; −2)",
+       "(1 ; 3 ; 3)",
+       "(3 ; 3 ; 1)"
+      ],
+      "a": 0,
+      "e": "Moyenne de chaque coordonnée."
+     }
+    ],
+    "gloss": [
+     [
+      "Combinaison linéaire",
+      "Vecteur de la forme a·u + b·v (+ c·w) avec a, b, c réels."
+     ],
+     [
+      "Vecteurs coplanaires",
+      "Trois vecteurs qui, tracés depuis un même point, sont dans un même plan."
+     ],
+     [
+      "Base de l’espace",
+      "Trois vecteurs non coplanaires ; tout vecteur s’écrit de façon unique x·i + y·j + z·k."
+     ],
+     [
+      "Repère orthonormé de l’espace",
+      "Origine et trois vecteurs orthogonaux deux à deux, de norme 1."
+     ],
+     [
+      "Couple de vecteurs directeurs",
+      "Deux vecteurs non colinéaires qui, avec un point, déterminent un plan."
+     ]
+    ]
+   },
+   {
+    "id": "espace-droites-plans",
+    "title": "Espace 2 — Droites et plans : représentations paramétriques et positions relatives",
+    "time": 35,
+    "sum": "Écrire et exploiter une représentation paramétrique de droite, étudier la position relative de deux droites, d’une droite et d’un plan, de deux plans, et utiliser le théorème du toit.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Dans l’espace, une droite n’a **pas** d’équation cartésienne simple. On la décrit par une **représentation paramétrique** : un point qui « avance » le long de la droite quand un paramètre t varie."
+     },
+     {
+      "t": "h",
+      "x": "1. Représentation paramétrique d’une droite"
+     },
+     {
+      "t": "def",
+      "title": "Représentation paramétrique",
+      "x": "La droite d passant par A(x_A ; y_A ; z_A) de vecteur directeur ~u~(a ; b ; c) est l’ensemble des points M(x ; y ; z) tels que ~AM~ = t~u~, soit : **x = x_A + ta, y = y_A + tb, z = z_A + tc**, t ∈ ℝ."
+     },
+     {
+      "t": "p",
+      "x": "**Image mentale.** t est le temps : à t = 0 on est en A ; à chaque unité de temps on se déplace de ~u~. Les valeurs négatives de t correspondent au passé."
+     },
+     {
+      "t": "lab",
+      "mode": "space",
+      "title": "un point qui parcourt une droite",
+      "x": "Faites varier t : M(t) parcourt la droite d passant par A(1 ; 2 ; −1) de vecteur directeur ~u~(2 ; −2 ; 5). Pour quelle valeur de t M est-il en B ? en C ?",
+      "pts": {
+       "A": [
+        1,
+        2,
+        -1
+       ],
+       "B": [
+        3,
+        0,
+        4
+       ],
+       "C": [
+        5,
+        -2,
+        9
+       ]
+      },
+      "vecs": [
+       [
+        "A",
+        "B",
+        0,
+        "u"
+       ]
+      ],
+      "line": {
+       "a": [
+        1,
+        2,
+        -1
+       ],
+       "u": [
+        2,
+        -2,
+        5
+       ],
+       "t": [
+        -1,
+        2.5
+       ],
+       "l": "d"
+      }
+     },
+     {
+      "t": "ex",
+      "title": "Écrire une représentation paramétrique",
+      "q": "A(1 ; 2 ; −1) et B(3 ; 0 ; 4). Donner une représentation paramétrique de la droite (AB).",
+      "s": [
+       "Vecteur directeur : ~AB~(2 ; −2 ; 5).",
+       "**x = 1 + 2t ; y = 2 − 2t ; z = −1 + 5t**, t ∈ ℝ.",
+       "Contrôle : t = 0 donne A, t = 1 donne B."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Un point appartient-il à la droite ?",
+      "q": "Avec la droite précédente, C(5 ; −2 ; 9) et D(5 ; −2 ; 8) sont-ils sur (AB) ?",
+      "s": [
+       "Pour C : 1 + 2t = 5 donne t = 2. Puis y = 2 − 4 = −2 ✓ et z = −1 + 10 = 9 ✓ : **C ∈ (AB)**.",
+       "Pour D : t = 2 aussi, mais z = 9 ≠ 8 : **D ∉ (AB)**."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Une droite a une **infinité** de représentations paramétriques (on peut changer de point et de vecteur directeur). Deux représentations différentes peuvent décrire la même droite : comparez les vecteurs directeurs (colinéaires ?) et testez un point."
+     },
+     {
+      "t": "drill",
+      "title": "paramètre d’un point",
+      "kinds": [
+       "paramline"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "2. Positions relatives"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Objets",
+       "Cas possibles",
+       "Comment décider"
+      ],
+      "rows": [
+       [
+        "Deux droites",
+        "coplanaires : sécantes, strictement parallèles ou confondues ; ou **non coplanaires**",
+        "Vecteurs directeurs colinéaires ? Puis résoudre le système en t et s"
+       ],
+       [
+        "Droite et plan",
+        "sécants (un point), droite strictement parallèle, droite incluse",
+        "Vecteur directeur combinaison des vecteurs du plan ? (ou ~u~ · ~n~ = 0, chapitre suivant)"
+       ],
+       [
+        "Deux plans",
+        "sécants (selon une droite), strictement parallèles, confondus",
+        "Couples directeurs (ou vecteurs normaux) comparés"
+       ]
+      ],
+      "cap": "Positions relatives dans l’espace"
+     },
+     {
+      "t": "lab",
+      "mode": "space",
+      "title": "deux droites non coplanaires",
+      "x": "Les droites (AB) et (CG) ne sont pas parallèles et ne se coupent pas : elles sont **non coplanaires**. Faites tourner le cube pour vous en convaincre.",
+      "pts": {
+       "A": [
+        0,
+        0,
+        0
+       ],
+       "B": [
+        1,
+        0,
+        0
+       ],
+       "C": [
+        1,
+        1,
+        0
+       ],
+       "D": [
+        0,
+        1,
+        0
+       ],
+       "E": [
+        0,
+        0,
+        1
+       ],
+       "F": [
+        1,
+        0,
+        1
+       ],
+       "G": [
+        1,
+        1,
+        1
+       ],
+       "H": [
+        0,
+        1,
+        1
+       ]
+      },
+      "segs": [
+       [
+        "A",
+        "B"
+       ],
+       [
+        "B",
+        "C"
+       ],
+       [
+        "C",
+        "D"
+       ],
+       [
+        "D",
+        "A"
+       ],
+       [
+        "E",
+        "F"
+       ],
+       [
+        "F",
+        "G"
+       ],
+       [
+        "G",
+        "H"
+       ],
+       [
+        "H",
+        "E"
+       ],
+       [
+        "A",
+        "E"
+       ],
+       [
+        "B",
+        "F"
+       ],
+       [
+        "C",
+        "G"
+       ],
+       [
+        "D",
+        "H"
+       ]
+      ],
+      "vecs": [
+       [
+        "A",
+        "B",
+        0
+       ],
+       [
+        "C",
+        "G",
+        1
+       ]
+      ]
+     },
+     {
+      "t": "tip",
+      "title": "Étudier la position de deux droites",
+      "x": [
+       "Comparez les vecteurs directeurs : colinéaires → droites parallèles (testez un point commun pour savoir si elles sont confondues).",
+       "Sinon, écrivez les deux représentations avec deux paramètres différents, t et s.",
+       "Résolvez le système de trois équations à deux inconnues.",
+       "Une solution → sécantes (calculez le point) ; aucune solution → non coplanaires."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Sécantes ou non coplanaires ?",
+      "q": "d : (1 + t ; t ; 2), d′ : (2 ; −1 + s ; s), d″ : (0 ; s ; s). Étudier d et d′, puis d et d″.",
+      "s": [
+       "Vecteurs directeurs (1 ; 1 ; 0), (0 ; 1 ; 1) et (0 ; 1 ; 1) : d n’est parallèle ni à d′ ni à d″.",
+       "d et d′ : 1 + t = 2 donne t = 1 ; t = −1 + s donne s = 2 ; 2 = s ✓. **Sécantes en (2 ; 1 ; 2)**.",
+       "d et d″ : 1 + t = 0 donne t = −1 ; t = s donne s = −1 ; mais 2 = s est faux. Pas de point commun et pas parallèles : **non coplanaires**."
+      ]
+     },
+     {
+      "t": "warn",
+      "x": "Dans l’espace, deux droites qui ne se coupent pas ne sont **pas forcément parallèles** : elles peuvent être non coplanaires (comme une arête du sol et une arête verticale qui ne se touchent pas)."
+     },
+     {
+      "t": "h",
+      "x": "3. Parallélisme d’une droite et d’un plan, théorème du toit"
+     },
+     {
+      "t": "p",
+      "x": "Une droite de vecteur directeur ~w~ est **parallèle** au plan de couple directeur (~u~, ~v~) lorsque ~w~ est une combinaison de ~u~ et ~v~ (les trois vecteurs sont coplanaires)."
+     },
+     {
+      "t": "def",
+      "title": "Théorème du toit",
+      "x": "Si deux plans **sécants** contiennent respectivement deux droites **parallèles**, alors leur droite d’intersection est parallèle à ces deux droites."
+     },
+     {
+      "t": "ex",
+      "title": "Appliquer le théorème du toit",
+      "q": "Dans le cube ABCDEFGH, quelle est l’intersection des plans (ABG) et (EFC) ? Justifier.",
+      "s": [
+       "(AB) ⊂ (ABG) et (EF) ⊂ (EFC), avec (AB) // (EF).",
+       "Les plans (ABG) et (EFC) sont sécants ; ils contiennent tous deux le centre O du cube (milieu de [AG] et de [EC]).",
+       "Théorème du toit : leur intersection est **la droite passant par O parallèle à (AB)**."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Un point de la droite",
+      "q": "d passe par A(2 ; −1 ; 0) et a pour vecteur directeur ~u~(1 ; 3 ; −2). Coordonnées du point de paramètre t = −1 ?",
+      "fields": [
+       {
+        "l": "x =",
+        "a": 1
+       },
+       {
+        "l": "y =",
+        "a": -4
+       },
+       {
+        "l": "z =",
+        "a": 2
+       }
+      ],
+      "hints": [
+       "x = 2 + t, y = −1 + 3t, z = −2t."
+      ],
+      "s": [
+       "x = 2 − 1 = **1** ; y = −1 − 3 = **−4** ; z = −2 × (−1) = **2**."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Position relative",
+      "q": "d : (1 + 2t ; 3 − t ; t) et d′ : (5 − 4s ; 1 + 2s ; 2 − 2s). Ces droites sont…",
+      "choices": [
+       "sécantes",
+       "strictement parallèles",
+       "confondues",
+       "non coplanaires"
+      ],
+      "a": 2,
+      "hints": [
+       "Comparez les vecteurs directeurs (2 ; −1 ; 1) et (−4 ; 2 ; −2).",
+       "Le point (5 ; 1 ; 2) de d′ est-il sur d ?"
+      ],
+      "s": [
+       "(−4 ; 2 ; −2) = −2(2 ; −1 ; 1) : les droites sont parallèles.",
+       "Le point (5 ; 1 ; 2) de d′ : 1 + 2t = 5 donne t = 2 ; 3 − 2 = 1 ✓ ; z = 2 ✓. Il est sur d : les droites sont **confondues**."
+      ]
+     },
+     {
+      "t": "key",
+      "x": [
+       "Droite : x = x_A + ta, y = y_A + tb, z = z_A + tc.",
+       "Un point est sur d si la **même** valeur de t vérifie les trois équations.",
+       "Deux droites de l’espace : parallèles, sécantes ou non coplanaires.",
+       "Théorème du toit : intersection parallèle aux deux droites parallèles."
+      ]
+     }
+    ],
+    "quiz": [
+     {
+      "q": "La droite x = 1 + 2t, y = −t, z = 3 a pour vecteur directeur…",
+      "o": [
+       "(2 ; −1 ; 0)",
+       "(1 ; 0 ; 3)",
+       "(2 ; −1 ; 3)",
+       "(1 ; −1 ; 3)"
+      ],
+      "a": 0,
+      "e": "Ce sont les coefficients de t ; z ne dépend pas de t."
+     },
+     {
+      "q": "Deux droites de l’espace sans point commun sont…",
+      "o": [
+       "parallèles ou non coplanaires",
+       "forcément parallèles",
+       "forcément non coplanaires",
+       "confondues"
+      ],
+      "a": 0,
+      "e": "Dans l’espace, il existe des droites non coplanaires."
+     },
+     {
+      "q": "Le point de paramètre t = 0 de x = 4 − t, y = 2t, z = 1 + t est…",
+      "o": [
+       "(4 ; 0 ; 1)",
+       "(−1 ; 2 ; 1)",
+       "(3 ; 2 ; 2)",
+       "(0 ; 0 ; 0)"
+      ],
+      "a": 0,
+      "e": "On remplace t par 0."
+     },
+     {
+      "q": "Deux plans distincts et non parallèles se coupent selon…",
+      "o": [
+       "une droite",
+       "un point",
+       "deux droites",
+       "rien"
+      ],
+      "a": 0,
+      "e": "L’intersection de deux plans sécants est une droite."
+     },
+     {
+      "q": "Le théorème du toit permet de trouver…",
+      "o": [
+       "la direction de l’intersection de deux plans",
+       "la longueur d’une arête",
+       "un angle",
+       "le centre d’un cube"
+      ],
+      "a": 0,
+      "e": "L’intersection est parallèle aux deux droites parallèles contenues dans les plans."
+     }
+    ],
+    "gloss": [
+     [
+      "Représentation paramétrique",
+      "Système x = x_A + ta, y = y_A + tb, z = z_A + tc décrivant les points d’une droite."
+     ],
+     [
+      "Paramètre",
+      "Réel t qui repère la position d’un point sur la droite."
+     ],
+     [
+      "Droites non coplanaires",
+      "Droites qui ne sont contenues dans aucun plan commun : ni parallèles, ni sécantes."
+     ],
+     [
+      "Théorème du toit",
+      "Si deux plans sécants contiennent deux droites parallèles, leur intersection est parallèle à ces droites."
+     ],
+     [
+      "Droite parallèle à un plan",
+      "Droite dont un vecteur directeur est combinaison linéaire d’un couple directeur du plan."
+     ]
+    ]
+   },
+   {
+    "id": "espace-produit-scalaire",
+    "title": "Espace 3 — Produit scalaire, orthogonalité et équations de plans",
+    "time": 40,
+    "sum": "Calculer un produit scalaire dans l’espace, démontrer des orthogonalités, écrire une équation cartésienne de plan avec un vecteur normal, trouver l’intersection d’une droite et d’un plan, un projeté orthogonal et une distance.",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "Le produit scalaire de Première se prolonge dans l’espace : on ajoute simplement le terme en z. Il devient l’outil principal pour les **orthogonalités** et pour décrire les **plans** par une équation."
+     },
+     {
+      "t": "h",
+      "x": "1. Produit scalaire dans l’espace"
+     },
+     {
+      "t": "p",
+      "x": "Deux vecteurs de l’espace peuvent toujours être dessinés dans un même plan (à partir d’un même point). On y applique donc les définitions de Première : normes et angle, projeté orthogonal, polarisation."
+     },
+     {
+      "t": "form",
+      "title": "En repère orthonormé",
+      "x": [
+       "~u~ · ~v~ = xx′ + yy′ + zz′",
+       "‖~u~‖ = √(x² + y² + z²) ;  AB = √((x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²)",
+       "~u~ · ~v~ = ‖~u~‖ × ‖~v~‖ × cos θ"
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Produit scalaire et angle",
+      "q": "A(1 ; 0 ; 2), B(3 ; 1 ; 0), C(0 ; 2 ; 1). Calculer ~AB~ · ~AC~ et l’angle BAC.",
+      "s": [
+       "~AB~(2 ; 1 ; −2) et ~AC~(−1 ; 2 ; −1).",
+       "~AB~ · ~AC~ = −2 + 2 + 2 = **2** ; AB = √9 = 3 et AC = √6.",
+       "cos(BAC) = 2/(3√6) ≈ 0,272, donc **BAC ≈ 74,2°**."
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "produit scalaire dans l’espace",
+      "kinds": [
+       "s3dot"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "2. Orthogonalité dans l’espace"
+     },
+     {
+      "t": "def",
+      "title": "Droites orthogonales",
+      "x": "Deux droites sont **orthogonales** si leurs vecteurs directeurs sont orthogonaux. Attention : elles ne se coupent pas forcément. Si elles se coupent, elles sont **perpendiculaires**."
+     },
+     {
+      "t": "def",
+      "title": "Droite orthogonale à un plan",
+      "x": "Une droite est **orthogonale à un plan** si elle est orthogonale à **deux droites sécantes** du plan, c’est-à-dire si son vecteur directeur est orthogonal à **deux vecteurs non colinéaires** du plan. Elle est alors orthogonale à toutes les droites du plan."
+     },
+     {
+      "t": "lab",
+      "mode": "space",
+      "title": "la diagonale (AG) et le plan (BDE)",
+      "x": "Faites varier t : M parcourt la droite (AG). Les produits scalaires montrent que ~AG~ est orthogonal à ~BD~ et à ~BE~. Pour quelle valeur de t le point M entre-t-il dans le plan (BDE) ?",
+      "pts": {
+       "A": [
+        0,
+        0,
+        0
+       ],
+       "B": [
+        1,
+        0,
+        0
+       ],
+       "C": [
+        1,
+        1,
+        0
+       ],
+       "D": [
+        0,
+        1,
+        0
+       ],
+       "E": [
+        0,
+        0,
+        1
+       ],
+       "F": [
+        1,
+        0,
+        1
+       ],
+       "G": [
+        1,
+        1,
+        1
+       ],
+       "H": [
+        0,
+        1,
+        1
+       ]
+      },
+      "segs": [
+       [
+        "A",
+        "B"
+       ],
+       [
+        "B",
+        "C"
+       ],
+       [
+        "C",
+        "D"
+       ],
+       [
+        "D",
+        "A"
+       ],
+       [
+        "E",
+        "F"
+       ],
+       [
+        "F",
+        "G"
+       ],
+       [
+        "G",
+        "H"
+       ],
+       [
+        "H",
+        "E"
+       ],
+       [
+        "A",
+        "E"
+       ],
+       [
+        "B",
+        "F"
+       ],
+       [
+        "C",
+        "G"
+       ],
+       [
+        "D",
+        "H"
+       ]
+      ],
+      "faces": [
+       [
+        "B",
+        "D",
+        "E"
+       ]
+      ],
+      "vecs": [
+       [
+        "A",
+        "G",
+        1
+       ]
+      ],
+      "line": {
+       "a": [
+        0,
+        0,
+        0
+       ],
+       "u": [
+        1,
+        1,
+        1
+       ],
+       "t": [
+        -0.25,
+        1.25
+       ],
+       "step": 0.08333333333333333,
+       "l": "(AG)",
+       "plane": {
+        "n": [
+         1,
+         1,
+         1
+        ],
+        "d": -1,
+        "l": "x + y + z − 1"
+       }
+      },
+      "dots": [
+       [
+        "AG",
+        "BD"
+       ],
+       [
+        "AG",
+        "BE"
+       ]
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Orthogonalité dans un cube",
+      "q": "Dans le repère (A ; ~AB~, ~AD~, ~AE~) du cube d’arête 1, montrer que (AG) est orthogonale au plan (BDE).",
+      "s": [
+       "A(0 ; 0 ; 0), B(1 ; 0 ; 0), D(0 ; 1 ; 0), E(0 ; 0 ; 1), G(1 ; 1 ; 1). ~AG~(1 ; 1 ; 1).",
+       "~BD~(−1 ; 1 ; 0) et ~BE~(−1 ; 0 ; 1) ne sont pas colinéaires.",
+       "~AG~ · ~BD~ = −1 + 1 + 0 = 0 et ~AG~ · ~BE~ = −1 + 0 + 1 = 0.",
+       "~AG~ est orthogonal à deux vecteurs non colinéaires de (BDE) : **(AG) ⊥ (BDE)**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "3. Vecteur normal et équation cartésienne d’un plan"
+     },
+     {
+      "t": "def",
+      "title": "Vecteur normal à un plan",
+      "x": "Un **vecteur normal** à un plan P est un vecteur non nul orthogonal à deux vecteurs non colinéaires de P (donc à tous ses vecteurs). Le plan passant par A de vecteur normal ~n~ est l’ensemble des M tels que **~AM~ · ~n~ = 0**."
+     },
+     {
+      "t": "form",
+      "title": "Équation cartésienne",
+      "x": [
+       "~n~(a ; b ; c) normal à P  ⇔  P : ax + by + cz + d = 0"
+      ],
+      "n": "Comme pour les droites du plan en Première : les coefficients de x, y, z donnent un vecteur normal."
+     },
+     {
+      "t": "tip",
+      "title": "Équation du plan passant par trois points A, B, C",
+      "x": [
+       "Calculez ~AB~ et ~AC~ (non colinéaires).",
+       "Cherchez ~n~(a ; b ; c) avec ~n~ · ~AB~ = 0 et ~n~ · ~AC~ = 0 ; exprimez a et b en fonction de c, puis choisissez une valeur simple de c.",
+       "Écrivez ax + by + cz + d = 0 et trouvez d avec le point A.",
+       "Vérifiez avec B et C."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Équation du plan (ABC)",
+      "q": "A(1 ; 0 ; 2), B(3 ; 1 ; 0), C(0 ; 2 ; 1). Trouver une équation du plan (ABC).",
+      "s": [
+       "~AB~(2 ; 1 ; −2), ~AC~(−1 ; 2 ; −1). On cherche ~n~(a ; b ; c) : 2a + b − 2c = 0 et −a + 2b − c = 0.",
+       "La 2e équation donne a = 2b − c ; dans la 1re : 5b − 4c = 0, donc b = 4c/5 et a = 3c/5.",
+       "Avec c = 5 : **~n~(3 ; 4 ; 5)**. Équation 3x + 4y + 5z + d = 0 ; A donne 3 + 10 + d = 0, d = −13.",
+       "**(ABC) : 3x + 4y + 5z − 13 = 0**. Vérification : B : 9 + 4 + 0 − 13 = 0 ✓ ; C : 0 + 8 + 5 − 13 = 0 ✓."
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "équation de plan",
+      "kinds": [
+       "plane"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "4. Intersection d’une droite et d’un plan"
+     },
+     {
+      "t": "tip",
+      "title": "Méthode",
+      "x": [
+       "Remplacez x, y, z de la représentation paramétrique dans l’équation du plan.",
+       "Résolvez l’équation obtenue en t.",
+       "Une solution → un point d’intersection (reportez t) ; aucune solution → droite strictement parallèle ; toujours vraie → droite incluse dans le plan.",
+       "Raccourci : ~u~ · ~n~ = 0 ⇔ la droite est parallèle au plan (ou incluse)."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Point d’intersection",
+      "q": "d : x = t, y = 1 + t, z = 2 − t. Où d coupe-t-elle le plan 3x + 4y + 5z − 13 = 0 ?",
+      "s": [
+       "3t + 4(1 + t) + 5(2 − t) − 13 = 0.",
+       "3t + 4 + 4t + 10 − 5t − 13 = 0, soit 2t + 1 = 0 et t = −½.",
+       "Point d’intersection : **(−0,5 ; 0,5 ; 2,5)**. Vérification : −1,5 + 2 + 12,5 − 13 = 0 ✓."
+      ]
+     },
+     {
+      "t": "drill",
+      "title": "droite et plan",
+      "kinds": [
+       "lineplane"
+      ]
+     },
+     {
+      "t": "h",
+      "x": "5. Positions relatives de deux plans"
+     },
+     {
+      "t": "p",
+      "x": "Deux plans sont **parallèles** si leurs vecteurs normaux sont colinéaires (confondus s’ils ont en plus un point commun). Sinon ils sont **sécants** selon une droite, et ils sont **perpendiculaires** si leurs vecteurs normaux sont orthogonaux."
+     },
+     {
+      "t": "ex",
+      "title": "Parallèles ?",
+      "q": "P : x + y + z − 1 = 0 et Q : 2x + 2y + 2z + 5 = 0.",
+      "s": [
+       "Vecteurs normaux (1 ; 1 ; 1) et (2 ; 2 ; 2) = 2(1 ; 1 ; 1) : colinéaires, les plans sont parallèles.",
+       "Le point (1 ; 0 ; 0) est dans P mais pas dans Q (2 + 5 ≠ 0) : **strictement parallèles**."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "6. Projeté orthogonal et distance à un plan"
+     },
+     {
+      "t": "def",
+      "title": "Projeté orthogonal sur un plan",
+      "x": "Le **projeté orthogonal** de M sur le plan P est le point H de P tel que (MH) est orthogonale à P (~MH~ colinéaire à ~n~). La distance MH est la **plus petite** distance entre M et un point de P : c’est la **distance de M au plan**."
+     },
+     {
+      "t": "tip",
+      "title": "Trouver le projeté orthogonal",
+      "x": [
+       "Écrivez la droite passant par M dirigée par ~n~ : H(x_M + ta ; y_M + tb ; z_M + tc).",
+       "Remplacez dans l’équation du plan pour trouver t.",
+       "Reportez t pour obtenir H ; la distance vaut MH = |t| × ‖~n~‖."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Projeté et distance",
+      "q": "P : x + 2y + 2z − 2 = 0 et M(1 ; 2 ; 3). Trouver le projeté orthogonal H de M sur P et la distance de M à P.",
+      "s": [
+       "~n~(1 ; 2 ; 2) ; H(1 + t ; 2 + 2t ; 3 + 2t).",
+       "H ∈ P : 1 + t + 4 + 4t + 6 + 4t − 2 = 0, soit 9 + 9t = 0 et t = −1.",
+       "**H(0 ; 0 ; 1)** (vérification : 0 + 0 + 2 − 2 = 0 ✓).",
+       "MH = |t| × ‖~n~‖ = 1 × 3 = **3**."
+      ]
+     },
+     {
+      "t": "form",
+      "title": "Pour aller plus loin : formule de la distance",
+      "x": [
+       "d(M, P) = |ax_M + by_M + cz_M + d| / √(a² + b² + c²)"
+      ],
+      "n": "Contrôle rapide de l’exemple : |1 + 4 + 6 − 2| / 3 = 3. La méthode du projeté reste la méthode de référence."
+     },
+     {
+      "t": "drill",
+      "title": "distance à un plan",
+      "kinds": [
+       "distplane"
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Équation de plan",
+      "q": "Le plan P passe par A(1 ; −1 ; 2) et a pour vecteur normal ~n~(2 ; 1 ; −3). Son équation est 2x + y − 3z + d = 0 : trouver d.",
+      "fields": [
+       {
+        "l": "d =",
+        "a": 5
+       }
+      ],
+      "hints": [
+       "A est dans P : remplacez x, y, z par 1, −1, 2."
+      ],
+      "s": [
+       "2 × 1 + (−1) − 3 × 2 + d = 0, soit −5 + d = 0 : **d = 5**.",
+       "P : 2x + y − 3z + 5 = 0."
+      ]
+     },
+     {
+      "t": "try",
+      "title": "Droite et plan",
+      "q": "La droite de vecteur directeur ~u~(1 ; −1 ; 1) et le plan P : x + 2y + z − 4 = 0 sont…",
+      "choices": [
+       "sécants en un point",
+       "parallèles (ou la droite est incluse)",
+       "perpendiculaires",
+       "on ne peut rien dire"
+      ],
+      "a": 1,
+      "hints": [
+       "Calculez ~u~ · ~n~ avec ~n~(1 ; 2 ; 1)."
+      ],
+      "s": [
+       "~u~ · ~n~ = 1 − 2 + 1 = 0 : ~u~ est orthogonal au vecteur normal.",
+       "La droite est donc **parallèle au plan** (strictement ou incluse : il faut tester un point pour trancher)."
+      ]
+     },
+     {
+      "t": "h",
+      "x": "7. Bilan de Terminale"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Objectif",
+       "Outil"
+      ],
+      "rows": [
+       [
+        "Colinéarité, alignement",
+        "Même coefficient k sur les trois coordonnées"
+       ],
+       [
+        "Coplanarité",
+        "~w~ = a~u~ + b~v~"
+       ],
+       [
+        "Droite",
+        "Représentation paramétrique (point + vecteur directeur)"
+       ],
+       [
+        "Plan",
+        "Équation ax + by + cz + d = 0 (vecteur normal)"
+       ],
+       [
+        "Orthogonalité",
+        "Produit scalaire xx′ + yy′ + zz′ = 0"
+       ],
+       [
+        "Droite ⊥ plan",
+        "Orthogonale à deux vecteurs non colinéaires du plan"
+       ],
+       [
+        "Intersection droite/plan",
+        "Remplacer la paramétrique dans l’équation"
+       ],
+       [
+        "Distance à un plan",
+        "Projeté orthogonal (ou formule)"
+       ]
+      ],
+      "cap": "Fiche de synthèse : vecteurs de l’espace"
+     },
+     {
+      "t": "key",
+      "x": [
+       "~u~ · ~v~ = xx′ + yy′ + zz′ en repère orthonormé.",
+       "Droite ⊥ plan ⇔ orthogonale à deux vecteurs non colinéaires du plan.",
+       "P : ax + by + cz + d = 0 ⇔ ~n~(a ; b ; c) normal.",
+       "Intersection droite/plan : on remplace et on résout en t.",
+       "Distance de M à P : MH avec H projeté orthogonal."
+      ]
+     }
+    ],
+    "quiz": [
      {
       "q": "Un vecteur normal au plan 2x − y + 4z = 5 est…",
       "o": [
@@ -6155,7 +9921,7 @@
       "e": "Les coefficients de x, y, z donnent un vecteur normal."
      },
      {
-      "q": "u(1 ; 2 ; −1) et v(3 ; −1 ; 1) sont…",
+      "q": "~u~(1 ; 2 ; −1) et ~v~(3 ; −1 ; 1) sont…",
       "o": [
        "orthogonaux",
        "colinéaires",
@@ -6163,51 +9929,66 @@
        "de même norme"
       ],
       "a": 0,
-      "e": "u · v = 3 − 2 − 1 = 0."
+      "e": "3 − 2 − 1 = 0."
      },
      {
-      "q": "La droite de vecteur directeur (2 ; 0 ; 1) passant par (1 ; 1 ; 1) contient le point…",
+      "q": "Pour montrer qu’une droite est orthogonale à un plan, il suffit qu’elle soit orthogonale à…",
       "o": [
-       "(3 ; 1 ; 2)",
-       "(2 ; 1 ; 1)",
-       "(1 ; 3 ; 2)",
-       "(0 ; 0 ; 0)"
+       "deux droites sécantes du plan",
+       "une droite du plan",
+       "trois points du plan",
+       "un vecteur du plan"
       ],
       "a": 0,
-      "e": "Pour t = 1 : (1 + 2 ; 1 ; 1 + 1)."
+      "e": "Il faut deux directions non colinéaires du plan."
      },
      {
-      "q": "Pour prouver qu’une droite est orthogonale à un plan, il suffit qu’elle soit orthogonale à…",
+      "q": "La distance de O(0 ; 0 ; 0) au plan x + 2y + 2z − 6 = 0 est…",
       "o": [
-       "deux vecteurs non colinéaires du plan",
-       "un seul vecteur du plan",
-       "l’axe des x",
-       "un point du plan"
+       "2",
+       "6",
+       "3",
+       "1"
       ],
       "a": 0,
-      "e": "Deux vecteurs non colinéaires engendrent le plan."
+      "e": "|−6| / √(1 + 4 + 4) = 6/3 = 2."
+     },
+     {
+      "q": "Si ~u~ · ~n~ = 0 (~u~ directeur de d, ~n~ normal à P), alors d est…",
+      "o": [
+       "parallèle à P ou incluse dans P",
+       "orthogonale à P",
+       "sécante à P",
+       "confondue avec ~n~"
+      ],
+      "a": 0,
+      "e": "~u~ est orthogonal à ~n~, donc parallèle au plan."
      }
     ],
     "gloss": [
      [
-      "Vecteur directeur",
-      "Vecteur qui donne la direction d’une droite."
+      "Produit scalaire dans l’espace",
+      "En repère orthonormé : xx′ + yy′ + zz′."
      ],
      [
-      "Vecteur normal",
-      "Vecteur orthogonal à un plan."
+      "Droites orthogonales",
+      "Droites dont les vecteurs directeurs sont orthogonaux ; elles peuvent ne pas se couper."
      ],
      [
-      "Représentation paramétrique",
-      "Description d’une droite par x = …, y = …, z = … en fonction d’un paramètre t."
+      "Vecteur normal à un plan",
+      "Vecteur non nul orthogonal à deux vecteurs non colinéaires du plan."
      ],
      [
-      "Équation cartésienne",
-      "Équation ax + by + cz + d = 0 d’un plan."
+      "Équation cartésienne d’un plan",
+      "ax + by + cz + d = 0, où (a ; b ; c) est un vecteur normal."
      ],
      [
-      "Coplanaires",
-      "Se trouvant dans un même plan."
+      "Projeté orthogonal sur un plan",
+      "Point H du plan tel que (MH) soit orthogonale au plan."
+     ],
+     [
+      "Distance d’un point à un plan",
+      "Longueur MH, où H est le projeté orthogonal de M ; c’est la plus courte distance de M au plan."
      ]
     ]
    },

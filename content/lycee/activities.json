@@ -871,15 +871,15 @@
   "id": "lycee.maths-2nde-vecteurs-q1",
   "skill": "lycee.maths.2nde-vecteurs",
   "type": "choice",
-  "prompt": "Pour A(1 ; 4) et B(5 ; 2), le vecteur AB est…",
+  "prompt": "Le vecteur ~AB~ et le vecteur ~BA~ ont…",
   "options": [
-   "(4 ; −2)",
-   "(6 ; 6)",
-   "(−4 ; 2)",
-   "(4 ; 2)"
+   "la même norme et des sens contraires",
+   "le même sens",
+   "des directions différentes",
+   "des normes différentes"
   ],
   "answer": 0,
-  "solution": "(5 − 1 ; 2 − 4) = (4 ; −2).",
+  "solution": "~BA~ est l’opposé de ~AB~ : même direction, même norme, sens contraire.",
   "legacy": {
    "block": "maths-2nde",
    "chapter": "vecteurs",
@@ -891,15 +891,15 @@
   "id": "lycee.maths-2nde-vecteurs-q2",
   "skill": "lycee.maths.2nde-vecteurs",
   "type": "choice",
-  "prompt": "u(2 ; 5) et v(4 ; 10) sont…",
+  "prompt": "Si ~AB~ = ~CD~, alors le parallélogramme (éventuellement aplati) est…",
   "options": [
-   "colinéaires",
-   "orthogonaux",
-   "égaux",
-   "de normes égales"
+   "ABCD",
+   "ABDC",
+   "ACBD",
+   "ADBC"
   ],
-  "answer": 0,
-  "solution": "v = 2u ; déterminant 2 × 10 − 4 × 5 = 0.",
+  "answer": 1,
+  "solution": "On parcourt A → B → D → C.",
   "legacy": {
    "block": "maths-2nde",
    "chapter": "vecteurs",
@@ -911,15 +911,15 @@
   "id": "lycee.maths-2nde-vecteurs-q3",
   "skill": "lycee.maths.2nde-vecteurs",
   "type": "choice",
-  "prompt": "Si ABCD est un parallélogramme, alors…",
+  "prompt": "I est le milieu de [AB]. Laquelle de ces égalités est fausse ?",
   "options": [
-   "AB = DC",
-   "AB = CD",
-   "AC = BD",
-   "AB = AD"
+   "~AI~ = ~BI~",
+   "~AI~ = ~IB~",
+   "~AB~ = 2~AI~",
+   "~IA~ + ~IB~ = ~0~"
   ],
   "answer": 0,
-  "solution": "Les côtés opposés AB et DC sont égaux (mêmes sens).",
+  "solution": "~AI~ et ~BI~ sont opposés : ~AI~ = −~BI~.",
   "legacy": {
    "block": "maths-2nde",
    "chapter": "vecteurs",
@@ -931,15 +931,15 @@
   "id": "lycee.maths-2nde-vecteurs-q4",
   "skill": "lycee.maths.2nde-vecteurs",
   "type": "choice",
-  "prompt": "AB + BC est égal à…",
+  "prompt": "~AB~ = ~0~ signifie que…",
   "options": [
-   "AC",
-   "CA",
-   "AB − BC",
-   "BA"
+   "A = B",
+   "AB = 1",
+   "(AB) passe par l’origine",
+   "A et B sont symétriques par rapport à O"
   ],
   "answer": 0,
-  "solution": "C’est la relation de Chasles.",
+  "solution": "Le seul déplacement de longueur nulle est le vecteur nul : A et B sont confondus.",
   "legacy": {
    "block": "maths-2nde",
    "chapter": "vecteurs",
@@ -951,15 +951,15 @@
   "id": "lycee.maths-2nde-vecteurs-q5",
   "skill": "lycee.maths.2nde-vecteurs",
   "type": "choice",
-  "prompt": "‖(−6 ; 8)‖ vaut…",
+  "prompt": "Deux vecteurs de même direction et de même norme sont…",
   "options": [
-   "10",
-   "2",
-   "14",
-   "√2"
+   "égaux ou opposés",
+   "toujours égaux",
+   "toujours opposés",
+   "perpendiculaires"
   ],
   "answer": 0,
-  "solution": "√(36 + 64) = 10.",
+  "solution": "Il manque l’information sur le sens : ils peuvent être égaux ou opposés.",
   "legacy": {
    "block": "maths-2nde",
    "chapter": "vecteurs",
@@ -972,7 +972,7 @@
   "skill": "lycee.maths.2nde-vecteurs",
   "type": "open",
   "prompt": "Vecteur",
-  "solution": "Objet défini par direction, sens et norme.",
+  "solution": "Objet qui code un déplacement : une direction, un sens et une norme (longueur).",
   "tags": [
    "glossary"
   ],
@@ -987,8 +987,8 @@
   "id": "lycee.maths-2nde-vecteurs-g2",
   "skill": "lycee.maths.2nde-vecteurs",
   "type": "open",
-  "prompt": "Norme",
-  "solution": "Longueur d’un vecteur.",
+  "prompt": "Translation",
+  "solution": "Transformation qui fait glisser tous les points du plan selon un même vecteur.",
   "tags": [
    "glossary"
   ],
@@ -1003,8 +1003,8 @@
   "id": "lycee.maths-2nde-vecteurs-g3",
   "skill": "lycee.maths.2nde-vecteurs",
   "type": "open",
-  "prompt": "Colinéaires",
-  "solution": "Vecteurs de même direction : l’un est un multiple de l’autre.",
+  "prompt": "Norme",
+  "solution": "Longueur d’un vecteur ; la norme du vecteur AB est la distance AB.",
   "tags": [
    "glossary"
   ],
@@ -1019,8 +1019,8 @@
   "id": "lycee.maths-2nde-vecteurs-g4",
   "skill": "lycee.maths.2nde-vecteurs",
   "type": "open",
-  "prompt": "Déterminant",
-  "solution": "xy′ − x′y, nul si et seulement si les vecteurs sont colinéaires.",
+  "prompt": "Vecteurs égaux",
+  "solution": "Vecteurs de même direction, même sens et même norme.",
   "tags": [
    "glossary"
   ],
@@ -1035,8 +1035,8 @@
   "id": "lycee.maths-2nde-vecteurs-g5",
   "skill": "lycee.maths.2nde-vecteurs",
   "type": "open",
-  "prompt": "Chasles",
-  "solution": "Relation AB + BC = AC.",
+  "prompt": "Vecteur nul",
+  "solution": "Vecteur AA, de norme 0, sans direction ni sens.",
   "tags": [
    "glossary"
   ],
@@ -1045,6 +1045,778 @@
    "chapter": "vecteurs",
    "kind": "gloss",
    "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-g6",
+  "skill": "lycee.maths.2nde-vecteurs",
+  "type": "open",
+  "prompt": "Vecteurs opposés",
+  "solution": "Vecteurs de même direction et de même norme mais de sens contraires, comme AB et BA.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs",
+   "kind": "gloss",
+   "idx": 5
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-operations-q1",
+  "skill": "lycee.maths.2nde-vecteurs-operations",
+  "type": "choice",
+  "prompt": "~AB~ + ~BC~ + ~CA~ = ?",
+  "options": [
+   "~0~",
+   "~AC~",
+   "2~AB~",
+   "~BA~"
+  ],
+  "answer": 0,
+  "solution": "~AB~ + ~BC~ = ~AC~ et ~AC~ + ~CA~ = ~0~.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-operations",
+   "kind": "quiz",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-operations-q2",
+  "skill": "lycee.maths.2nde-vecteurs-operations",
+  "type": "choice",
+  "prompt": "ABCD est un parallélogramme. ~AB~ + ~AD~ = ?",
+  "options": [
+   "~AC~",
+   "~BD~",
+   "~DB~",
+   "~CA~"
+  ],
+  "answer": 0,
+  "solution": "Règle du parallélogramme : c’est la diagonale issue de A.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-operations",
+   "kind": "quiz",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-operations-q3",
+  "skill": "lycee.maths.2nde-vecteurs-operations",
+  "type": "choice",
+  "prompt": "Le vecteur −3~u~ a…",
+  "options": [
+   "la même direction que ~u~, le sens contraire et une norme 3 fois plus grande",
+   "une norme négative",
+   "une direction perpendiculaire à ~u~",
+   "le même sens que ~u~"
+  ],
+  "answer": 0,
+  "solution": "k = −3 < 0 : sens contraire, norme |−3| × ‖~u~‖.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-operations",
+   "kind": "quiz",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-operations-q4",
+  "skill": "lycee.maths.2nde-vecteurs-operations",
+  "type": "choice",
+  "prompt": "~AB~ − ~CB~ = ?",
+  "options": [
+   "~AC~",
+   "~CA~",
+   "~AB~",
+   "~0~"
+  ],
+  "answer": 0,
+  "solution": "−~CB~ = ~BC~, donc ~AB~ + ~BC~ = ~AC~.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-operations",
+   "kind": "quiz",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-operations-q5",
+  "skill": "lycee.maths.2nde-vecteurs-operations",
+  "type": "choice",
+  "prompt": "I milieu de [AB]. ~MA~ + ~MB~ = ?",
+  "options": [
+   "2~MI~",
+   "~MI~",
+   "~AB~",
+   "~0~"
+  ],
+  "answer": 0,
+  "solution": "On insère I par Chasles et on utilise ~IA~ + ~IB~ = ~0~.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-operations",
+   "kind": "quiz",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-operations-g1",
+  "skill": "lycee.maths.2nde-vecteurs-operations",
+  "type": "open",
+  "prompt": "Relation de Chasles",
+  "solution": "Pour tous points A, B, C : AB + BC = AC (en vecteurs).",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-operations",
+   "kind": "gloss",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-operations-g2",
+  "skill": "lycee.maths.2nde-vecteurs-operations",
+  "type": "open",
+  "prompt": "Règle du parallélogramme",
+  "solution": "Si ABCD est un parallélogramme, la somme des vecteurs AB et AD est le vecteur AC.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-operations",
+   "kind": "gloss",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-operations-g3",
+  "skill": "lycee.maths.2nde-vecteurs-operations",
+  "type": "open",
+  "prompt": "Différence de vecteurs",
+  "solution": "u − v = u + (−v) : on ajoute l’opposé.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-operations",
+   "kind": "gloss",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-operations-g4",
+  "skill": "lycee.maths.2nde-vecteurs-operations",
+  "type": "open",
+  "prompt": "Produit par un réel",
+  "solution": "k·u a la direction de u, le sens de u si k > 0 (contraire si k < 0) et la norme |k|·‖u‖.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-operations",
+   "kind": "gloss",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-operations-g5",
+  "skill": "lycee.maths.2nde-vecteurs-operations",
+  "type": "open",
+  "prompt": "Insertion de point",
+  "solution": "Technique qui écrit AB = AO + OB pour faire apparaître un point utile.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-operations",
+   "kind": "gloss",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-coordonnees-q1",
+  "skill": "lycee.maths.2nde-vecteurs-coordonnees",
+  "type": "choice",
+  "prompt": "A(2 ; 3) et B(−1 ; 7). ~AB~ a pour coordonnées…",
+  "options": [
+   "(−3 ; 4)",
+   "(3 ; −4)",
+   "(1 ; 10)",
+   "(−3 ; −4)"
+  ],
+  "answer": 0,
+  "solution": "Arrivée moins départ : (−1 − 2 ; 7 − 3).",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-coordonnees",
+   "kind": "quiz",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-coordonnees-q2",
+  "skill": "lycee.maths.2nde-vecteurs-coordonnees",
+  "type": "choice",
+  "prompt": "La norme de ~u~(5 ; 12) est…",
+  "options": [
+   "13",
+   "17",
+   "√17",
+   "169"
+  ],
+  "answer": 0,
+  "solution": "√(25 + 144) = √169 = 13.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-coordonnees",
+   "kind": "quiz",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-coordonnees-q3",
+  "skill": "lycee.maths.2nde-vecteurs-coordonnees",
+  "type": "choice",
+  "prompt": "~u~(2 ; −1) et ~v~(−3 ; 4). 2~u~ − ~v~ = ?",
+  "options": [
+   "(7 ; −6)",
+   "(1 ; 2)",
+   "(−1 ; 3)",
+   "(7 ; 2)"
+  ],
+  "answer": 0,
+  "solution": "2~u~(4 ; −2) ; (4 + 3 ; −2 − 4) = (7 ; −6).",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-coordonnees",
+   "kind": "quiz",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-coordonnees-q4",
+  "skill": "lycee.maths.2nde-vecteurs-coordonnees",
+  "type": "choice",
+  "prompt": "Le milieu de [AB] avec A(−3 ; 5) et B(7 ; 1) est…",
+  "options": [
+   "(2 ; 3)",
+   "(5 ; −2)",
+   "(4 ; 6)",
+   "(10 ; −4)"
+  ],
+  "answer": 0,
+  "solution": "((−3 + 7)/2 ; (5 + 1)/2) = (2 ; 3).",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-coordonnees",
+   "kind": "quiz",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-coordonnees-q5",
+  "skill": "lycee.maths.2nde-vecteurs-coordonnees",
+  "type": "choice",
+  "prompt": "Pour utiliser AB = √((x_B − x_A)² + (y_B − y_A)²), le repère doit être…",
+  "options": [
+   "orthonormé",
+   "quelconque",
+   "centré en A",
+   "gradué de 1 en 1"
+  ],
+  "answer": 0,
+  "solution": "Le calcul repose sur Pythagore : il faut des axes perpendiculaires et la même unité.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-coordonnees",
+   "kind": "quiz",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-coordonnees-g1",
+  "skill": "lycee.maths.2nde-vecteurs-coordonnees",
+  "type": "open",
+  "prompt": "Coordonnées d’un vecteur",
+  "solution": "Couple (x ; y) tel que u = x·OI + y·OJ : déplacement horizontal puis vertical.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-coordonnees",
+   "kind": "gloss",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-coordonnees-g2",
+  "skill": "lycee.maths.2nde-vecteurs-coordonnees",
+  "type": "open",
+  "prompt": "Arrivée moins départ",
+  "solution": "Règle de calcul : AB a pour coordonnées (x_B − x_A ; y_B − y_A).",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-coordonnees",
+   "kind": "gloss",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-coordonnees-g3",
+  "skill": "lycee.maths.2nde-vecteurs-coordonnees",
+  "type": "open",
+  "prompt": "Repère orthonormé",
+  "solution": "Repère dont les axes sont perpendiculaires et ont la même unité de longueur.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-coordonnees",
+   "kind": "gloss",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-coordonnees-g4",
+  "skill": "lycee.maths.2nde-vecteurs-coordonnees",
+  "type": "open",
+  "prompt": "Distance AB",
+  "solution": "Norme du vecteur AB : √((x_B − x_A)² + (y_B − y_A)²) en repère orthonormé.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-coordonnees",
+   "kind": "gloss",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-coordonnees-g5",
+  "skill": "lycee.maths.2nde-vecteurs-coordonnees",
+  "type": "open",
+  "prompt": "Base du plan",
+  "solution": "Couple de deux vecteurs non colinéaires ; tout vecteur s’écrit de façon unique a·u + b·v.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-coordonnees",
+   "kind": "gloss",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-colinearite-q1",
+  "skill": "lycee.maths.2nde-vecteurs-colinearite",
+  "type": "choice",
+  "prompt": "~u~(4 ; −6) et ~v~(−2 ; 3) sont…",
+  "options": [
+   "colinéaires",
+   "égaux",
+   "orthogonaux",
+   "de même norme"
+  ],
+  "answer": 0,
+  "solution": "det = 4 × 3 − (−6)(−2) = 12 − 12 = 0.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-colinearite",
+   "kind": "quiz",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-colinearite-q2",
+  "skill": "lycee.maths.2nde-vecteurs-colinearite",
+  "type": "choice",
+  "prompt": "det(~u~, ~v~) avec ~u~(1 ; 2) et ~v~(3 ; 4) vaut…",
+  "options": [
+   "−2",
+   "2",
+   "10",
+   "11"
+  ],
+  "answer": 0,
+  "solution": "1 × 4 − 2 × 3 = 4 − 6 = −2.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-colinearite",
+   "kind": "quiz",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-colinearite-q3",
+  "skill": "lycee.maths.2nde-vecteurs-colinearite",
+  "type": "choice",
+  "prompt": "Un déterminant nul signifie que les vecteurs…",
+  "options": [
+   "ont la même direction",
+   "sont égaux",
+   "sont perpendiculaires",
+   "ont la même norme"
+  ],
+  "answer": 0,
+  "solution": "Colinéaires = même direction ; ils peuvent avoir des sens et des normes différents.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-colinearite",
+   "kind": "quiz",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-colinearite-q4",
+  "skill": "lycee.maths.2nde-vecteurs-colinearite",
+  "type": "choice",
+  "prompt": "~u~(m ; 3) et ~v~(4 ; 6) sont colinéaires pour m =…",
+  "options": [
+   "2",
+   "8",
+   "4,5",
+   "−2"
+  ],
+  "answer": 0,
+  "solution": "6m − 12 = 0, donc m = 2.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-colinearite",
+   "kind": "quiz",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-colinearite-q5",
+  "skill": "lycee.maths.2nde-vecteurs-colinearite",
+  "type": "choice",
+  "prompt": "L’aire du parallélogramme construit sur ~u~(3 ; 0) et ~v~(1 ; 2) est…",
+  "options": [
+   "6",
+   "3",
+   "5",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "|3 × 2 − 0 × 1| = 6.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-colinearite",
+   "kind": "quiz",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-colinearite-g1",
+  "skill": "lycee.maths.2nde-vecteurs-colinearite",
+  "type": "open",
+  "prompt": "Vecteurs colinéaires",
+  "solution": "Vecteurs dont l’un est un multiple de l’autre ; ils ont la même direction.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-colinearite",
+   "kind": "gloss",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-colinearite-g2",
+  "skill": "lycee.maths.2nde-vecteurs-colinearite",
+  "type": "open",
+  "prompt": "Déterminant",
+  "solution": "Nombre det(u, v) = xy′ − yx′ pour u(x ; y) et v(x′ ; y′).",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-colinearite",
+   "kind": "gloss",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-colinearite-g3",
+  "skill": "lycee.maths.2nde-vecteurs-colinearite",
+  "type": "open",
+  "prompt": "Critère de colinéarité",
+  "solution": "u et v sont colinéaires si et seulement si leur déterminant est nul.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-colinearite",
+   "kind": "gloss",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-colinearite-g4",
+  "skill": "lycee.maths.2nde-vecteurs-colinearite",
+  "type": "open",
+  "prompt": "Produit en croix",
+  "solution": "Moyen de retenir le déterminant : x fois y′, moins y fois x′.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-colinearite",
+   "kind": "gloss",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-colinearite-g5",
+  "skill": "lycee.maths.2nde-vecteurs-colinearite",
+  "type": "open",
+  "prompt": "Aire et déterminant",
+  "solution": "La valeur absolue du déterminant est l’aire du parallélogramme construit sur les deux vecteurs.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-colinearite",
+   "kind": "gloss",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-q1",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "choice",
+  "prompt": "Pour prouver que A, B, C sont alignés, on montre que…",
+  "options": [
+   "~AB~ et ~AC~ sont colinéaires",
+   "~AB~ = ~AC~",
+   "~AB~ et ~CD~ sont colinéaires",
+   "AB = AC"
+  ],
+  "answer": 0,
+  "solution": "Deux vecteurs colinéaires ayant un point commun : les points sont sur une même droite.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "quiz",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-q2",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "choice",
+  "prompt": "Un vecteur directeur de la droite 3x − 5y + 1 = 0 est…",
+  "options": [
+   "(5 ; 3)",
+   "(3 ; −5)",
+   "(−5 ; 3)",
+   "(3 ; 5)"
+  ],
+  "answer": 0,
+  "solution": "ax + by + c = 0 a pour vecteur directeur (−b ; a) = (5 ; 3).",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "quiz",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-q3",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "choice",
+  "prompt": "La droite y = 2x − 1 a pour vecteur directeur…",
+  "options": [
+   "(1 ; 2)",
+   "(2 ; 1)",
+   "(2 ; −1)",
+   "(−1 ; 2)"
+  ],
+  "answer": 0,
+  "solution": "y = mx + p a pour vecteur directeur (1 ; m).",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "quiz",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-q4",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "choice",
+  "prompt": "Les droites x + 2y − 1 = 0 et 2x + 4y + 3 = 0 sont…",
+  "options": [
+   "strictement parallèles",
+   "sécantes",
+   "confondues",
+   "perpendiculaires"
+  ],
+  "answer": 0,
+  "solution": "Coefficients proportionnels pour x et y (det = 1 × 4 − 2 × 2 = 0) mais pas pour la constante.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "quiz",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-q5",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "choice",
+  "prompt": "Une équation de la droite passant par A(0 ; 3) de vecteur directeur (1 ; 2) est…",
+  "options": [
+   "2x − y + 3 = 0",
+   "x + 2y − 3 = 0",
+   "2x + y − 3 = 0",
+   "x − 2y + 6 = 0"
+  ],
+  "answer": 0,
+  "solution": "det(~AM~, ~u~) = x × 2 − (y − 3) × 1 = 2x − y + 3.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "quiz",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-q6",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "choice",
+  "prompt": "A(0 ; 0), B(2 ; 1), C(4 ; 3). Les points A, B, C…",
+  "options": [
+   "ne sont pas alignés",
+   "sont alignés",
+   "forment un parallélogramme",
+   "sont confondus"
+  ],
+  "answer": 0,
+  "solution": "~AB~(2 ; 1), ~AC~(4 ; 3) : det = 6 − 4 = 2 ≠ 0.",
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "quiz",
+   "idx": 5
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-g1",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "open",
+  "prompt": "Vecteur directeur",
+  "solution": "Vecteur non nul dont la direction est celle de la droite.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "gloss",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-g2",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "open",
+  "prompt": "Équation cartésienne",
+  "solution": "Équation ax + by + c = 0, avec (a ; b) ≠ (0 ; 0), vérifiée par les points de la droite et eux seuls.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "gloss",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-g3",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "open",
+  "prompt": "Équation réduite",
+  "solution": "Équation y = mx + p d’une droite non verticale ; m est le coefficient directeur.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "gloss",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-g4",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "open",
+  "prompt": "Coefficient directeur",
+  "solution": "Nombre m de y = mx + p ; si u(α ; β) dirige la droite, m = β/α.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "gloss",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-g5",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "open",
+  "prompt": "Droites sécantes",
+  "solution": "Droites non parallèles ; elles ont un unique point commun.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "gloss",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-2nde-vecteurs-droites-g6",
+  "skill": "lycee.maths.2nde-vecteurs-droites",
+  "type": "open",
+  "prompt": "Points alignés",
+  "solution": "Points situés sur une même droite ; A, B, C alignés si AB et AC sont colinéaires.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-2nde",
+   "chapter": "vecteurs-droites",
+   "kind": "gloss",
+   "idx": 5
   }
  },
  {
@@ -2463,7 +3235,7 @@
   "id": "lycee.maths-1ere-produit-scalaire-q1",
   "skill": "lycee.maths.1ere-produit-scalaire",
   "type": "choice",
-  "prompt": "Pour u(2 ; 3) et v(4 ; −1), u · v =…",
+  "prompt": "Pour ~u~(2 ; 3) et ~v~(4 ; −1), ~u~ · ~v~ =…",
   "options": [
    "5",
    "11",
@@ -2483,15 +3255,15 @@
   "id": "lycee.maths-1ere-produit-scalaire-q2",
   "skill": "lycee.maths.1ere-produit-scalaire",
   "type": "choice",
-  "prompt": "u(1 ; 2) et v(−4 ; 2) sont…",
+  "prompt": "‖~u~‖ = 2, ‖~v~‖ = 5 et l’angle vaut 60°. ~u~ · ~v~ =…",
   "options": [
-   "orthogonaux",
-   "colinéaires",
-   "égaux",
-   "de même norme"
+   "5",
+   "10",
+   "5√3",
+   "−5"
   ],
   "answer": 0,
-  "solution": "u · v = −4 + 4 = 0.",
+  "solution": "2 × 5 × cos 60° = 10 × ½ = 5.",
   "legacy": {
    "block": "maths-1ere",
    "chapter": "produit-scalaire",
@@ -2503,15 +3275,15 @@
   "id": "lycee.maths-1ere-produit-scalaire-q3",
   "skill": "lycee.maths.1ere-produit-scalaire",
   "type": "choice",
-  "prompt": "Un cercle d’équation (x − 3)² + (y + 1)² = 25 a pour centre…",
+  "prompt": "Un produit scalaire négatif signifie que l’angle entre les vecteurs est…",
   "options": [
-   "(3 ; −1)",
-   "(−3 ; 1)",
-   "(3 ; 1)",
-   "(25 ; 0)"
+   "obtus",
+   "aigu",
+   "droit",
+   "nul"
   ],
   "answer": 0,
-  "solution": "Les signes sont ceux de la forme (x − a)² + (y − b)² : a = 3, b = −1.",
+  "solution": "Le cosinus est négatif entre 90° et 180°.",
   "legacy": {
    "block": "maths-1ere",
    "chapter": "produit-scalaire",
@@ -2523,15 +3295,15 @@
   "id": "lycee.maths-1ere-produit-scalaire-q4",
   "skill": "lycee.maths.1ere-produit-scalaire",
   "type": "choice",
-  "prompt": "Un vecteur normal à la droite 2x − 5y + 1 = 0 est…",
+  "prompt": "‖~u~ − ~v~‖² est égal à…",
   "options": [
-   "(2 ; −5)",
-   "(5 ; 2)",
-   "(−5 ; 2)",
-   "(1 ; 0)"
+   "‖~u~‖² − 2~u~ · ~v~ + ‖~v~‖²",
+   "‖~u~‖² − ‖~v~‖²",
+   "‖~u~‖² + ‖~v~‖²",
+   "(‖~u~‖ − ‖~v~‖)²"
   ],
   "answer": 0,
-  "solution": "Pour ax + by + c = 0, (a ; b) est normal.",
+  "solution": "C’est l’analogue de (a − b)² = a² − 2ab + b².",
   "legacy": {
    "block": "maths-1ere",
    "chapter": "produit-scalaire",
@@ -2543,15 +3315,15 @@
   "id": "lycee.maths-1ere-produit-scalaire-q5",
   "skill": "lycee.maths.1ere-produit-scalaire",
   "type": "choice",
-  "prompt": "Si ‖u‖ = 2, ‖v‖ = 3 et θ = 60°, alors u · v =…",
+  "prompt": "Dans un carré ABCD de côté 2, ~AB~ · ~AD~ vaut…",
   "options": [
-   "3",
-   "6",
-   "3√3",
-   "1"
+   "0",
+   "4",
+   "2",
+   "−4"
   ],
   "answer": 0,
-  "solution": "2 × 3 × cos 60° = 6 × 0,5 = 3.",
+  "solution": "(AB) ⊥ (AD) : le produit scalaire est nul.",
   "legacy": {
    "block": "maths-1ere",
    "chapter": "produit-scalaire",
@@ -2564,7 +3336,7 @@
   "skill": "lycee.maths.1ere-produit-scalaire",
   "type": "open",
   "prompt": "Produit scalaire",
-  "solution": "Nombre u · v = xx′ + yy′ = ‖u‖‖v‖cos θ.",
+  "solution": "Nombre u · v = ‖u‖ × ‖v‖ × cos θ ; en repère orthonormé, xx′ + yy′.",
   "tags": [
    "glossary"
   ],
@@ -2579,8 +3351,8 @@
   "id": "lycee.maths-1ere-produit-scalaire-g2",
   "skill": "lycee.maths.1ere-produit-scalaire",
   "type": "open",
-  "prompt": "Orthogonaux",
-  "solution": "Vecteurs dont le produit scalaire est nul.",
+  "prompt": "Projeté orthogonal",
+  "solution": "Point H de la droite (AB) tel que (CH) soit perpendiculaire à (AB).",
   "tags": [
    "glossary"
   ],
@@ -2595,8 +3367,8 @@
   "id": "lycee.maths-1ere-produit-scalaire-g3",
   "skill": "lycee.maths.1ere-produit-scalaire",
   "type": "open",
-  "prompt": "Vecteur normal",
-  "solution": "Vecteur orthogonal à la direction d’une droite.",
+  "prompt": "Carré scalaire",
+  "solution": "u · u = ‖u‖² : le produit scalaire d’un vecteur par lui-même est le carré de sa norme.",
   "tags": [
    "glossary"
   ],
@@ -2611,8 +3383,8 @@
   "id": "lycee.maths-1ere-produit-scalaire-g4",
   "skill": "lycee.maths.1ere-produit-scalaire",
   "type": "open",
-  "prompt": "Équation de cercle",
-  "solution": "(x − a)² + (y − b)² = r².",
+  "prompt": "Bilinéarité",
+  "solution": "Le produit scalaire se développe comme un produit : u · (v + w) = u · v + u · w et (ku) · v = k(u · v).",
   "tags": [
    "glossary"
   ],
@@ -2621,6 +3393,398 @@
    "chapter": "produit-scalaire",
    "kind": "gloss",
    "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-g5",
+  "skill": "lycee.maths.1ere-produit-scalaire",
+  "type": "open",
+  "prompt": "Polarisation",
+  "solution": "Formule u · v = ½(‖u + v‖² − ‖u‖² − ‖v‖²) qui calcule un produit scalaire avec des normes seulement.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire",
+   "kind": "gloss",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-applications-q1",
+  "skill": "lycee.maths.1ere-produit-scalaire-applications",
+  "type": "choice",
+  "prompt": "~u~(2 ; −1) et ~v~(1 ; 2) sont…",
+  "options": [
+   "orthogonaux",
+   "colinéaires",
+   "égaux",
+   "opposés"
+  ],
+  "answer": 0,
+  "solution": "2 × 1 + (−1) × 2 = 0.",
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-applications",
+   "kind": "quiz",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-applications-q2",
+  "skill": "lycee.maths.1ere-produit-scalaire-applications",
+  "type": "choice",
+  "prompt": "Si ~u~ · ~v~ = 6, ‖~u~‖ = 3 et ‖~v~‖ = 4, alors cos θ =…",
+  "options": [
+   "½",
+   "2",
+   "¼",
+   "−½"
+  ],
+  "answer": 0,
+  "solution": "6 / 12 = ½, donc θ = 60°.",
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-applications",
+   "kind": "quiz",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-applications-q3",
+  "skill": "lycee.maths.1ere-produit-scalaire-applications",
+  "type": "choice",
+  "prompt": "Dans un triangle de côtés a = 7, b = 5, c = 3, l’angle Â est…",
+  "options": [
+   "obtus",
+   "droit",
+   "aigu",
+   "nul"
+  ],
+  "answer": 0,
+  "solution": "cos Â = (25 + 9 − 49)/30 = −0,5 < 0 : Â = 120°.",
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-applications",
+   "kind": "quiz",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-applications-q4",
+  "skill": "lycee.maths.1ere-produit-scalaire-applications",
+  "type": "choice",
+  "prompt": "Al-Kashi avec Â = 90° redonne…",
+  "options": [
+   "le théorème de Pythagore",
+   "le théorème de Thalès",
+   "la relation de Chasles",
+   "l’inégalité triangulaire"
+  ],
+  "answer": 0,
+  "solution": "cos 90° = 0 : a² = b² + c².",
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-applications",
+   "kind": "quiz",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-applications-q5",
+  "skill": "lycee.maths.1ere-produit-scalaire-applications",
+  "type": "choice",
+  "prompt": "I milieu de [AB], AB = 4. L’ensemble des M tels que ~MA~ · ~MB~ = 0 est…",
+  "options": [
+   "le cercle de centre I et de rayon 2",
+   "la médiatrice de [AB]",
+   "la droite (AB)",
+   "le point I"
+  ],
+  "answer": 0,
+  "solution": "~MA~ · ~MB~ = MI² − 4 = 0 ⇔ MI = 2.",
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-applications",
+   "kind": "quiz",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-applications-g1",
+  "skill": "lycee.maths.1ere-produit-scalaire-applications",
+  "type": "open",
+  "prompt": "Vecteurs orthogonaux",
+  "solution": "Vecteurs dont le produit scalaire est nul ; non nuls, ils ont des directions perpendiculaires.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-applications",
+   "kind": "gloss",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-applications-g2",
+  "skill": "lycee.maths.1ere-produit-scalaire-applications",
+  "type": "open",
+  "prompt": "Théorème d’Al-Kashi",
+  "solution": "Dans un triangle : a² = b² + c² − 2bc cos Â ; il généralise Pythagore.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-applications",
+   "kind": "gloss",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-applications-g3",
+  "skill": "lycee.maths.1ere-produit-scalaire-applications",
+  "type": "open",
+  "prompt": "Cosinus d’un angle de vecteurs",
+  "solution": "cos θ = u · v / (‖u‖ ‖v‖).",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-applications",
+   "kind": "gloss",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-applications-g4",
+  "skill": "lycee.maths.1ere-produit-scalaire-applications",
+  "type": "open",
+  "prompt": "Triangle rectangle (preuve)",
+  "solution": "On montre que le produit scalaire des deux vecteurs issus du sommet est nul.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-applications",
+   "kind": "gloss",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-applications-g5",
+  "skill": "lycee.maths.1ere-produit-scalaire-applications",
+  "type": "open",
+  "prompt": "Relation MA · MB",
+  "solution": "Avec I milieu de [AB] : MA · MB = MI² − AB²/4.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-applications",
+   "kind": "gloss",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-droites-cercles-q1",
+  "skill": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "type": "choice",
+  "prompt": "Un vecteur normal à la droite 2x − 5y + 1 = 0 est…",
+  "options": [
+   "(2 ; −5)",
+   "(5 ; 2)",
+   "(−5 ; 2)",
+   "(1 ; 2)"
+  ],
+  "answer": 0,
+  "solution": "Les coefficients de x et y donnent un vecteur normal.",
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles",
+   "kind": "quiz",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-droites-cercles-q2",
+  "skill": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "type": "choice",
+  "prompt": "Un cercle d’équation (x − 3)² + (y + 1)² = 25 a pour centre…",
+  "options": [
+   "(3 ; −1)",
+   "(−3 ; 1)",
+   "(3 ; 1)",
+   "(25 ; 0)"
+  ],
+  "answer": 0,
+  "solution": "Forme (x − a)² + (y − b)² : a = 3, b = −1.",
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles",
+   "kind": "quiz",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-droites-cercles-q3",
+  "skill": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "type": "choice",
+  "prompt": "M est sur le cercle de diamètre [AB] si et seulement si…",
+  "options": [
+   "~MA~ · ~MB~ = 0",
+   "MA = MB",
+   "~MA~ = ~MB~",
+   "MA + MB = AB"
+  ],
+  "answer": 0,
+  "solution": "Angle droit en M.",
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles",
+   "kind": "quiz",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-droites-cercles-q4",
+  "skill": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "type": "choice",
+  "prompt": "La tangente en T au cercle de centre Ω est…",
+  "options": [
+   "perpendiculaire à (ΩT)",
+   "parallèle à (ΩT)",
+   "la droite (ΩT)",
+   "quelconque"
+  ],
+  "answer": 0,
+  "solution": "~ΩT~ est un vecteur normal de la tangente.",
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles",
+   "kind": "quiz",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-droites-cercles-q5",
+  "skill": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "type": "choice",
+  "prompt": "x² + y² − 6x = 0 est l’équation d’un cercle de rayon…",
+  "options": [
+   "3",
+   "6",
+   "9",
+   "√6"
+  ],
+  "answer": 0,
+  "solution": "(x − 3)² + y² = 9.",
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles",
+   "kind": "quiz",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-droites-cercles-g1",
+  "skill": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "type": "open",
+  "prompt": "Vecteur normal",
+  "solution": "Vecteur non nul orthogonal à la direction d’une droite ; pour ax + by + c = 0, n(a ; b).",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles",
+   "kind": "gloss",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-droites-cercles-g2",
+  "skill": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "type": "open",
+  "prompt": "Équation d’un cercle",
+  "solution": "(x − a)² + (y − b)² = r² pour le cercle de centre (a ; b) et de rayon r.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles",
+   "kind": "gloss",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-droites-cercles-g3",
+  "skill": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "type": "open",
+  "prompt": "Cercle de diamètre [AB]",
+  "solution": "Ensemble des points M tels que MA · MB = 0.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles",
+   "kind": "gloss",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-droites-cercles-g4",
+  "skill": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "type": "open",
+  "prompt": "Tangente à un cercle",
+  "solution": "Droite perpendiculaire au rayon au point de contact.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles",
+   "kind": "gloss",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-droites-cercles-g5",
+  "skill": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "type": "open",
+  "prompt": "Orthocentre",
+  "solution": "Point de concours des trois hauteurs d’un triangle.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles",
+   "kind": "gloss",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-1ere-produit-scalaire-droites-cercles-g6",
+  "skill": "lycee.maths.1ere-produit-scalaire-droites-cercles",
+  "type": "open",
+  "prompt": "Compléter le carré",
+  "solution": "Écrire x² − 2ax sous la forme (x − a)² − a².",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-1ere",
+   "chapter": "produit-scalaire-droites-cercles",
+   "kind": "gloss",
+   "idx": 5
   }
  },
  {
@@ -3879,7 +5043,7 @@
   "id": "lycee.maths-tle-espace-q1",
   "skill": "lycee.maths.tle-espace",
   "type": "choice",
-  "prompt": "La distance entre A(0 ; 0 ; 0) et B(1 ; 2 ; 2) est…",
+  "prompt": "Dans l’espace, la distance entre A(0 ; 0 ; 0) et B(1 ; 2 ; 2) est…",
   "options": [
    "3",
    "5",
@@ -3887,7 +5051,7 @@
    "9"
   ],
   "answer": 0,
-  "solution": "√(1 + 4 + 4) = 3.",
+  "solution": "√(1 + 4 + 4) = √9 = 3.",
   "legacy": {
    "block": "maths-Tle",
    "chapter": "espace",
@@ -3899,15 +5063,15 @@
   "id": "lycee.maths-tle-espace-q2",
   "skill": "lycee.maths.tle-espace",
   "type": "choice",
-  "prompt": "Un vecteur normal au plan 2x − y + 4z = 5 est…",
+  "prompt": "~u~(1 ; 2 ; 3) et ~v~(2 ; 4 ; 5) sont…",
   "options": [
-   "(2 ; −1 ; 4)",
-   "(2 ; 1 ; 4)",
-   "(5 ; 0 ; 0)",
-   "(4 ; −1 ; 2)"
+   "non colinéaires",
+   "colinéaires",
+   "égaux",
+   "opposés"
   ],
   "answer": 0,
-  "solution": "Les coefficients de x, y, z donnent un vecteur normal.",
+  "solution": "Les rapports sont 2, 2 et 5/3 : pas le même coefficient.",
   "legacy": {
    "block": "maths-Tle",
    "chapter": "espace",
@@ -3919,15 +5083,15 @@
   "id": "lycee.maths-tle-espace-q3",
   "skill": "lycee.maths.tle-espace",
   "type": "choice",
-  "prompt": "u(1 ; 2 ; −1) et v(3 ; −1 ; 1) sont…",
+  "prompt": "Trois vecteurs forment une base de l’espace s’ils sont…",
   "options": [
-   "orthogonaux",
-   "colinéaires",
-   "égaux",
-   "de même norme"
+   "non coplanaires",
+   "deux à deux colinéaires",
+   "de même norme",
+   "coplanaires"
   ],
   "answer": 0,
-  "solution": "u · v = 3 − 2 − 1 = 0.",
+  "solution": "Il faut qu’ils « couvrent » les trois dimensions.",
   "legacy": {
    "block": "maths-Tle",
    "chapter": "espace",
@@ -3939,15 +5103,15 @@
   "id": "lycee.maths-tle-espace-q4",
   "skill": "lycee.maths.tle-espace",
   "type": "choice",
-  "prompt": "La droite de vecteur directeur (2 ; 0 ; 1) passant par (1 ; 1 ; 1) contient le point…",
+  "prompt": "Dans le cube ABCDEFGH, ~AB~ + ~AD~ + ~AE~ =…",
   "options": [
-   "(3 ; 1 ; 2)",
-   "(2 ; 1 ; 1)",
-   "(1 ; 3 ; 2)",
-   "(0 ; 0 ; 0)"
+   "~AG~",
+   "~AC~",
+   "~AH~",
+   "~AF~"
   ],
   "answer": 0,
-  "solution": "Pour t = 1 : (1 + 2 ; 1 ; 1 + 1).",
+  "solution": "C’est la grande diagonale du cube.",
   "legacy": {
    "block": "maths-Tle",
    "chapter": "espace",
@@ -3959,15 +5123,15 @@
   "id": "lycee.maths-tle-espace-q5",
   "skill": "lycee.maths.tle-espace",
   "type": "choice",
-  "prompt": "Pour prouver qu’une droite est orthogonale à un plan, il suffit qu’elle soit orthogonale à…",
+  "prompt": "Le milieu de [AB] avec A(2 ; 0 ; −4) et B(4 ; 6 ; 2) est…",
   "options": [
-   "deux vecteurs non colinéaires du plan",
-   "un seul vecteur du plan",
-   "l’axe des x",
-   "un point du plan"
+   "(3 ; 3 ; −1)",
+   "(6 ; 6 ; −2)",
+   "(1 ; 3 ; 3)",
+   "(3 ; 3 ; 1)"
   ],
   "answer": 0,
-  "solution": "Deux vecteurs non colinéaires engendrent le plan.",
+  "solution": "Moyenne de chaque coordonnée.",
   "legacy": {
    "block": "maths-Tle",
    "chapter": "espace",
@@ -3979,8 +5143,8 @@
   "id": "lycee.maths-tle-espace-g1",
   "skill": "lycee.maths.tle-espace",
   "type": "open",
-  "prompt": "Vecteur directeur",
-  "solution": "Vecteur qui donne la direction d’une droite.",
+  "prompt": "Combinaison linéaire",
+  "solution": "Vecteur de la forme a·u + b·v (+ c·w) avec a, b, c réels.",
   "tags": [
    "glossary"
   ],
@@ -3995,8 +5159,8 @@
   "id": "lycee.maths-tle-espace-g2",
   "skill": "lycee.maths.tle-espace",
   "type": "open",
-  "prompt": "Vecteur normal",
-  "solution": "Vecteur orthogonal à un plan.",
+  "prompt": "Vecteurs coplanaires",
+  "solution": "Trois vecteurs qui, tracés depuis un même point, sont dans un même plan.",
   "tags": [
    "glossary"
   ],
@@ -4011,8 +5175,8 @@
   "id": "lycee.maths-tle-espace-g3",
   "skill": "lycee.maths.tle-espace",
   "type": "open",
-  "prompt": "Représentation paramétrique",
-  "solution": "Description d’une droite par x = …, y = …, z = … en fonction d’un paramètre t.",
+  "prompt": "Base de l’espace",
+  "solution": "Trois vecteurs non coplanaires ; tout vecteur s’écrit de façon unique x·i + y·j + z·k.",
   "tags": [
    "glossary"
   ],
@@ -4027,8 +5191,8 @@
   "id": "lycee.maths-tle-espace-g4",
   "skill": "lycee.maths.tle-espace",
   "type": "open",
-  "prompt": "Équation cartésienne",
-  "solution": "Équation ax + by + cz + d = 0 d’un plan.",
+  "prompt": "Repère orthonormé de l’espace",
+  "solution": "Origine et trois vecteurs orthogonaux deux à deux, de norme 1.",
   "tags": [
    "glossary"
   ],
@@ -4043,8 +5207,8 @@
   "id": "lycee.maths-tle-espace-g5",
   "skill": "lycee.maths.tle-espace",
   "type": "open",
-  "prompt": "Coplanaires",
-  "solution": "Se trouvant dans un même plan.",
+  "prompt": "Couple de vecteurs directeurs",
+  "solution": "Deux vecteurs non colinéaires qui, avec un point, déterminent un plan.",
   "tags": [
    "glossary"
   ],
@@ -4053,6 +5217,382 @@
    "chapter": "espace",
    "kind": "gloss",
    "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-droites-plans-q1",
+  "skill": "lycee.maths.tle-espace-droites-plans",
+  "type": "choice",
+  "prompt": "La droite x = 1 + 2t, y = −t, z = 3 a pour vecteur directeur…",
+  "options": [
+   "(2 ; −1 ; 0)",
+   "(1 ; 0 ; 3)",
+   "(2 ; −1 ; 3)",
+   "(1 ; −1 ; 3)"
+  ],
+  "answer": 0,
+  "solution": "Ce sont les coefficients de t ; z ne dépend pas de t.",
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-droites-plans",
+   "kind": "quiz",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-droites-plans-q2",
+  "skill": "lycee.maths.tle-espace-droites-plans",
+  "type": "choice",
+  "prompt": "Deux droites de l’espace sans point commun sont…",
+  "options": [
+   "parallèles ou non coplanaires",
+   "forcément parallèles",
+   "forcément non coplanaires",
+   "confondues"
+  ],
+  "answer": 0,
+  "solution": "Dans l’espace, il existe des droites non coplanaires.",
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-droites-plans",
+   "kind": "quiz",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-droites-plans-q3",
+  "skill": "lycee.maths.tle-espace-droites-plans",
+  "type": "choice",
+  "prompt": "Le point de paramètre t = 0 de x = 4 − t, y = 2t, z = 1 + t est…",
+  "options": [
+   "(4 ; 0 ; 1)",
+   "(−1 ; 2 ; 1)",
+   "(3 ; 2 ; 2)",
+   "(0 ; 0 ; 0)"
+  ],
+  "answer": 0,
+  "solution": "On remplace t par 0.",
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-droites-plans",
+   "kind": "quiz",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-droites-plans-q4",
+  "skill": "lycee.maths.tle-espace-droites-plans",
+  "type": "choice",
+  "prompt": "Deux plans distincts et non parallèles se coupent selon…",
+  "options": [
+   "une droite",
+   "un point",
+   "deux droites",
+   "rien"
+  ],
+  "answer": 0,
+  "solution": "L’intersection de deux plans sécants est une droite.",
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-droites-plans",
+   "kind": "quiz",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-droites-plans-q5",
+  "skill": "lycee.maths.tle-espace-droites-plans",
+  "type": "choice",
+  "prompt": "Le théorème du toit permet de trouver…",
+  "options": [
+   "la direction de l’intersection de deux plans",
+   "la longueur d’une arête",
+   "un angle",
+   "le centre d’un cube"
+  ],
+  "answer": 0,
+  "solution": "L’intersection est parallèle aux deux droites parallèles contenues dans les plans.",
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-droites-plans",
+   "kind": "quiz",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-droites-plans-g1",
+  "skill": "lycee.maths.tle-espace-droites-plans",
+  "type": "open",
+  "prompt": "Représentation paramétrique",
+  "solution": "Système x = x_A + ta, y = y_A + tb, z = z_A + tc décrivant les points d’une droite.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-droites-plans",
+   "kind": "gloss",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-droites-plans-g2",
+  "skill": "lycee.maths.tle-espace-droites-plans",
+  "type": "open",
+  "prompt": "Paramètre",
+  "solution": "Réel t qui repère la position d’un point sur la droite.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-droites-plans",
+   "kind": "gloss",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-droites-plans-g3",
+  "skill": "lycee.maths.tle-espace-droites-plans",
+  "type": "open",
+  "prompt": "Droites non coplanaires",
+  "solution": "Droites qui ne sont contenues dans aucun plan commun : ni parallèles, ni sécantes.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-droites-plans",
+   "kind": "gloss",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-droites-plans-g4",
+  "skill": "lycee.maths.tle-espace-droites-plans",
+  "type": "open",
+  "prompt": "Théorème du toit",
+  "solution": "Si deux plans sécants contiennent deux droites parallèles, leur intersection est parallèle à ces droites.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-droites-plans",
+   "kind": "gloss",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-droites-plans-g5",
+  "skill": "lycee.maths.tle-espace-droites-plans",
+  "type": "open",
+  "prompt": "Droite parallèle à un plan",
+  "solution": "Droite dont un vecteur directeur est combinaison linéaire d’un couple directeur du plan.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-droites-plans",
+   "kind": "gloss",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-produit-scalaire-q1",
+  "skill": "lycee.maths.tle-espace-produit-scalaire",
+  "type": "choice",
+  "prompt": "Un vecteur normal au plan 2x − y + 4z = 5 est…",
+  "options": [
+   "(2 ; −1 ; 4)",
+   "(2 ; 1 ; 4)",
+   "(5 ; 0 ; 0)",
+   "(4 ; −1 ; 2)"
+  ],
+  "answer": 0,
+  "solution": "Les coefficients de x, y, z donnent un vecteur normal.",
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire",
+   "kind": "quiz",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-produit-scalaire-q2",
+  "skill": "lycee.maths.tle-espace-produit-scalaire",
+  "type": "choice",
+  "prompt": "~u~(1 ; 2 ; −1) et ~v~(3 ; −1 ; 1) sont…",
+  "options": [
+   "orthogonaux",
+   "colinéaires",
+   "égaux",
+   "de même norme"
+  ],
+  "answer": 0,
+  "solution": "3 − 2 − 1 = 0.",
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire",
+   "kind": "quiz",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-produit-scalaire-q3",
+  "skill": "lycee.maths.tle-espace-produit-scalaire",
+  "type": "choice",
+  "prompt": "Pour montrer qu’une droite est orthogonale à un plan, il suffit qu’elle soit orthogonale à…",
+  "options": [
+   "deux droites sécantes du plan",
+   "une droite du plan",
+   "trois points du plan",
+   "un vecteur du plan"
+  ],
+  "answer": 0,
+  "solution": "Il faut deux directions non colinéaires du plan.",
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire",
+   "kind": "quiz",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-produit-scalaire-q4",
+  "skill": "lycee.maths.tle-espace-produit-scalaire",
+  "type": "choice",
+  "prompt": "La distance de O(0 ; 0 ; 0) au plan x + 2y + 2z − 6 = 0 est…",
+  "options": [
+   "2",
+   "6",
+   "3",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "|−6| / √(1 + 4 + 4) = 6/3 = 2.",
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire",
+   "kind": "quiz",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-produit-scalaire-q5",
+  "skill": "lycee.maths.tle-espace-produit-scalaire",
+  "type": "choice",
+  "prompt": "Si ~u~ · ~n~ = 0 (~u~ directeur de d, ~n~ normal à P), alors d est…",
+  "options": [
+   "parallèle à P ou incluse dans P",
+   "orthogonale à P",
+   "sécante à P",
+   "confondue avec ~n~"
+  ],
+  "answer": 0,
+  "solution": "~u~ est orthogonal à ~n~, donc parallèle au plan.",
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire",
+   "kind": "quiz",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-produit-scalaire-g1",
+  "skill": "lycee.maths.tle-espace-produit-scalaire",
+  "type": "open",
+  "prompt": "Produit scalaire dans l’espace",
+  "solution": "En repère orthonormé : xx′ + yy′ + zz′.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire",
+   "kind": "gloss",
+   "idx": 0
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-produit-scalaire-g2",
+  "skill": "lycee.maths.tle-espace-produit-scalaire",
+  "type": "open",
+  "prompt": "Droites orthogonales",
+  "solution": "Droites dont les vecteurs directeurs sont orthogonaux ; elles peuvent ne pas se couper.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire",
+   "kind": "gloss",
+   "idx": 1
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-produit-scalaire-g3",
+  "skill": "lycee.maths.tle-espace-produit-scalaire",
+  "type": "open",
+  "prompt": "Vecteur normal à un plan",
+  "solution": "Vecteur non nul orthogonal à deux vecteurs non colinéaires du plan.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire",
+   "kind": "gloss",
+   "idx": 2
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-produit-scalaire-g4",
+  "skill": "lycee.maths.tle-espace-produit-scalaire",
+  "type": "open",
+  "prompt": "Équation cartésienne d’un plan",
+  "solution": "ax + by + cz + d = 0, où (a ; b ; c) est un vecteur normal.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire",
+   "kind": "gloss",
+   "idx": 3
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-produit-scalaire-g5",
+  "skill": "lycee.maths.tle-espace-produit-scalaire",
+  "type": "open",
+  "prompt": "Projeté orthogonal sur un plan",
+  "solution": "Point H du plan tel que (MH) soit orthogonale au plan.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire",
+   "kind": "gloss",
+   "idx": 4
+  }
+ },
+ {
+  "id": "lycee.maths-tle-espace-produit-scalaire-g6",
+  "skill": "lycee.maths.tle-espace-produit-scalaire",
+  "type": "open",
+  "prompt": "Distance d’un point à un plan",
+  "solution": "Longueur MH, où H est le projeté orthogonal de M ; c’est la plus courte distance de M au plan.",
+  "tags": [
+   "glossary"
+  ],
+  "legacy": {
+   "block": "maths-Tle",
+   "chapter": "espace-produit-scalaire",
+   "kind": "gloss",
+   "idx": 5
   }
  },
  {

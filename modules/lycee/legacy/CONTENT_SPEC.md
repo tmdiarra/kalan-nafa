@@ -25,6 +25,13 @@ Block ids are in blocks.json (e.g. `maths-2nde`, `physique-1ere`). Read blocks.j
 - `{"t":"table","head":[...],"rows":[[...],...],"cap":"..."}` rows must have same width as head
 - `{"t":"quote","x":"...","by":"..."}`
 - `{"t":"fig", "type":..., ..., "cap":"caption"}` — see figure types
+- Vector names: write `~AB~` or `~u~` in any text that is rendered inline (p, def, key, warn, tip, ex, table cells, quiz, try) and in `form` lines; it draws an arrow over the whole name. Do not use it in titles, figure captions or the glossary (they are plain text).
+
+## Interactive blocks (maths; rendered by `src/11b-vector-lab.js`)
+- `{"t":"lab","mode":"translation|chasles|scalar|coords|colin|line|dot|triangle|normal|circle","title":"…","x":"instruction","pts":{"A":[1,1],…},"range":{"x":[a,b],"y":[c,d]},"goals":[{"id":"det0"}]}` — a grid with points the pupil drags (mouse, finger or arrow keys) and live calculations. `pts` and `range` are optional (each mode has defaults); goal ids are listed in `GOALTXT`.
+- `{"t":"lab","mode":"space","pts":{"A":[0,0,0],…},"segs":[["A","B"]],"faces":[["B","D","E"]],"vecs":[["A","G",1,"label"]],"line":{"a":[x,y,z],"u":[a,b,c],"t":[min,max],"step":0.25,"plane":{"n":[a,b,c],"d":d,"l":"name"}},"show":["AG"],"dots":[["AG","BD"]]}` — a 3D figure turned by dragging, with an optional point M(t) on a parametric line.
+- `{"t":"try","title":"…","q":"statement","fields":[{"l":"x =","a":3,"tol":0.01}],"prop":false,"hints":["…"],"s":["solution line",…]}` or with `"choices":[…],"a":index` — an exercise checked in the page, with progressive hints and a hidden correction. `prop: true` accepts any answer proportional to `a` (equations).
+- `{"t":"drill","title":"…","kinds":["coords","norm","det",…],"x":"instruction"}` — unlimited generated exercises from `src/11a-vector-drills.js`; answers are computed by code. `tests/lycee-vecteurs.test.js` checks every generator and every interactive block of the vector chapters.
 
 ## quiz: `{"q":"question","o":["a","b","c","d"],"a":indexOfCorrect,"e":"explanation (1–2 sentences)"}`
 3–4 options, all distinct, correct answer position varied, distractors plausible. Questions test understanding, not just recall.

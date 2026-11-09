@@ -365,7 +365,10 @@
             "ex",
             "table",
             "quote",
-            "fig"
+            "fig",
+            "lab",
+            "try",
+            "drill"
           ]
         },
         "text": {
