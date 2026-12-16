@@ -166,6 +166,15 @@ def build_lycee():
     html = t.replace('/*FAVICON*/', fav).replace('/*STYLE*/', rd(m / 'src/style.css')).replace('/*SCRIPT*/', js)
     wr(DIST / 'lycee/index.html', inject(html))
 
+def build_cahier2nde():
+    """Cahier de vacances de mathématiques en 2nde : 2 semestres × 20 jours × 10 exercices, générés et corrigés par code
+    (modules/cahier-2nde/src, ordre des fichiers dans manifest.json). Page autonome : dist/cahier-2nde/index.html."""
+    m = MOD / 'cahier-2nde' / 'src'
+    files = json.loads(rd(m / 'manifest.json')) + ['app.js']
+    js = '\n;\n'.join(rd(m / f) for f in files)
+    if '</script' in js.lower(): sys.exit('cahier-2nde: a script contains "</script"')
+    wr(DIST / 'cahier-2nde/index.html', inject(rd(m / 'template.html').replace('/*STYLE*/', rd(m / 'style.css')).replace('/*SCRIPT*/', js)))
+
 def build_player(lid, accent, sub=''):
     """Generic level page: any level that has content/<id>/ and no module of its own. With sub='revisions' it is written to
     dist/<id>/revisions/ (the revision player kept next to a full-programme page)."""
@@ -266,7 +275,7 @@ def build_hub():
              .replace('/*SCRIPT*/', rd(PLAT / 'hub/hub.js')))
     wr(DIST / 'index.html', html)
 
-BUILDERS = {'cp': build_cp, 'ce1': build_ce1, 'ce2': build_ce2, 'cm1': build_cm1, 'cm2': build_cm2, '6e': build_6e, '5e': build_5e, '4e': build_4e, '3e': build_3e, 'lycee': build_lycee, 'can': build_can, 'compte': build_account}
+BUILDERS = {'cp': build_cp, 'ce1': build_ce1, 'ce2': build_ce2, 'cm1': build_cm1, 'cm2': build_cm2, '6e': build_6e, '5e': build_5e, '4e': build_4e, '3e': build_3e, 'lycee': build_lycee, 'cahier-2nde': build_cahier2nde, 'can': build_can, 'compte': build_account}
 # Any other level marked ready in levels.json with content/<id>/ is built by the generic player.
 for _l in json.loads(rd(PLAT / 'levels.json'))['levels']:
     if _l['status'] == 'ready' and _l['id'] not in BUILDERS and (ROOT / 'content' / _l['id'] / 'bundle.js').exists():

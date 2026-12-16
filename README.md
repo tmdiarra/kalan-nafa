@@ -13,6 +13,7 @@ One learning application for the French curriculum, from CP to Terminale. It mer
 | Accounts | `server/`, `platform/account` | Comptes | Pupil, parent, teacher and administrator accounts: username and password sign-up, parents and teachers create and follow pupils, class codes, progress synced across devices, administration and audit log. Node 24 server with no dependencies (SQLite, Argon2id); see `docs/ACCOUNTS.md` |
 | All levels | `platform/can` | Course aux nombres | 30 mental-calculation questions in 10 minutes for every level (CP to Terminale): original generated training, the official papers of `course aux nombres/` by level with a 10-minute clock, printable sheets with answer keys, results history |
 | Lycée | `modules/lycee` | Cap Lycée | 34 courses, 15 subjects, spaced repetition, Firebase sync |
+| 2nde | `modules/cahier-2nde` | Cahier de vacances maths 2nde | 2 semesters, 40 days, 10 generated and auto-marked exercises a day (400), printable sheets and answer keys; `dist/cahier-2nde/` |
 
 CE1, CE2 and 6e use the generic skills player (`platform/player`); see `docs/ROADMAP.md`.
 
