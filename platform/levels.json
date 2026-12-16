@@ -404,6 +404,10 @@
           "href": "lycee/index.html#/terminale"
         },
         {
+          "label": "📒 Cahier de vacances · maths 2nde",
+          "href": "cahier-2nde/index.html"
+        },
+        {
           "label": "🏁 Course aux nombres",
           "href": "can/index.html#2nde"
         }
